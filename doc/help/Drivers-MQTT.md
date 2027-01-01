@@ -8,7 +8,7 @@ If MQTT is new to you, [MQTT Topics & Semantics](MQTT-Topics.md) explains broker
 
 ## Quick start
 
-1. In the main window's **Device Setup** pane, set the bus type to **MQTT Subscriber**.
+1. In the main window's **Setup** pane, set the bus type to **MQTT Subscriber**.
 2. Set **Hostname** to `test.mosquitto.org`, **Port** to `1883` and **Topic Filter** to `yourname/sensor`. Replace `yourname` with something unique: the broker is public and shared, and anyone using the same topic sees your data.
 3. Under **Operation Mode** in the same pane, pick **Quick Plot (Auto-Detected Format)** and connect. Quick Plot needs no frame-detection setting.
 4. Publish a line from any machine with the Mosquitto command-line tools installed (`mosquitto_pub` is included with the Mosquitto package):

@@ -86,7 +86,7 @@ Item {
   Behavior on opacity { NumberAnimation { duration: 160; easing.type: Easing.OutCubic } }
 
   //
-  // Checked toolbar button background
+  // Checked toolbar button background; a secondary-strip button fills only when checked
   //
   Rectangle {
     id: _background
@@ -97,7 +97,7 @@ Item {
     visible: root.toolbarButton || (root.flatLook && root.checkBgVisible)
     opacity: {
       const full = Cpp_ThemeManager.colors["toolbar_checked_button_opacity"]
-      if (root.checked || _mouseArea.pressed)
+      if (root.checked || (root.toolbarButton && _mouseArea.pressed))
         return full
 
       return root.toolbarButton && _mouseArea.containsMouse && root.enabled ? full * 0.4 : 0
@@ -113,7 +113,7 @@ Item {
   ToolButton {
     checked: true
     anchors.fill: parent
-    opacity: (root.checked || _mouseArea.pressed) ? 1 : 0
+    opacity: root.checked ? 1 : 0
     visible: !root.toolbarButton && root.checkBgVisible && !root.flatLook
     Behavior on opacity { NumberAnimation { duration: 120; easing.type: Easing.OutCubic } }
   }

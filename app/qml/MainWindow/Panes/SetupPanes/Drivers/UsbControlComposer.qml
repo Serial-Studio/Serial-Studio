@@ -74,7 +74,7 @@ ColumnLayout {
     Layout.fillWidth: true
 
     Label {
-      text: qsTr("Request Type") + ":"
+      text: qsTr("Request Type")
     } Widgets.LineField {
       id: typeField
 
@@ -87,7 +87,7 @@ ColumnLayout {
     }
 
     Label {
-      text: qsTr("Request") + ":"
+      text: qsTr("Request")
     } Widgets.LineField {
       id: requestField
 
@@ -99,7 +99,7 @@ ColumnLayout {
     }
 
     Label {
-      text: qsTr("wValue") + ":"
+      text: qsTr("wValue")
     } Widgets.LineField {
       id: valueField
 
@@ -112,7 +112,7 @@ ColumnLayout {
     }
 
     Label {
-      text: qsTr("wIndex") + ":"
+      text: qsTr("wIndex")
     } Widgets.LineField {
       id: indexField
 
@@ -125,7 +125,7 @@ ColumnLayout {
     }
 
     Label {
-      text: qsTr("Direction") + ":"
+      text: qsTr("Direction")
     } Label {
       opacity: 0.85
       Layout.fillWidth: true
@@ -133,8 +133,8 @@ ColumnLayout {
     }
 
     Label {
+      text: qsTr("Data")
       visible: !root.isIn
-      text: qsTr("Data") + ":"
     } Widgets.LineField {
       id: payloadField
 
@@ -148,7 +148,7 @@ ColumnLayout {
 
     Label {
       visible: root.isIn
-      text: qsTr("Read Length") + ":"
+      text: qsTr("Read Length")
     } Widgets.SpinBox {
       id: lengthSpin
 

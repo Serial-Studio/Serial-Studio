@@ -250,7 +250,7 @@ QtObject {
         return qsTr("A file is being played back. Close it to connect a device.")
 
       if (!Cpp_IO_Manager.isConnected && !Cpp_IO_Manager.configurationOk)
-        return qsTr("Select a device in Device Setup and complete its settings to connect.")
+        return qsTr("Select a device in Setup and complete its settings to connect.")
 
       return qsTr("Connect or disconnect from the configured device")
     }

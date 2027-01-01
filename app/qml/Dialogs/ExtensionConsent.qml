@@ -33,7 +33,7 @@ Widgets.SmartDialog {
   //
   // Window properties
   //
-  preferredWidth: layout.implicitWidth
+  preferredWidth: 480
   preferredHeight: layout.implicitHeight
   title: qsTr("Allow Widget Extension?")
 
@@ -88,171 +88,165 @@ Widgets.SmartDialog {
   //
   // Dialog contents
   //
-  dialogContent: ColumnLayout {
-    id: layout
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: layout.implicitHeight
 
-    spacing: 12
+    ColumnLayout {
+      id: layout
 
-    //
-    // Header: package artwork and identity
-    //
-    RowLayout {
-      spacing: 16
-      Layout.fillWidth: true
+      spacing: 12
+      anchors.fill: parent
 
-      Image {
-        Layout.preferredWidth: 48
-        Layout.preferredHeight: 48
-        sourceSize: Qt.size(48, 48)
-        Layout.alignment: Qt.AlignTop
-        fillMode: Image.PreserveAspectFit
-        source: {
-          const art = Cpp_UI_WidgetExtensions.iconUrl(root.packageId, 48)
-          return art.length > 0 ? art
-                                : Cpp_Misc_IconRegistry.icon("commands", "extensions", 48)
-        }
-      }
-
-      ColumnLayout {
-        spacing: 4
+      //
+      // Header: package artwork and identity
+      //
+      RowLayout {
+        spacing: 16
         Layout.fillWidth: true
 
-        Label {
-          wrapMode: Label.Wrap
-          Layout.fillWidth: true
-          Layout.maximumWidth: 420
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.boldUiFont
-          text: root.info["title"] !== undefined ? root.info["title"] : root.packageId
+        Image {
+          Layout.preferredWidth: 48
+          Layout.preferredHeight: 48
+          sourceSize: Qt.size(48, 48)
+          Layout.alignment: Qt.AlignTop
+          fillMode: Image.PreserveAspectFit
+          source: {
+            const art = Cpp_UI_WidgetExtensions.iconUrl(root.packageId, 48)
+            return art.length > 0 ? art
+                                  : Cpp_Misc_IconRegistry.icon("commands", "extensions", 48)
+          }
         }
 
-        Label {
-          opacity: 0.8
-          wrapMode: Label.Wrap
+        ColumnLayout {
+          spacing: 4
           Layout.fillWidth: true
-          Layout.maximumWidth: 420
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.customUiFont(0.9)
-          visible: root.info["description"] !== undefined
-                   && root.info["description"].length > 0
-          text: root.info["description"] !== undefined ? root.info["description"] : ""
+
+          Label {
+            wrapMode: Label.Wrap
+            Layout.fillWidth: true
+            color: Cpp_ThemeManager.colors["text"]
+            font: Cpp_Misc_CommonFonts.customUiFont(1.3, true)
+            text: root.info["title"] !== undefined ? root.info["title"] : root.packageId
+          }
+
+          Label {
+            wrapMode: Label.Wrap
+            Layout.fillWidth: true
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+            visible: root.info["description"] !== undefined
+                     && root.info["description"].length > 0
+            text: root.info["description"] !== undefined ? root.info["description"] : ""
+          }
         }
       }
-    }
 
-    //
-    // Identity block: what it is, who published it, and where it came from
-    //
-    Rectangle {
-      radius: 2
-      border.width: 1
-      Layout.fillWidth: true
-      color: Cpp_ThemeManager.colors["groupbox_background"]
-      border.color: Cpp_ThemeManager.colors["groupbox_border"]
-      Layout.preferredHeight: detailsLayout.implicitHeight + 16
+      //
+      // Identity block: what it is, who published it, and where it came from
+      //
+      GroupBox {
+        Layout.fillWidth: true
 
-      GridLayout {
-        id: detailsLayout
+        GridLayout {
+          columns: 2
+          rowSpacing: 4
+          columnSpacing: 12
+          anchors.fill: parent
 
-        columns: 2
-        rowSpacing: 4
-        columnSpacing: 12
-        anchors.margins: 8
-        anchors.fill: parent
+          Repeater {
+            model: [
+              { "label": qsTr("Identifier"), "value": root.packageId },
+              { "label": qsTr("Author"),     "value": root.info["author"] },
+              { "label": qsTr("Version"),    "value": root.info["version"] },
+              { "label": qsTr("License"),    "value": root.info["license"] },
+              { "label": qsTr("Installed in"), "value": root.info["path"] }
+            ]
 
-        Repeater {
-          model: [
-            { "label": qsTr("Identifier"), "value": root.packageId },
-            { "label": qsTr("Author"),     "value": root.info["author"] },
-            { "label": qsTr("Version"),    "value": root.info["version"] },
-            { "label": qsTr("License"),    "value": root.info["license"] },
-            { "label": qsTr("Installed in"), "value": root.info["path"] }
-          ]
+            delegate: RowLayout {
+              id: detailRow
 
-          delegate: RowLayout {
-            id: detailRow
+              required property var modelData
 
-            required property var modelData
-
-            spacing: 12
-            Layout.fillWidth: true
-            Layout.columnSpan: 2
-            visible: detailRow.modelData["value"] !== undefined
-                     && String(detailRow.modelData["value"]).length > 0
-
-            Label {
-              opacity: 0.7
-              Layout.minimumWidth: 96
-              color: Cpp_ThemeManager.colors["text"]
-              text: detailRow.modelData["label"]
-              font: Cpp_Misc_CommonFonts.customUiFont(0.9)
-            }
-
-            Label {
-              elide: Label.ElideMiddle
+              spacing: 12
               Layout.fillWidth: true
-              Layout.maximumWidth: 380
-              color: Cpp_ThemeManager.colors["text"]
-              font: Cpp_Misc_CommonFonts.customUiFont(0.9)
-              text: String(detailRow.modelData["value"])
+              Layout.columnSpan: 2
+              visible: detailRow.modelData["value"] !== undefined
+                       && String(detailRow.modelData["value"]).length > 0
+
+              Label {
+                Layout.minimumWidth: 96
+                text: detailRow.modelData["label"]
+                color: Cpp_ThemeManager.colors["placeholder_text"]
+                font: Cpp_Misc_CommonFonts.customUiFont(0.9)
+              }
+
+              Label {
+                elide: Label.ElideMiddle
+                Layout.fillWidth: true
+                color: Cpp_ThemeManager.colors["text"]
+                font: Cpp_Misc_CommonFonts.customUiFont(0.9)
+                text: String(detailRow.modelData["value"])
+              }
             }
           }
         }
       }
-    }
 
-    //
-    // The privilege statement: plain language, no promises the architecture cannot keep
-    //
-    Label {
-      wrapMode: Text.WordWrap
-      Layout.fillWidth: true
-      Layout.maximumWidth: 480
-      color: Cpp_ThemeManager.colors["text"]
-      font: Cpp_Misc_CommonFonts.uiFont
-      text: qsTr("This widget runs inside Serial Studio with the same privileges as the "
-               + "application itself. It can read and change files on this computer, use "
-               + "the network, and do anything Serial Studio can do. Serial Studio does not "
-               + "restrict what it does, and cannot undo what it does.")
-    }
-
-    Label {
-      wrapMode: Text.WordWrap
-      Layout.fillWidth: true
-      Layout.maximumWidth: 480
-      color: Cpp_ThemeManager.colors["text"]
-      font: Cpp_Misc_CommonFonts.uiFont
-      text: qsTr("Allow it only if you trust its author. Your answer is remembered for this "
-               + "version of the package; a later update asks again.")
-    }
-
-    //
-    // Decision buttons
-    //
-    RowLayout {
-      spacing: 12
-      Layout.topMargin: 4
-      Layout.fillWidth: true
-
-      Item {
+      //
+      // The privilege statement: plain language, no promises the architecture cannot keep
+      //
+      Label {
+        wrapMode: Text.WordWrap
         Layout.fillWidth: true
+        color: Cpp_ThemeManager.colors["text"]
+        font: Cpp_Misc_CommonFonts.uiFont
+        text: qsTr("This widget runs inside Serial Studio with the same privileges as the "
+                 + "application itself. It can read and change files on this computer, use "
+                 + "the network, and do anything Serial Studio can do. Serial Studio does not "
+                 + "restrict what it does, and cannot undo what it does.")
       }
 
-      Widgets.IconButton {
-        horizontalPadding: 8
-        text: qsTr("Don't Allow")
-        onClicked: root.decide(false)
+      Label {
+        wrapMode: Text.WordWrap
+        Layout.fillWidth: true
+        color: Cpp_ThemeManager.colors["text"]
         font: Cpp_Misc_CommonFonts.uiFont
-        icon.source: "qrc:/icons/buttons/close.svg"
+        text: qsTr("Allow it only if you trust its author. Your answer is remembered for this "
+                 + "version of the package; a later update asks again.")
       }
 
-      Widgets.IconButton {
-        highlighted: true
-        text: qsTr("Allow")
-        horizontalPadding: 8
-        onClicked: root.decide(true)
-        font: Cpp_Misc_CommonFonts.uiFont
-        icon.source: "qrc:/icons/buttons/apply.svg"
+      //
+      // Decision buttons
+      //
+      RowLayout {
+        spacing: 8
+        Layout.topMargin: 8
+        Layout.fillWidth: true
+
+        Item {
+          Layout.fillWidth: true
+        }
+
+        Widgets.IconButton {
+          objectName: "extensionConsent.deny"
+
+          horizontalPadding: 8
+          text: qsTr("Don't Allow")
+          onClicked: root.decide(false)
+          font: Cpp_Misc_CommonFonts.uiFont
+          icon.source: "qrc:/icons/buttons/close.svg"
+        }
+
+        Widgets.IconButton {
+          objectName: "extensionConsent.allow"
+
+          highlighted: true
+          text: qsTr("Allow")
+          horizontalPadding: 8
+          onClicked: root.decide(true)
+          font: Cpp_Misc_CommonFonts.uiFont
+          icon.source: "qrc:/icons/buttons/apply.svg"
+        }
       }
     }
   }

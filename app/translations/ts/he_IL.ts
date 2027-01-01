@@ -581,7 +581,7 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>About</name>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="48"/>
+        <location filename="../../qml/Dialogs/About.qml" line="50"/>
         <source>About</source>
         <translation>אודות</translation>
     </message>
@@ -591,93 +591,100 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>בנייה מקומית</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="108"/>
-        <source>Version %1 (%2)</source>
-        <translation>גרסה %1 (%2)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="112"/>
+        <location filename="../../qml/Dialogs/About.qml" line="120"/>
         <source>Click to copy build identity</source>
         <translation>לחץ כדי להעתיק זהות בנייה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="130"/>
+        <location filename="../../qml/Dialogs/About.qml" line="250"/>
+        <source>Measure how many frames per second this computer can process.</source>
+        <translation>מדוד כמה frames לשנייה המחשב יכול לעבד.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="265"/>
+        <source>Provided as is, without warranty of any kind.</source>
+        <translation>מסופק כמו שהוא, ללא כל אחריות.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="266"/>
+        <source>Free software under the GNU General Public License, version 3 or later. Distributed without any warranty.</source>
+        <translation>תוכנה חופשית תחת GNU General Public License, גרסה 3 ומעלה. מופץ ללא כל אחריות.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="276"/>
+        <location filename="../../qml/Dialogs/About.qml" line="278"/>
         <source>Copyright © %1 %2</source>
         <translation>זכויות יוצרים © %1 %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="136"/>
+        <location filename="../../qml/Dialogs/About.qml" line="277"/>
         <source>All Rights Reserved</source>
         <translation>כל הזכויות שמורות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="151"/>
-        <source>%1 is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.
-
-%1 is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</source>
-        <translation>%1 היא תוכנה חופשית: ניתן להפיץ אותה ו/או לשנות אותה בהתאם לתנאי הרישיון הציבורי הכללי של GNU כפי שפורסם על ידי Free Software Foundation; גרסה 3 של הרישיון, או (לפי בחירתך) כל גרסה מאוחרת יותר.
-
-%1 מופצת בתקווה שתהיה שימושית, אך ללא כל אחריות; אפילו ללא האחריות המשתמעת של סחירות או התאמה למטרה מסוימת. ראה את הרישיון הציבורי הכללי של GNU לפרטים נוספים.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="170"/>
-        <source>This configuration is licensed for commercial and proprietary use. It may be used in closed-source and commercial applications, subject to the terms of the commercial license.</source>
-        <translation>תצורה זו מורשית לשימוש מסחרי וקנייני. ניתן להשתמש בה ביישומים סגורים ומסחריים, בכפוף לתנאי הרישיון המסחרי.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="184"/>
-        <source>This configuration is for personal and evaluation purposes only. Commercial use is prohibited unless a valid commercial license is activated.</source>
-        <translation>תצורה זו מיועדת לשימוש אישי והערכה בלבד. שימוש מסחרי אסור אלא אם הופעל רישיון מסחרי תקף.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="198"/>
-        <source>This software is provided 'as is' without warranty of any kind, express or implied, including but not limited to the warranties of merchantability or fitness for a particular purpose. In no event shall the author be liable for any damages arising from the use of this software.</source>
-        <translation>תוכנה זו מסופקת 'כמות שהיא' ללא אחריות מכל סוג, מפורשת או משתמעת, לרבות אך לא רק אחריות לסחירות או התאמה למטרה מסוימת. בשום מקרה המחבר לא יהיה אחראי לנזקים הנובעים משימוש בתוכנה זו.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="219"/>
+        <location filename="../../qml/Dialogs/About.qml" line="185"/>
         <source>Manage License</source>
         <translation>ניהול רישיון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="228"/>
+        <location filename="../../qml/Dialogs/About.qml" line="193"/>
         <source>Donate</source>
         <translation>תרומה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="239"/>
+        <location filename="../../qml/Dialogs/About.qml" line="202"/>
         <source>Check for Updates</source>
         <translation>בדיקת עדכונים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="248"/>
+        <location filename="../../qml/Dialogs/About.qml" line="231"/>
         <source>License Agreement</source>
         <translation>הסכם רישיון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="257"/>
+        <location filename="../../qml/Dialogs/About.qml" line="223"/>
         <source>Report Bug</source>
         <translation>דיווח על באג</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="268"/>
+        <location filename="../../qml/Dialogs/About.qml" line="103"/>
+        <source>Version %1</source>
+        <translation>גרסה %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="128"/>
+        <source>Copied</source>
+        <translation>הועתק</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="166"/>
+        <source>GPLv3 edition</source>
+        <translation>מהדורת GPLv3</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="168"/>
+        <source>Licensed for commercial use</source>
+        <translation>מורשה לשימוש מסחרי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="169"/>
+        <source>Personal and evaluation use only</source>
+        <translation>שימוש אישי והערכה בלבד</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="239"/>
         <source>Acknowledgements</source>
         <translation>אישורים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="277"/>
+        <location filename="../../qml/Dialogs/About.qml" line="247"/>
         <source>Benchmark</source>
         <translation>מדד ביצועים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="287"/>
+        <location filename="../../qml/Dialogs/About.qml" line="216"/>
         <source>Website</source>
         <translation>אתר אינטרנט</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="303"/>
-        <source>Close</source>
-        <translation>סגור</translation>
     </message>
 </context>
 <context>
@@ -722,37 +729,37 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>תצורת מד תאוצה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="112"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="114"/>
         <source>Configure the accelerometer display range and input units.</source>
         <translation>הגדר את טווח התצוגה ויחידות הקלט של מד התאוצה.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="126"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="122"/>
         <source>Display Range</source>
         <translation>טווח תצוגה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="147"/>
-        <source>Max G:</source>
-        <translation>G מקסימלי:</translation>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="131"/>
+        <source>Max G</source>
+        <translation>G מקסימלי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="161"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="146"/>
         <source>Enter max G value</source>
         <translation>הזן ערך G מקסימלי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="181"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="160"/>
         <source>Input Configuration</source>
         <translation>תצורת קלט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="201"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="168"/>
         <source>Input already in G</source>
         <translation>הקלט כבר ביחידות G</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="235"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="200"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -765,12 +772,12 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>תודות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="77"/>
+        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="89"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="88"/>
+        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="77"/>
         <source>About Qt…</source>
         <translation>אודות QT…</translation>
     </message>
@@ -778,32 +785,32 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>ActionView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="130"/>
-        <source>Change Icon</source>
-        <translation>שנה סמל</translation>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="75"/>
+        <source>Change Icon…</source>
+        <translation>שנה סמל…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="77"/>
         <source>Change the icon used for this action</source>
         <translation>שנה את הסמל המשמש לפעולה זו</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="87"/>
         <source>Duplicate</source>
         <translation>שכפל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="90"/>
         <source>Duplicate this action with all its settings</source>
         <translation>שכפל פעולה זו עם כל ההגדרות שלה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="95"/>
         <source>Delete</source>
         <translation>מחק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="98"/>
         <source>Delete this action from the project</source>
         <translation>מחק פעולה זו מהפרויקט</translation>
     </message>
@@ -811,77 +818,77 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>AddWidgetDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="47"/>
         <source>Add Widget</source>
         <translation>הוסף Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="203"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="130"/>
         <source>Available Widgets</source>
         <translation>Widgets זמינים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="212"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="139"/>
         <source>Click a row to add it to the workspace.</source>
         <translation>לחץ על שורה כדי להוסיף אותה למרחב העבודה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="220"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="147"/>
         <source>Search…</source>
         <translation>חיפוש…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="239"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="166"/>
         <source>Widget</source>
         <translation>Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="167"/>
         <source>Group</source>
         <translation>קבוצה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="241"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="168"/>
         <source>Name</source>
         <translation>שם</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="235"/>
         <source>(entire group)</source>
         <translation>(קבוצה שלמה)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="343"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="270"/>
         <source>Already in workspace</source>
         <translation>כבר במרחב העבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="271"/>
         <source>Add to workspace</source>
         <translation>הוסף למרחב העבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="374"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="301"/>
         <source>No widgets available.</source>
         <translation>אין ווידג'טים זמינים.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="375"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="302"/>
         <source>No widgets match.</source>
         <translation>אין ווידג'טים תואמים.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="392"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="320"/>
         <source>%1 widgets</source>
         <translation>%1 ווידג'טים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="393"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="321"/>
         <source>%1 of %2 widgets</source>
         <translation>%1 מתוך %2 ווידג'טים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="397"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="325"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -889,374 +896,374 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>AlarmBandsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="39"/>
         <source>Alarm Bands</source>
         <translation>תחומי אזעקה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="74"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="76"/>
         <source>Info</source>
         <translation>מידע</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="75"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="155"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="157"/>
         <source>OK</source>
         <translation>אישור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="76"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="158"/>
         <source>Warning</source>
         <translation>אזהרה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="77"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="157"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="159"/>
         <source>Critical</source>
         <translation>קריטי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="86"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="88"/>
         <source>Tachometer</source>
         <translation>מד סל"ד</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="88"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="90"/>
         <source>Idle</source>
         <translation>סרק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="91"/>
         <source>Operating</source>
         <translation>פעולה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="92"/>
         <source>Caution</source>
         <translation>זהירות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="93"/>
         <source>Redline</source>
         <translation>קו אדום</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="95"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="97"/>
         <source>Speedometer</source>
         <translation>מד מהירות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="97"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="99"/>
         <source>Cruise</source>
         <translation>שיוט</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="98"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="100"/>
         <source>Fast</source>
         <translation>מהיר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="99"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="101"/>
         <source>Top Speed</source>
         <translation>מהירות מרבית</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="103"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="105"/>
         <source>Engine Temperature</source>
         <translation>טמפרטורת מנוע</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="105"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="107"/>
         <source>Cold</source>
         <translation>קר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="106"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="115"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="108"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="117"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="149"/>
         <source>Normal</source>
         <translation>רגיל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="107"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="109"/>
         <source>Warm</source>
         <translation>חמים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="108"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="110"/>
         <source>Overheat</source>
         <translation>התחממות יתר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="112"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="114"/>
         <source>Pressure</source>
         <translation>לחץ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="116"/>
         <source>Vacuum</source>
         <translation>ריק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="116"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="118"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="127"/>
         <source>High</source>
         <translation>גבוה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="117"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="119"/>
         <source>Burst</source>
         <translation>פרץ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="121"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="123"/>
         <source>Battery Voltage</source>
         <translation>מתח סוללה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="123"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="125"/>
         <source>Low</source>
         <translation>נמוך</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="124"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="126"/>
         <source>Nominal</source>
         <translation>נומינלי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="131"/>
         <source>Fuel Level</source>
         <translation>רמת דלק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="131"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="133"/>
         <source>Empty</source>
         <translation>ריק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="134"/>
         <source>Reserve</source>
         <translation>רזרבה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="139"/>
         <source>Signal Strength</source>
         <translation>עוצמת אות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="139"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="141"/>
         <source>No Signal</source>
         <translation>אין אות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="142"/>
         <source>Weak</source>
         <translation>חלש</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="143"/>
         <source>Good</source>
         <translation>טוב</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="147"/>
         <source>CPU / System Load</source>
         <translation>עומס מעבד / מערכת</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="150"/>
         <source>Busy</source>
         <translation>עסוק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="151"/>
         <source>Overload</source>
         <translation>עומס יתר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="155"/>
         <source>OK / Warning / Critical</source>
         <translation>תקין / אזהרה / קריטי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="161"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="163"/>
         <source>Indicator (On / Off)</source>
         <translation>מחוון (דולק / כבוי)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="165"/>
         <source>On</source>
         <translation>דולק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="169"/>
         <source>Fault Indicator</source>
         <translation>מחוון תקלה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="169"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="171"/>
         <source>Fault</source>
         <translation>תקלה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
         <source>Select Alarm Sound</source>
         <translation>בחר צליל אזעקה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="289"/>
         <source>WAV audio (*.wav)</source>
         <translation>אודיו WAV (*.WAV)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="289"/>
         <source>All files (*)</source>
         <translation>כל הקבצים (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="322"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="324"/>
         <source>Choose Band Color</source>
         <translation>בחר צבע פס</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="349"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="351"/>
         <source>Presets</source>
         <translation>ערכות מוגדרות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="372"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="374"/>
         <source>Preset</source>
         <translation>ערכה מוגדרת</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="387"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="389"/>
         <source>Choose preset…</source>
         <translation>בחר הגדרה קבועה מראש…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="498"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="499"/>
         <source>Blink</source>
         <translation>הבהוב</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="505"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="506"/>
         <source>Sound</source>
         <translation>צליל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="626"/>
-        <source>Reset to severity default</source>
-        <translation>אפס לברירת מחדל של חומרה</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="640"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="641"/>
         <source>Click to choose a color. Right-click to reset to severity default.</source>
         <translation>לחץ כדי לבחור צבע. לחיצה ימנית כדי לאפס לברירת מחדל של חומרה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="641"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="642"/>
         <source>Click to choose a custom color.</source>
         <translation>לחץ כדי לבחור צבע מותאם אישית.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="672"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="673"/>
         <source>Flash the LED while the value sits in this band.</source>
         <translation>הבהוב LED בזמן שהערך נמצא בטווח זה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="700"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="701"/>
         <source>Pick a WAV file to play for this band.</source>
         <translation>בחר קובץ WAV לניגון עבור רצועה זו.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="716"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="717"/>
         <source>Use the priority's default sound.</source>
         <translation>השתמש בצליל ברירת המחדל של העדיפות.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="789"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="790"/>
         <source>No bands defined. Pick a preset above or add a band to get started.</source>
         <translation>לא הוגדרו רצועות. בחר הגדרה קבועה מראש למעלה או הוסף רצועה כדי להתחיל.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="913"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="914"/>
         <source>Apply</source>
         <translation>החל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="916"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="917"/>
         <source>Apply changes to the dataset.</source>
         <translation>החל שינויים על מערך הנתונים.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="399"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="400"/>
         <source>Range</source>
         <translation>טווח</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="427"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="428"/>
         <source>Bands</source>
         <translation>תחומים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="438"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="439"/>
         <source>Add Band</source>
         <translation>הוסף תחום</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="442"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="443"/>
         <source>Add a new band continuing from the last one.</source>
         <translation>הוספת תחום חדש בהמשך לתחום האחרון.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="473"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="474"/>
         <source>Min</source>
         <translation>מינימום</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="479"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="480"/>
         <source>Max</source>
         <translation>מקסימום</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="485"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="486"/>
         <source>Severity</source>
         <translation>חומרה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="491"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="492"/>
         <source>Color</source>
         <translation>צבע</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="512"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="513"/>
         <source>Label</source>
         <translation>תווית</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="726"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="627"/>
+        <source>Reset to Severity Default</source>
+        <translation>אפס לברירת מחדל של חומרה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="727"/>
         <source>(optional)</source>
         <translation>(אופציונלי)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="743"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="744"/>
         <source>Move up.</source>
         <translation>העבר למעלה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="762"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="763"/>
         <source>Move down.</source>
         <translation>העבר למטה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="775"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="776"/>
         <source>Remove this band.</source>
         <translation>הסר רצועה זו.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="806"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="807"/>
         <source>Preview</source>
         <translation>תצוגה מקדימה</translation>
     </message>
@@ -1333,8 +1340,8 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Commands/AppCommandBindings.qml" line="253"/>
-        <source>Select a device in Device Setup and complete its settings to connect.</source>
-        <translation>בחר התקן בהגדרת התקן והשלם את הגדרותיו כדי להתחבר.</translation>
+        <source>Select a device in Setup and complete its settings to connect.</source>
+        <translation>בחר מכשיר בהגדרות והשלם את הגדרותיו כדי להתחבר.</translation>
     </message>
     <message>
         <location filename="../../qml/Commands/AppCommandBindings.qml" line="255"/>
@@ -1569,67 +1576,67 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>AssistantPanel</name>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="34"/>
-        <source>Assistant</source>
-        <translation>עוזר</translation>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="36"/>
+        <source>AI Assistant</source>
+        <translation>עוזר AI</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="145"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="147"/>
         <source>Context may be degraded</source>
         <translation>ההקשר עשוי להיות מופחת</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="161"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="163"/>
         <source>Start fresh chat</source>
         <translation>התחל צ'אט חדש</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="212"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="214"/>
         <source>Remember (%1)?</source>
         <translation>לזכור (%1)?</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="217"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="219"/>
         <source>Remember</source>
         <translation>זכור</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="226"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="228"/>
         <source>Dismiss</source>
         <translation>התעלם</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="258"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="260"/>
         <source>Continuing from your previous chat. Its recent context was carried over.</source>
         <translation>ממשיך מהצ'אט הקודם שלך. ההקשר האחרון שלו הועבר.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="314"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="316"/>
         <source>PDF</source>
         <translation>PDF</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="315"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="317"/>
         <source>Image</source>
         <translation>תמונה</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="316"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="318"/>
         <source>Text</source>
         <translation>טקסט</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="317"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="319"/>
         <source>Folder</source>
         <translation>תיקייה</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="318"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="320"/>
         <source>Unsupported</source>
         <translation>לא נתמך</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="370"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="372"/>
         <source>Remove attachment</source>
         <translation>הסר קובץ מצורף</translation>
     </message>
@@ -1663,53 +1670,53 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="191"/>
-        <source>Auto-approve edits</source>
-        <translation>אשר עריכות אוטומטית</translation>
+        <source>Auto-Approve Edits</source>
+        <translation>אישור אוטומטי של עריכות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="205"/>
+        <source>Allow Device Control</source>
+        <translation>לאפשר שליטה במכשיר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="223"/>
+        <source>Context Health Check</source>
+        <translation>בדיקת בריאות הקשר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="239"/>
+        <source>Assistant Memory</source>
+        <translation>זיכרון העוזר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="255"/>
+        <source>Carry Context Into New Chats</source>
+        <translation>העבר קשר לשיחות חדשות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="271"/>
+        <source>Preload Skills Automatically</source>
+        <translation>טען כישורים באופן אוטומטי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="287"/>
+        <source>Verify Edits Automatically</source>
+        <translation>אמת עריכות באופן אוטומטי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="302"/>
+        <source>Manage Memory…</source>
+        <translation>נהל זיכרון…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="307"/>
+        <source>Manage API Keys…</source>
+        <translation>נהל מפתחות API…</translation>
     </message>
     <message>
         <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="196"/>
         <source>Reversible project edits run without asking. A backup copy goes to your backups folder, and the project file on disk changes only when you save.</source>
         <translation>עריכות פרויקט הפיכות רצות ללא שאלה. עותק גיבוי עובר לתיקיית הגיבויים שלך, וקובץ הפרויקט בדיסק משתנה רק כאשר אתה שומר.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="205"/>
-        <source>Allow device control</source>
-        <translation>לאפשר שליטה במכשיר</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="223"/>
-        <source>Context health check</source>
-        <translation>בדיקת תקינות הקשר</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="239"/>
-        <source>Assistant memory</source>
-        <translation>זיכרון עוזר</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="255"/>
-        <source>Carry context into new chats</source>
-        <translation>העברת הקשר לשיחות חדשות</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="271"/>
-        <source>Preload skills automatically</source>
-        <translation>טעינה אוטומטית של מיומנויות</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="287"/>
-        <source>Verify edits automatically</source>
-        <translation>אימות עריכות אוטומטי</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="302"/>
-        <source>Manage memory…</source>
-        <translation>ניהול זיכרון…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="307"/>
-        <source>Manage API keys…</source>
-        <translation>ניהול מפתחות API…</translation>
     </message>
 </context>
 <context>
@@ -1746,8 +1753,8 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>פורמט דגימה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="149"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="266"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="148"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="265"/>
         <source>Channels</source>
         <translation>ערוצים</translation>
     </message>
@@ -1765,51 +1772,51 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>הגדרת טווח צירים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="206"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="208"/>
         <source>Configure the visible range for the plot axes. Values update in real-time as you type.</source>
         <translation>הגדרת הטווח הנראה עבור צירי הגרף. הערכים מתעדכנים בזמן אמת במהלך ההקלדה.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="214"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="212"/>
         <source>X Axis</source>
         <translation>ציר X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="239"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="310"/>
-        <source>Minimum:</source>
-        <translation>מינימום:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="251"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="322"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="236"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="292"/>
         <source>Enter min value</source>
         <translation>הזן ערך מינימום</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="260"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="331"/>
-        <source>Maximum:</source>
-        <translation>מקסימום:</translation>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="223"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="279"/>
+        <source>Minimum</source>
+        <translation>מינימום</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="272"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="343"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="245"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="301"/>
+        <source>Maximum</source>
+        <translation>מקסימום</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="258"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="314"/>
         <source>Enter max value</source>
         <translation>הזן ערך מקסימום</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="287"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="269"/>
         <source>Y Axis</source>
         <translation>ציר Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="362"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="332"/>
         <source>Reset</source>
         <translation>אפס</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="372"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="344"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -1817,178 +1824,178 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>BackupRecovery</name>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="33"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="36"/>
         <source>Recover Backup</source>
         <translation>שחזר גיבוי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="96"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="167"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="168"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="98"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="169"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="170"/>
         <source>Untitled</source>
         <translation>ללא שם</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="99"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="101"/>
         <source>Project Loaded</source>
         <translation>פרויקט נטען</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="100"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="102"/>
         <source>Auto-save</source>
         <translation>שמירה אוטומטית</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="101"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="121"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="103"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="123"/>
         <source>Before Restore</source>
         <translation>לפני שחזור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="102"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="108"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="104"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="110"/>
         <source>Before Delete Dataset</source>
         <translation>לפני מחיקת Dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="103"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="109"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="105"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="111"/>
         <source>Before Delete Group</source>
         <translation>לפני מחיקת קבוצה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="104"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="106"/>
         <source>Before New Project</source>
         <translation>לפני פרויקט חדש</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="105"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="107"/>
         <source>Before Open Project</source>
         <translation>לפני פתיחת פרויקט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="106"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="108"/>
         <source>Before Load JSON</source>
         <translation>לפני טעינת JSON</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="107"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="109"/>
         <source>Before Apply Template</source>
         <translation>לפני החלת תבנית</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="110"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="112"/>
         <source>Before Delete Action</source>
         <translation>לפני מחיקת פעולה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="111"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="113"/>
         <source>Before Delete Output Widget</source>
         <translation>לפני מחיקת ווידג'ט פלט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="112"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="114"/>
         <source>Before Move Dataset</source>
         <translation>לפני העברת Dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="113"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="115"/>
         <source>Before Move Group</source>
         <translation>לפני העברת קבוצה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="114"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="116"/>
         <source>Before Delete Workspace</source>
         <translation>לפני מחיקת סביבת עבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="115"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="117"/>
         <source>Before Clear All Workspaces</source>
         <translation>לפני ניקוי כל סביבות העבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="116"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="118"/>
         <source>Before Remove Widget</source>
         <translation>לפני הסרת Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="117"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="119"/>
         <source>Before Reorder Workspaces</source>
         <translation>לפני סידור מחדש של סביבות עבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="118"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="119"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="120"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="121"/>
         <source>Before Batch Operation</source>
         <translation>לפני פעולה קבוצתית</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="120"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="122"/>
         <source>Before Add Tile</source>
         <translation>לפני הוספת אריח</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="144"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="146"/>
         <source>%1 (and %2 more)</source>
         <translation>%1 (ועוד %2)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="161"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="163"/>
         <source> The frame parser code also differs and will be replaced.</source>
         <translation>קוד מנתח ה-Frame שונה גם כן ויוחלף.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="166"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="168"/>
         <source>Title changes from “%1” to “%2”. Group structure unchanged.</source>
         <translation>שינוי כותרת מ-"%1" ל-"%2". מבנה הקבוצה ללא שינוי.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="171"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="173"/>
         <source>Same groups and datasets, but the frame parser code differs — restoring will replace it.</source>
         <translation>אותן קבוצות ומערכי נתונים, אך קוד מנתח ה-Frame שונה — השחזור יחליף אותו.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="173"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="175"/>
         <source>Same groups and datasets as your current project. Restoring may still revert field-level edits.</source>
         <translation>אותן קבוצות ומערכי נתונים כמו בפרויקט הנוכחי. שחזור עדיין עשוי להחזיר עריכות ברמת השדה.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="180"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="182"/>
         <source>Restoring removes %1 and brings back %2.</source>
         <translation>שחזור מסיר %1 ומחזיר %2.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="183"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="185"/>
         <source>Restoring removes %1.</source>
         <translation>שחזור מסיר %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="185"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="187"/>
         <source>Restoring brings back %1.</source>
         <translation>שחזור מחזיר %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="211"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="216"/>
         <source>Pick a backup to restore. The current project is saved automatically first, so the restore is reversible.</source>
         <translation>בחר גיבוי לשחזור. הפרויקט הנוכחי נשמר אוטומטית תחילה, כך שהשחזור הפיך.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="294"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="301"/>
         <source>No backups for this project yet. Edit or save the project to start the rolling backup.</source>
         <translation>אין עדיין גיבויים לפרויקט זה. ערוך או שמור את הפרויקט כדי להתחיל גיבוי מתגלגל.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="322"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="339"/>
         <source>Open Folder</source>
         <translation>פתיחת תיקייה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="330"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="351"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="336"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="362"/>
         <source>Restore</source>
         <translation>שחזור</translation>
     </message>
@@ -2001,177 +2008,177 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>מדד ביצועים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="83"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="87"/>
         <source>%1 frames/s</source>
         <translation>%1 מסגרות/שנייה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="87"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="91"/>
         <source>%1 s</source>
         <translation>%1 שניות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="92"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="96"/>
         <source>n/a</source>
         <translation>לא זמין</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="94"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="98"/>
         <source>Pass</source>
         <translation>עבר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="94"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="98"/>
         <source>Fail</source>
         <translation>נכשל</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="124"/>
         <source>Hotpath Benchmark</source>
         <translation>מדד ביצועים נתיב קריטי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="126"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="134"/>
         <source>Measures how fast this computer can extract, parse, and visualize frames through Serial Studio's data pipeline.</source>
         <translation>מודד כמה מהר המחשב יכול לחלץ, לנתח ולהציג מסגרות דרך צינור הנתונים של Serial Studio.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="172"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="178"/>
         <source>The interface will freeze while running</source>
         <translation>הממשק יקפא במהלך הריצה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="239"/>
-        <source>Frames per phase:</source>
-        <translation>מסגרות לכל שלב:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="256"/>
-        <source>Minimum duration:</source>
-        <translation>משך מינימלי:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="288"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="304"/>
         <source>Stages</source>
         <translation>שלבים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="296"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="314"/>
         <source>Parsers</source>
         <translation>מנתחים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="308"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="328"/>
         <source>Data export</source>
         <translation>ייצוא נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="319"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="341"/>
         <source>Dashboard</source>
         <translation>לוח בקרה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="334"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="356"/>
         <source>Data</source>
         <translation>נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="344"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="368"/>
         <source>Numeric only</source>
         <translation>ערכים מספריים בלבד</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="355"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="381"/>
         <source>Mixed (numeric + text)</source>
         <translation>מעורב (מספרי + טקסט)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="375"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="402"/>
         <source>Select at least one stage and one data type to run a benchmark.</source>
         <translation>בחר לפחות שלב אחד וסוג נתונים אחד כדי להריץ בנצ'מרק.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="213"/>
-        <source>Running %1...</source>
-        <translation>מריץ %1...</translation>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="663"/>
+        <source>Running…</source>
+        <translation>פועל…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="183"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="189"/>
         <source>The window stops responding while the benchmark runs. Your project reloads automatically when it finishes.</source>
         <translation>החלון מפסיק להגיב בזמן ריצת הבנצ'מארק. הפרויקט שלך טוען מחדש באופן אוטומטי כאשר הוא מסתיים.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="214"/>
-        <source>Preparing...</source>
-        <translation>מכין...</translation>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="219"/>
+        <source>Running %1…</source>
+        <translation>פועל %1…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="390"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="220"/>
+        <source>Preparing…</source>
+        <translation>מכין…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="254"/>
+        <source>Frames per phase</source>
+        <translation>Frames לכל שלב</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="272"/>
+        <source>Minimum duration</source>
+        <translation>משך מינימלי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="416"/>
         <source>Disconnect the active device before running a benchmark.</source>
         <translation>נתק את ההתקן הפעיל לפני הרצת בנצ'מרק.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="391"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="417"/>
         <source>Close the open recording before running a benchmark.</source>
         <translation>סגור את ההקלטה הפתוחה לפני הרצת בנצ'מרק.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="423"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="447"/>
         <source>Pipeline</source>
         <translation>צינור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="435"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="459"/>
         <source>Throughput</source>
         <translation>תפוקה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="447"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="471"/>
         <source>Time</source>
         <translation>זמן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="459"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="483"/>
         <source>Result</source>
         <translation>תוצאה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="560"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="584"/>
         <source>Run a test to see results</source>
         <translation>הרץ בדיקה כדי לראות תוצאות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="577"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="601"/>
         <source>Peak memory: %1</source>
         <translation>זיכרון שיא: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="591"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="614"/>
         <source>A stage passes when it keeps up with the speed a fast device needs: about a million frames per second for the data pipeline and the built-in parsers, down to 64 thousand for JavaScript with mixed data. The export and dashboard rows are for information only.</source>
         <translation>שלב עובר כאשר הוא שומר על המהירות שהתקן מהיר צריך: בערך מיליון מסגרות לשנייה עבור צינור הנתונים והמנתחים המקוריים, עד 64 אלף עבור JavaScript עם נתונים מעורבים. שורות הייצוא ולוח המחוונים הן למטרות מידע בלבד.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="606"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
         <source>Copy</source>
         <translation>העתק</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="613"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="640"/>
         <source>Clear</source>
         <translation>נקה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="622"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="651"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
-        <source>Running...</source>
-        <translation>מריץ...</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="663"/>
         <source>Run Benchmark</source>
         <translation>הרץ מדד ביצועים</translation>
     </message>
@@ -2399,37 +2406,42 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>התקן</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="116"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="94"/>
+        <source>Scan for devices</source>
+        <translation>סרוק התקנים</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="117"/>
         <source>Service</source>
         <translation>שירות</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="154"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="155"/>
         <source>Characteristic</source>
         <translation>מאפיין</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="214"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="215"/>
         <source>Scanning…</source>
         <translation>סורק…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="250"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="251"/>
         <source>No Bluetooth Adapter Detected</source>
         <translation>לא זוהה מתאם Bluetooth</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="261"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="262"/>
         <source>Connect a Bluetooth adapter or check your system settings</source>
         <translation>חבר מתאם Bluetooth או בדוק את הגדרות המערכת</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="288"/>
-        <source>This OS is not Supported Yet.</source>
-        <translation>מערכת הפעלה זו אינה נתמכת עדיין.</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="289"/>
+        <source>This OS is not supported yet.</source>
+        <translation>מערכת הפעלה זו עדיין לא נתמכת.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="299"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="300"/>
         <source>Bluetooth LE is not supported on this operating system yet. Support will come in a future update.</source>
         <translation>Bluetooth LE אינו נתמך במערכת הפעלה זו עדיין. התמיכה תגיע בעדכון עתידי.</translation>
     </message>
@@ -2660,112 +2672,112 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>ChannelSoundsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="40"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="42"/>
         <source>Notification Channel Sounds</source>
         <translation>צלילי ערוץ התראות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
         <source>Select Sound File</source>
         <translation>בחירת קובץ שמע</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="104"/>
         <source>WAV audio (*.wav)</source>
         <translation>שמע WAV (*.WAV)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="104"/>
         <source>All files (*)</source>
         <translation>כל הקבצים (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="235"/>
         <source>Channel</source>
         <translation>ערוץ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="242"/>
         <source>Warning</source>
         <translation>אזהרה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="249"/>
         <source>Caution</source>
         <translation>זהירות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="256"/>
         <source>Advisory</source>
         <translation>ייעוץ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="330"/>
         <source>Remove this channel.</source>
         <translation>הסר ערוץ זה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="204"/>
         <source>Add Channel</source>
         <translation>הוסף ערוץ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="131"/>
         <source>From Preferences</source>
         <translation>מהעדפות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="143"/>
         <source>Choose a WAV file.</source>
         <translation>בחר קובץ WAV.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="170"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="172"/>
         <source>Give a notification channel its own alert sounds. For example, notifications sent to the "Engine" channel can play a horn instead of the standard tone.</source>
         <translation>תן לערוץ התראה שלו צלילי התראה משלו. לדוגמה, התראות שנשלחות לערוץ "Engine" יכולות להשמיע קרן במקום הטון הסטנדרטי.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="187"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="189"/>
         <source>Channels</source>
         <translation>ערוצים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="206"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="208"/>
         <source>Add a row for another channel.</source>
         <translation>הוסף שורה לערוץ נוסף.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="311"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="313"/>
         <source>For example, Engine</source>
         <translation>לדוגמה, Engine</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="346"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="348"/>
         <source>No channels yet. Click Add Channel to give one its own sounds.</source>
         <translation>אין ערוצים עדיין. לחץ על הוסף ערוץ כדי לתת לאחד צלילים משלו.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="359"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="361"/>
         <source>A Critical notification plays the Warning sound, a Warning notification the Caution sound, and an Info notification the Advisory sound. A sound left empty uses the one from Preferences.</source>
         <translation>התראה Critical משמיעה את צליל ה-Warning, התראה Warning משמיעה את צליל ה-Caution, והתראה Info משמיעה את צליל ה-Advisory. צליל שנותר ריק משתמש בזה מהעדפות.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="380"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="381"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="383"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="384"/>
         <source>Discard changes.</source>
         <translation>ביטול השינויים.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="392"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="394"/>
         <source>Apply</source>
         <translation>החל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="396"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="398"/>
         <source>Save the channel sounds to this project.</source>
         <translation>שמור את צלילי הערוץ לפרויקט זה.</translation>
     </message>
@@ -2790,13 +2802,13 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="149"/>
-        <source>Rename...</source>
+        <source>Rename…</source>
         <translation>שנה שם…</translation>
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="160"/>
-        <source>Continue in new chat</source>
-        <translation>המשך בצ'אט חדש</translation>
+        <source>Continue in New Chat</source>
+        <translation>המשך בשיחה חדשה</translation>
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="167"/>
@@ -2804,17 +2816,32 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>מחק</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="206"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="169"/>
+        <source>Delete this chat?</source>
+        <translation>למחוק שיחה זו?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="170"/>
+        <source>The conversation is removed for good.</source>
+        <translation>השיחה הוסרה לצמיתות.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="171"/>
+        <source>Delete Chat</source>
+        <translation>מחק שיחה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="215"/>
         <source>Rename chat</source>
         <translation>שנה שם צ'אט</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="226"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="235"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="231"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="240"/>
         <source>Rename</source>
         <translation>שנה שם</translation>
     </message>
@@ -2865,7 +2892,7 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>CodeEditorToolbar</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="60"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="61"/>
         <source>Reset</source>
         <translation>אפס</translation>
     </message>
@@ -2875,62 +2902,62 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>פתח</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="79"/>
         <source>Undo</source>
         <translation>בטל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="84"/>
         <source>Undo the last code edit</source>
         <translation>בטל את עריכת הקוד האחרונה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="89"/>
         <source>Redo</source>
         <translation>בצע שוב</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="94"/>
         <source>Redo the previously undone edit</source>
         <translation>בצע שוב את העריכה שבוטלה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="107"/>
         <source>Cut</source>
         <translation>גזור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="111"/>
         <source>Cut selected code to clipboard</source>
         <translation>גזור קוד מסומן ללוח</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="120"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="116"/>
         <source>Copy</source>
         <translation>העתק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="124"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="120"/>
         <source>Copy selected code to clipboard</source>
         <translation>העתק קוד מסומן ללוח</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="125"/>
         <source>Paste</source>
         <translation>הדבק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="134"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="129"/>
         <source>Paste code from clipboard</source>
         <translation>הדבק קוד מהלוח</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="143"/>
         <source>Help</source>
         <translation>עזרה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="155"/>
         <source>Validate</source>
         <translation>אמת</translation>
     </message>
@@ -3516,11 +3543,6 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>אפיק CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="139"/>
-        <source>CSV File</source>
-        <translation>קובץ CSV</translation>
-    </message>
-    <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="140"/>
         <source>Canvas</source>
         <translation>קנבס</translation>
@@ -3666,19 +3688,14 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>הדהוד קונסול</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="174"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="175"/>
         <source>Console Only Mode</source>
         <translation>מצב קונסולה בלבד</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="175"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="176"/>
         <source>Console Timestamps</source>
         <translation>חותמות זמן בקונסול</translation>
-    </message>
-    <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="176"/>
-        <source>Console Transcript</source>
-        <translation>תמליל קונסול</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="178"/>
@@ -3811,72 +3828,77 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>ייצא את המשתנים של טבלה זו ל־CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
         <source>IEC 60870-5-104</source>
         <translation>IEC 60870-5-104</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
         <source>Import Variables</source>
         <translation>ייבוא משתנים</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
         <source>Import this table's variables from CSV</source>
         <translation>ייבא את המשתנים של טבלה זו מ-CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
         <source>InfluxDB Sink</source>
         <translation>כיור InfluxDB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
         <source>LED Panel</source>
         <translation>לוח LED</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <source>MDF4 Recording</source>
+        <translation>הקלטת MDF4</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
         <source>Mark named frequencies on this dataset's FFT plot and waterfall</source>
         <translation>סמן תדרים בעלי שם בתרשים FFT ובתצוגת מימד זמן-תדר של מערך נתונים זה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
         <source>Minimize Widget Window</source>
         <translation>מזער חלון Widget</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
         <source>Mute Sounds</source>
         <translation>השתק צלילים</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
         <source>OPC UA</source>
         <translation>OPC UA</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
         <source>Open the frame parser for this device</source>
         <translation>פתח את מנתח Frame עבור התקן זה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
         <source>Open the historian documentation</source>
         <translation>פתח את התיעוד של ההיסטוריון</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
         <source>Set the value ranges that color this dataset's widget and raise alarms</source>
         <translation>הגדר את טווחי הערכים הצובעים את הווידג'ט של מערך נתונים זה והעלה אזעקות</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
         <source>Show words instead of numbers for this dataset's values</source>
         <translation>הצג מילים במקום מספרים לערכי מערך נתונים זה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="395"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="396"/>
         <source>Switch to Quick Plot mode (auto-detected line format)</source>
         <translation>מעבר למצב תרשים מהיר (פורמט שורה זוהה באופן אוטומטי)</translation>
     </message>
@@ -3894,6 +3916,11 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="131"/>
         <source>Bring All to Front</source>
         <translation>הבא הכל לחזית</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="139"/>
+        <source>CSV Spreadsheet</source>
+        <translation>גיליון אלקטרוני CSV</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="147"/>
@@ -3919,6 +3946,11 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="170"/>
         <source>Connection</source>
         <translation>חיבור</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="174"/>
+        <source>Console Log</source>
+        <translation>יומן קונסול</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="177"/>
@@ -4101,827 +4133,827 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>היסטוריון</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <source>Historian Database</source>
+        <translation>מסד נתוני היסטוריון</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
         <source>Image</source>
         <translation>תמונה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
         <source>Image View</source>
         <translation>תצוגת תמונה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
         <source>Import Protobuf Schema</source>
         <translation>ייבא סכמת Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
         <source>Joystick Control</source>
         <translation>בקרת ג'ויסטיק</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
         <source>Joysticks</source>
         <translation>ג'ויסטיקים</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
         <source>Knob</source>
         <translation>כפתור סיבוב</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
         <source>Lay another session over the selected one</source>
         <translation>הנח סשן נוסף על הסשן שנבחר</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
         <source>Let joysticks move the output controls they are bound to</source>
         <translation>אפשר לג'ויסטיקים להזיז את בקרות הפלט שהם קשורים אליהם</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
         <source>License Management</source>
         <translation>ניהול רישיון</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
         <source>Lock</source>
         <translation>נעילה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
         <source>Lock Project Editor</source>
         <translation>נעילת עורך הפרויקט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
-        <source>MDF4 File</source>
-        <translation>קובץ MDF4</translation>
-    </message>
-    <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
         <source>MQTT Publisher</source>
         <translation>מפרסם MQTT</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
         <source>Macros</source>
         <translation>מאקרו</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
         <source>Make every hidden group visible again</source>
         <translation>הפוך את כל הקבוצות המוסתרות לגלויות שוב</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
         <source>Manage your Serial Studio Pro license</source>
         <translation>ניהול רישיון Serial Studio Pro שלך</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
         <source>Mark</source>
         <translation>סימון</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
         <source>Menu Bar</source>
         <translation>שורת תפריטים</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
         <source>Meter</source>
         <translation>מד</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
         <source>Minimize</source>
         <translation>צמצם</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
         <source>Modbus</source>
         <translation>Modbus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
         <source>Move Down</source>
         <translation>העבר למטה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
         <source>Move Up</source>
         <translation>העבר למעלה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
         <source>Move this item down among its siblings</source>
         <translation>העבר פריט זה למטה בין האחים שלו</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
         <source>Move this item out of every folder</source>
         <translation>העבר פריט זה החוצה מכל תיקייה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
         <source>Move this item up among its siblings</source>
         <translation>העבר פריט זה למעלה בין האחים שלו</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
         <source>Move to Folder</source>
         <translation>העבר לתיקייה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
         <source>Multi-Plot</source>
         <translation>גרף מרובה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
         <source>Navigate Back</source>
         <translation>ניווט אחורה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
         <source>Navigate Forward</source>
         <translation>נווט קדימה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
         <source>Network</source>
         <translation>רשת</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
         <source>New</source>
         <translation>חדש</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
         <source>New Folder</source>
         <translation>תיקייה חדשה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
         <source>New Project</source>
         <translation>פרויקט חדש</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
         <source>New Sub-Folder</source>
         <translation>תת-תיקייה חדשה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
         <source>Next Workspace</source>
         <translation>מרחב עבודה הבא</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
         <source>Notifications</source>
         <translation>התראות</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
         <source>Open</source>
         <translation>פתח</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
         <source>Open CSV</source>
         <translation>פתח CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
         <source>Open MDF4</source>
         <translation>פתח MDF4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
         <source>Open Project</source>
         <translation>פתח פרויקט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
         <source>Open a session file</source>
         <translation>פתח קובץ הפעלה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
         <source>Open an existing JSON project</source>
         <translation>פתח פרויקט JSON קיים</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
         <source>Open application settings and preferences</source>
         <translation>פתח הגדרות והעדפות היישום</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
         <source>Open the Assistant</source>
         <translation>פתח את העוזר</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
         <source>Open the Project Editor documentation</source>
         <translation>פתח את התיעוד של עורך הפרויקט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
         <source>Open the Project Editor to create or modify your JSON layout</source>
         <translation>פתח את עורך הפרויקט כדי ליצור או לשנות את פריסת ה-JSON שלך</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
         <source>Open the canvas script for this group</source>
         <translation>פתח את סקריפט הקנבס עבור קבוצה זו</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
         <source>Open the project control loop</source>
         <translation>פתח את לולאת הבקרה של הפרויקט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
         <source>Open the value transform for this dataset</source>
         <translation>פתח את טרנספורמציית הערך עבור Dataset זה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
         <source>Open the variables documentation</source>
         <translation>פתח את התיעוד של המשתנים</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
         <source>Open this workspace to edit its widgets</source>
         <translation>פתח את סביבת העבודה לעריכת ה-Widgets שלה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
         <source>Output</source>
         <translation>פלט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
         <source>Output Panel</source>
         <translation>לוח פלט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
         <source>Paste</source>
         <translation>הדבק</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
         <source>Pause</source>
         <translation>השהה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
         <source>Place a mark in the session being recorded</source>
         <translation>הצב סימן בסשן שמתועד כעת</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
         <source>Play a CSV file as if it were live sensor data</source>
         <translation>הפעל קובץ CSV כאילו היה נתוני חיישן חיים</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
         <source>Play an MDF4 file as if it were live sensor data (Pro)</source>
         <translation>הפעל קובץ MDF4 כאילו היה נתוני חיישן חיים (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
         <source>Play every alarm priority sound and walk the annunciator</source>
         <translation>נגן כל צליל עדיפות אזעקה והפעל את המודיע</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
         <source>Plot</source>
         <translation>גרף</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
         <source>Preferences</source>
         <translation>העדפות</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
         <source>Previous Workspace</source>
         <translation>סביבת עבודה קודמת</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
         <source>Problem Center</source>
         <translation>מרכז בעיות</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
         <source>Process</source>
         <translation>תהליך</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
         <source>Project</source>
         <translation>פרויקט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
         <source>Project Editor</source>
         <translation>עורך פרויקט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
         <source>Project File Mode</source>
         <translation>מצב קובץ פרויקט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
         <source>Protobuf</source>
         <translation>Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
         <source>Quick Plot Mode</source>
         <translation>מצב גרף מהיר</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
         <source>Quit</source>
         <translation>יציאה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
         <source>Rebuild the automatic workspace layout</source>
         <translation>בנה מחדש את פריסת סביבת העבודה האוטומטית</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
         <source>Redo</source>
         <translation>בצע שוב</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
         <source>Redo the last undone project edit</source>
         <translation>בצע שוב את עריכת הפרויקט האחרונה שבוטלה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
         <source>Remote Dashboard</source>
         <translation>לוח בקרה מרוחק</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
         <source>Remove Transform</source>
         <translation>הסר טרנספורמציה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
         <source>Remove every user workspace</source>
         <translation>הסר כל סביבת עבודה של משתמש</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
         <source>Remove the value transform from this dataset</source>
         <translation>הסר את טרנספורמציית הערך מ-Dataset זה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
         <source>Rename</source>
         <translation>שנה שם</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
         <source>Rename this item</source>
         <translation>שנה שם לפריט זה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
         <source>Replay</source>
         <translation>הפעל מחדש</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
         <source>Replay selected session on the dashboard</source>
         <translation>הפעל מחדש את הסשן הנבחר בלוח הבקרה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
         <source>Reset</source>
         <translation>אפס</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
         <source>Reset Alarms</source>
         <translation>אפס אזעקות</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
         <source>Reset to Auto Layout</source>
         <translation>אפס לפריסה אוטומטית</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
         <source>Restore</source>
         <translation>שחזור</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
         <source>Restore Backup</source>
         <translation>שחזור גיבוי</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
         <source>Restore Project</source>
         <translation>שחזור פרויקט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
         <source>Restore a recent automatic snapshot of the current project</source>
         <translation>שחזור תמונת מצב אוטומטית אחרונה של הפרויקט הנוכחי</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
         <source>Restore the project file from this session file</source>
         <translation>שחזור קובץ הפרויקט מקובץ סשן זה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
         <source>Resume</source>
         <translation>המשך</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
         <source>Review project, link, and script diagnostics</source>
         <translation>סקור אבחון פרויקט, קישור וסקריפט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
         <source>Run API commands and script macros interactively</source>
         <translation>הרצת פקודות API ומאקרו סקריפט באופן אינטראקטיבי</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
         <source>Save</source>
         <translation>שמור</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
         <source>Save As</source>
         <translation>שמור בשם</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
         <source>Save Project</source>
         <translation>שמור פרויקט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
         <source>Save Project As</source>
         <translation>שמור פרויקט בשם</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
         <source>Save as Project</source>
         <translation>שמור בשם פרויקט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
         <source>Search</source>
         <translation>חיפוש</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
         <source>Search and run any Serial Studio command</source>
         <translation>חפש והרץ כל פקודה של Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
         <source>Seed Aliases from Titles</source>
         <translation>יצירת כינויים מכותרות</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
         <source>Select All</source>
         <translation>בחר הכול</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
         <source>Select Bluetooth Low Energy communication</source>
         <translation>בחר תקשורת Bluetooth Low Energy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
         <source>Select CAN Bus communication (Pro)</source>
         <translation>בחר תקשורת CAN Bus (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
         <source>Select EtherNet/IP communication (Pro)</source>
         <translation>בחר תקשורת EtherNet/IP (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
         <source>Select HID device communication (Pro)</source>
         <translation>בחר תקשורת התקן HID (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
         <source>Select IEC 60870-5-104 communication (Pro)</source>
         <translation>בחר תקשורת IEC 60870-5-104 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
         <source>Select MODBUS communication (Pro)</source>
         <translation>בחר תקשורת MODBUS (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
         <source>Select OPC UA communication (Pro)</source>
         <translation>בחר תקשורת OPC UA (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
         <source>Select Serial port (UART) communication</source>
         <translation>בחר תקשורת יציאה טורית (UART)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
         <source>Select Siemens S7comm communication (Pro)</source>
         <translation>בחר תקשורת Siemens S7comm (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
         <source>Select TCP/UDP network communication</source>
         <translation>בחר תקשורת רשת TCP/UDP</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
         <source>Select audio input device (Pro)</source>
         <translation>בחר התקן קלט אודיו (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
         <source>Select process pipe communication (Pro)</source>
         <translation>בחר תקשורת צינור תהליך (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
         <source>Select raw USB communication (Pro)</source>
         <translation>בחר תקשורת USB גולמית (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
         <source>Set a password and lock the Project Editor</source>
         <translation>הגדרת סיסמה ונעילת עורך הפרויקט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
         <source>Set a password to prevent session deletions</source>
         <translation>הגדרת סיסמה למניעת מחיקת סשנים</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
         <source>Set up joysticks and bind them to output controls</source>
         <translation>הגדר ג'ויסטיקים וקשור אותם לבקרות פלט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
         <source>Show</source>
         <translation>הצג</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
         <source>Show All Hidden Groups</source>
         <translation>הצג את כל הקבוצות המוסתרות</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
         <source>Show application info and license details</source>
         <translation>הצגת מידע על האפליקציה ופרטי רישיון</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
         <source>Show or hide the menu bar</source>
         <translation>הצג או הסתר את שורת התפריטים</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
         <source>Show the whole run of the selected session</source>
         <translation>הצג את כל ההרצה של הסשן שנבחר</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
         <source>Show this dataset as a 2D plot</source>
         <translation>הצג מערך נתונים זה כגרף דו-ממדי</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
         <source>Show this dataset as a bar or level</source>
         <translation>הצג מערך נתונים זה כעמודה או רמה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
         <source>Show this dataset as a compass</source>
         <translation>הצג מערך נתונים זה כמצפן</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
         <source>Show this dataset as a gauge</source>
         <translation>הצג מערך נתונים זה כמד</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
         <source>Show this dataset as a waterfall plot</source>
         <translation>הצג מערך נתונים זה כגרף מפל</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
         <source>Show this dataset as an FFT plot</source>
         <translation>הצג מערך נתונים זה כגרף FFT</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
         <source>Show this dataset as an analog meter</source>
         <translation>הצג מערך נתונים זה כמד אנלוגי</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
         <source>Show timestamps in the console</source>
         <translation>הצגת חותמות זמן בקונסולה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
         <source>Siemens S7</source>
         <translation>Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="386"/>
         <source>Silence Alarms</source>
         <translation>השתק אזעקות</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="386"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="387"/>
         <source>Silence every alarm and event sound</source>
         <translation>השתק כל צליל אזעקה ואירוע</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="387"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="388"/>
         <source>Slider</source>
         <translation>סליידר</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="388"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="389"/>
         <source>Smooth or clean up this dataset's value with a built-in filter</source>
         <translation>ניקוי או ניקוי ערך של מערך נתונים זה באמצעות סינון מובנה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="389"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="390"/>
         <source>Start Menu</source>
         <translation>תפריט התחלה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="390"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="391"/>
         <source>Stop Joystick Control</source>
         <translation>עצור בקרת ג'ויסטיק</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="391"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="392"/>
         <source>Stop the alarm sound; points stay unacknowledged and a new alarm re-sounds</source>
         <translation>עצור את צליל האזעקה; נקודות נשארות לא מאושרות ואזעקה חדשה תישמע מחדש</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="392"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="393"/>
         <source>Stopwatch</source>
         <translation>שעון עצר</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="393"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="394"/>
         <source>Switch to Console Only mode (no parsing)</source>
         <translation>מעבר למצב קונסולה בלבד (ללא ניתוח)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="394"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="395"/>
         <source>Switch to Project File mode (parse via a project)</source>
         <translation>מעבר למצב קובץ פרויקט (ניתוח באמצעות פרויקט)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="396"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="397"/>
         <source>Table</source>
         <translation>טבלה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="397"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="398"/>
         <source>Test Alarm Sounds</source>
         <translation>בדוק צלילי אזעקה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="398"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="399"/>
         <source>Text Field</source>
         <translation>שדה טקסט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="399"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="400"/>
         <source>Toggle</source>
         <translation>מתג</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="400"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="401"/>
         <source>Toggle hexadecimal console display</source>
         <translation>החלף תצוגת קונסול הקסדצימלית</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="401"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="402"/>
         <source>Tools</source>
         <translation>כלים</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="402"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="403"/>
         <source>Top Level</source>
         <translation>רמה עליונה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="403"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="404"/>
         <source>Turn the running Quick Plot session into a project you can edit</source>
         <translation>הפוך את הפעילות Quick Plot הפעילה לפרויקט שתוכל לערוך</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="404"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="405"/>
         <source>UART</source>
         <translation>UART</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="405"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="406"/>
         <source>USB</source>
         <translation>USB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="406"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="407"/>
         <source>Undo</source>
         <translation>בטל</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="407"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="408"/>
         <source>Undo the last project edit</source>
         <translation>בטל את עריכת הפרויקט האחרונה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="408"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="409"/>
         <source>Unlock</source>
         <translation>בטל נעילה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="409"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="410"/>
         <source>Unmute Sounds</source>
         <translation>בטל השתקת צלילים</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="410"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="411"/>
         <source>Variables Help</source>
         <translation>עזרה על משתנים</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="411"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="412"/>
         <source>View</source>
         <translation>תצוגה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="412"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="413"/>
         <source>View detailed documentation and ask questions on DeepWiki</source>
         <translation>צפה בתיעוד מפורט ושאל שאלות ב-DeepWiki</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="413"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="414"/>
         <source>Visualizations</source>
         <translation>ויזואליזציות</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="414"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="415"/>
         <source>Watch another Serial Studio instance's dashboard over the network</source>
         <translation>צפה בלוח הבקרה של מופע Serial Studio אחר דרך הרשת</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="415"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="416"/>
         <source>Waterfall</source>
         <translation>מפל</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="416"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="417"/>
         <source>Web View</source>
         <translation>תצוגת אינטרנט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="417"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="418"/>
         <source>Window</source>
         <translation>חלון</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="418"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="419"/>
         <source>Zoom</source>
         <translation>התקרב/התרחק</translation>
     </message>
@@ -4939,82 +4971,82 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>סשן</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="142"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="143"/>
         <source>Compare</source>
         <translation>השוואה</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="153"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="154"/>
         <source>This session file holds no other completed session.</source>
         <translation>קובץ סשן זה אינו מכיל סשן שהושלם אחר.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="167"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="168"/>
         <source>Alignment</source>
         <translation>יישור</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="182"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="183"/>
         <source>Choose a session and click Compare to line the two up.</source>
         <translation>בחר סשן והקלק על השוואה כדי ליישר את השניים.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="194"/>
         <source>Starts</source>
         <translation>התחלות</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="197"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="198"/>
         <source>Both sessions begin at zero.</source>
         <translation>שני הסשנים מתחילים באפס.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="206"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="207"/>
         <source>Marks</source>
         <translation>סימנים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="233"/>
         <source>Align Marks</source>
         <translation>יישור סימנים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="241"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="242"/>
         <source>Offset (s)</source>
         <translation>היסט (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="252"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="253"/>
         <source>Apply</source>
         <translation>החל</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="200"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="201"/>
         <source>Align Starts</source>
         <translation>יישור התחלות</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="102"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="103"/>
         <source>Lay another session of this file over the one you are exploring. Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
         <translation>הנח סשן נוסף של קובץ זה על הסשן שאתה חוקר. מערכות נתונים מזוווגות לפי זהות, ואחר כך לפי שם ויחידה. כל זוג מצויר בצבע אחד, הסשן האחר בהירות נמוכה יותר.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="116"/>
         <source>Other Session</source>
         <translation>סשן אחר</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="260"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="261"/>
         <source>Aligning by marks needs at least one mark in each session.</source>
         <translation>יישור לפי סימנים דורש לפחות סימן אחד בכל סשן.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="277"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="278"/>
         <source>Stop Comparing</source>
         <translation>עצור השוואה</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="287"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="289"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -5066,209 +5098,209 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>ConnectionSequenceEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="36"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="38"/>
         <source>Connection Sequence</source>
         <translation>רצף חיבור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="67"/>
         <source>Send BREAK</source>
         <translation>שלח BREAK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="68"/>
         <source>Wait</source>
         <translation>המתן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="67"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="69"/>
         <source>Set Control Line</source>
         <translation>הגדר קו בקרה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="68"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="70"/>
         <source>Send Data</source>
         <translation>שלח נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="69"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="71"/>
         <source>Expect Reply</source>
         <translation>צפה לתשובה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="70"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="72"/>
         <source>Clear Received Data</source>
         <translation>נקה נתונים שהתקבלו</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="71"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="73"/>
         <source>Set Baud Rate</source>
         <translation>הגדר קצב באוד</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="72"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="74"/>
         <source>Set Flow Control</source>
         <translation>הגדר בקרת זרימה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="82"/>
         <source>No Line Ending</source>
         <translation>ללא סיום שורה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="83"/>
         <source>New Line</source>
         <translation>שורה חדשה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="82"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="84"/>
         <source>Carriage Return</source>
         <translation>החזרת עגלה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="85"/>
         <source>CR + NL</source>
         <translation>CR + NL</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="290"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="292"/>
         <source>Some devices need a few steps before they start sending data, such as a reset, a wake-up command, or a reply to wait for. These steps run in order every time Serial Studio connects. If one fails, the connection stops and the console says which step failed.</source>
         <translation>חלק מהמכשירים זקוקים לכמה שלבים לפני שהם מתחילים לשלוח נתונים, כגון איפוס, פקודת הקיצוץ או תשובה להמתנה. שלבים אלה מתבצעים בסדר בכל פעם ש-Serial Studio מתחבר. אם אחד נכשל, החיבור עוצר והקונסול אומר איזה שלב נכשל.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="309"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="311"/>
         <source>Steps</source>
         <translation>שלבים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="322"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="324"/>
         <source>Add Step</source>
         <translation>הוסף שלב</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="328"/>
         <source>Append a step at the end of the sequence.</source>
         <translation>הוסף שלב בסוף הרצף.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="438"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="440"/>
         <source>Move up.</source>
         <translation>העבר למעלה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="458"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="460"/>
         <source>Move down.</source>
         <translation>העבר למטה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="476"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="478"/>
         <source>Remove this step.</source>
         <translation>הסר שלב זה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="506"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="638"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="790"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="508"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="640"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="792"/>
         <source>ms</source>
         <translation>ms</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="538"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="540"/>
         <source>High</source>
         <translation>גבוה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="538"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="540"/>
         <source>Low</source>
         <translation>נמוך</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="561"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="563"/>
         <source>e.g. 15 15</source>
         <translation>לדוגמה 15 15</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="561"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="563"/>
         <source>e.g. AT<byte value="xd"/></source>
         <translation>לדוגמה AT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="568"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="570"/>
         <source>Hex</source>
         <translation>הקס</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="614"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="616"/>
         <source>Reply in hex, for example 06</source>
         <translation>תשובה בהקסדצימלי, לדוגמה 06</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="615"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="617"/>
         <source>The bytes the device should send back, in hex. Write ?? for a byte that can be anything. To accept more than one reply, separate them with a vertical bar, for example 06 | 15.</source>
         <translation>הבתים שהמכשיר צריך לשלוח חזרה, בהקסדצימלי. כתוב ?? עבור בית שיכול להיות כל דבר. כדי לקבל יותר מתשובה אחת, הפרד אותן עם קו אנכי, לדוגמה 06 | 15.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="623"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="625"/>
         <source>wait up to</source>
         <translation>המתן עד</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="648"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="650"/>
         <source>Continue If No Reply</source>
         <translation>המשך אם אין תשובה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="649"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="651"/>
         <source>If no matching reply arrives in time, note it in the console and go on to the next step instead of stopping the connection.</source>
         <translation>אם לא תגיע תשובה תואמת בזמן, רשום זאת בקונסול והמשך לשלב הבא במקום להפסיק את החיבור.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="666"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="668"/>
         <source>Throws away anything the device has sent so far.</source>
         <translation>מוחק כל דבר שהמכשיר שלח עד כה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="693"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="695"/>
         <source>baud until disconnected</source>
         <translation>קצב בוד עד ניתוק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="732"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="734"/>
         <source>No steps. Serial Studio starts reading data as soon as the port opens.</source>
         <translation>אין שלבים. Serial Studio מתחיל לקרוא נתונים ברגע שהיציאה נפתחת.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="748"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="750"/>
         <source>Step %1: %2</source>
         <translation>צעד %1: %2</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="762"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="764"/>
         <source>Time Limit</source>
         <translation>מגבלת זמן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="765"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="767"/>
         <source>All steps must finish within this time, or the connection stops.</source>
         <translation>כל הצעדים חייבים להסתיים בתוך זמן זה, אחרת החיבור מופסק.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="802"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="803"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="804"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="805"/>
         <source>Discard changes.</source>
         <translation>ביטול השינויים.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="815"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="817"/>
         <source>Apply</source>
         <translation>החל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="819"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="821"/>
         <source>Apply the sequence; it runs on the next connection.</source>
         <translation>החל את הרצף; הוא פועל בחיבור הבא.</translation>
     </message>
@@ -6031,8 +6063,8 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="433"/>
-        <source>Quiet time:</source>
-        <translation>זמן שקט:</translation>
+        <source>Quiet time</source>
+        <translation>זמן שקט</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="449"/>
@@ -6084,13 +6116,13 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="140"/>
-        <source>Response timeout:</source>
-        <translation>תפוגת תגובה:</translation>
+        <source>Response timeout</source>
+        <translation>תם זמן התגובה</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="160"/>
-        <source>Quiet time:</source>
-        <translation>זמן שקט:</translation>
+        <source>Quiet time</source>
+        <translation>זמן שקט</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="178"/>
@@ -6182,7 +6214,7 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="135"/>
-        <source>Each rule colours a word wherever it appears in the console. Only the display changes: copied text and the console log stay as received. Where two rules overlap, the one higher in the list wins.</source>
+        <source>Each rule colors a word wherever it appears in the console. Only the display changes: copied text and the console log stay as received. Where two rules overlap, the one higher in the list wins.</source>
         <translation>כל כלל צובע מילה בכל מקום שהיא מופיעה בקונסול. רק התצוגה משתנה: הטקסט המועתק וקובץ היומן של הקונסול נשארים כפי שהתקבלו. כאשר שני כללים חופפים, זה שגבוה יותר ברשימה מנצח.</translation>
     </message>
     <message>
@@ -6237,7 +6269,7 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="367"/>
-        <source>No rules yet. Add one and type the word to colour.</source>
+        <source>No rules yet. Add one and type the word to color.</source>
         <translation>אין כללים עדיין. הוסף אחד והקלד את המילה לצביעה.</translation>
     </message>
     <message>
@@ -6336,8 +6368,8 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="267"/>
-        <source>Pin name</source>
-        <translation>שם הגדרה</translation>
+        <source>Pin name…</source>
+        <translation>שם סיכה…</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="291"/>
@@ -6378,240 +6410,240 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>ConstantsLibraryDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="44"/>
         <source>Insert Constant</source>
         <translation>הוספת קבוע</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="130"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="132"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="134"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="67"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="68"/>
         <source>Fundamental</source>
         <translation>יסודי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="63"/>
         <source>Speed of light in vacuum</source>
         <translation>מהירות האור בוואקום</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="64"/>
         <source>Planck constant</source>
         <translation>קבוע פלאנק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="65"/>
         <source>Elementary charge</source>
         <translation>מטען יסודי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="133"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="66"/>
         <source>Avogadro constant</source>
         <translation>קבוע אבוגדרו</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="134"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="67"/>
         <source>Boltzmann constant</source>
         <translation>קבוע בולצמן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="68"/>
         <source>Stefan-Boltzmann constant</source>
         <translation>קבוע סטפן-בולצמן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="137"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="70"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="71"/>
         <source>Mechanics</source>
         <translation>מכניקה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="70"/>
         <source>Standard gravity</source>
         <translation>כובד תאוצה סטנדרטי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="71"/>
         <source>Gravitational constant</source>
         <translation>קבוע הכבידה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="140"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="73"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="74"/>
         <source>Pressure</source>
         <translation>לחץ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="73"/>
         <source>Standard atmosphere</source>
         <translation>אטמוספירה סטנדרטית</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="74"/>
         <source>Sea-level barometric pressure</source>
         <translation>לחץ ברומטרי בגובה פני הים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="143"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="144"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="76"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="78"/>
         <source>Temperature</source>
         <translation>טמפרטורה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="76"/>
         <source>Absolute zero (Celsius)</source>
         <translation>אפס מוחלט (צלזיוס)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="144"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="77"/>
         <source>Water freezing point</source>
         <translation>נקודת קפיאת מים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="78"/>
         <source>Water boiling point (1 atm)</source>
         <translation>נקודת רתיחת מים (1 atm)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="147"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="148"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="149"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="150"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="151"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="152"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="82"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="84"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="86"/>
         <source>Gases &amp; Fluids</source>
         <translation>גזים ונוזלים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="80"/>
         <source>Universal gas constant</source>
         <translation>קבוע הגזים האוניברסלי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="81"/>
         <source>Specific gas constant (dry air)</source>
         <translation>קבוע גז ספציפי (אוויר יבש)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="82"/>
         <source>Specific gas constant (water vapor)</source>
         <translation>קבוע גז ספציפי (אדי מים)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="83"/>
         <source>Air density (sea level, 15°C)</source>
         <translation>צפיפות אוויר (פני הים, 15°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="151"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="84"/>
         <source>Water density (4°C)</source>
         <translation>צפיפות מים (4°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="85"/>
         <source>Speed of sound in air (20°C)</source>
         <translation>מהירות הקול באוויר (20°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="86"/>
         <source>Heat capacity ratio (dry air)</source>
         <translation>יחס קיבולת חום (אוויר יבש)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="155"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="88"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="89"/>
         <source>Electromagnetism</source>
         <translation>אלקטרומגנטיות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="155"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="88"/>
         <source>Vacuum permittivity</source>
         <translation>פרמיטיביות ריק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="89"/>
         <source>Vacuum permeability</source>
         <translation>פרמאביליות ריק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="158"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="159"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="92"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="93"/>
         <source>Math</source>
         <translation>מתמטיקה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="158"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="91"/>
         <source>Pi</source>
         <translation>פאי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="92"/>
         <source>Euler's number</source>
         <translation>מספר אוילר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="93"/>
         <source>Golden ratio</source>
         <translation>יחס הזהב</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="195"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="122"/>
         <source>Physics Constants</source>
         <translation>קבועים פיזיקליים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
         <source>SI-unit preset values. Click a row to insert it into %1.</source>
         <translation>ערכי קבועים מוגדרים מראש ביחידות SI. לחץ על שורה כדי להוסיף אותה ל-%1.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="214"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
         <source>Search…</source>
         <translation>חיפוש…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
         <source>Symbol</source>
         <translation>סמל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="161"/>
         <source>Name</source>
         <translation>שם</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="235"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="162"/>
         <source>Value</source>
         <translation>ערך</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="163"/>
         <source>Category</source>
         <translation>קטגוריה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="272"/>
         <source>No constants match.</source>
         <translation>אין קבועים תואמים.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="366"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="294"/>
         <source>%1 constants</source>
         <translation>%1 קבועים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="367"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="295"/>
         <source>%1 of %2 constants</source>
         <translation>%1 מתוך %2 קבועים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="371"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="299"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -6647,52 +6679,62 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>CrashRecovery</name>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="33"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="34"/>
         <source>Recovery Options</source>
         <translation>אפשרויות שחזור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="59"/>
-        <source>Serial Studio has closed unexpectedly several times in a row.</source>
-        <translation>Serial Studio נסגר באופן בלתי צפוי מספר פעמים ברצף.</translation>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="76"/>
+        <source>Serial Studio keeps crashing</source>
+        <translation>Serial Studio ממשיך להתרסק</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="84"/>
-        <source>Consecutive crashes: %1</source>
-        <translation>קריסות רצופות: %1</translation>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="87"/>
+        <source>It has closed unexpectedly %1 times in a row. Pick a fix; Serial Studio quits after applying it so the next launch starts clean.</source>
+        <translation>הוא נסגר בצורה בלתי צפויה %1 פעמים ברציפות. בחר תיקון; Serial Studio יסגור לאחר החלתו כדי שההשקה הבאה תתחיל נקייה.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="92"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="104"/>
+        <source>Reset the Rendering Backend</source>
+        <translation>אפס את מנגנון הרינדור</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="105"/>
+        <source>Go back to the default graphics backend.</source>
+        <translation>חזור למנגנון הגרפיקה ברירת המחדל.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="113"/>
+        <source>Skip the Last Project</source>
+        <translation>דלג על הפרויקט האחרון</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="114"/>
+        <source>Start without reopening the project that was loaded.</source>
+        <translation>התחל ללא פתיחה מחדש של הפרויקט שהיה טעון.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="124"/>
+        <source>Reset All Preferences</source>
+        <translation>אפס את כל ההעדפות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="125"/>
+        <source>Return every setting to its default. Your license stays activated.</source>
+        <translation>החזר כל הגדרה לברירת המחדל שלה. הרישיון שלך נשאר מופעל.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="156"/>
         <source>Last reported stage: %1</source>
         <translation>שלב שדווח לאחרונה: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="100"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="165"/>
         <source>Detected at: %1</source>
         <translation>זוהה ב: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="115"/>
-        <source>Pick a recovery action. Serial Studio will quit after applying it so the next launch starts clean.</source>
-        <translation>בחר פעולה לשחזור. Serial Studio ייסגר לאחר הביצוע כדי שההרצה הבאה תתחיל נקי.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="129"/>
-        <source>Reset Rendering Backend to Default</source>
-        <translation>אפס את מנגנון הרינדור לברירת מחדל</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="137"/>
-        <source>Skip Restoring the Last Opened Project</source>
-        <translation>דלג על שחזור הפרויקט האחרון שנפתח</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="144"/>
-        <source>Reset all Preferences</source>
-        <translation>אפס את כל ההעדפות</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="162"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="184"/>
         <source>Continue Anyway</source>
         <translation>המשך בכל זאת</translation>
     </message>
@@ -6713,67 +6755,67 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>תצוגה מקדימה של קובץ DBC</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="71"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="62"/>
         <source>DBC File: %1</source>
         <translation>קובץ DBC: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="79"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="70"/>
         <source>Review the CAN messages and signals to import into a new Serial Studio project.</source>
         <translation>סקירת הודעות CAN והאותות לייבוא לפרויקט Serial Studio חדש.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="87"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="78"/>
         <source>Messages</source>
         <translation>הודעות</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="121"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="112"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="122"/>
         <source>Message Name</source>
         <translation>שם הודעה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="128"/>
         <source>CAN ID</source>
         <translation>מזהה CAN</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="144"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="135"/>
         <source>Signals</source>
         <translation>אותות</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="225"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="216"/>
         <source>No messages found in DBC file.</source>
         <translation>לא נמצאו הודעות בקובץ DBC.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="243"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="235"/>
         <source>Total: %1 messages, %2 signals</source>
         <translation>סה״כ: %1 הודעות, %2 אותות</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="252"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="244"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="264"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="256"/>
         <source>Add to Project</source>
         <translation>הוסף לפרויקט</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="269"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="261"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>הוסף את המקור, הקבוצות, הטבלאות וסביבות העבודה שנוצרו לפרויקט הפתוח, במקום ליצור קובץ חדש</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="282"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="274"/>
         <source>Create Project</source>
         <translation>יצירת פרויקט</translation>
     </message>
@@ -6986,7 +7028,7 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     <name>DataModel::ControlScriptEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/ControlScriptEditor.cpp" line="157"/>
-        <source>Select Javascript file to import</source>
+        <source>Select JavaScript file to import</source>
         <translation>בחר קובץ JavaScript לייבוא</translation>
     </message>
     <message>
@@ -7288,6 +7330,75 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>בחירת עיצוב	Ctrl+I</translation>
     </message>
     <message>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="765"/>
+        <source>#
+# An arithmetic expression evaluated once per sample. No function,
+# no statements: the value of the expression is the new reading.
+# Lines starting with # are comments.
+#
+# Inputs:
+#    v     this sample's raw value
+#    t     seconds since the frame stream started
+#    dt    seconds since the previous sample
+#    n     sample index, starting at 0
+#    pi, e, nan, inf
+#
+# Other datasets of the same source by Script Alias, or by
+# dataset id in braces, plus history up to 256 samples back:
+#    v * shunt_current            by alias
+#    v * {12}                     by dataset id
+#    v - sample(shunt_current, 1) one sample ago
+#
+# Variables are readable (never writable):
+#    v * table(calibration, scale)
+#
+# Operators: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
+# Functions: abs floor ceil round sqrt cbrt exp log log10 log2
+#            sin cos tan asin acos atan sinh cosh tanh deg rad
+#            min max pow atan2 hypot clamp lerp
+#
+# Examples:
+#    v * 0.01 + 273.15            scale and offset
+#    clamp(v, 0, 100)             limit to a range
+#    v &gt; 50 ? 50 : v              conditional
+#
+v
+</source>
+        <translation>#
+# ביטוי אריתמטי המוערך פעם אחת לכל דגימה. ללא פונקציה,
+# ללא הצהרות: הערך של הביטוי הוא הקריאה החדשה.
+# שורות המתחילות ב-# הן הערות.
+#
+# קלטים:
+#    v     הערך הגולמי של דגימה זו
+#    t     שניות מאז תחילת זרם הפריים
+#    dt    שניות מאז הדגימה הקודמת
+#    n     אינדקס דגימה, החל מ-0
+#    pi, e, nan, inf
+#
+# מערכות נתונים אחרות של אותו מקור לפי Script Alias, או לפי
+# מזהה מערך נתונים בסוגריים מסולסלים, בתוספת היסטוריה עד 256 דגימות לאחור:
+#    v * shunt_current            לפי alias
+#    v * {12}                     לפי מזהה מערך נתונים
+#    v - sample(shunt_current, 1) דגימה אחת לפני כן
+#
+# משתנים הם קריאים בלבד (לעולם לא ניתן לכתוב):
+#    v * table(calibration, scale)
+#
+# אופרטורים: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
+# פונקציות: abs floor ceil round sqrt cbrt exp log log10 log2
+#            sin cos tan asin acos atan sinh cosh tanh deg rad
+#            min max pow atan2 hypot clamp lerp
+#
+# דוגמאות:
+#    v * 0.01 + 273.15            קנה מידה והיסט
+#    clamp(v, 0, 100)             הגבל לטווח
+#    v &gt; 50 ? 50 : v              תנאי
+#
+v
+</translation>
+    </message>
+    <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="799"/>
         <source>--
 -- Define a transform(value) function that receives the live
@@ -7444,75 +7555,6 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="670"/>
         <source>Open JavaScript Library</source>
         <translation>פתח ספריית JavaScript</translation>
-    </message>
-    <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="765"/>
-        <source>#
-# An arithmetic expression evaluated once per sample. No function,
-# no statements: the value of the expression is the new reading.
-# Lines starting with # are comments.
-#
-# Inputs:
-#    v     this sample's raw value
-#    t     seconds since the frame stream started
-#    dt    seconds since the previous sample
-#    n     sample index, starting at 0
-#    pi, e, nan, inf
-#
-# Other datasets of the same source by Script Alias, or by
-# dataset id in braces, plus history up to 256 samples back:
-#    v * shunt_current            by alias
-#    v * {12}                     by dataset id
-#    v - sample(shunt_current, 1) one sample ago
-#
-# Data-table registers are readable (never writable):
-#    v * table(calibration, scale)
-#
-# Operators: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
-# Functions: abs floor ceil round sqrt cbrt exp log log10 log2
-#            sin cos tan asin acos atan sinh cosh tanh deg rad
-#            min max pow atan2 hypot clamp lerp
-#
-# Examples:
-#    v * 0.01 + 273.15            scale and offset
-#    clamp(v, 0, 100)             limit to a range
-#    v &gt; 50 ? 50 : v              conditional
-#
-v
-</source>
-        <translation>#
-# ביטוי אריתמטי המחושב פעם אחת לכל דגימה. ללא פונקציה,
-# ללא הצהרות: ערך הביטוי הוא הקריאה החדשה.
-# שורות המתחילות ב-# הן הערות.
-#
-# קלטים:
-#    v     הערך הגולמי של דגימה זו
-#    t     שניות מאז תחילת זרם המסגרות
-#    dt    שניות מאז הדגימה הקודמת
-#    n     אינדקס הדגימה, מתחיל מ-0
-#    pi, e, nan, inf
-#
-# מערכי נתונים אחרים מאותו מקור לפי כינוי סקריפט, או לפי
-# מזהה מערך נתונים בסוגריים מסולסלים, בתוספת היסטוריה עד 256 דגימאות אחורה:
-#    v * shunt_current            לפי כינוי
-#    v * {12}                     לפי מזהה מערך נתונים
-#    v - sample(shunt_current, 1) דגימה אחת אחורה
-#
-# רגיסטרים של טבלת נתונים ניתנים לקריאה (לעולם לא לכתיבה):
-#    v * table(calibration, scale)
-#
-# אופרטורים: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! וכן a ? b : c
-# פונקציות: abs floor ceil round sqrt cbrt exp log log10 log2
-#            sin cos tan asin acos atan sinh cosh tanh deg rad
-#            min max pow atan2 hypot clamp lerp
-#
-# דוגמאות:
-#    v * 0.01 + 273.15            קנה מידה והיסט
-#    clamp(v, 0, 100)             הגבלה לטווח
-#    v &gt; 50 ? 50 : v              תנאי
-#
-v
-</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="976"/>
@@ -7705,7 +7747,7 @@ Any unsaved changes are lost. Continue?</source>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/JsCodeEditor.cpp" line="270"/>
-        <source>Select Javascript file to import</source>
+        <source>Select JavaScript file to import</source>
         <translation>בחר קובץ JavaScript לייבוא</translation>
     </message>
     <message>
@@ -7895,7 +7937,7 @@ Any unsaved changes are lost. Continue?</source>
     <name>DataModel::OutputCodeEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/OutputCodeEditor.cpp" line="234"/>
-        <source>Select Javascript file to import</source>
+        <source>Select JavaScript file to import</source>
         <translation>בחר קובץ JavaScript לייבוא</translation>
     </message>
     <message>
@@ -7950,7 +7992,7 @@ Any unsaved changes are lost. Continue?</source>
     <name>DataModel::PainterCodeEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/PainterCodeEditor.cpp" line="217"/>
-        <source>Select Javascript file to import</source>
+        <source>Select JavaScript file to import</source>
         <translation>בחר קובץ JavaScript לייבוא</translation>
     </message>
     <message>
@@ -9009,27 +9051,27 @@ Add %4 dataset(s) using the template's defaults?</source>
         <translation>שנה צלילי אזעקה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1082"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1084"/>
         <source>Edit Control Loop</source>
         <translation>ערוך לולאת בקרה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1223"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1225"/>
         <source>Toggle Joystick Control on Connect</source>
         <translation>הפעל בקרת ג'ויסטיק בעת התחברות</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1239"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1241"/>
         <source>Toggle Compact Session Storage</source>
         <translation>החלף אחסון סשן קומפקטי</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1255"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1257"/>
         <source>Toggle 32-Bit Session Samples</source>
         <translation>החלף דגימות סשן של 32 סיביות</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1288"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1290"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -9048,82 +9090,82 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>שינוי כיור InfluxDB</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1066"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1068"/>
         <source>Change Project Title</source>
         <translation>שינוי כותרת הפרויקט</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1101"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1103"/>
         <source>Edit Shared Library</source>
         <translation>ערוך ספרייה משותפת</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1118"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1120"/>
         <source>Edit JavaScript Library</source>
         <translation>ערוך ספריית JavaScript</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1134"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1136"/>
         <source>Change Point Count</source>
         <translation>שינוי מספר נקודות</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1152"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1154"/>
         <source>Change Plot Time Range</source>
         <translation>שינוי טווח זמן גרף</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1174"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1176"/>
         <source>Toggle Freeze</source>
         <translation>החלפת מצב הקפאה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1189"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1191"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>החלפת מצב טרנספורמציות מונעות-שינוי</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1206"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1208"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>החלף ביצוע Lua מהיר</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1289"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>להפעיל ביצוע Lua מהיר?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1294"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1296"/>
         <source>Fast Lua Execution</source>
         <translation>ביצוע Lua מהיר</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1323"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1325"/>
         <source>Change Frame Start Sequence</source>
         <translation>שינוי רצף התחלת מסגרת</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1342"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1344"/>
         <source>Change Frame End Sequence</source>
         <translation>שינוי רצף סיום מסגרת</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1361"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1363"/>
         <source>Change Checksum</source>
         <translation>שינוי סכום ביקורת</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1380"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1382"/>
         <source>Change Frame Detection</source>
         <translation>שינוי זיהוי מסגרות</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1399"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1401"/>
         <source>Change Decoder</source>
         <translation>שינוי מפענח</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1418"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1420"/>
         <source>Toggle Hex Delimiters</source>
         <translation>החלפת מצב תוחמים הקסדצימליים</translation>
     </message>
@@ -9133,12 +9175,12 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>קבצי פרויקט Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="888"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="890"/>
         <source>Untitled Project</source>
         <translation>פרויקט ללא שם</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="909"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="911"/>
         <source>Device A</source>
         <translation>התקן A</translation>
     </message>
@@ -9439,43 +9481,43 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
     <name>DataTablesView</name>
     <message>
         <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="35"/>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="201"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="196"/>
         <source>Variables</source>
         <translation>משתנים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="164"/>
         <source>Add Folder</source>
         <translation>הוסף תיקייה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="165"/>
         <source>Add a top-level folder</source>
         <translation>הוסף תיקייה ברמה העליונה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="175"/>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="172"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="173"/>
         <source>Add Variables Table</source>
         <translation>הוסף טבלת משתנים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="294"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="289"/>
         <source>No Variables tables.</source>
         <translation>אין טבלאות משתנים.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="182"/>
         <source>Help</source>
         <translation>עזרה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="191"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="186"/>
         <source>Open help documentation for variables</source>
         <translation>פתח תיעוד עזרה עבור משתנים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="200"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="195"/>
         <source>Title</source>
         <translation>כותרת</translation>
     </message>
@@ -9534,67 +9576,67 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 <context>
     <name>DatasetFilterEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="40"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="42"/>
         <source>Filter: %1</source>
         <translation>סינון: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="41"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="43"/>
         <source>Filter</source>
         <translation>סינון</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="98"/>
         <source>A filter cleans up this dataset's value after its transform runs, so the dashboard, the alarms and the exports all see the filtered value. Pick one on the left and set it up on the right. Frequencies are in hertz: Serial Studio measures how fast the value arrives and tunes the filter to match.</source>
         <translation>סינון מנקה את ערך מערך הנתונים הזה לאחר הפעלת ההמרה שלו, כך שלוח הבקרה, התראות והיצוא רואים את הערך המסונן. בחר אחד משמאל והגדר אותו מימין. תדרים בהרץ: Serial Studio מודד כמה מהר הערך מגיע ומכוונן את הסינון כדי להתאים.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="116"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="118"/>
         <source>Filters</source>
         <translation>סננים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="144"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="146"/>
         <source>No Filter</source>
         <translation>ללא סינון</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="195"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="197"/>
         <source>Setup</source>
         <translation>הגדרה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="283"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="285"/>
         <source>This dataset has no filter, so its value passes through unchanged. Pick a filter to see how it works and how to tune it.</source>
         <translation>למערך נתונים זה אין סינון, כך שערכו עובר ללא שינוי. בחר סינון כדי לראות כיצד הוא פועל וכיצד לכוונן אותו.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="287"/>
         <source>Dataset filters are not part of this build of Serial Studio.</source>
         <translation>סננים של מערך נתונים אינם חלק מהבנייה זו של Serial Studio.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="327"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="329"/>
         <source>Discard changes.</source>
         <translation>ביטול השינויים.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="338"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="340"/>
         <source>Apply</source>
         <translation>החל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="346"/>
         <source>Filter this dataset with these settings.</source>
         <translation>סנן את מערך נתונים זה עם הגדרות אלה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="347"/>
         <source>Remove the filter from this dataset.</source>
         <translation>הסר את המסנן מ-Dataset זה.</translation>
     </message>
@@ -10084,157 +10126,152 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>זהו מערך נתונים מחושב: ה-Transform שלו מחשב את הערך, כך שהוא לא קורא מיקום בFrame. מערך נתונים הופך למחושב כאשר ה-Transform שלו לא משתמש בערך הנכנס.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="145"/>
-        <source>Plots</source>
-        <translation>גרפים</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="159"/>
         <source>Plot</source>
         <translation>גרף</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="161"/>
         <source>Show or hide a plot of this value over time.</source>
         <translation>הצג או הסתר גרף של ערך זה לאורך זמן.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="170"/>
         <source>Show or hide a plot of the signal's frequencies.</source>
         <translation>הצג או הסתר גרף של התדרים של האות.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="179"/>
         <source>Show or hide a scrolling picture of the frequencies over time. Uses the FFT settings.</source>
         <translation>הצג או הסתר תמונה גלילה של התדרים לאורך זמן. משתמש בהגדרות FFT.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="200"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="188"/>
         <source>Show or hide a bar for this value.</source>
         <translation>הצג או הסתר עמודה עבור ערך זה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="213"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="198"/>
         <source>Show or hide a round gauge for this value.</source>
         <translation>הצג או הסתר מד עגול עבור ערך זה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="225"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="208"/>
         <source>Show or hide a compass for a direction value.</source>
         <translation>הצג או הסתר מצפן עבור ערך כיווני</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="237"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="218"/>
         <source>Show or hide a half-circle meter for this value.</source>
         <translation>הצג או הסתר מד חצי עיגול עבור ערך זה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="265"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="242"/>
         <source>Color ranges of the value, such as normal, warning and critical, and choose which ones raise alarms. Available for Bar, Gauge, Meter, LED, and Bar Panel datasets.</source>
         <translation>טווחי צבע של הערך, כגון רגיל, אזהרה וקריטי, ובחר אילו מהם מעלים אזעקות. זמין עבור מערכי נתונים Bar, Gauge, Meter, LED ו-Bar Panel</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="247"/>
+        <source>Frequency Markers</source>
+        <translation>סמני תדר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="252"/>
         <source>Mark named frequencies or ranges on the FFT plot and waterfall, with optional warning and alarm levels.</source>
         <translation>הצמד תדרים או טווחים מסומנים על עלילת FFT ומפל, עם רמות אזהרה ואזעקה אופציונליות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="256"/>
         <source>Labels</source>
         <translation>תוויות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="290"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="261"/>
         <source>Show words instead of numbers, such as Running for 1. Plots and alarms keep the number.</source>
         <translation>הצג מילים במקום מספרים, כגון Running עבור 1. עלילות ואזעקות שומרות על המספר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="301"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="270"/>
         <source>Calibrate, filter, or convert the value with a short formula or script.</source>
         <translation>כייל, סנן או המר את הערך בעזרת נוסחה או סקריפט קצר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="274"/>
         <source>Filter</source>
         <translation>מסנן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="314"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="281"/>
         <source>Smooth the value or remove noise with a built-in filter, such as a low-pass, a median or a Kalman filter. Runs after the transform.</source>
         <translation>החלק את הערך או הסר רעש באמצעות מסנן מובנה, כגון low-pass, median או Kalman filter. פועל לאחר ה־Transform.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="334"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="136"/>
         <source>Make a copy of this dataset with the same settings.</source>
         <translation>צור עותק של מערך הנתונים הזה עם אותן הגדרות.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="342"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="143"/>
         <source>Remove this dataset from the group.</source>
         <translation>הסר מערך נתונים זה מהקבוצה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="162"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="150"/>
+        <source>Show on the Dashboard As</source>
+        <translation>הצג בלוח הבקרה בתור</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="168"/>
         <source>FFT Plot</source>
         <translation>גרף FFT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="173"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="177"/>
         <source>Waterfall</source>
         <translation>מפל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="191"/>
-        <source>Widgets</source>
-        <translation>ווידג'טים</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="186"/>
         <source>Bar</source>
         <translation>עמודות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="208"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="196"/>
         <source>Gauge</source>
         <translation>מד</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="221"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="206"/>
         <source>Compass</source>
         <translation>מצפן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="232"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="216"/>
         <source>Meter</source>
         <translation>מד</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="273"/>
-        <source>Freq. Markers</source>
-        <translation>סמני תדר</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="231"/>
         <source>Behavior</source>
         <translation>התנהגות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="260"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="237"/>
         <source>Alarm Bands</source>
         <translation>תחומי אזעקה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="297"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="266"/>
         <source>Transform</source>
         <translation>טרנספורמציה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="329"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="132"/>
         <source>Duplicate</source>
         <translation>שכפל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="339"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="141"/>
         <source>Delete</source>
         <translation>מחק</translation>
     </message>
@@ -10303,23 +10340,23 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="146"/>
-        <source>Type:</source>
-        <translation>סוג:</translation>
+        <source>Type</source>
+        <translation>סוג</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="159"/>
-        <source>Author:</source>
-        <translation>מחבר:</translation>
+        <source>Author</source>
+        <translation>מחבר</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="171"/>
-        <source>Version:</source>
-        <translation>גרסה:</translation>
+        <source>Version</source>
+        <translation>גרסה</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="183"/>
-        <source>License:</source>
-        <translation>רישיון:</translation>
+        <source>License</source>
+        <translation>רישיון</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="244"/>
@@ -10456,37 +10493,58 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 <context>
     <name>Donate</name>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="37"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="38"/>
         <source>Support Serial Studio</source>
         <translation>תמוך ב־Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="92"/>
-        <source>Support the development of %1!</source>
-        <translation>תמוך בפיתוח של %1!</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="124"/>
+        <source>Keep Serial Studio moving</source>
+        <translation>שמור על Serial Studio בתנועה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="103"/>
-        <source>Serial Studio is free and open-source software supported by volunteers. Consider donating or getting a Pro license to support its development.</source>
-        <translation>Serial Studio היא תוכנה חופשית וקוד פתוח המתוחזקת על ידי מתנדבים. שקול לתרום או להשיג רישיון Pro כדי לתמוך בפיתוחה.</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="136"/>
+        <source>Serial Studio is free and open source. These are the ways to help it along.</source>
+        <translation>Serial Studio חינמי וקוד פתוח. אלה הדרכים לעזור לו להתקדם.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="116"/>
-        <source>You can also support this project by sharing it, reporting bugs and proposing new features!</source>
-        <translation>ניתן גם לתמוך בפרויקט זה על ידי שיתוף, דיווח על באגים והצעת תכונות חדשות!</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="145"/>
+        <source>Funds development and unlocks every feature.</source>
+        <translation>התרומה מממנת את הפיתוח ופותחת כל תכונה.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="130"/>
-        <source>Close</source>
-        <translation>סגור</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="150"/>
+        <source>Any amount, through PayPal.</source>
+        <translation>כל סכום, דרך PayPal.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="141"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="154"/>
+        <source>Spread the word</source>
+        <translation>הפץ את הדבר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="155"/>
+        <source>Share the project, report bugs and propose features.</source>
+        <translation>שתף את הפרויקט, דווח על באגים והציע תכונות.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="185"/>
+        <source>Donate with PayPal</source>
+        <translation>תרום דרך PayPal</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="196"/>
+        <source>Not Now</source>
+        <translation>לא עכשיו</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="149"/>
         <source>Donate</source>
         <translation>תרום</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="156"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="144"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="166"/>
         <source>Get Serial Studio Pro</source>
         <translation>רכוש את Serial Studio Pro</translation>
     </message>
@@ -10786,7 +10844,7 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>...ועוד %1 ערכים ששונו.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="315"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="316"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -12393,99 +12451,95 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>תגיות EtherNet/IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="68"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="57"/>
         <source>Name tags exactly as the controller does, for example MotorSpeed or Program:MainProgram.Counter. Leave the element index empty for a scalar tag.</source>
         <translation>קרא לתגיות בדיוק כפי שהבקר קורא להן, לדוגמה MotorSpeed או Program:MainProgram.Counter. השאר את אינדקס האלמנט ריק עבור תגית סקלרית.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="65"/>
         <source>Add New Tag</source>
         <translation>הוסף תג חדש</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="100"/>
-        <source>Name:</source>
-        <translation>שם:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="109"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="98"/>
         <source>Channel name</source>
         <translation>שם ערוץ</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="113"/>
-        <source>Tag:</source>
-        <translation>תג:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="123"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="112"/>
         <source>Controller tag name</source>
         <translation>שם תג בבקר</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="128"/>
-        <source>Type:</source>
-        <translation>סוג:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="151"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="140"/>
         <source>Element</source>
         <translation>אלמנט</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="158"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="147"/>
         <source>Add Tag</source>
         <translation>הוסף תג</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="171"/>
         <source>Configured Tags</source>
         <translation>תגים מוגדרים</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="216"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="205"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="223"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="102"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="212"/>
         <source>Tag</source>
         <translation>תג</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="231"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="88"/>
+        <source>Name</source>
+        <translation>שם</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="116"/>
+        <source>Type</source>
+        <translation>סוג</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="220"/>
         <source>Action</source>
         <translation>פעולה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="280"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="269"/>
         <source>Remove</source>
         <translation>הסר</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="293"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="282"/>
         <source>No tags configured.
 Add controller tags above to poll them.</source>
         <translation>לא הוגדרו תגים.
 הוסף תגי בקר למעלה כדי לבצע polling עליהם.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="311"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="301"/>
         <source>Total tags: %1</source>
         <translation>סה"כ תגים: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="317"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="307"/>
         <source>Generate Project</source>
         <translation>צור פרויקט</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="325"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="315"/>
         <source>Clear All</source>
         <translation>נקה הכל</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="333"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="323"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -12493,7 +12547,7 @@ Add controller tags above to poll them.</source>
 <context>
     <name>EthernetIp</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="49"/>
         <source>Gateway</source>
         <translation>Gateway</translation>
     </message>
@@ -12503,7 +12557,7 @@ Add controller tags above to poll them.</source>
         <translation>כתובת IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="77"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="76"/>
         <source>CIP Path</source>
         <translation>נתיב CIP</translation>
     </message>
@@ -12513,7 +12567,7 @@ Add controller tags above to poll them.</source>
         <translation>1,0</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="103"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="102"/>
         <source>Controller</source>
         <translation>בקר</translation>
     </message>
@@ -12562,101 +12616,101 @@ Add controller tags above to poll them.</source>
     <name>ExamplesBrowser</name>
     <message>
         <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="35"/>
-        <source>Examples Browser</source>
-        <translation>דפדפן דוגמאות</translation>
+        <source>Examples</source>
+        <translation>דוגמאות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="92"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="94"/>
         <source>Search in Examples…</source>
         <translation>חיפוש בדוגמאות…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="121"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="125"/>
         <source>Back</source>
         <translation>חזור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="153"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="156"/>
         <source>Pro</source>
         <translation>Pro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="174"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="178"/>
         <source>Download &amp;&amp; Open</source>
         <translation>הורד ופתח</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="189"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="194"/>
         <source>View on GitHub</source>
         <translation>הצג ב-GitHub</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="246"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="251"/>
         <source>Fetching examples…</source>
         <translation>מאחזר דוגמאות…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="569"/>
-        <source>Loading...</source>
-        <translation>טוען...</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="572"/>
+        <source>Loading…</source>
+        <translation>טוען…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="570"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="756"/>
+        <source>Category</source>
+        <translation>קטגוריה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="769"/>
+        <source>Difficulty</source>
+        <translation>רמת קושי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="787"/>
+        <source>Project</source>
+        <translation>פרויקט</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="573"/>
         <source>No README available.</source>
         <translation>אין README זמין.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="610"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="613"/>
         <source>Copied to Clipboard</source>
         <translation>הועתק ללוח</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="673"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="676"/>
         <source>No screenshot available</source>
         <translation>אין צילום מסך זמין</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="705"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="704"/>
         <source>Details</source>
         <translation>פרטים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="734"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="733"/>
         <source>Info</source>
         <translation>מידע</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="757"/>
-        <source>Category:</source>
-        <translation>קטגוריה:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="770"/>
-        <source>Difficulty:</source>
-        <translation>רמת קושי:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="788"/>
-        <source>Project:</source>
-        <translation>פרויקט:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="830"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="829"/>
         <source>No Results Found</source>
         <translation>לא נמצאו תוצאות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="841"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="840"/>
         <source>Check the spelling or try a different search term.</source>
         <translation>בדוק את האיות או נסה מונח חיפוש אחר.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="856"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="855"/>
         <source>%1 examples</source>
         <translation>%1 דוגמאות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="865"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="866"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -12669,47 +12723,47 @@ Add controller tags above to poll them.</source>
         <translation>לאפשר הרחבת ווידג'ט?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="165"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="158"/>
         <source>Identifier</source>
         <translation>מזהה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="166"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="159"/>
         <source>Author</source>
         <translation>מחבר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="167"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="160"/>
         <source>Version</source>
         <translation>גרסה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="168"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="161"/>
         <source>License</source>
         <translation>רישיון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="169"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="162"/>
         <source>Installed in</source>
         <translation>מותקן ב־</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="213"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="203"/>
         <source>This widget runs inside Serial Studio with the same privileges as the application itself. It can read and change files on this computer, use the network, and do anything Serial Studio can do. Serial Studio does not restrict what it does, and cannot undo what it does.</source>
         <translation>Widget זה פועל בתוך Serial Studio עם אותן הרשאות של היישום עצמו. הוא יכול לקרוא ולשנות קבצים במחשב זה, להשתמש ברשת, ולבצע כל פעולה ש־Serial Studio יכול לבצע. Serial Studio אינו מגביל את פעולותיו, ואינו יכול לבטל את מה שהוא עושה.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="225"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="214"/>
         <source>Allow it only if you trust its author. Your answer is remembered for this version of the package; a later update asks again.</source>
         <translation>אפשר זאת רק אם אתה סומך על המחבר. התשובה נשמרת עבור גרסה זו של החבילה; עדכון מאוחר יותר ישאל שוב.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="243"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="234"/>
         <source>Don't Allow</source>
         <translation>אל תאפשר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="251"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="244"/>
         <source>Allow</source>
         <translation>אפשר</translation>
     </message>
@@ -12718,91 +12772,106 @@ Add controller tags above to poll them.</source>
     <name>ExtensionManager</name>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager.qml" line="34"/>
-        <source>Extension Manager</source>
-        <translation>מנהל הרחבות</translation>
+        <source>Extensions</source>
+        <translation>הרחבות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="80"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="82"/>
         <source>Search extensions…</source>
         <translation>חיפוש הרחבות…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="121"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="128"/>
         <source>Refresh</source>
         <translation>רענן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="135"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="143"/>
         <source>Repos</source>
         <translation>מאגרים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="165"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="173"/>
         <source>Repository Settings</source>
         <translation>הגדרות מאגר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="177"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="187"/>
         <source>Back</source>
         <translation>חזור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="218"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="228"/>
         <source>Install</source>
         <translation>התקן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="235"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="246"/>
         <source>Uninstall</source>
         <translation>הסר התקנה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="262"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="250"/>
+        <source>Uninstall this extension?</source>
+        <translation>להסיר את ההרחבה הזו?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="251"/>
+        <source>Its files are removed from this computer.</source>
+        <translation>הקבצים שלה מוסרים מהמחשב הזה.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="252"/>
+        <source>Uninstall Extension</source>
+        <translation>הסר הרחבה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="280"/>
         <source>Run</source>
         <translation>הפעל</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="286"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="305"/>
         <source>Stop</source>
         <translation>עצור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="320"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="339"/>
         <source>Reset</source>
         <translation>אפס</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="370"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="389"/>
         <source>Fetching extensions…</source>
         <translation>מביא הרחבות…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="426"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="445"/>
         <source>No Results Found</source>
         <translation>לא נמצאו תוצאות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="437"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="456"/>
         <source>Check the spelling or try a different search term.</source>
         <translation>בדוק את האיות או נסה מונח חיפוש אחר.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="461"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="480"/>
         <source>No Extensions Available</source>
         <translation>אין הרחבות זמינות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="472"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="491"/>
         <source>Add a repository URL or local path in the Repos settings, then refresh.</source>
         <translation>הוסף כתובת URL של מאגר או נתיב מקומי בהגדרות המאגרים, ולאחר מכן רענן.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="487"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="506"/>
         <source>%1 extensions</source>
         <translation>%1 הרחבות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="496"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="517"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -12885,38 +12954,48 @@ Add controller tags above to poll them.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="195"/>
-        <source>Show Area Under Plot</source>
+        <source>Show area under plot</source>
         <translation>הצג שטח מתחת לגרף</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="213"/>
-        <source>Show X Axis Label</source>
+        <source>Show X axis label</source>
         <translation>הצג תווית ציר X</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="225"/>
-        <source>Show Y Axis Label</source>
+        <source>Show Y axis label</source>
         <translation>הצג תווית ציר Y</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="242"/>
-        <source>Show Crosshair</source>
-        <translation>הצג כוונת</translation>
+        <source>Show crosshair</source>
+        <translation>הצג קו חוצה</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="250"/>
-        <source>Show Frequency Markers</source>
+        <source>Show frequency markers</source>
         <translation>הצג סמני תדר</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="279"/>
+        <source>Reset view</source>
+        <translation>אפס תצוגה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="285"/>
+        <source>Axis range settings</source>
+        <translation>הגדרות טווח צירים</translation>
+    </message>
+    <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="302"/>
-        <source>Record Audio</source>
+        <source>Record audio</source>
         <translation>הקלטת אודיו</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="316"/>
-        <source>Open Recordings Folder</source>
-        <translation>פתח תיקיית הקלטות</translation>
+        <source>Open recordings folder</source>
+        <translation>פתיחת תיקיית הקלטות</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="332"/>
@@ -12942,16 +13021,6 @@ Add controller tags above to poll them.</source>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="770"/>
         <source>Not available on a Remote Dashboard. This widget needs every raw sample, and a Remote Dashboard receives only the displayed values.</source>
         <translation>לא זמין בלוח מחוונים מרוחק. ווידג'ט זה דורש כל דגימה גולמית, ולוח מחוונים מרוחק מקבל רק את הערכים המוצגים.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="279"/>
-        <source>Reset View</source>
-        <translation>אפס תצוגה</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="285"/>
-        <source>Axis Range Settings</source>
-        <translation>הגדרות טווח צירים</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="361"/>
@@ -13083,8 +13152,8 @@ Add controller tags above to poll them.</source>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="482"/>
-        <source>Sample frame:</source>
-        <translation>Frame לדוגמה:</translation>
+        <source>Sample frame</source>
+        <translation>דוגמת Frame</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="494"/>
@@ -13108,93 +13177,93 @@ Add controller tags above to poll them.</source>
         <translation>שידור קובץ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="103"/>
-        <source>Transfer Protocol:</source>
-        <translation>פרוטוקול העברה:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="136"/>
-        <source>File Selection:</source>
-        <translation>בחירת קובץ:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="153"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="149"/>
         <source>Select File…</source>
         <translation>בחר קובץ…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="171"/>
-        <source>Transmission Interval:</source>
-        <translation>מרווח שידור:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="197"/>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="273"/>
-        <source>msecs</source>
-        <translation>אלפיות שנייה</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="207"/>
-        <source>Block Size:</source>
-        <translation>גודל בלוק:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="235"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="230"/>
         <source>bytes</source>
         <translation>בתים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="245"/>
-        <source>Timeout:</source>
-        <translation>פסק זמן:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="283"/>
-        <source>Max Retries:</source>
-        <translation>ניסיונות מקסימליים:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="341"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="387"/>
         <source>Progress: %1%</source>
         <translation>התקדמות: %1%</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="374"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="407"/>
         <source>%1 / %2 bytes</source>
         <translation>%1 / %2 בתים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="382"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="413"/>
         <source>Errors: %1</source>
         <translation>שגיאות: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="420"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="460"/>
         <source>Pause Transmission</source>
         <translation>השהה שידור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="421"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="461"/>
         <source>Resume Transmission</source>
         <translation>המשך שידור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="424"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="464"/>
         <source>Stop Transmission</source>
         <translation>עצור שידור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="425"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="465"/>
         <source>Begin Transmission</source>
         <translation>התחל שידור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="462"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="327"/>
         <source>Activity Log</source>
         <translation>יומן פעילות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="466"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="101"/>
+        <source>Transfer Protocol</source>
+        <translation>פרוטוקול העברה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="129"/>
+        <source>File Selection</source>
+        <translation>בחירת קובץ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="162"/>
+        <source>Transmission Interval</source>
+        <translation>מרווח העברה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="190"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="270"/>
+        <source>ms</source>
+        <translation>ms</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="200"/>
+        <source>Block Size</source>
+        <translation>גודל בלוק</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="240"/>
+        <source>Timeout</source>
+        <translation>פסק זמן</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="280"/>
+        <source>Max Retries</source>
+        <translation>ניסיונות חוזרים מקסימליים</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="335"/>
         <source>Clear</source>
         <translation>נקה</translation>
     </message>
@@ -13210,7 +13279,7 @@ Add controller tags above to poll them.</source>
 <context>
     <name>FrameParserTest</name>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="41"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="39"/>
         <source>Test Frame Parser</source>
         <translation>בדיקת מנתח מסגרות</translation>
     </message>
@@ -13221,7 +13290,7 @@ Add controller tags above to poll them.</source>
     </message>
     <message>
         <location filename="../../qml/Dialogs/FrameParserTest.qml" line="115"/>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="237"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="234"/>
         <source>Decoder</source>
         <translation>מפענח</translation>
     </message>
@@ -13254,99 +13323,99 @@ Add controller tags above to poll them.</source>
         <translation>לא נמצא בFrame זה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="192"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="194"/>
         <source>Pipeline Configuration</source>
         <translation>תצורת צינור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="214"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="209"/>
         <source>Detection</source>
         <translation>זיהוי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="260"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="259"/>
         <source>Start</source>
         <translation>התחלה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="281"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="282"/>
         <source>End</source>
         <translation>סוף</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="302"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="305"/>
         <source>Checksum</source>
         <translation>Checksum</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="327"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="334"/>
         <source>Hex Delimiters</source>
         <translation>תוחמים הקסדצימליים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="344"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="351"/>
         <source>Frame Data Input</source>
         <translation>קלט נתוני Frame</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="371"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="373"/>
         <source>Enter hex bytes (e.g. 01 A2 FF)</source>
         <translation>הזן בתים הקסדצימליים (לדוגמה 01 A2 FF)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="372"/>
-        <source>Enter raw stream bytes here...</source>
-        <translation>הזן בתי זרם גולמיים כאן...</translation>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="374"/>
+        <source>Enter raw stream bytes here…</source>
+        <translation>הזן כאן בתים של זרם גולמי…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="391"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="395"/>
         <source>Hex</source>
         <translation>הקס</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="417"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="421"/>
         <source>The sample does not contain the configured frame delimiters, so no frame will be extracted. Type them into the sample (e.g. 
  for a newline) or adjust the detection mode.</source>
         <translation>הדגימה אינה מכילה את תוחמי ה-Frame המוגדרים, ולכן לא יחולץ Frame. הקלד אותם לתוך הדגימה (לדוגמה 
  לשורה חדשה) או התאם את מצב הזיהוי.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="437"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="441"/>
         <source>Pipeline Results</source>
         <translation>תוצאות Pipeline</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="510"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="509"/>
         <source>Stage</source>
         <translation>שלב</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="517"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="516"/>
         <source>Value</source>
         <translation>ערך</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="561"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="560"/>
         <source>Extraction did not produce a complete frame. Check the start / end delimiters and the detection mode.</source>
         <translation>החילוץ לא יצר מסגרת שלמה. בדוק את תוחמי ההתחלה / הסיום ואת מצב הזיהוי.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="563"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="562"/>
         <source>Enter sample data above and press Evaluate to preview the parsed output</source>
         <translation>הזן נתוני דוגמה למעלה ולחץ על הערך כדי לצפות בפלט המפוענח</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="645"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="649"/>
         <source>Clear</source>
         <translation>נקה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="656"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="662"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="663"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="672"/>
         <source>Evaluate</source>
         <translation>הערך</translation>
     </message>
@@ -13354,231 +13423,231 @@ Add controller tags above to poll them.</source>
 <context>
     <name>FrequencyMarkersEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="39"/>
         <source>Frequency Markers</source>
         <translation>סמני תדר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="73"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="75"/>
         <source>Mains Hum (50 Hz + harmonics)</source>
         <translation>זמזום רשת חשמל (50 Hz + הרמוניות)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="75"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="85"/>
         <source>Mains</source>
         <translation>רשת חשמל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="76"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="84"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="86"/>
         <source>Mains 2x</source>
         <translation>רשת חשמל 2x</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="77"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="87"/>
         <source>Mains 3x</source>
         <translation>רשת חשמל 3x</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="83"/>
         <source>Mains Hum (60 Hz + harmonics)</source>
         <translation>זמזום רשת חשמל (60 Hz + הרמוניות)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="91"/>
         <source>Octave Bands (31.5 Hz - 16 kHz)</source>
         <translation>תחומי אוקטבה (31.5 Hz - 16 kHz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="93"/>
         <source>31.5 Hz</source>
         <translation>31.5 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="92"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="94"/>
         <source>63 Hz</source>
         <translation>63 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="93"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="95"/>
         <source>125 Hz</source>
         <translation>125 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="94"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="96"/>
         <source>250 Hz</source>
         <translation>250 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="95"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="97"/>
         <source>500 Hz</source>
         <translation>500 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="98"/>
         <source>1 kHz</source>
         <translation>1 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="97"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="99"/>
         <source>2 kHz</source>
         <translation>2 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="98"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="100"/>
         <source>4 kHz</source>
         <translation>4 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="99"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="101"/>
         <source>8 kHz</source>
         <translation>8 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="102"/>
         <source>16 kHz</source>
         <translation>16 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="248"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="250"/>
         <source>Choose Marker Color</source>
         <translation>בחר צבע סמן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="275"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="277"/>
         <source>Presets</source>
         <translation>ערכות מוגדרות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="298"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="300"/>
         <source>Preset</source>
         <translation>ערכה מוגדרת</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="315"/>
         <source>Choose preset…</source>
         <translation>בחר הגדרה קבועה מראש…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="325"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="326"/>
         <source>Frequency range</source>
         <translation>טווח תדרים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="332"/>
         <source>0 - %1 Hz</source>
         <translation>0 - %1 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="354"/>
         <source>Markers</source>
         <translation>סמנים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="364"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="365"/>
         <source>Add Marker</source>
         <translation>הוסף סמן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="368"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="369"/>
         <source>Add a new point marker; set an end frequency to turn it into a band.</source>
         <translation>הוסף סמן נקודה חדש; הגדר תדר סיום כדי להפוך אותו לפס.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="399"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="400"/>
         <source>Start (Hz)</source>
         <translation>התחלה (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="405"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="406"/>
         <source>End (Hz)</source>
         <translation>סוף (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="411"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="412"/>
         <source>Warn (dB)</source>
         <translation>אזהרה (dB)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="417"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="418"/>
         <source>Alarm (dB)</source>
         <translation>אזעקה (dB)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="423"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="424"/>
         <source>Color</source>
         <translation>צבע</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="430"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="431"/>
         <source>Label</source>
         <translation>תווית</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="502"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="503"/>
         <source>(point)</source>
         <translation>(נקודה)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="519"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="533"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="520"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="534"/>
         <source>(off)</source>
         <translation>כבוי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="567"/>
-        <source>Reset to automatic color</source>
-        <translation>איפוס לצבע אוטומטי</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="568"/>
+        <source>Reset to Automatic Color</source>
+        <translation>אפס לצבע אוטומטי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="581"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="582"/>
         <source>Click to choose a color. Right-click to reset to automatic.</source>
         <translation>לחץ כדי לבחור צבע. לחיצה ימנית לאיפוס לצבע אוטומטי.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="582"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="583"/>
         <source>Click to choose a custom color.</source>
         <translation>לחץ כדי לבחור צבע מותאם אישית.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="603"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="604"/>
         <source>(optional)</source>
         <translation>(אופציונלי)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="620"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="621"/>
         <source>Move up.</source>
         <translation>העבר למעלה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="639"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="640"/>
         <source>Move down.</source>
         <translation>העבר למטה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="652"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="653"/>
         <source>Remove this marker.</source>
         <translation>הסר סמן זה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="666"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="667"/>
         <source>No markers defined. Pick a preset above or add a marker to get started.</source>
         <translation>לא הוגדרו סמנים. בחר ערכה מוגדרת מראש למעלה או הוסף סמן כדי להתחיל.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="683"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="684"/>
         <source>Preview</source>
         <translation>תצוגה מקדימה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="759"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="760"/>
         <source>0 Hz</source>
         <translation>0 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="765"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="766"/>
         <source>%1 Hz</source>
         <translation>%1 Hz</translation>
     </message>
@@ -13593,12 +13662,12 @@ Add controller tags above to poll them.</source>
         <translation>ביטול השינויים.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="798"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="799"/>
         <source>Apply</source>
         <translation>החל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="801"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="802"/>
         <source>Apply changes to the dataset.</source>
         <translation>החל שינויים על מערך הנתונים.</translation>
     </message>
@@ -13659,39 +13728,39 @@ Add controller tags above to poll them.</source>
 <context>
     <name>GPS</name>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="183"/>
-        <source>Auto Center</source>
-        <translation>מרכוז אוטומטי</translation>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="111"/>
+        <source>Base Map: %1</source>
+        <translation>מפת בסיס: %1</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="131"/>
-        <source>Plot Trajectory</source>
-        <translation>הצג מסלול</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="192"/>
-        <source>Zoom In</source>
-        <translation>התקרב</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="201"/>
-        <source>Zoom Out</source>
-        <translation>התרחק</translation>
+        <source>Plot trajectory</source>
+        <translation>שרטט מסלול</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="147"/>
-        <source>Show Weather</source>
+        <source>Show weather</source>
         <translation>הצג מזג אוויר</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="163"/>
-        <source>NASA Weather Overlay</source>
-        <translation>שכבת מזג אוויר NASA</translation>
+        <source>NASA weather overlay</source>
+        <translation>שכבת מזג אוויר של NASA</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="111"/>
-        <source>Base Map: %1</source>
-        <translation>מפת בסיס: %1</translation>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="183"/>
+        <source>Auto center</source>
+        <translation>居中אוטומטי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="192"/>
+        <source>Zoom in</source>
+        <translation>התקרב</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="201"/>
+        <source>Zoom out</source>
+        <translation>התרחק</translation>
     </message>
 </context>
 <context>
@@ -13735,6 +13804,11 @@ Add controller tags above to poll them.</source>
         <translation>הוסף תת-תיקייה בתוך תיקייה זו</translation>
     </message>
     <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="41"/>
+        <source>This folder is empty. Use the buttons above to add a group or sub-folder.</source>
+        <translation>התיקייה ריקה. השתמש בכפתורים למעלה כדי להוסיף קבוצה או תת־תיקייה.</translation>
+    </message>
+    <message>
         <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="35"/>
         <source>Add Group</source>
         <translation>הוסף קבוצה</translation>
@@ -13774,96 +13848,81 @@ Add controller tags above to poll them.</source>
         <source>Contents</source>
         <translation>תוכן</translation>
     </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="41"/>
-        <source>This folder is empty. Use the toolbar to add a group or sub-folder.</source>
-        <translation>תיקייה זו ריקה. השתמש בסרגל הכלים כדי להוסיף קבוצה או תת-תיקייה.</translation>
-    </message>
 </context>
 <context>
     <name>GroupView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="157"/>
-        <source>Datasets</source>
-        <translation>מערכי נתונים</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="180"/>
         <source>Dataset</source>
         <translation>מערך נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="182"/>
         <source>Add a generic dataset to the current group</source>
         <translation>הוסף מערך נתונים גנרי לקבוצה הנוכחית</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="174"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="190"/>
         <source>Plot</source>
         <translation>גרף</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="178"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="192"/>
         <source>Add a 2D plot to visualize numeric data</source>
         <translation>הוסף גרף דו-ממדי להצגת נתונים מספריים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="200"/>
         <source>FFT Plot</source>
         <translation>גרף FFT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="191"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="202"/>
         <source>Add an FFT plot for frequency domain visualization</source>
         <translation>הוסף גרף FFT להצגת תחום תדרים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="197"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="210"/>
         <source>Waterfall</source>
         <translation>מפל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="212"/>
         <source>Add a waterfall (spectrogram) plot — uses the FFT settings</source>
         <translation>הוסף גרף מפל (ספקטרוגרמה) — משתמש בהגדרות FFT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="218"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="230"/>
         <source>Gauge</source>
         <translation>מד</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="223"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="232"/>
         <source>Add a gauge widget for analog-style visualization</source>
         <translation>הוסף ווידג'ט מד להצגה בסגנון אנלוגי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="230"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="240"/>
         <source>Compass</source>
         <translation>מצפן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="242"/>
         <source>Add a compass to display directional or angular data</source>
         <translation>הוסף מצפן להצגת נתוני כיוון או זווית</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="250"/>
         <source>Meter</source>
         <translation>מד</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="244"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="252"/>
         <source>Add an analog meter (half-arc) widget</source>
         <translation>הוספת ווידג'ט מד אנלוגי (חצי קשת)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="258"/>
-        <source>Controls</source>
-        <translation>בקרות</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="144"/>
         <source>Edit the JavaScript that draws this canvas widget</source>
         <translation>ערוך את קוד JavaScript שמצייר את וידג'ט הקנבס הזה</translation>
     </message>
@@ -13873,87 +13932,97 @@ Add controller tags above to poll them.</source>
         <translation>ה-widget הזה לא מציג כלום עדיין. %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="207"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="167"/>
+        <source>Add a Dataset</source>
+        <translation>הוסף מערך נתונים</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="220"/>
         <source>Bar</source>
         <translation>עמודות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="210"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="222"/>
         <source>Add a bar for scaled values</source>
         <translation>הוסף פס למערכות ערכים מדורגות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="264"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="263"/>
+        <source>Add a Control</source>
+        <translation>הוסף בקרה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="276"/>
         <source>Button</source>
         <translation>כפתור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="268"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="278"/>
         <source>Add a button that sends a command on click</source>
         <translation>הוסף כפתור ששולח פקודה בלחיצה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="274"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="285"/>
         <source>Slider</source>
         <translation>סליידר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="287"/>
         <source>Add a slider for sending scaled numeric values</source>
         <translation>הוסף סליידר לשליחת ערכים מספריים מדורגים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="284"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="294"/>
         <source>Toggle</source>
         <translation>מתג</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="288"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="296"/>
         <source>Add a toggle switch for on/off commands</source>
         <translation>הוסף מתג להפעלה/כיבוי פקודות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="295"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="303"/>
         <source>Text Field</source>
         <translation>שדה טקסט</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="298"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="305"/>
         <source>Add a text field for typing and sending commands</source>
         <translation>הוסף שדה טקסט להקלדה ושליחת פקודות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="312"/>
         <source>Knob</source>
         <translation>כפתור סיבוב</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="314"/>
         <source>Add a rotary knob for setpoint control</source>
         <translation>הוסף כפתור סיבוב לבקרת נקודת ייחוס</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="327"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="140"/>
         <source>Edit Code</source>
         <translation>ערוך קוד</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="148"/>
         <source>Duplicate</source>
         <translation>שכפל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="151"/>
         <source>Duplicate the current group and its contents</source>
         <translation>שכפל את הקבוצה הנוכחית ואת תוכנה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="156"/>
         <source>Delete</source>
         <translation>מחק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="358"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="159"/>
         <source>Delete the current group and all contained datasets</source>
         <translation>מחק את הקבוצה הנוכחית ואת כל מערכי הנתונים שבה</translation>
     </message>
@@ -13966,39 +14035,39 @@ Add controller tags above to poll them.</source>
         <translation>וידג'טים של לוח הבקרה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="124"/>
         <source>Add Folder</source>
         <translation>הוסף תיקייה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="125"/>
         <source>Add a top-level folder</source>
         <translation>הוסף תיקייה ברמה העליונה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="132"/>
         <source>Add Group</source>
         <translation>הוסף קבוצה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="133"/>
         <source>Add a group from a template</source>
         <translation>הוסף קבוצה מתבנית</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="148"/>
         <source>Title</source>
         <translation>כותרת</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="149"/>
         <source>Contents</source>
         <translation>תוכן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="243"/>
-        <source>No groups yet. Use the toolbar to add a group or a folder.</source>
-        <translation>אין עדיין קבוצות. השתמש בסרגל הכלים כדי להוסיף קבוצה או תיקייה.</translation>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="239"/>
+        <source>No groups yet. Use the buttons above to add a group or a folder.</source>
+        <translation>אין קבוצות עדיין. השתמש בכפתורים למעלה כדי להוסיף קבוצה או תיקייה.</translation>
     </message>
 </context>
 <context>
@@ -14022,7 +14091,7 @@ Add controller tags above to poll them.</source>
 <context>
     <name>HID</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/HID.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/HID.qml" line="50"/>
         <source>HID Device</source>
         <translation>התקן HID</translation>
     </message>
@@ -14086,37 +14155,37 @@ Add controller tags above to poll them.</source>
         <translation>טוען דפי עזרה…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="189"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="192"/>
         <source>Search…</source>
         <translation>חיפוש…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="307"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="309"/>
         <source>Loading…</source>
         <translation>טוען…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="351"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="353"/>
         <source>Select a page from the sidebar</source>
         <translation>בחר דף מסרגל הצד</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="381"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="383"/>
         <source>Copied to Clipboard</source>
         <translation>הועתק ללוח</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="413"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="417"/>
         <source>View Online</source>
         <translation>הצג באינטרנט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="425"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="429"/>
         <source>%1 pages</source>
         <translation>%1 דפים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="434"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="440"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -17912,22 +17981,22 @@ Another driver or application may already have it open. On Linux, try unloading 
 <context>
     <name>IconPicker</name>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="43"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="45"/>
         <source>Select Icon</source>
         <translation>בחר סמל</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="120"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="125"/>
         <source>Search Online…</source>
         <translation>חיפוש מקוון…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="133"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="150"/>
         <source>OK</source>
         <translation>אישור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="145"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="140"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
@@ -17935,7 +18004,7 @@ Another driver or application may already have it open. On Linux, try unloading 
 <context>
     <name>Iec104</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="50"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="49"/>
         <source>Host</source>
         <translation>מארח</translation>
     </message>
@@ -17945,7 +18014,7 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>כתובת IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="75"/>
         <source>Port</source>
         <translation>פורט</translation>
     </message>
@@ -18073,29 +18142,29 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>ענבר</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="244"/>
-        <source>Export Images</source>
-        <translation>ייצוא תמונות</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="254"/>
-        <source>Open Export Folder</source>
-        <translation>פתח תיקיית ייצוא</translation>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="194"/>
+        <source>Show crosshair</source>
+        <translation>הצג קו יעד</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="212"/>
-        <source>Zoom In</source>
+        <source>Zoom in</source>
         <translation>התקרב</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="225"/>
-        <source>Zoom Out</source>
+        <source>Zoom out</source>
         <translation>התרחק</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="194"/>
-        <source>Show Crosshair</source>
-        <translation>הצג כוונת</translation>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="244"/>
+        <source>Export images</source>
+        <translation>ייצוא תמונות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="254"/>
+        <source>Open export folder</source>
+        <translation>פתיחת תיקיית הייצוא</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="566"/>
@@ -18137,17 +18206,17 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>כיור InfluxDB</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="87"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="73"/>
         <source>Writing to InfluxDB</source>
         <translation>כותב אל InfluxDB</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="76"/>
         <source>Not writing</source>
         <translation>לא כותב</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="81"/>
         <source>%1 written, %2 dropped, %3 errors</source>
         <translation>%1 נכתבו, %2 נדחו, %3 שגיאות</translation>
     </message>
@@ -18155,132 +18224,132 @@ Another driver or application may already have it open. On Linux, try unloading 
 <context>
     <name>JoystickDeviceView</name>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Up</source>
         <translation>למעלה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Right</source>
         <translation>ימינה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Down</source>
         <translation>למטה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Left</source>
         <translation>שמאלה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="49"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="50"/>
         <source>Centered</source>
         <translation>ממורכז</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="54"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="55"/>
         <source>%1°</source>
         <translation>%1°</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="239"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="242"/>
         <source>%1 · Vendor %2 · Product %3</source>
         <translation>%1 · יצרן %2 · מוצר %3</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="257"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="260"/>
         <source>Number</source>
         <translation>מספר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="266"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="269"/>
         <source>Joystick %1</source>
         <translation>ג'ויסטיק %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="274"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="277"/>
         <source>Layout</source>
         <translation>פריסה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="286"/>
         <source>Standard gamepad</source>
         <translation>משחק קונסולה סטנדרטי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="286"/>
         <source>This joystick only</source>
         <translation>ג'ויסטיק זה בלבד</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="293"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="296"/>
         <source>Sticks and buttons are known by name, so a control bound here works with any standard gamepad on any computer.</source>
         <translation>מקלות וכפתורים מזוהים בשם, כך שבקרה המחוברת כאן עובדת עם כל משחק קונסולה סטנדרטי בכל מחשב.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="295"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="298"/>
         <source>This joystick has no standard layout, so its inputs are numbered. A control bound here works with this joystick on this computer.</source>
         <translation>ג'ויסטיק זה אינו בעל פריסה סטנדרטית, לכן הקלטים שלו ממוספרים. בקרה המחוברת כאן עובדת עם ג'ויסטיק זה במחשב זה.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="302"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="305"/>
         <source>Test Rumble</source>
         <translation>בדיקת רטט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="307"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="310"/>
         <source>Shakes this joystick for a moment. Nothing happens on a joystick that has no rumble motor.</source>
         <translation>מנדנד את הג'ויסטיק הזה לרגע. לא קורה כלום בג'ויסטיק ללא מנוע רטט.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="337"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="340"/>
         <source>Left Trigger</source>
         <translation>טריגר שמאלי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="344"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="347"/>
         <source>Right Trigger</source>
         <translation>טריגר ימני</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="360"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="363"/>
         <source>Left Stick</source>
         <translation>מקל שמאלי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="361"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="364"/>
         <source>Left Stick X</source>
         <translation>ציר X של מקל שמאלי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="362"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="365"/>
         <source>Left Stick Y</source>
         <translation>ציר Y של מקל שמאלי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="368"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="371"/>
         <source>Right Stick</source>
         <translation>מקל ימני</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="369"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="372"/>
         <source>Right Stick X</source>
         <translation>ציר X של מקל ימני</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="370"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="373"/>
         <source>Right Stick Y</source>
         <translation>ציר Y של מקל ימני</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="390"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="393"/>
         <source>Axis %1</source>
         <translation>ציר %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="406"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="409"/>
         <source>Hat %1</source>
         <translation>כובע %1</translation>
     </message>
@@ -18344,57 +18413,57 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>קלט ג'ויסטיק אינו זמין במחשב זה.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="283"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="287"/>
         <source>Turn off to ignore this joystick completely.</source>
         <translation>כבה כדי להתעלם מג'ויסטיק זה לחלוטין.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="323"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="325"/>
         <source>Live Input</source>
         <translation>קלט חי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="357"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="359"/>
         <source>Controls</source>
         <translation>בקרות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="380"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="382"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>לפרויקט זה אין עדיין מחווני הזזה, כפתורי סיבוב, כפתורים או מתגים. הוסף תחילה פאנל פלט בעורך הפרויקט.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="436"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="438"/>
         <source>Move a stick or press a button…</source>
         <translation>הזז ג'ויסטיק או לחץ על כפתור…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="470"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="472"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="470"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="472"/>
         <source>Learn</source>
         <translation>למד</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="473"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="475"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>קשור בקרה זו לג'ויסטיק הבא שתזיז או כפתור שתלחץ.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="503"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="505"/>
         <source>Remove this control's joystick binding.</source>
         <translation>הסר את קשירת ג'ויסטיק של בקרה זו.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="517"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="519"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>אזור מת, היפוך, מצב קצב והחזקה מוגדרים בעמוד של כל בקרה בעורך הפרויקט.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="538"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="539"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -18502,52 +18571,67 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>הסר את המפתח השמור עבור %1</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="279"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="262"/>
+        <source>Remove the stored key?</source>
+        <translation>הסר את המפתח השמור?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="263"/>
+        <source>The assistant cannot use this provider until you enter a key again.</source>
+        <translation>העוזר לא יוכל להשתמש בספק זה עד שתזין מפתח שוב.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="264"/>
+        <source>Remove API Key</source>
+        <translation>הסר מפתח API</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="284"/>
         <source>http://localhost:11434/v1</source>
         <translation>http://localhost:11434/v1</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="283"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="288"/>
         <source>Install Ollama</source>
         <translation>התקן Ollama</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="284"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="289"/>
         <source>Open the Ollama download page</source>
         <translation>פתח את דף ההורדה של Ollama</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="295"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="300"/>
         <source>Apply</source>
         <translation>החל</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="310"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="315"/>
         <source>Re-query the model list</source>
         <translation>שאל מחדש את רשימת המודלים</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="331"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="336"/>
         <source>Context window</source>
         <translation>חלון הקשר</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="340"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="345"/>
         <source>Tokens the model accepts, e.g. 8192</source>
         <translation>מספר האסימונים שהמודל מקבל, למשל 8192</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="388"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="393"/>
         <source>No API keys configured yet. Add a key to get started.</source>
         <translation>לא הוגדרו מפתחות API עדיין. הוסף מפתח כדי להתחיל.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="391"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="396"/>
         <source>One provider is ready.</source>
         <translation>ספק אחד מוכן.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="393"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="398"/>
         <source>%1 providers are ready.</source>
         <translation>%1 ספקים מוכנים.</translation>
     </message>
@@ -18603,155 +18687,183 @@ Another driver or application may already have it open. On Linux, try unloading 
 <context>
     <name>LicenseManagement</name>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="39"/>
-        <source>Licensing</source>
-        <translation>רישוי</translation>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="38"/>
+        <source>License Management</source>
+        <translation>ניהול רישיון</translation>
+    </message>
+</context>
+<context>
+    <name>LicensePanel</name>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="80"/>
+        <source>Copied</source>
+        <translation>הועתק</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="86"/>
-        <source>Please wait…</source>
-        <translation>נא להמתין…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="126"/>
-        <source>Activate Serial Studio Pro</source>
-        <translation>הפעל את Serial Studio Pro</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="133"/>
-        <source>Paste your license key below to unlock Pro features like MQTT, 3D plotting, and more.</source>
-        <translation>הדבק את מפתח הרישיון שלך למטה כדי לפתוח תכונות Pro כמו MQTT, גרפים תלת־ממדיים ועוד.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="140"/>
-        <source>Yearly is the best value; Monthly and Lifetime plans are also available.</source>
-        <translation>תוכנית שנתית היא התמורה הטובה ביותר; תוכניות חודשיות ולכל החיים זמינות גם כן.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="152"/>
-        <source>Paste your license key here…</source>
-        <translation>הדבק את מפתח הרישיון שלך כאן…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="179"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="348"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="397"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="80"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="180"/>
         <source>Copy</source>
         <translation>העתק</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="185"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="118"/>
+        <source>Activate Serial Studio Pro</source>
+        <translation>הפעל את Serial Studio Pro</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="131"/>
+        <source>Paste the license key from your purchase email.</source>
+        <translation>הדבק את מפתח הרישיון מדוא"ל הרכישה שלך.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="151"/>
+        <source>Paste your license key here…</source>
+        <translation>הדבק את מפתח הרישיון כאן…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="186"/>
         <source>Paste</source>
         <translation>הדבק</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="191"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="354"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="403"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="192"/>
         <source>Select All</source>
         <translation>בחר הכול</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="244"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="441"/>
-        <source>Product</source>
-        <translation>מוצר</translation>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="202"/>
+        <source>Hide the license key</source>
+        <translation>הסתר את מפתח הרישיון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="251"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="202"/>
+        <source>Show the license key</source>
+        <translation>הצג את מפתח הרישיון</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="227"/>
+        <source>Please wait…</source>
+        <translation>אנא המתן…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="227"/>
+        <source>Activate</source>
+        <translation>הפעל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="243"/>
+        <source>Activate Offline…</source>
+        <translation>הפעל במצב לא מקוון…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="252"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="497"/>
+        <source>See Plans</source>
+        <translation>צפה בתוכניות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="263"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="489"/>
+        <source>Customer Portal</source>
+        <translation>פורטל הלקוחות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="291"/>
+        <source>Serial Studio Pro is active</source>
+        <translation>Serial Studio Pro פעיל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="304"/>
+        <source>Your offline license expires soon. Request a new certificate to stay activated.</source>
+        <translation>רישיון לא מקוון שלך פג בקרוב. בקש תעודה חדשה כדי להישאר מופעל.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="307"/>
+        <source>Offline license, valid for %1 more days.</source>
+        <translation>רישיון לא מקוון, תקף עוד %1 ימים.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="311"/>
+        <source>Licensed to %1.</source>
+        <translation>מורשה ל־%1.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="313"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="341"/>
         <source>Serial Studio %1</source>
         <translation>Serial Studio %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="262"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="340"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="445"/>
+        <source>Product</source>
+        <translation>מוצר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="345"/>
         <source>Licensee</source>
-        <translation>בעל רישיון</translation>
+        <translation>בעל הרישיון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="281"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="351"/>
         <source>Licensee E-Mail</source>
-        <translation>דוא״ל בעל הרישיון</translation>
+        <translation>דוא״ל של בעל הרישיון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="298"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="360"/>
         <source>Device Usage</source>
-        <translation>שימוש במכשירים</translation>
+        <translation>שימוש בהתקנים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="398"/>
         <source>Unlimited devices</source>
         <translation>התקנים ללא הגבלה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="398"/>
         <source>Up to %1 devices</source>
         <translation>עד %1 התקנים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="311"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="400"/>
         <source>%1 devices in use (Unlimited plan)</source>
-        <translation>%1 מכשירים בשימוש (תוכנית ללא הגבלה)</translation>
+        <translation>%1 התקנים בשימוש (תוכנית ללא הגבלה)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="312"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="401"/>
         <source>%1 of %2 devices used</source>
-        <translation>%1 מתוך %2 מכשירים בשימוש</translation>
+        <translation>%1 מתוך %2 התקנים בשימוש</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="323"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="458"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="409"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="452"/>
         <source>Device ID</source>
-        <translation>מזהה מכשיר</translation>
+        <translation>מזהה התקן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="370"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="416"/>
         <source>License Key</source>
         <translation>מפתח רישיון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="448"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="446"/>
         <source>Serial Studio %1 (Offline)</source>
-        <translation>Serial Studio %1 (לא מקוון)</translation>
+        <translation>Serial Studio %1 (במצב לא מקוון)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="475"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="457"/>
         <source>Expires</source>
-        <translation>תוקף</translation>
+        <translation>פקיעה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="482"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="458"/>
         <source>%1 (%2 days left)</source>
-        <translation>%1 (נותרו %2 ימים)</translation>
+        <translation>%1 (%2 ימים נותרו)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="495"/>
-        <source>Your offline license expires soon. Request a new certificate to stay activated.</source>
-        <translation>הרישיון הלא־מקוון שלך יפוג בקרוב. יש לבקש אישור חדש כדי להישאר מופעל.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="512"/>
-        <source>Customer Portal</source>
-        <translation>פורטל לקוחות</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="523"/>
-        <source>Buy License</source>
-        <translation>רכישת רישיון</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="530"/>
-        <source>Activate</source>
-        <translation>הפעלה</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="541"/>
-        <source>Activate Offline…</source>
-        <translation>הפעלה לא־מקוונת…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="550"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="475"/>
         <source>Deactivate</source>
-        <translation>ביטול הפעלה</translation>
+        <translation>בטל הפעלה</translation>
     </message>
 </context>
 <context>
@@ -19089,11 +19201,6 @@ Thank you again for supporting Serial Studio!</source>
         <translation>להתנתק מהמכשיר?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/MDF4/Player.cpp" line="305"/>
-        <source>You must disconnect from the current device before opening a MDF4 file.</source>
-        <translation>יש להתנתק מההתקן הנוכחי לפני פתיחת קובץ MDF4.</translation>
-    </message>
-    <message>
         <location filename="../../../core/Storage/MDF4/Player.cpp" line="527"/>
         <source>MDF4 data may be incomplete</source>
         <translation>נתוני MDF4 עשויים להיות חלקיים</translation>
@@ -19109,6 +19216,11 @@ Thank you again for supporting Serial Studio!</source>
         <translation>אין נתונים בקובץ</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/MDF4/Player.cpp" line="305"/>
+        <source>You must disconnect from the current device before opening an MDF4 file.</source>
+        <translation>עליך להתנתק מהמכשיר הנוכחי לפני פתיחת קובץ MDF4.</translation>
+    </message>
+    <message>
         <location filename="../../../core/Storage/MDF4/Player.cpp" line="497"/>
         <source>The MDF4 file contains no measurement data.</source>
         <translation>קובץ MDF4 אינו מכיל נתוני מדידה.</translation>
@@ -19117,7 +19229,7 @@ Thank you again for supporting Serial Studio!</source>
 <context>
     <name>MQTT</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="103"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="102"/>
         <source>Hostname</source>
         <translation>שם מארח</translation>
     </message>
@@ -19127,7 +19239,7 @@ Thank you again for supporting Serial Studio!</source>
         <translation>לדוגמה broker.hivemq.com</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="120"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="119"/>
         <source>Port</source>
         <translation>פורט</translation>
     </message>
@@ -19142,7 +19254,7 @@ Thank you again for supporting Serial Studio!</source>
         <translation>לדוגמה: sensors/#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="161"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="160"/>
         <source>Client ID</source>
         <translation>מזהה לקוח</translation>
     </message>
@@ -19152,17 +19264,17 @@ Thank you again for supporting Serial Studio!</source>
         <translation>צור מחדש</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="192"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="191"/>
         <source>Username</source>
         <translation>שם משתמש</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="209"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="208"/>
         <source>Password</source>
         <translation>סיסמה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="227"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="225"/>
         <source>Version</source>
         <translation>גרסה</translation>
     </message>
@@ -19182,7 +19294,7 @@ Thank you again for supporting Serial Studio!</source>
         <translation>Sparkplug</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="331"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="330"/>
         <source>Group ID</source>
         <translation>מזהה קבוצה</translation>
     </message>
@@ -19207,22 +19319,22 @@ Thank you again for supporting Serial Studio!</source>
         <translation>שימוש ב-SSL/TLS</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="401"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="400"/>
         <source>SSL Protocol</source>
         <translation>פרוטוקול SSL</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="433"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="432"/>
         <source>Peer Verify</source>
         <translation>אימות עמית</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="467"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="466"/>
         <source>Verify Depth</source>
         <translation>עומק אימות</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="490"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="489"/>
         <source>CA Certificates</source>
         <translation>אישורי CA</translation>
     </message>
@@ -19248,7 +19360,7 @@ Thank you again for supporting Serial Studio!</source>
         <translation>עיון…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="542"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="541"/>
         <source>Private Key</source>
         <translation>מפתח פרטי</translation>
     </message>
@@ -19258,7 +19370,7 @@ Thank you again for supporting Serial Studio!</source>
         <translation>ברירת מחדל לקובץ האישור</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="577"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="576"/>
         <source>Key Passphrase</source>
         <translation>ביטוי סיסמה למפתח</translation>
     </message>
@@ -19688,112 +19800,112 @@ Thank you again for supporting Serial Studio!</source>
         <translation>[מאקרו] נטען %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="325"/>
-        <source>Search commands...</source>
-        <translation>חפש פקודות...</translation>
+        <location filename="../../qml/Dialogs/Macros.qml" line="327"/>
+        <source>Search commands…</source>
+        <translation>חיפוש פקודות…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="460"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="462"/>
         <source>Parameters</source>
         <translation>פרמטרים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="461"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="463"/>
         <source>No parameters</source>
         <translation>אין פרמטרים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="522"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="525"/>
         <source>Terminal</source>
         <translation>מסוף</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="528"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="533"/>
         <source>Script</source>
         <translation>סקריפט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="619"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="626"/>
         <source>Type a command below to get started</source>
         <translation>הקלד פקודה למטה כדי להתחיל</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="644"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="651"/>
         <source>Copy</source>
         <translation>העתק</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="650"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="657"/>
         <source>Select All</source>
         <translation>בחר הכל</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="656"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="663"/>
         <source>Clear</source>
         <translation>נקה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="697"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="706"/>
         <source>command.name { "parameter": value }</source>
         <translation>command.name { "parameter": value }</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="847"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="860"/>
         <source>Run command</source>
         <translation>הרץ פקודה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="857"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="872"/>
         <source>Clear output</source>
         <translation>נקה פלט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="890"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="905"/>
         <source>[macro] verify: no syntax errors</source>
         <translation>[macro] אימות: אין שגיאות תחביר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="892"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="907"/>
         <source>[macro] verify failed: %1</source>
         <translation>[macro] אימות נכשל: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="931"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="948"/>
         <source>JavaScript</source>
         <translation>JavaScript</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="931"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="948"/>
         <source>Lua</source>
         <translation>Lua</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="946"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="965"/>
         <source>Load macro</source>
         <translation>טען מאקרו</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="955"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="976"/>
         <source>Save macro</source>
         <translation>שמור מאקרו</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="961"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="984"/>
         <source>Verify macro</source>
         <translation>אמת מאקרו</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="969"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="994"/>
         <source>Run macro</source>
         <translation>הרץ מאקרו</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="978"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="1005"/>
         <source>Stop macro</source>
         <translation>עצור מאקרו</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="983"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="1012"/>
         <source>Clear editor</source>
         <translation>נקה עורך</translation>
     </message>
@@ -19972,67 +20084,67 @@ Thank you again for supporting Serial Studio!</source>
 <context>
     <name>MarksFromDataDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="21"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="23"/>
         <source>Marks from Data</source>
         <translation>סימנים מנתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="77"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="79"/>
         <source>This session cannot be marked right now.</source>
         <translation>לא ניתן לסמן את הסשן הזה כעת</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="97"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="99"/>
         <source>%1 marks added.</source>
         <translation>%1 סימונים נוספו</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="136"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="138"/>
         <source>Find the moments a dataset changed and add a mark at each one. Marks made this way can be renamed or deleted like any other.</source>
         <translation>מצא את הרגעים שבהם מערכת נתונים השתנתה והוסף סימן בכל אחד מהם. סימנים שנוצרו בדרך זו יכולים להיות שונו או מחוקים כמו כל סימן אחר.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="148"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="150"/>
         <source>Mark When</source>
         <translation>סימון כאשר</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="181"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="183"/>
         <source>Changes to</source>
         <translation>שינויים ל</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="195"/>
         <source>Any value</source>
         <translation>כל ערך</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="199"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
         <source>Every change of the dataset gets a mark.</source>
         <translation>כל שינוי של מערך הנתונים מקבל סימון.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="203"/>
         <source>A mark is added each time the dataset becomes this number.</source>
         <translation>סימון מתווסף בכל פעם שמערך הנתונים הופך למספר זה.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="204"/>
         <source>A mark is added each time the dataset becomes this text.</source>
         <translation>סימון מתווסף בכל פעם שמערך הנתונים הופך לטקסט זה.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="168"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="170"/>
         <source>Dataset</source>
         <translation>מערך נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="249"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="251"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="257"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="261"/>
         <source>Add Marks</source>
         <translation>הוסף סימונים</translation>
     </message>
@@ -20166,22 +20278,37 @@ Thank you again for supporting Serial Studio!</source>
         <translation>התייחסות</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="76"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="75"/>
         <source>Something the assistant should remember…</source>
         <translation>משהו שהעוזר צריך לזכור…</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="80"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="79"/>
         <source>Remember</source>
         <translation>זכור</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="149"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="148"/>
         <source>Forget this fact</source>
         <translation>שכח עובדה זו</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="165"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="152"/>
+        <source>Forget this fact?</source>
+        <translation>שכח עובדה זו?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="153"/>
+        <source>The assistant no longer remembers it.</source>
+        <translation>כבר לא זוכר זאת.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="154"/>
+        <source>Forget Fact</source>
+        <translation>שכח עובדה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="169"/>
         <source>Nothing remembered yet. Add a fact above, or approve one when the assistant proposes it in chat.</source>
         <translation>עדיין לא נזכר דבר. הוסף עובדה למעלה, או אשר אחת כאשר העוזר מציע אותה בצ'אט.</translation>
     </message>
@@ -20260,28 +20387,28 @@ Thank you again for supporting Serial Studio!</source>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="362"/>
-        <source>Remember this…</source>
-        <translation>זכור זאת…</translation>
+        <source>Remember This</source>
+        <translation>זכור זאת</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="365"/>
-        <source>As a preference about me</source>
-        <translation>כהעדפה אישית עליי</translation>
+        <source>As a Preference About Me</source>
+        <translation>כהעדפה אודותי</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="369"/>
-        <source>As a correction / lesson</source>
-        <translation>כתיקון / לקח</translation>
+        <source>As a Correction / Lesson</source>
+        <translation>כתיקון / שיעור</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="373"/>
-        <source>As a fact about this project</source>
-        <translation>כעובדה על פרויקט זה</translation>
+        <source>As a Fact About This Project</source>
+        <translation>כעובדה אודות פרויקט זה</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="377"/>
-        <source>As a reference</source>
-        <translation>כהפניה</translation>
+        <source>As a Reference</source>
+        <translation>התייחסות</translation>
     </message>
 </context>
 <context>
@@ -20396,6 +20523,24 @@ Thank you again for supporting Serial Studio!</source>
         <location filename="../../qml/AI/MessageWebView.qml" line="86"/>
         <source>+%1 more</source>
         <translation>+%1 נוסף</translation>
+    </message>
+</context>
+<context>
+    <name>MiniWindow</name>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="479"/>
+        <source>Window menu</source>
+        <translation>תפריט חלון</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="534"/>
+        <source>Minimize</source>
+        <translation>צמצם</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="590"/>
+        <source>Close</source>
+        <translation>סגור</translation>
     </message>
 </context>
 <context>
@@ -20978,7 +21123,7 @@ Would you like to open the download page?</source>
     <name>Misc::Utilities</name>
     <message>
         <location filename="../../../core/Ui/Misc/Utilities.cpp" line="276"/>
-        <source>Ok</source>
+        <source>OK</source>
         <translation>אישור</translation>
     </message>
     <message>
@@ -21078,37 +21223,37 @@ Would you like to open the download page?</source>
 <context>
     <name>Modbus</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="50"/>
         <source>Protocol</source>
         <translation>פרוטוקול</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="72"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="71"/>
         <source>Serial Port</source>
         <translation>יציאה טורית</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="95"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="94"/>
         <source>Baud Rate</source>
         <translation>קצב שידור</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="181"/>
         <source>Parity</source>
         <translation>זוגיות</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="206"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="205"/>
         <source>Data Bits</source>
         <translation>סיביות נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="229"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="228"/>
         <source>Stop Bits</source>
         <translation>סיביות עצירה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="251"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="250"/>
         <source>Host</source>
         <translation>מארח</translation>
     </message>
@@ -21118,7 +21263,7 @@ Would you like to open the download page?</source>
         <translation>כתובת IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="279"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="278"/>
         <source>Port</source>
         <translation>פורט</translation>
     </message>
@@ -21176,114 +21321,114 @@ Would you like to open the download page?</source>
         <translation>קבוצות רגיסטרים של Modbus</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="66"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="55"/>
         <source>Configure multiple register groups to poll different register types in sequence.</source>
         <translation>הגדר מספר קבוצות רגיסטרים לסקירה של סוגי רגיסטרים שונים ברצף.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="74"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="63"/>
         <source>Add New Group</source>
         <translation>הוסף קבוצה חדשה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="98"/>
-        <source>Register Type:</source>
-        <translation>סוג רגיסטר:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="112"/>
-        <source>Start Address:</source>
-        <translation>כתובת התחלה:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="121"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="110"/>
         <source>0-65535</source>
         <translation>0-65535</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="127"/>
-        <source>Register Count:</source>
-        <translation>מספר רגיסטרים:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="136"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="125"/>
         <source>1-125</source>
         <translation>1-125</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="142"/>
-        <source>Slave Address:</source>
-        <translation>כתובת Slave:</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="87"/>
+        <source>Register Type</source>
+        <translation>סוג רגיסטר</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="155"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="101"/>
+        <source>Start Address</source>
+        <translation>כתובת התחלה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="116"/>
+        <source>Register Count</source>
+        <translation>ספירת רגיסטרים</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="131"/>
+        <source>Slave Address</source>
+        <translation>כתובת Slave</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="144"/>
         <source>Leave empty to use the device address</source>
         <translation>השאר ריק כדי להשתמש בכתובת ההתקן</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="162"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="151"/>
         <source>Add Group</source>
         <translation>הוסף קבוצה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="187"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="176"/>
         <source>Configured Groups</source>
         <translation>קבוצות מוגדרות</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="221"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="210"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="228"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="217"/>
         <source>Type</source>
         <translation>סוג</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="236"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="225"/>
         <source>Start</source>
         <translation>התחלה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="243"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="232"/>
         <source>Count</source>
         <translation>מספר</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="250"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="239"/>
         <source>Action</source>
         <translation>פעולה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="327"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="316"/>
         <source>Remove</source>
         <translation>הסר</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="339"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="328"/>
         <source>No groups configured.
 Add groups above to poll multiple register types.</source>
         <translation>לא הוגדרו קבוצות.
 הוסף קבוצות למעלה כדי לבצע polling למספר סוגי רגיסטרים.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="357"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="347"/>
         <source>Total groups: %1</source>
         <translation>סך הכל קבוצות: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="363"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="353"/>
         <source>Generate Project</source>
         <translation>צור פרויקט</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="371"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="361"/>
         <source>Clear All</source>
         <translation>נקה הכל</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="379"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="369"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -21296,77 +21441,77 @@ Add groups above to poll multiple register types.</source>
         <translation>תצוגה מקדימה של מפת רגיסטרים Modbus</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="57"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="48"/>
         <source>File: %1</source>
         <translation>קובץ: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="65"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="56"/>
         <source>Review the registers to import into a new Serial Studio project.</source>
         <translation>סקור את הרגיסטרים לייבוא לפרויקט Serial Studio חדש.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="73"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="64"/>
         <source>Registers</source>
         <translation>רגיסטרים</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="107"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="98"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="114"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="105"/>
         <source>Name</source>
         <translation>שם</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="123"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="114"/>
         <source>Address</source>
         <translation>כתובת</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="129"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="120"/>
         <source>Type</source>
         <translation>סוג</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="128"/>
         <source>Data Type</source>
         <translation>סוג נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="144"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="135"/>
         <source>Units</source>
         <translation>יחידות</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="245"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="236"/>
         <source>No registers found in file.</source>
         <translation>לא נמצאו רגיסטרים בקובץ.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="263"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="255"/>
         <source>Total: %1 registers in %2 groups</source>
         <translation>סה"כ: %1 רגיסטרים ב-%2 קבוצות</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="271"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="263"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="284"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="276"/>
         <source>Add to Project</source>
         <translation>הוסף לפרויקט</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="289"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="281"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>הוסף את המקור, הקבוצות, הטבלאות וסביבות העבודה שנוצרו לפרויקט הפתוח, במקום ליצור קובץ חדש</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="302"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="294"/>
         <source>Create Project</source>
         <translation>יצירת פרויקט</translation>
     </message>
@@ -21379,74 +21524,79 @@ Add groups above to poll multiple register types.</source>
         <translation>מפרסם MQTT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="113"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="117"/>
         <source>Connected to broker</source>
         <translation>מחובר ל-Broker</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="118"/>
         <source>Not connected</source>
         <translation>לא מחובר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="84"/>
         <source>Test Connection</source>
         <translation>בדיקת חיבור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="89"/>
         <source>Probe the broker with the current settings</source>
         <translation>בדיקת ה-Broker עם ההגדרות הנוכחיות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="50"/>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="101"/>
         <source>Enable publishing first</source>
         <translation>יש להפעיל פרסום תחילה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="94"/>
         <source>Edit Script</source>
         <translation>עריכת סקריפט</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="100"/>
         <source>Edit the publisher script (Lua or JavaScript)</source>
         <translation>עריכת סקריפט המפרסם (Lua או JavaScript)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="158"/>
-        <source>Load CA Certs</source>
-        <translation>טעינת אישורי CA</translation>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="123"/>
+        <source>TLS Files</source>
+        <translation>קבצי TLS</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="130"/>
         <source>Add PEM certificates from a folder</source>
         <translation>הוסף אישורי PEM מתיקייה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="51"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="49"/>
         <source>Enable SSL/TLS first</source>
         <translation>הפעל SSL/TLS תחילה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="128"/>
+        <source>Load CA Certs…</source>
+        <translation>טען תעודות CA…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="135"/>
         <source>Client Certificate</source>
         <translation>אישור לקוח</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="168"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="138"/>
         <source>Select the PEM client certificate for mutual TLS</source>
         <translation>בחר את אישור הלקוח בפורמט PEM עבור TLS הדדי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="176"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="143"/>
         <source>Private Key</source>
         <translation>מפתח פרטי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="146"/>
         <source>Select the PEM private key for mutual TLS</source>
         <translation>בחר את המפתח הפרטי בפורמט PEM עבור TLS הדדי</translation>
     </message>
@@ -21460,23 +21610,43 @@ Add groups above to poll multiple register types.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="410"/>
-        <source>Show X Axis Label</source>
+        <source>Show X axis label</source>
         <translation>הצג תווית ציר X</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="421"/>
-        <source>Show Y Axis Label</source>
+        <source>Show Y axis label</source>
         <translation>הצג תווית ציר Y</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="432"/>
-        <source>Show Crosshair</source>
-        <translation>הצג כוונת</translation>
+        <source>Show crosshair</source>
+        <translation>הצג קו-כיווני</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="442"/>
         <source>Lanes: one band per channel, each with its own Y range</source>
         <translation>נתיבים: פס אחד לכל ערוץ, כל אחד עם טווח Y משלו</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="460"/>
+        <source>Sweep / trigger mode</source>
+        <translation>מצב סריקה / טריגר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="471"/>
+        <source>Trigger settings</source>
+        <translation>הגדרות טריגר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="496"/>
+        <source>Reset view</source>
+        <translation>אפס תצוגה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="502"/>
+        <source>Axis range settings</source>
+        <translation>הגדרות טווח צירים</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="515"/>
@@ -21488,26 +21658,6 @@ Add groups above to poll multiple register types.</source>
         <source>Resume</source>
         <translation>המשך</translation>
     </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="460"/>
-        <source>Sweep / Trigger Mode</source>
-        <translation>מצב סריקה / טריגר</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="471"/>
-        <source>Trigger Settings</source>
-        <translation>הגדרות טריגר</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="496"/>
-        <source>Reset View</source>
-        <translation>אפס תצוגה</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="502"/>
-        <source>Axis Range Settings</source>
-        <translation>הגדרות טווח צירים</translation>
-    </message>
 </context>
 <context>
     <name>MultiSelectionView</name>
@@ -21517,122 +21667,117 @@ Add groups above to poll multiple register types.</source>
         <translation>%1 פריטים נבחרו</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="105"/>
-        <source>Plots</source>
-        <translation>גרפים</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="143"/>
         <source>Plot</source>
         <translation>גרף</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="146"/>
         <source>Toggle 2D plot for every selected dataset</source>
         <translation>החלפת מצב גרף דו־ממדי עבור כל מערך נתונים נבחר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="126"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="152"/>
         <source>FFT Plot</source>
         <translation>גרף FFT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="155"/>
         <source>Toggle FFT plot for every selected dataset</source>
         <translation>החלף תרשים FFT עבור כל מערכי הנתונים שנבחרו</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="161"/>
         <source>Waterfall</source>
         <translation>מפל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="163"/>
         <source>Toggle waterfall for every selected dataset</source>
         <translation>החלף מפל עבור כל מערכי הנתונים שנבחרו</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="160"/>
-        <source>Widgets</source>
-        <translation>ווידג'טים</translation>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="133"/>
+        <source>Show on the Dashboard As</source>
+        <translation>הצג בלוח הבקרה כ־</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="170"/>
         <source>Bar</source>
         <translation>עמודות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="169"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="173"/>
         <source>Set bar/level for every selected dataset</source>
         <translation>הגדר עמודה/רמה עבור כל מערכי הנתונים שנבחרו</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="180"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="179"/>
         <source>Gauge</source>
         <translation>מד</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="183"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="181"/>
         <source>Set gauge for every selected dataset</source>
         <translation>הגדר מד עבור כל מערכי הנתונים שנבחרו</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="188"/>
         <source>Compass</source>
         <translation>מצפן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="198"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="190"/>
         <source>Set compass for every selected dataset</source>
         <translation>הגדר מצפן עבור כל מערכי הנתונים שנבחרו</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="210"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="197"/>
         <source>Meter</source>
         <translation>מד</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="213"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="199"/>
         <source>Set meter for every selected dataset</source>
         <translation>הגדר מד לכל מערך נתונים שנבחר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="230"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="209"/>
         <source>Behavior</source>
         <translation>התנהגות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="218"/>
         <source>Alarm Bands</source>
         <translation>תחומי אזעקה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="223"/>
         <source>Define colored value ranges and apply them to the selected Bar, Gauge, Meter, LED, and Bar Panel datasets.</source>
         <translation>הגדר טווחי ערכים צבעוניים והחל אותם על מערכי הנתונים Bar, Gauge, Meter, LED ו-Bar Panel שנבחרו.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="259"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="103"/>
         <source>Duplicate</source>
         <translation>שכפל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="261"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="106"/>
         <source>Duplicate every selected dataset</source>
         <translation>שכפל כל מערך נתונים שנבחר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="269"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="113"/>
         <source>Delete</source>
         <translation>מחק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="116"/>
         <source>Delete every selected dataset</source>
         <translation>מחק כל מערך נתונים שנבחר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="312"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="126"/>
         <source>Editing %1 items. Shared fields apply to all; per-item fields are locked.</source>
         <translation>עריכת %1 פריטים. שדות משותפים חלים על כולם; שדות ייחודיים נעולים.</translation>
     </message>
@@ -22065,12 +22210,12 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>Network</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="107"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="106"/>
         <source>Socket Type</source>
         <translation>סוג Socket</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="129"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="128"/>
         <source>Local Port</source>
         <translation>פורט מקומי</translation>
     </message>
@@ -22080,13 +22225,13 @@ Add groups above to poll multiple register types.</source>
         <translation>הקלד 0 לפורט אוטומטי</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="167"/>
         <source>Remote Address</source>
         <translation>כתובת מרוחקת</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="200"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="239"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="199"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="238"/>
         <source>Remote Port</source>
         <translation>פורט מרוחק</translation>
     </message>
@@ -22096,18 +22241,18 @@ Add groups above to poll multiple register types.</source>
         <translation>Multicast</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="302"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="357"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="301"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="355"/>
         <source>URL</source>
         <translation>URL</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="335"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="334"/>
         <source>Send Format</source>
         <translation>פורמט שליחה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="389"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="387"/>
         <source>Method</source>
         <translation>שיטה</translation>
     </message>
@@ -22142,7 +22287,7 @@ Add groups above to poll multiple register types.</source>
         <translation>זוג %1 אחד בכל שורה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="516"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="515"/>
         <source>Ignore TLS Errors</source>
         <translation>התעלם משגיאות TLS</translation>
     </message>
@@ -22186,82 +22331,92 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>OfflineActivation</name>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="39"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="40"/>
         <source>Activate Offline</source>
         <translation>הפעל במצב לא מקוון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="57"/>
-        <source>Activate Serial Studio Pro on a machine with no internet access. No account or connection is needed on this computer.</source>
-        <translation>הפעלת Serial Studio Pro במחשב ללא גישה לאינטרנט. אין צורך בחשבון או בחיבור במחשב זה.</translation>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="134"/>
+        <source>Activate without internet</source>
+        <translation>הפעל ללא אינטרנט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="88"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="147"/>
+        <source>Three steps. This computer never needs a connection or an account.</source>
+        <translation>שלוש שלבים. מחשב זה לעולם לא יצטרך חיבור או חשבון.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="155"/>
         <source>Save your device file</source>
         <translation>שמירת קובץ המכשיר שלך</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="97"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="156"/>
         <source>Save this computer's device file. It identifies this machine and contains no personal information.</source>
         <translation>שמור את קובץ המכשיר של מחשב זה. הוא מזהה מחשב זה ואינו מכיל מידע אישי.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="104"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="163"/>
         <source>Save Device File…</source>
         <translation>שמירת קובץ מכשיר…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="138"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="176"/>
         <source>Get your license file</source>
         <translation>קבלת קובץ הרישיון שלך</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="147"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="177"/>
         <source>On another computer with internet access, go to the address below, upload the device file, and enter your email and license key.</source>
         <translation>במחשב אחר עם גישה לאינטרנט, עבור לכתובת למטה, העלה את קובץ המכשיר והזן את כתובת הדוא״ל ומפתח הרישיון שלך.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="159"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="191"/>
+        <source>Copy</source>
+        <translation>העתק</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="199"/>
         <source>Open in Browser</source>
         <translation>פתיחה בדפדפן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="195"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="211"/>
         <source>Import your license</source>
         <translation>ייבוא הרישיון שלך</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="204"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="212"/>
         <source>Copy the license file to this computer and import it. Pro features unlock immediately.</source>
         <translation>העתק את קובץ הרישיון למחשב זה וייבא אותו. תכונות Pro יפתחו מיד.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="211"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="220"/>
         <source>Import License File…</source>
         <translation>ייבוא קובץ רישיון…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="226"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
         <source>Save Device File</source>
         <translation>שמירת קובץ מכשיר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="228"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="240"/>
         <source>Serial Studio device file (*.ssmachine)</source>
         <translation>קובץ מכשיר Serial Studio (*.ssmachine)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="237"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="249"/>
         <source>Import License File</source>
         <translation>ייבוא קובץ רישיון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="250"/>
         <source>Serial Studio license (*.sslic)</source>
         <translation>רישיון Serial Studio (*.sslic)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="250"/>
         <source>All files (*)</source>
         <translation>כל הקבצים (*)</translation>
     </message>
@@ -22302,37 +22457,37 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>OnlineIconPicker</name>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="43"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="45"/>
         <source>Search Online Icons</source>
         <translation>חיפוש סמלים מקוונים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="83"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="85"/>
         <source>Download failed: %1</source>
         <translation>ההורדה נכשלה: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="113"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="121"/>
         <source>Search icons (e.g. temperature, arrow, play)…</source>
         <translation>חיפוש סמלים (לדוגמה: טמפרטורה, חץ, הפעלה)…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="126"/>
-        <source>Search…</source>
-        <translation>חיפוש…</translation>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="132"/>
+        <source>Search</source>
+        <translation>חיפוש</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="164"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="168"/>
         <source>Search for icons above to get started</source>
         <translation>חפש סמלים למעלה כדי להתחיל</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="282"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="297"/>
         <source>OK</source>
         <translation>אישור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="292"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="287"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
@@ -22340,7 +22495,7 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>OpcUa</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="53"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="52"/>
         <source>Endpoint</source>
         <translation>נקודת קצה</translation>
     </message>
@@ -22360,7 +22515,7 @@ Add groups above to poll multiple register types.</source>
         <translation>10-60000</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="117"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="116"/>
         <source>Security</source>
         <translation>אבטחה</translation>
     </message>
@@ -22370,12 +22525,12 @@ Add groups above to poll multiple register types.</source>
         <translation>נקודת קצה זו אינה מציעה אסימון זהות משתמש שמצב האימות הנבחר יכול להציג</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="169"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="168"/>
         <source>Policy</source>
         <translation>מדיניות</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="187"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="186"/>
         <source>Mode</source>
         <translation>מצב</translation>
     </message>
@@ -22390,7 +22545,7 @@ Add groups above to poll multiple register types.</source>
         <translation>מדיניות זו הוצהרה כמיושנת על ידי קרן OPC (SHA-1 / RSA-1.5). יש להשתמש בה רק עבור בקרים שאינם תומכים בטוב יותר.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="281"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="280"/>
         <source>Certificate</source>
         <translation>אישור</translation>
     </message>
@@ -22406,7 +22561,7 @@ Add groups above to poll multiple register types.</source>
         <translation>עיון…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="310"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="309"/>
         <source>Private Key</source>
         <translation>מפתח פרטי</translation>
     </message>
@@ -22431,7 +22586,7 @@ Add groups above to poll multiple register types.</source>
         <translation>שלח את הסיסמה בכל זאת בערוץ לא מוצפן זה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="371"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="370"/>
         <source>Identity</source>
         <translation>זהות</translation>
     </message>
@@ -22493,12 +22648,12 @@ Add groups above to poll multiple register types.</source>
         <translation>אימות</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="242"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="241"/>
         <source>Username</source>
         <translation>שם משתמש</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="261"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="260"/>
         <source>Password</source>
         <translation>סיסמה</translation>
     </message>
@@ -22526,47 +22681,47 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>OpcUaTagBrowser</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="47"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="42"/>
         <source>OPC UA Tag Browser</source>
         <translation>דפדפן תגיות OPC UA</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="163"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="83"/>
         <source>Expand folders to browse the server. Tick the variables to subscribe to; ticking a folder selects every readable variable beneath it.</source>
         <translation>הרחב תיקיות כדי לעיין בשרת. סמן את המשתנים להרשמה; סימון תיקייה בוחר כל משתנה קריא תחתיה.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="102"/>
         <source>More than 512 channels selected; very wide frames slow the dashboard.</source>
         <translation>יותר מ-512 ערוצים נבחרו; מסגרות רחבות מאוד מאטות את לוח הבקרה.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="190"/>
-        <source>Reading the address space...</source>
-        <translation>קורא את מרחב הכתובות...</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="110"/>
+        <source>Reading the address space…</source>
+        <translation>קריאת מרחב הכתובות…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="200"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="120"/>
         <source>Filter by name…</source>
         <translation>סינון לפי שם…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="417"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="338"/>
         <source>%1 tag(s), %2 channel(s) selected</source>
         <translation>%1 תגיות, %2 ערוצים נבחרו</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="426"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="347"/>
         <source>Select All Readable</source>
         <translation>בחירת כל הקריאים</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="435"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="356"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="444"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="365"/>
         <source>OK</source>
         <translation>אישור</translation>
     </message>
@@ -22579,49 +22734,62 @@ Add groups above to poll multiple register types.</source>
         <translation>שרת OPC UA לא מהימן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="85"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="104"/>
         <source>Check the fingerprint against the one the server operator gave you before accepting. Accepting records the decision for this installation; it does not reconnect, so press Connect again afterwards.</source>
         <translation>בדוק את טביעת האצבע מול זו שמפעיל השרת מסר לך לפני האישור. אישור שומר את ההחלטה עבור התקנה זו; הוא לא מתחבר מחדש, לכן לחץ על התחבר שוב לאחר מכן.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="109"/>
-        <source>Subject:</source>
-        <translation>נושא:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="122"/>
+        <source>Subject</source>
+        <translation>נושא</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="120"/>
-        <source>Issuer:</source>
-        <translation>מנפיק:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="133"/>
+        <source>Issuer</source>
+        <translation>מנפיק</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="131"/>
-        <source>Application URI:</source>
-        <translation>Application URI:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="144"/>
+        <source>Application URI</source>
+        <translation>URI יישום</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="142"/>
-        <source>Fingerprint:</source>
-        <translation>טביעת אצבע:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="155"/>
+        <source>Fingerprint</source>
+        <translation>טביעת אצבע</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="153"/>
-        <source>Valid From:</source>
-        <translation>תקף מ-:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="166"/>
+        <source>Valid From</source>
+        <translation>תוקף מ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="163"/>
-        <source>Valid Until:</source>
-        <translation>תקף עד:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="176"/>
+        <source>Valid Until</source>
+        <translation>תוקף עד</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="189"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="201"/>
         <source>Reject</source>
         <translation>דחה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="194"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="209"/>
         <source>Trust This Server</source>
         <translation>סמוך על שרת זה</translation>
+    </message>
+</context>
+<context>
+    <name>OptionTile</name>
+    <message>
+        <location filename="../../qml/Widgets/OptionTile.qml" line="33"/>
+        <source>Shown</source>
+        <translation>מוצג</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/OptionTile.qml" line="34"/>
+        <source>Hidden</source>
+        <translation>מוסתר</translation>
     </message>
 </context>
 <context>
@@ -22637,82 +22805,87 @@ Add groups above to poll multiple register types.</source>
         <translation>ניתן להגדיר ווידג'טים לפלט, אך הם מופיעים בלוח הבקרה רק עם רישיון Pro.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="119"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="124"/>
+        <source>Control Type</source>
+        <translation>סוג בקרה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="134"/>
         <source>Button</source>
         <translation>כפתור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="123"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="136"/>
         <source>Send a command on click</source>
         <translation>שליחת פקודה בלחיצה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="128"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="144"/>
         <source>Slider</source>
         <translation>סליידר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="146"/>
         <source>Send scaled numeric values</source>
         <translation>שליחת ערכים מספריים מדורגים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="154"/>
         <source>Toggle</source>
         <translation>מתג</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="156"/>
         <source>Send on/off commands</source>
         <translation>שליחת פקודות הפעלה/כיבוי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="146"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="164"/>
         <source>Text Field</source>
         <translation>שדה טקסט</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="166"/>
         <source>Type and send arbitrary commands</source>
         <translation>הקלדה ושליחת פקודות שרירותיות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="174"/>
         <source>Knob</source>
         <translation>כפתור סיבוב</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="176"/>
         <source>Rotary input for setpoints</source>
         <translation>קלט סיבובי לנקודות ייחוס</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="176"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="101"/>
         <source>Edit Code</source>
         <translation>ערוך קוד</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="180"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="104"/>
         <source>Edit the JavaScript that turns this control into bytes</source>
         <translation>ערוך את ה-JavaScript שהופך בקרה זו לבתים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="189"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="108"/>
         <source>Duplicate</source>
         <translation>שכפל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="192"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="111"/>
         <source>Duplicate this output widget</source>
         <translation>שכפל ווידג'ט פלט זה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="116"/>
         <source>Delete</source>
         <translation>מחק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="119"/>
         <source>Delete this output widget</source>
         <translation>מחק ווידג'ט פלט זה</translation>
     </message>
@@ -22728,62 +22901,62 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PainterCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="80"/>
         <source>paint(ctx, w, h)</source>
         <translation>paint(ctx, w, h)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="88"/>
-        <source>Import</source>
-        <translation>ייבוא</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="101"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="103"/>
         <source>Template</source>
         <translation>תבנית</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="112"/>
         <source>Format</source>
         <translation>עיצוב</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="35"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="37"/>
         <source>Canvas Widget Code Editor</source>
         <translation>עורך קוד וידג'ט קנבס</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="93"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="91"/>
+        <source>Import…</source>
+        <translation>ייבוא…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="95"/>
         <source>Import canvas code from a .js file</source>
         <translation>ייבוא קוד קנבס מקובץ .js</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="104"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="106"/>
         <source>Select a built-in canvas template</source>
         <translation>בחר תבנית קנבס מובנית</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="115"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="117"/>
         <source>Reformat the canvas code</source>
         <translation>עצב מחדש את קוד הקנבס</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="121"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="123"/>
         <source>Test</source>
         <translation>בדיקה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="126"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="128"/>
         <source>Open a live preview with simulated dataset values</source>
         <translation>פתח תצוגה מקדימה חיה עם ערכי מערך נתונים מדומים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="131"/>
         <source>Preview</source>
         <translation>תצוגה מקדימה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="184"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="186"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -22791,43 +22964,43 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PainterTestDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="33"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="35"/>
         <source>Canvas Live Preview</source>
         <translation>תצוגה מקדימה חיה של קנבס</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="36"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="41"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="38"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="43"/>
         <source>Preview</source>
         <translation>תצוגה מקדימה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="118"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="120"/>
         <source>Simulated datasets</source>
         <translation>מערכי נתונים מדומים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="187"/>
         <source>Runtime OK</source>
         <translation>Runtime תקין</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="186"/>
-        <source>Awaiting first frame...</source>
-        <translation>ממתין לפריים ראשון...</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="188"/>
+        <source>Awaiting first frame…</source>
+        <translation>בהמתנה למסגרת ראשונה…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="199"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="201"/>
         <source>Console</source>
         <translation>קונסול</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="241"/>
-        <source>Clear console</source>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="243"/>
+        <source>Clear Console</source>
         <translation>נקה קונסול</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="250"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="253"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -22919,12 +23092,32 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PlayerDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="185"/>
         <source>Previous mark</source>
         <translation>סימון קודם</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="226"/>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="194"/>
+        <source>Previous frame</source>
+        <translation>מסגרת קודמת</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="206"/>
+        <source>Pause</source>
+        <translation>השהה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="206"/>
+        <source>Play</source>
+        <translation>הפעל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="221"/>
+        <source>Next frame</source>
+        <translation>הצג פריים הבא</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="234"/>
         <source>Next mark</source>
         <translation>סימון הבא</translation>
     </message>
@@ -22938,23 +23131,33 @@ Add groups above to poll multiple register types.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="388"/>
-        <source>Show Area Under Plot</source>
+        <source>Show area under plot</source>
         <translation>הצג שטח מתחת לגרף</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="407"/>
-        <source>Show X Axis Label</source>
+        <source>Show X axis label</source>
         <translation>הצג תווית ציר X</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="418"/>
-        <source>Show Y Axis Label</source>
+        <source>Show Y axis label</source>
         <translation>הצג תווית ציר Y</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="429"/>
-        <source>Show Crosshair</source>
-        <translation>הצג כוונת</translation>
+        <source>Show crosshair</source>
+        <translation>הצג קו חיתוך</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="445"/>
+        <source>Sweep / trigger mode</source>
+        <translation>מצב סריקה / טריגר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="457"/>
+        <source>Trigger settings</source>
+        <translation>הגדרות טריגר</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="485"/>
@@ -22967,6 +23170,16 @@ Add groups above to poll multiple register types.</source>
         <translation>שמור יותר סריקות קודמות</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="530"/>
+        <source>Reset view</source>
+        <translation>אפס תצוגה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="536"/>
+        <source>Axis range settings</source>
+        <translation>הגדרת טווח צירים</translation>
+    </message>
+    <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="549"/>
         <source>Pause</source>
         <translation>השהה</translation>
@@ -22975,26 +23188,6 @@ Add groups above to poll multiple register types.</source>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="549"/>
         <source>Resume</source>
         <translation>המשך</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="445"/>
-        <source>Sweep / Trigger Mode</source>
-        <translation>מצב סריקה / טריגר</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="457"/>
-        <source>Trigger Settings</source>
-        <translation>הגדרות טריגר</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="530"/>
-        <source>Reset View</source>
-        <translation>אפס תצוגה</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="536"/>
-        <source>Axis Range Settings</source>
-        <translation>הגדרות טווח צירים</translation>
     </message>
 </context>
 <context>
@@ -23006,48 +23199,48 @@ Add groups above to poll multiple register types.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="211"/>
-        <source>Orbit Navigation</source>
-        <translation>ניווט מסלולי</translation>
+        <source>Orbit navigation</source>
+        <translation>ניווט מסלול</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="221"/>
-        <source>Pan Navigation</source>
-        <translation>ניווט הזזה</translation>
+        <source>Pan navigation</source>
+        <translation>ניווט Pan</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="231"/>
-        <source>Orthogonal View</source>
+        <source>Orthogonal view</source>
         <translation>תצוגה אורתוגונלית</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="237"/>
-        <source>Top View</source>
-        <translation>תצוגה עליונה</translation>
+        <source>Top view</source>
+        <translation>תצוגה מלמעלה</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="243"/>
-        <source>Left View</source>
-        <translation>תצוגה שמאלית</translation>
+        <source>Left view</source>
+        <translation>תצוגה משמאל</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="249"/>
-        <source>Front View</source>
-        <translation>תצוגה קדמית</translation>
+        <source>Front view</source>
+        <translation>תצוגה מלפנים</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="261"/>
-        <source>Auto Center</source>
-        <translation>מרכוז אוטומטי</translation>
+        <source>Auto center</source>
+        <translation>居中אוטומטי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="289"/>
+        <source>Invert eye positions</source>
+        <translation>הפוך מיקומי עיניים</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="277"/>
         <source>Anaglyph 3D</source>
         <translation>תלת-ממד אנגליפי</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="289"/>
-        <source>Invert Eye Positions</source>
-        <translation>היפוך מיקומי עיניים</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="348"/>
@@ -23126,23 +23319,23 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PlotMarkerPopup</name>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="52"/>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="61"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="56"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="65"/>
         <source>M%1</source>
         <translation>M%1</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="69"/>
-        <source>Marker name:</source>
-        <translation>שם סמן:</translation>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="73"/>
+        <source>Marker name</source>
+        <translation>שם סמן</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="81"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="85"/>
         <source>Add</source>
         <translation>הוסף</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="86"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="90"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
@@ -23151,8 +23344,8 @@ Add groups above to poll multiple register types.</source>
     <name>PlotRulerMenu</name>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="49"/>
-        <source>Add marker here...</source>
-        <translation>הוסף סמן כאן...</translation>
+        <source>Add Marker Here…</source>
+        <translation>הוסף סמן כאן…</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="56"/>
@@ -23161,13 +23354,23 @@ Add groups above to poll multiple register types.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="62"/>
-        <source>Clear all markers</source>
+        <source>Clear All Markers</source>
         <translation>נקה את כל הסמנים</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="71"/>
-        <source>Set time zero here</source>
-        <translation>הגדר זמן אפס כאן</translation>
+        <source>Set Time Zero Here</source>
+        <translation>הגדר אפס זמן כאן</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
+        <source>Reset Time Zero</source>
+        <translation>אפס אפס זמן</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="85"/>
+        <source>Hover Marker</source>
+        <translation>סמן ריחוף</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="71"/>
@@ -23176,18 +23379,8 @@ Add groups above to poll multiple register types.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
-        <source>Reset time zero</source>
-        <translation>אפס זמן אפס</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
         <source>Reset zero</source>
         <translation>אפס אפס</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="85"/>
-        <source>Hover marker</source>
-        <translation>סמן ריחוף</translation>
     </message>
 </context>
 <context>
@@ -23226,30 +23419,30 @@ Add groups above to poll multiple register types.</source>
         <translation>בנייה זו כוללת את מערך התכונות החינמי, כך שחלקים אלה מוצגים עם widget פשוטים יותר. הבנייה הרשמית של Serial Studio מריצה אותם כמתוכננים.</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="118"/>
-        <source>Needs Pro: %1</source>
-        <translation>דורש Pro: %1</translation>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="148"/>
+        <source>See Plans</source>
+        <translation>צפה בתוכניות</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="130"/>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="163"/>
+        <source>Enter License Key</source>
+        <translation>הזן מפתח רישיון</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="172"/>
         <source>Visit Website</source>
         <translation>בקר באתר אינטרנט</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="138"/>
-        <source>Buy License</source>
-        <translation>רכוש רישיון</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="151"/>
-        <source>Activate</source>
-        <translation>הפעל</translation>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="184"/>
+        <source>Hide this notice</source>
+        <translation>הסתר הודעה זו</translation>
     </message>
 </context>
 <context>
     <name>ProblemCenter</name>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="42"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="41"/>
         <source>Problem Center</source>
         <translation>מרכז בעיות</translation>
     </message>
@@ -23269,62 +23462,62 @@ Add groups above to poll multiple register types.</source>
         <translation>מידע</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="192"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="194"/>
         <source>%1 errors, %2 warnings, %3 notices</source>
         <translation>%1 שגיאות, %2 אזהרות, %3 הודעות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="208"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="212"/>
         <source>All Severities</source>
         <translation>כל רמות החומרה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="229"/>
-        <source>Running Diagnostics</source>
-        <translation>מריץ אבחונים</translation>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="234"/>
+        <source>Running Diagnostics…</source>
+        <translation>הפעלת אבחונים…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="230"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="235"/>
         <source>Run Diagnostics</source>
         <translation>הרץ אבחונים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="236"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="242"/>
         <source>Refresh</source>
         <translation>רענן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="243"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="250"/>
         <source>Clear</source>
         <translation>נקה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="366"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="372"/>
         <source>Go To</source>
         <translation>עבור אל</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="404"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="410"/>
         <source>No problems match the current filter</source>
         <translation>אין בעיות התואמות את הסינון הנוכחי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="405"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="411"/>
         <source>No problems detected</source>
         <translation>לא זוהו בעיות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="414"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="420"/>
         <source>Project, link and script checks run automatically.</source>
         <translation>בדיקות פרויקט, קישור וסקריפט מתבצעות באופן אוטומטי.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="430"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="437"/>
         <source>Last checked at %1</source>
         <translation>נבדק לאחרונה ב-%1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="439"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="447"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -23332,7 +23525,7 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>Process</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="69"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="68"/>
         <source>Mode</source>
         <translation>מצב</translation>
     </message>
@@ -23347,7 +23540,7 @@ Add groups above to poll multiple register types.</source>
         <translation>צינור בעל שם</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="104"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="103"/>
         <source>Executable</source>
         <translation>קובץ הפעלה</translation>
     </message>
@@ -23360,11 +23553,11 @@ Add groups above to poll multiple register types.</source>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="139"/>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="221"/>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="273"/>
-        <source>Browse</source>
-        <translation>עיון</translation>
+        <source>Browse…</source>
+        <translation>עיון…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="152"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="151"/>
         <source>Arguments</source>
         <translation>ארגומנטים</translation>
     </message>
@@ -23374,7 +23567,7 @@ Add groups above to poll multiple register types.</source>
         <translation>--arg1 value1 --arg2 value2</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="186"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="185"/>
         <source>Working Dir</source>
         <translation>תיקיית עבודה</translation>
     </message>
@@ -23384,7 +23577,7 @@ Add groups above to poll multiple register types.</source>
         <translation>(אופציונלי) /working/directory</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="236"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="235"/>
         <source>Pipe Path</source>
         <translation>נתיב צינור</translation>
     </message>
@@ -23412,64 +23605,64 @@ Add groups above to poll multiple register types.</source>
         <translation>בחר תהליך פועל</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="109"/>
         <source>Select a running process to derive a named-pipe path suggestion.</source>
         <translation>בחר תהליך פועל כדי לגזור הצעת נתיב צינור בעל שם.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="115"/>
         <source>Filter Processes</source>
         <translation>סנן תהליכים</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="153"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
         <source>Type to filter by name…</source>
         <translation>הקלד כדי לסנן לפי שם…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="159"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
         <source>Refresh</source>
         <translation>רענן</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="167"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="145"/>
         <source>Running Processes</source>
         <translation>תהליכים פעילים</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="205"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="183"/>
         <source>Process</source>
         <translation>תהליך</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="212"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="190"/>
         <source>PID</source>
         <translation>PID</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="307"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="285"/>
         <source>No processes match the filter.</source>
         <translation>אין תהליכים התואמים את הסינון.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="308"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="286"/>
         <source>No running processes found.
 Click Refresh to update the list.</source>
         <translation>לא נמצאו תהליכים פעילים.
 לחץ על רענן כדי לעדכן את הרשימה.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="324"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="303"/>
         <source>%1 process(es)</source>
         <translation>%1 תהליך/ים</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="330"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="309"/>
         <source>Select</source>
         <translation>בחר</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="338"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="317"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -23480,6 +23673,11 @@ Click Refresh to update the list.</source>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="52"/>
         <source>modified</source>
         <translation>שונה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="106"/>
+        <source>The Project Editor works on project files. To go back, choose another Operation Mode in Setup.</source>
+        <translation>עורך הפרויקט עובד על קבצי פרויקט. כדי לחזור, בחר מצב פעולה אחר בהגדרות.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="581"/>
@@ -23500,11 +23698,6 @@ Click Refresh to update the list.</source>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="105"/>
         <source>Switched to Project File mode</source>
         <translation>עברת למצב קובץ פרויקט</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="106"/>
-        <source>The Project Editor works on project files. To go back, choose another Operation Mode in Device Setup.</source>
-        <translation>עורך הפרויקט עובד על קובצי פרויקט. כדי לחזור, בחר מצב פעולה אחר בהגדרות ההתקן.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="584"/>
@@ -23759,7 +23952,7 @@ Click Refresh to update the list.</source>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectBulkOps.cpp" line="313"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="513"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="540"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="848"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="860"/>
         <source>This action cannot be undone.</source>
         <translation>לא ניתן לבטל פעולה זו.</translation>
     </message>
@@ -24039,22 +24232,22 @@ Reload it?</source>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="118"/>
-        <source>This action cannot be undone. Do you wish to proceed?</source>
-        <translation>לא ניתן לבטל פעולה זו. להמשיך?</translation>
+        <source>It is removed from the project. You can undo this afterwards.</source>
+        <translation>הוא הוסר מהפרויקט. אתה יכול לבטל זאת מאוחר יותר.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="259"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="260"/>
         <source>Delete Output Widget</source>
         <translation>מחיקת ווידג'ט פלט</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="296"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="297"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="370"/>
         <source>Duplicate Output Widget</source>
         <translation>שכפול ווידג'ט פלט</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="398"/>
         <source>Move Output Widget</source>
         <translation>העברת ווידג'ט פלט</translation>
     </message>
@@ -24080,183 +24273,183 @@ Reload it?</source>
         <translation>דגימות</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="165"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="166"/>
         <source>Edit Group</source>
         <translation>ערוך קבוצה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="212"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="213"/>
         <source>Remove Transform</source>
         <translation>הסר טרנספורמציה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="228"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="229"/>
         <source>Edit Dataset</source>
         <translation>עריכת מערך נתונים</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="271"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="272"/>
         <source>Edit Action</source>
         <translation>עריכת פעולה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="292"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="293"/>
         <source>Seed Dataset Aliases</source>
         <translation>אכלס כינויי Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="329"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="330"/>
         <source>Toggle Group</source>
         <translation>החלף מצב קבוצה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="352"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="353"/>
         <source>Toggle Dataset</source>
         <translation>החלף מצב Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="381"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="382"/>
         <source>Do you want to delete group "%1"?</source>
         <translation>למחוק את הקבוצה "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="388"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="389"/>
         <source>Delete Group</source>
         <translation>מחק קבוצה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="415"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="416"/>
         <source>Do you want to delete action "%1"?</source>
         <translation>למחוק את הפעולה "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="423"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="424"/>
         <source>Delete Action</source>
         <translation>מחק פעולה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="442"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="443"/>
         <source>Do you want to delete dataset "%1"?</source>
         <translation>למחוק את מערך הנתונים "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="456"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="457"/>
         <source>Delete Dataset</source>
         <translation>מחק Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="513"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1212"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="514"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1213"/>
         <source>Duplicate Group</source>
         <translation>שכפל קבוצה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="551"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1330"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1331"/>
         <source>Duplicate Action</source>
         <translation>שכפל פעולה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="580"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1273"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="581"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1274"/>
         <source>Duplicate Dataset</source>
         <translation>שכפל מערך נתונים</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="633"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="879"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="634"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="880"/>
         <source>Add Group</source>
         <translation>הוסף קבוצה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="658"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="659"/>
         <source>Group</source>
         <translation>קבוצה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="667"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="668"/>
         <source>Add Dataset</source>
         <translation>הוסף מערך נתונים</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="679"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="680"/>
         <source>New Dataset</source>
         <translation>מערך נתונים חדש</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="682"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="683"/>
         <source>New Plot</source>
         <translation>גרף חדש</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="686"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="687"/>
         <source>New FFT Plot</source>
         <translation>תרשים FFT חדש</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="690"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="691"/>
         <source>New Bar</source>
         <translation>עמודה חדשה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="694"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="695"/>
         <source>New Gauge</source>
         <translation>מד חדש</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="698"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="699"/>
         <source>New Compass</source>
         <translation>מצפן חדש</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="704"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="705"/>
         <source>New Meter</source>
         <translation>מד חדש</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="708"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="709"/>
         <source>New Waterfall</source>
         <translation>תרשים מפל חדש</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="734"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="735"/>
         <source>Edit Canvas Datasets</source>
         <translation>ערוך Datasets קנבס</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="755"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="756"/>
         <source>Channel %1</source>
         <translation>ערוץ %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="778"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="779"/>
         <source>Change Dataset Option</source>
         <translation>שנה אפשרות מערך נתונים</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="828"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="851"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="829"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="852"/>
         <source>Add Action</source>
         <translation>הוסף פעולה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="832"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="857"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="833"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="858"/>
         <source>New Action</source>
         <translation>פעולה חדשה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="912"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="913"/>
         <source>Change Group Widget</source>
         <translation>שינוי ווידג'ט קבוצה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="961"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
         <source>Are you sure you want to change the group-level widget?</source>
         <translation>האם לשנות את הווידג'ט ברמת הקבוצה?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="963"/>
         <source>Existing datasets for this group are deleted</source>
         <translation>מערכי הנתונים הקיימים של קבוצה זו יימחקו</translation>
     </message>
@@ -24308,23 +24501,23 @@ Reload it?</source>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1038"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1039"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="696"/>
         <source>Move Group</source>
         <translation>העבר קבוצה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1095"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1096"/>
         <source>Move Dataset</source>
         <translation>העברת Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1137"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1138"/>
         <source>Move Action</source>
         <translation>העברת פעולה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1357"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1358"/>
         <source>Rename Group</source>
         <translation>שינוי שם קבוצה</translation>
     </message>
@@ -24372,9 +24565,9 @@ Reload it?</source>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="422"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="451"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="475"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="826"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="296"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="811"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="838"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="89"/>
         <source>Name:</source>
         <translation>שם:</translation>
@@ -24405,12 +24598,12 @@ Reload it?</source>
         <translation>הצג את סביבות העבודה של:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1379"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1380"/>
         <source>Rename Dataset</source>
         <translation>שינוי שם מערך נתונים</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1398"/>
         <source>Rename Action</source>
         <translation>שינוי שם פעולה</translation>
     </message>
@@ -24470,7 +24663,7 @@ Reload it?</source>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="518"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="539"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="847"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="859"/>
         <source>Delete "%1"?</source>
         <translation>למחוק את "%1"?</translation>
     </message>
@@ -24522,114 +24715,114 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="129"/>
-        <source>Groups using this device will move to the first device. This action cannot be undone.</source>
-        <translation>קבוצות המשתמשות בהתקן זה יועברו להתקן הראשון. לא ניתן לבטל פעולה זו.</translation>
+        <source>Groups using this device will move to the first device. You can undo this afterwards.</source>
+        <translation>קבוצות המשתמשות בהתקן זה יעברו להתקן הראשון. אתה יכול לבטל זאת מאוחר יותר.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="138"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="139"/>
         <source>Delete Device</source>
         <translation>מחק התקן</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="176"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="177"/>
         <source>Duplicate Device</source>
         <translation>שכפל התקן</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="218"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="337"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="370"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="219"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="338"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="371"/>
         <source>Edit Device</source>
         <translation>ערוך התקן</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="250"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="294"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="251"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <source>Rename Device</source>
         <translation>שינוי שם התקן</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="266"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="386"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="267"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="387"/>
         <source>Change Bus Type</source>
         <translation>שנה סוג אפיק</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="422"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="482"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="620"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="423"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="483"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="621"/>
         <source>Edit Frame Parser</source>
         <translation>ערוך מנתח מסגרות</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="434"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="496"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="435"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="497"/>
         <source>Change Parser Language</source>
         <translation>שנה שפת מנתח</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="450"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="523"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="575"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="451"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="524"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="576"/>
         <source>Change Parser Template</source>
         <translation>שנה תבנית מנתח</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="462"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="547"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="463"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="548"/>
         <source>Change Parser Parameters</source>
         <translation>שנה פרמטרי מנתח</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="591"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="592"/>
         <source>Change Stream Lane</source>
         <translation>שנה נתיב זרם</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="813"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>Workspace</source>
         <translation>סביבת עבודה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="810"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>New Workspace</source>
         <translation>סביבת עבודה חדשה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="837"/>
         <source>Rename Workspace</source>
         <translation>שנה שם סביבת עבודה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="850"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="862"/>
         <source>Delete Workspace</source>
         <translation>מחיקת סביבת עבודה</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="912"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="924"/>
         <source>Overview</source>
         <translation>סקירה כללית</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="921"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="933"/>
         <source>All Data</source>
         <translation>כל הנתונים</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1195"/>
-        <source>Discard workspace customisations?</source>
-        <translation>לבטל התאמות אישיות של סביבת עבודה?</translation>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1207"/>
+        <source>Discard workspace customizations?</source>
+        <translation>לבטל התאמות אישיות של מרחב עבודה?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1196"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1208"/>
         <source>Switching off Customize discards your edits and rebuilds the workspace list from the project's groups.</source>
         <translation>כיבוי התאמה אישית מבטל את העריכות ובונה מחדש את רשימת סביבות העבודה מקבוצות הפרויקט.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1199"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1211"/>
         <source>Customize Workspaces</source>
         <translation>התאמה אישית של סביבות עבודה</translation>
     </message>
@@ -24834,7 +25027,7 @@ Reload it?</source>
         <translation>חיפוש…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Sections/ProjectStructure.qml" line="400"/>
+        <location filename="../../qml/ProjectEditor/Sections/ProjectStructure.qml" line="402"/>
         <source>Move Here</source>
         <translation>העבר לכאן</translation>
     </message>
@@ -24845,11 +25038,6 @@ Reload it?</source>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="34"/>
         <source>Project Summary</source>
         <translation>סיכום הפרויקט</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="97"/>
-        <source>Project Title:</source>
-        <translation>כותרת הפרויקט:</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="108"/>
@@ -24867,192 +25055,197 @@ Reload it?</source>
         <translation>הגדרות פרויקט</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="156"/>
-        <source>Time Range:</source>
-        <translation>טווח זמן:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="204"/>
-        <source>Point Count:</source>
-        <translation>מספר נקודות:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="223"/>
-        <source>Change-Driven Transforms:</source>
-        <translation>טרנספורמציות מונעות-שינוי:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="242"/>
-        <source>Fast Lua Execution:</source>
-        <translation>ביצוע Lua מהיר:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="341"/>
-        <source>Alarm Sequence:</source>
-        <translation>רצף התראה:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="352"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
         <source>App preference</source>
         <translation>העדפת אפליקציה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="455"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="459"/>
         <source>Device</source>
         <translation>התקן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="456"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="460"/>
         <source>Devices</source>
         <translation>התקנים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="371"/>
-        <source>Channel Sounds:</source>
-        <translation>צלילי ערוץ:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="377"/>
-        <source>Edit...</source>
-        <translation>ערוך...</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="237"/>
         <source>Runs a dataset's transform only when one of its inputs changes. Speeds up large projects that use Variables. Off by default.</source>
         <translation>מריץ Transform של Dataset רק כאשר אחד מהקלטים שלו משתנה. מאיץ פרויקטים גדולים המשתמשים במשתנים. כבוי כברירת מחדל.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="258"/>
         <source>Runs Lua scripts faster. A script stuck in an endless loop can no longer be stopped, which can freeze Serial Studio. Off by default.</source>
         <translation>מריץ סקריפטי Lua במהירות רבה יותר. סקריפט תקוע בלולאה אינסופית לא יכול עוד להיעצר, מה שעלול להקפיא את Serial Studio. כבוי כברירת מחדל.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="272"/>
-        <source>Joystick Control on Connect:</source>
-        <translation>בקרת ג'ויסטיק בעת התחברות:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="284"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="288"/>
         <source>Turns Joystick Control on each time this project connects, so you do not have to. The first time, and whenever a different joystick is plugged in, you turn it on once yourself. Off by default.</source>
         <translation>הפעל בקרת ג'ויסטיק בכל פעם שהפרויקט הזה מתחבר, כך שלא תצטרך לעשות זאת. בפעם הראשונה, וכלما שג'ויסטיק אחר מחובר, תפעיל אותו בעצמך פעם אחת. כבוי כברירת מחדל.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="298"/>
-        <source>Compact Session Storage:</source>
-        <translation>אחסון הפעלה קומפקטי:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="309"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="313"/>
         <source>Stores a value that repeats once per block of samples in the Historian. Much smaller recordings for projects with many slow datasets. Applies to the next session. Off by default.</source>
         <translation>שמור ערך החוזר פעם אחת לכל בלוק דגימות בהיסטוריון. הקלטות קטנות בהרבה לפרויקטים עם הרבה מערכי נתונים איטיים. חל על ההפעלה הבאה. כבוי כברירת מחדל.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="319"/>
-        <source>32-Bit Session Samples:</source>
-        <translation>דגימות הפעלה של 32 סיביות:</translation>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="97"/>
+        <source>Project Title</source>
+        <translation>כותרת הפרויקט</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="330"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="160"/>
+        <source>Time Range</source>
+        <translation>טווח זמן</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="208"/>
+        <source>Point Count</source>
+        <translation>מספר נקודות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="227"/>
+        <source>Change-Driven Transforms</source>
+        <translation>טרנספורמציות מונעות-שינוי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="245"/>
+        <source>Fast Lua Execution</source>
+        <translation>ביצוע Lua מהיר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="276"/>
+        <source>Joystick Control on Connect</source>
+        <translation>בקרת ג'ויסטיק בעת התחברות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="302"/>
+        <source>Compact Session Storage</source>
+        <translation>אחסון סשן קומפקטי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="323"/>
+        <source>32-Bit Session Samples</source>
+        <translation>דגימות סשן של 32 סיביות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="334"/>
         <source>Stores audio and other dense samples as 32-bit numbers in the Historian, halving their size. Keeps about seven significant digits. Applies to the next session. Off by default.</source>
         <translation>שמור אודיו ומערכי נתונים צפופים אחרים כמספרים של 32 סיביות בהיסטוריון, וחצה את גודלם. שמור כשבע ספרות משמעותיות. חל על ההפעלה הבאה. כבוי כברירת מחדל.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="345"/>
+        <source>Alarm Sequence</source>
+        <translation>רצף התראות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
         <source>Automatic reset, no lock-in (A-4)</source>
         <translation>איפוס אוטומטי, ללא נעילה (A-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="354"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
         <source>Automatic reset, lock-in until acknowledged (A)</source>
         <translation>איפוס אוטומטי, נעילה עד לאישור (A)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="355"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="359"/>
         <source>Manual reset, no lock-in (M-4)</source>
         <translation>איפוס ידני, ללא נעילה (M-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="360"/>
         <source>Manual reset, lock-in until acknowledged (M)</source>
         <translation>איפוס ידני, נעילה עד אישור (M)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="361"/>
         <source>Ringback, no lock-in (R-4)</source>
         <translation>צלצול חוזר, ללא נעילה (R-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="362"/>
         <source>Ringback, lock-in until acknowledged (R)</source>
         <translation>צלצול חוזר, נעילה עד אישור (R)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="364"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="368"/>
         <source>What an alarm does after it clears. Automatic reset ends it by itself, manual reset waits for someone to reset it, and ringback sounds a short tone when it clears. Lock-in keeps it showing until it is acknowledged.</source>
         <translation>מה עושה התראה לאחר שהיא נמחקת. איפוס אוטומטי מסיים אותה בעצמו, איפוס ידני מחכה למישהו לאפס אותה, וצלצול חוזר משדר טון קצר כשהיא נמחקת. נעילה שומרת עליה מוצגת עד שהיא מאושרת.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="461"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="375"/>
+        <source>Channel Sounds</source>
+        <translation>צלילי ערוץ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="381"/>
+        <source>Edit…</source>
+        <translation>ערוך…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="465"/>
         <source>Group</source>
         <translation>קבוצה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="462"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="466"/>
         <source>Groups</source>
         <translation>קבוצות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="467"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="471"/>
         <source>Dataset</source>
         <translation>מערך נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="468"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="472"/>
         <source>Datasets</source>
         <translation>מערכי נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="473"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="477"/>
         <source>Action</source>
         <translation>פעולה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="474"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="478"/>
         <source>Actions</source>
         <translation>פעולות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="562"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="566"/>
         <source>Drag a block from the palette onto the diagram, or right-click to add one. Click a block to edit it; double-click opens its page.</source>
         <translation>גרור בלוק מלוח הפקודות לתרשים, או לחץ בעכבר ימני כדי להוסיף אחד. לחץ על בלוק כדי לערוך אותו; לחץ כפול כדי לפתוח את הדף שלו.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="589"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
         <source>Palette</source>
         <translation>לוח פקודות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="590"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
         <source>Show or hide the block palette</source>
         <translation>הצג או הסתר את לוח הבלוקים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="591"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="595"/>
         <source>Links</source>
         <translation>קישורים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="592"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="596"/>
         <source>Show or hide table and computed dataset links</source>
         <translation>הצג או הסתר קישורים של טבלה ו-Dataset מחושב</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="597"/>
         <source>Inspector</source>
         <translation>בודק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="598"/>
         <source>Show or hide the settings of the selected block</source>
         <translation>הצג או הסתר את ההגדרות של הבלוק שנבחר</translation>
     </message>
@@ -25060,72 +25253,72 @@ Reload it?</source>
 <context>
     <name>ProtoPreviewDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="43"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="41"/>
         <source>Protocol Buffers File Preview</source>
         <translation>תצוגה מקדימה של קובץ Protocol Buffers</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="146"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="65"/>
         <source>Proto File: %1</source>
         <translation>קובץ Proto: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="73"/>
         <source>Browse the messages below, then create the project. Each message becomes a dashboard group: a message of similar numeric channels gets a Multi-Plot, and any other message gets a Data Grid.</source>
         <translation>עיין בהודעות להלן, ואז צור את הפרויקט. כל הודעה הופכת לקבוצה בלוח הבקרה: הודעה של ערוצים מספריים דומים מקבלת Multi-Plot, וכל הודעה אחרת מקבלת Data Grid.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="83"/>
         <source>Show fields for</source>
         <translation>הצג שדות עבור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="109"/>
         <source>Fields</source>
         <translation>שדות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="224"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="143"/>
         <source>Tag</source>
         <translation>תג</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="153"/>
         <source>Field Name</source>
         <translation>שם שדה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="239"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="158"/>
         <source>Type</source>
         <translation>סוג</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="245"/>
         <source>No fields in the selected message.</source>
         <translation>אין שדות בהודעה שנבחרה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="264"/>
         <source>Total: %1 messages, %2 fields</source>
         <translation>סה״כ: %1 הודעות, %2 שדות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="351"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="271"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="361"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="281"/>
         <source>Add to Project</source>
         <translation>הוסף לפרויקט</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="366"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="286"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>הוסף את המקור, הקבוצות, הטבלאות וסביבות העבודה שנוצרו לפרויקט הפתוח, במקום ליצור קובץ חדש</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="377"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="297"/>
         <source>Create Project</source>
         <translation>יצירת פרויקט</translation>
     </message>
@@ -25215,8 +25408,8 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="162"/>
-        <source>Tip: pick a device in Device Setup, then press Connect. %1 opens commands.</source>
-        <translation>טיפ: בחר התקן בהגדרת התקן, ואז לחץ על התחבר. %1 פותח פקודות.</translation>
+        <source>Tip: pick a device in Setup, then press Connect. %1 opens commands.</source>
+        <translation>טיפ: בחר התקן בהגדרות, לאחר מכן לחץ על התחברות. %1 פותח פקודות.</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="175"/>
@@ -25294,7 +25487,7 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1066"/>
-        <source>Unsuported platform or operating system</source>
+        <source>Unsupported platform or operating system</source>
         <translation>פלטפורמה או מערכת הפעלה לא נתמכת</translation>
     </message>
     <message>
@@ -26203,57 +26396,57 @@ function parse(%1) { ... }
         <translation>מחובר אל %1 - פעיל, %2 מערכי נתונים ב-%3 Hz.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="134"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="147"/>
         <source>Watch another Serial Studio instance's dashboard over the network. The view is read-only: nothing you do here reaches the remote device.</source>
         <translation>צפה בלוח המחוונים של מופע Serial Studio אחר דרך הרשת. התצוגה היא לקריאה בלבד: שום דבר שתעשה כאן לא מגיע להתקן המרוחק.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="148"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="164"/>
         <source>Recent</source>
         <translation>אחרונים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="171"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="189"/>
         <source>Host</source>
         <translation>מארח</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="181"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
         <source>Host name or IP address</source>
         <translation>שם מארח או כתובת IP</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="185"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="205"/>
         <source>Port</source>
         <translation>פורט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="228"/>
         <source>Token</source>
         <translation>אסימון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="212"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="241"/>
         <source>Required only for connections from another machine</source>
         <translation>נדרש רק עבור חיבורים ממכונה אחרת</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="264"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="293"/>
         <source>The link is not encrypted. The token authorizes the connection but does not protect what travels over it, so use this on a trusted network or through a tunnel.</source>
         <translation>הקישור אינו מוצפן. האסימון מאשר את החיבור אך אינו מגן על מה שעובר דרכו, לכן יש להשתמש ברשת מהימנה או דרך מנהרה.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="282"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="313"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="291"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="321"/>
         <source>Detach</source>
         <translation>נתק</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="301"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="331"/>
         <source>Attach</source>
         <translation>צרף</translation>
     </message>
@@ -26261,288 +26454,288 @@ function parse(%1) { ... }
 <context>
     <name>ReportOptionsDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="30"/>
         <source>Generate PDF Report</source>
         <translation>יצירת דוח PDF</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="30"/>
         <source>Generate Report</source>
         <translation>יצירת דוח</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="82"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
         <source>Solid</source>
         <translation>אחיד</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="83"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="85"/>
         <source>Dashed</source>
         <translation>מקווקו</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="86"/>
         <source>Dotted</source>
         <translation>מנוקד</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="106"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
         <source>A4 (210 × 297 mm)</source>
         <translation>A4 (210 × 297 מ"מ)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="107"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
         <source>A3 (297 × 420 mm)</source>
         <translation>A3 (297 × 420 מ"מ)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
         <source>A2 (420 × 594 mm)</source>
         <translation>A2 (420 × 594 מ"מ)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
         <source>A1 (594 × 841 mm)</source>
         <translation>A1 (594 × 841 מ"מ)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
         <source>A0 (841 × 1189 mm)</source>
         <translation>A0 (841 × 1189 מ"מ)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
         <source>A5 (148 × 210 mm)</source>
         <translation>A5 (148 × 210 מ"מ)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
         <source>A6 (105 × 148 mm)</source>
         <translation>A6 (105 × 148 מ"מ)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
         <source>B4 (250 × 353 mm)</source>
         <translation>B4 (250 × 353 מ"מ)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
         <source>B5 (176 × 250 mm)</source>
         <translation>B5 (176 × 250 מ"מ)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
         <source>Letter (8.5 × 11 in)</source>
         <translation>Letter (8.5 × 11 אינץ')</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
         <source>Legal (8.5 × 14 in)</source>
         <translation>Legal (8.5 × 14 אינץ')</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
         <source>Executive (7.25 × 10.5 in)</source>
         <translation>Executive (7.25 × 10.5 אינץ')</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="120"/>
         <source>Tabloid (11 × 17 in)</source>
         <translation>Tabloid (11 × 17 אינץ')</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="121"/>
         <source>Ledger (17 × 11 in)</source>
         <translation>Ledger (17 × 11 אינץ')</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="133"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
         <source>%1 — Session Report</source>
         <translation>%1 — דוח סשן</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="324"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="137"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="326"/>
         <source>Session Report</source>
         <translation>דוח סשן</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="234"/>
         <source>Branding</source>
         <translation>מיתוג</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="238"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="240"/>
         <source>Page</source>
         <translation>עמוד</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="244"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="246"/>
         <source>Sections</source>
         <translation>קטעים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="250"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="252"/>
         <source>Datasets</source>
         <translation>מערכי נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="292"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="294"/>
         <source>Identity</source>
         <translation>זהות</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="306"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="308"/>
         <source>Company</source>
         <translation>חברה</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="313"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="315"/>
         <source>e.g. Acme Test Systems</source>
         <translation>לדוגמה: Acme Test Systems</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="317"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="319"/>
         <source>Document title</source>
         <translation>כותרת מסמך</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="328"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="330"/>
         <source>Author</source>
         <translation>מחבר</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="335"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="337"/>
         <source>Prepared by (optional)</source>
         <translation>הוכן על ידי (אופציונלי)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="344"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="346"/>
         <source>Logo</source>
         <translation>לוגו</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="357"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="359"/>
         <source>File</source>
         <translation>קובץ</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="368"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
         <source>PNG, JPG or SVG (optional)</source>
         <translation>PNG, JPG או SVG (אופציונלי)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="372"/>
         <source>Browse…</source>
         <translation>עיון…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="373"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="375"/>
         <source>Clear</source>
         <translation>נקה</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="408"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="410"/>
         <source>Paper</source>
         <translation>נייר</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="420"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="422"/>
         <source>Page size</source>
         <translation>גודל עמוד</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="436"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="438"/>
         <source>Plot appearance</source>
         <translation>מראה גרף</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="450"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="452"/>
         <source>Line width</source>
         <translation>רוחב קו</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="482"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="484"/>
         <source>Line style</source>
         <translation>סגנון קו</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="517"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="519"/>
         <source>Include</source>
         <translation>כלול</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="532"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="534"/>
         <source>Cover page (logo, document title, test subtitle)</source>
         <translation>עמוד שער (לוגו, כותרת מסמך, כותרת משנה של בדיקה)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="537"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="539"/>
         <source>Test information (project, timestamps, classification and notes)</source>
         <translation>מידע על הבדיקה (פרויקט, חותמות זמן, סיווג והערות)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="542"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="544"/>
         <source>Measurement summary (min, max, mean, std. deviation per parameter)</source>
         <translation>סיכום מדידות (מינימום, מקסימום, ממוצע, סטיית תקן לכל פרמטר)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="547"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="549"/>
         <source>Parameter trends (time-series chart per numeric parameter)</source>
         <translation>מגמות פרמטרים (גרף סדרות זמן לכל פרמטר מספרי)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="552"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="554"/>
         <source>Annotate min, max, and mean values on plots</source>
         <translation>הוסף הערות לערכי מינימום, מקסימום וממוצע בגרפים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="583"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="585"/>
         <source>Include datasets</source>
         <translation>כלול מערכי נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="597"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="599"/>
         <source>Expand All</source>
         <translation>הרחב הכול</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="606"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="608"/>
         <source>Collapse All</source>
         <translation>כווץ הכול</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="618"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="620"/>
         <source>Search datasets</source>
         <translation>חיפוש מערכי נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="746"/>
-        <source>Loading datasets...</source>
-        <translation>טוען מערכי נתונים...</translation>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="748"/>
+        <source>Loading datasets…</source>
+        <translation>טוען מערכי נתונים…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="747"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="749"/>
         <source>No datasets match your search.</source>
         <translation>אין מערכי נתונים התואמים לחיפוש.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="767"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="770"/>
         <source>Select at least one dataset to include.</source>
         <translation>בחר לפחות מערך נתונים אחד לכלול.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="776"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="778"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="787"/>
         <source>Export PDF</source>
         <translation>ייצוא PDF</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="787"/>
         <source>Export HTML</source>
         <translation>ייצוא HTML</translation>
     </message>
@@ -26588,17 +26781,37 @@ function parse(%1) { ... }
         <translation>מקומי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="172"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="142"/>
+        <source>Remove this repository</source>
+        <translation>הסר מאגר זה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="144"/>
+        <source>Remove this repository?</source>
+        <translation>הסר מאגר זה?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="145"/>
+        <source>Its extensions no longer appear in the list.</source>
+        <translation>הרחבותיו כבר לא מופיעות ברשימה.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="146"/>
+        <source>Remove Repository</source>
+        <translation>הסר מאגר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="179"/>
         <source>URL or local path…</source>
         <translation>כתובת URL או נתיב מקומי…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="180"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="186"/>
         <source>Add</source>
         <translation>הוסף</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="203"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="208"/>
         <source>Browse…</source>
         <translation>עיון…</translation>
     </message>
@@ -26606,12 +26819,12 @@ function parse(%1) { ... }
 <context>
     <name>RuntimeReconfigure</name>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="40"/>
         <source>Connection Lost</source>
         <translation>החיבור אבד</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="42"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
         <source>Device Unavailable</source>
         <translation>התקן לא זמין</translation>
     </message>
@@ -26626,48 +26839,48 @@ function parse(%1) { ... }
         <translation>Serial Studio לא הצליח להגיע להתקן.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="106"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="105"/>
         <source>Check the cable, power, and that no other application has taken over the device. You can try reconnecting, switch to a different device, or quit.</source>
         <translation>בדוק את הכבל, החשמל, ושאף יישום אחר לא השתלט על ההתקן. ניתן לנסות להתחבר מחדש, לעבור להתקן אחר, או לצאת.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="109"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="108"/>
         <source>Make sure it's plugged in, powered on, and not already in use by another app. You can try again, pick a different device, or quit.</source>
         <translation>ודא שההתקן מחובר, מופעל, ולא נמצא כבר בשימוש על ידי יישום אחר. ניתן לנסות שוב, לבחור התקן אחר, או לצאת.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="121"/>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="190"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="123"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="207"/>
         <source>Quit</source>
         <translation>יציאה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="131"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="135"/>
         <source>Pick Different Device</source>
         <translation>בחר התקן אחר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="147"/>
         <source>Reconnect</source>
         <translation>התחבר מחדש</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="147"/>
         <source>Try Again</source>
         <translation>נסה שוב</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="158"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="165"/>
         <source>Pick the correct device, then press Connect.</source>
         <translation>בחר את ההתקן הנכון ולחץ על התחבר.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="167"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="176"/>
         <source>Connection: %1</source>
         <translation>חיבור: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="200"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="220"/>
         <source>Connect</source>
         <translation>התחבר</translation>
     </message>
@@ -26675,7 +26888,7 @@ function parse(%1) { ... }
 <context>
     <name>S7</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="50"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="49"/>
         <source>Host</source>
         <translation>מארח</translation>
     </message>
@@ -26685,7 +26898,7 @@ function parse(%1) { ... }
         <translation>כתובת IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="75"/>
         <source>Rack</source>
         <translation>מתלה</translation>
     </message>
@@ -26695,7 +26908,7 @@ function parse(%1) { ... }
         <translation>0-7</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="100"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="99"/>
         <source>Slot</source>
         <translation>חריץ</translation>
     </message>
@@ -26743,89 +26956,89 @@ function parse(%1) { ... }
         <translation>משתני Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="66"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="55"/>
         <source>Address absolute memory directly: DB5.DBD20:REAL, DB1.DBX0.3, MW10:INT, IB0, QW4.</source>
         <translation>גישה ישירה לזיכרון מוחלט: DB5.DBD20:REAL, DB1.DBX0.3, MW10:INT, IB0, QW4.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="74"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="63"/>
         <source>Add New Variable</source>
         <translation>הוסף משתנה חדש</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="98"/>
-        <source>Name:</source>
-        <translation>שם:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="108"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="97"/>
         <source>Channel name</source>
         <translation>שם ערוץ</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="113"/>
-        <source>Address:</source>
-        <translation>כתובת:</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="86"/>
+        <source>Name</source>
+        <translation>שם</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="127"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="102"/>
+        <source>Address</source>
+        <translation>כתובת</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="116"/>
         <source>DB5.DBD20:REAL</source>
         <translation>DB5.DBD20:REAL</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="133"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="122"/>
         <source>Add Variable</source>
         <translation>הוסף משתנה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="157"/>
         <source>Configured Variables</source>
         <translation>משתנים מוגדרים</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="202"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="191"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="210"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="199"/>
         <source>Variable</source>
         <translation>משתנה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="217"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="206"/>
         <source>Action</source>
         <translation>פעולה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="266"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="255"/>
         <source>Remove</source>
         <translation>הסר</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="280"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="269"/>
         <source>No variables configured.
 Add absolute addresses above to poll the controller.</source>
         <translation>לא הוגדרו משתנים.
 הוסף כתובות מוחלטות למעלה כדי לשאול את הבקר.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="298"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="288"/>
         <source>Total variables: %1</source>
         <translation>סה"כ משתנים: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="304"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="294"/>
         <source>Generate Project</source>
         <translation>צור פרויקט</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="312"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="302"/>
         <source>Clear All</source>
         <translation>נקה הכל</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="321"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="311"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -26946,167 +27159,182 @@ Add absolute addresses above to poll the controller.</source>
         <translation>%1 דגימות על פני %2 שניות, %3 מערכי נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="283"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="324"/>
         <source>Select a session to view details.</source>
         <translation>בחר סשן כדי להציג פרטים.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="370"/>
-        <source>Project:</source>
-        <translation>פרויקט:</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="421"/>
+        <source>%1  ·  Session %2</source>
+        <translation>%1  ·  סשן %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="383"/>
-        <source>Started:</source>
-        <translation>התחיל:</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="445"/>
+        <source>Data lost while recording: %1.</source>
+        <translation>נתונים אבדו במהלך ההקלטה: %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="396"/>
-        <source>Ended:</source>
-        <translation>הסתיים:</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="483"/>
+        <source>Started</source>
+        <translation>התחיל</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="402"/>
-        <source>(in progress)</source>
-        <translation>(בתהליך)</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="488"/>
+        <source>Ended</source>
+        <translation>הסתיים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="438"/>
-        <source>Data lost:</source>
-        <translation>נתונים אבודים:</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="489"/>
+        <source>In progress</source>
+        <translation>בתהליך</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="502"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="493"/>
+        <source>Size</source>
+        <translation>גודל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="548"/>
         <source>Marks</source>
         <translation>סימנים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="510"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="553"/>
         <source>Marks from Data…</source>
         <translation>סימנים מנתונים…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="523"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="566"/>
         <source>No marks. Use the Mark command while a session is being recorded.</source>
         <translation>אין סימנים. השתמש בפקודת סימון בזמן הקלטת סשן.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="612"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="656"/>
         <source>Name</source>
         <translation>שם</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="624"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="668"/>
         <source>Note</source>
         <translation>הערה</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="633"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="679"/>
         <source>Replay from this mark</source>
         <translation>השמע מסימן זה</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="641"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="689"/>
         <source>Rename or annotate</source>
         <translation>שנה שם או הוסף הערה</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="656"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="706"/>
         <source>Delete this mark</source>
         <translation>מחק סימן זה</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="665"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="710"/>
+        <source>Delete this mark?</source>
+        <translation>מחק סימן זה?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="711"/>
+        <source>The mark is removed from the session.</source>
+        <translation>הסימן הוסר מהסשן.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="712"/>
+        <source>Delete Mark</source>
+        <translation>מחק סימן</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="722"/>
         <source>Save</source>
         <translation>שמור</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="675"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="734"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="777"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="791"/>
+        <source>Remove this tag</source>
+        <translation>הסר תג זה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="836"/>
         <source>Project Comparison</source>
         <translation>השוואת פרויקטים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="817"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="874"/>
         <source>Shows how the project open in the editor would decode this recording, and where its values differ from the recorded ones. Nothing is saved to the recording.</source>
         <translation>מציג כיצד הפרויקט הפתוח בעורך יפענח הקלטה זו, ובאילו מקומות הערכים שלו שונים מהערכים המוקלטים. שום דבר לא נשמר בהקלטה.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="409"/>
-        <source>Size:</source>
-        <translation>גודל:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="423"/>
-        <source>Stream data:</source>
-        <translation>נתוני זרם:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="458"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="514"/>
         <source>Notes</source>
         <translation>הערות</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="473"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="526"/>
         <source>Add session notes…</source>
         <translation>הוסף הערות סשן…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="474"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="527"/>
         <source>Notes are read-only for completed sessions.</source>
         <translation>הערות הן לקריאה בלבד עבור סשנים שהושלמו.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="688"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="747"/>
         <source>Tags</source>
         <translation>תגיות</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="752"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="811"/>
         <source>New tag…</source>
         <translation>תגית חדשה…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="759"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="818"/>
         <source>Add</source>
         <translation>הוסף</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="839"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="896"/>
         <source>Candidate: %1 (%2)</source>
         <translation>מועמד: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="840"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="897"/>
         <source>untitled</source>
         <translation>ללא שם</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="851"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="908"/>
         <source>Archived-configuration reproduction status: %1</source>
         <translation>סטטוס שחזור תצורה ארכיונית: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="905"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="962"/>
         <source>%1: only in the current project</source>
         <translation>%1: רק בפרויקט הנוכחי</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="908"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="965"/>
         <source>%1: only in the recorded project</source>
         <translation>%1: רק בפרויקט המוקלט</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="910"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="967"/>
         <source>%1: %2 of %3 values changed, %4 missing, %5 extra</source>
         <translation>%1: %2 מתוך %3 ערכים השתנו, %4 חסרים, %5 נוספים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="926"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="983"/>
         <source>…and %1 more datasets are affected.</source>
         <translation>…ו-%1 מערכי נתונים נוספים מושפעים.</translation>
     </message>
@@ -27114,117 +27342,112 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SessionExplorer</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="39"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
         <source>Session Explorer</source>
         <translation>סייר סשנים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="41"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="44"/>
         <source>Session %1 and Session %2</source>
         <translation>סשן %1 וסשן %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="45"/>
         <source>Session %1</source>
         <translation>סשן %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="243"/>
-        <source>Run Started %1</source>
-        <translation>ההרצה התחילה %1</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="261"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="577"/>
         <source>Whole Run</source>
         <translation>הרצה שלמה</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="270"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
         <source>Cursors</source>
         <translation>סמנים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="277"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
         <source>Zoom to Cursors</source>
         <translation>התקרב לסמנים</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="606"/>
         <source>Compare With…</source>
         <translation>השווה עם…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="296"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="612"/>
         <source>Difference</source>
         <translation>הפרש</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="317"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="633"/>
         <source>Scroll to zoom, Shift+scroll to pan</source>
         <translation>גלול להגדלה, Shift+גלול לתזוזה</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="334"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="256"/>
         <source>Other session shifted by %1 s. Drag here to move it.</source>
         <translation>סשן אחר הוזז ב־%1 שנ׳. גרור לכאן כדי להזיז אותו.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="368"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
         <source>Time from start (s)</source>
         <translation>זמן מתחילת ההקלטה (שנ׳)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="519"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="441"/>
         <source>Choose a dataset in the list to draw it.</source>
         <translation>בחר מערך נתונים מהרשימה כדי לשרטט אותו</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="581"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="503"/>
         <source>Between cursors: %1 s</source>
         <translation>בין הסמנים: %1 שנ׳</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="583"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="505"/>
         <source>Click the plot to place a cursor</source>
         <translation>לחץ על הגרף למיקום סמן</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="508"/>
         <source>At A</source>
         <translation>בנקודה A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="587"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="509"/>
         <source>At B</source>
         <translation>בנקודה B</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="588"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="510"/>
         <source>B - A</source>
         <translation>B - A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="589"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="511"/>
         <source>Minimum</source>
         <translation>מינימום</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="590"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="512"/>
         <source>Maximum</source>
         <translation>מקסימום</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="591"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="513"/>
         <source>Mean</source>
         <translation>ממוצע</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="592"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="514"/>
         <source>Samples</source>
         <translation>דגימות</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="515"/>
         <source>Mean - other</source>
         <translation>ממוצע - אחר</translation>
     </message>
@@ -27232,24 +27455,24 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SessionExplorerTraces</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="75"/>
-        <source>Check a dataset to draw it, up to 16 at once. Click a drawn dataset's name to put its scale on the value axis.</source>
-        <translation>סמן מערך נתונים כדי לצייר אותו, עד 16 בו-זמנית. לחץ על שם מערך נתונים מצויר כדי להציב את הסקלה שלו על ציר הערך.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="116"/>
         <source>Ungrouped</source>
         <translation>ללא קיבוץ</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="162"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="169"/>
         <source>Own axis</source>
         <translation>ציר משלו</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="177"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="185"/>
         <source>%1 of %2 shown</source>
         <translation>%1 מתוך %2 מוצגים</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="187"/>
+        <source>%1  ·  started %2</source>
+        <translation>%1  ·  התחיל %2</translation>
     </message>
 </context>
 <context>
@@ -27280,32 +27503,22 @@ Add absolute addresses above to poll the controller.</source>
         <translation>%1 GB</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="93"/>
-        <source>Search</source>
-        <translation>חיפוש</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="226"/>
+        <source>%1 sessions  ·  %2</source>
+        <translation>%1 סשנים  ·  %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="113"/>
-        <source>Date</source>
-        <translation>תאריך</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="114"/>
-        <source>Size</source>
-        <translation>גודל</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="115"/>
-        <source>Tags</source>
-        <translation>תגיות</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="218"/>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="210"/>
         <source>No sessions found.</source>
         <translation>לא נמצאו סשנים.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="219"/>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="102"/>
+        <source>Search…</source>
+        <translation>חיפוש…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="211"/>
         <source>No session file open.</source>
         <translation>אין קובץ סשן פתוח.</translation>
     </message>
@@ -28036,140 +28249,155 @@ Add absolute addresses above to poll the controller.</source>
         <translation>העדפות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="67"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="146"/>
         <source>General</source>
         <translation>כללי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="154"/>
         <source>Startup</source>
         <translation>הפעלה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="99"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="178"/>
         <source>Taskbar</source>
         <translation>שורת משימות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="107"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="186"/>
         <source>Console</source>
         <translation>קונסול</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="123"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="201"/>
         <source>Sounds</source>
         <translation>צלילים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="132"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="210"/>
         <source>Notifications</source>
         <translation>התראות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="91"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="169"/>
         <source>Layout</source>
         <translation>פריסה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="194"/>
         <source>Export</source>
         <translation>ייצוא</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="83"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="162"/>
         <source>Plotting</source>
         <translation>שרטוט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="208"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="220"/>
+        <source>Licensing</source>
+        <translation>רישוי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="327"/>
         <source>Reset</source>
         <translation>אפס</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="271"/>
-        <source>Close</source>
-        <translation>סגור</translation>
+        <location filename="../../qml/Dialogs/Settings.qml" line="332"/>
+        <source>Reset all preferences?</source>
+        <translation>אפס את כל ההעדפות?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="281"/>
-        <source>Apply</source>
-        <translation>החל</translation>
+        <location filename="../../qml/Dialogs/Settings.qml" line="333"/>
+        <source>Every setting returns to its default. Your license is not affected.</source>
+        <translation>כל הגדרה חוזרת לברירת המחדל שלה. הרישיון שלך לא מושפע.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="334"/>
+        <source>Reset Preferences</source>
+        <translation>אפס העדפות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="394"/>
+        <source>Close</source>
+        <translation>סגור</translation>
     </message>
 </context>
 <context>
     <name>SettingsConsolePage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="50"/>
         <source>Display</source>
         <translation>תצוגה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="61"/>
         <source>Display Mode</source>
         <translation>מצב תצוגה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="97"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="85"/>
         <source>Font Family</source>
         <translation>משפחת גופן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="121"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="109"/>
         <source>Font Size</source>
         <translation>גודל גופן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="147"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="135"/>
         <source>Scrollback Lines</source>
         <translation>שורות גלילה אחורה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="174"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="162"/>
         <source>Show Timestamps</source>
         <translation>הצג חותמות זמן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="204"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="194"/>
         <source>Data Transmission</source>
         <translation>שידור נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="219"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="204"/>
         <source>Line Ending</source>
         <translation>סיום שורה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="243"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="228"/>
         <source>Input Mode</source>
         <translation>מצב קלט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="267"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="252"/>
         <source>Text Encoding</source>
         <translation>קידוד טקסט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="291"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="276"/>
         <source>Checksum</source>
         <translation>Checksum</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="315"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="300"/>
         <source>Echo Sent Data</source>
         <translation>הדהד נתונים שנשלחו</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="345"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="332"/>
         <source>Escape Codes</source>
         <translation>קודי Escape</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="360"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="342"/>
         <source>VT100 Emulation</source>
         <translation>אמולציית VT100</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="388"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="370"/>
         <source>ANSI Colors</source>
         <translation>צבעי ANSI</translation>
     </message>
@@ -28177,27 +28405,27 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsExportPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="57"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="45"/>
         <source>CSV Export</source>
         <translation>ייצוא CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="72"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="55"/>
         <source>Row Interval (ms)</source>
         <translation>מרווח שורות (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="136"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="117"/>
         <source>Set to 0 to write a row for every frame received. Any other value writes one row with every channel at that interval, which keeps files small for fast or multi-device projects.</source>
         <translation>הגדר ל-0 כדי לכתוב שורה לכל frame שהתקבל. כל ערך אחר כותב שורה אחת עם כל ערוץ בהפרש זה, מה שמשמר קבצים קטנים לפרויקטים מהירים או רב-התקנים.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="149"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="129"/>
         <source>Video Export</source>
         <translation>ייצוא וידאו</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="167"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="138"/>
         <source>Save Videos by Default</source>
         <translation>שמור סרטונים כברירת מחדל</translation>
     </message>
@@ -28205,92 +28433,102 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsGeneralPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="51"/>
         <source>Appearance</source>
         <translation>מראה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="61"/>
         <source>Language</source>
         <translation>שפה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="91"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="79"/>
         <source>Theme</source>
         <translation>ערכת נושא</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="119"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="110"/>
         <source>Get Themes…</source>
         <translation>קבל ערכות נושא…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="126"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="118"/>
         <source>Icon Pack</source>
         <translation>חבילת סמלים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="149"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="142"/>
         <source>Widget Toolbar Icons</source>
         <translation>סמלי סרגל Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="178"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="170"/>
         <source>Window</source>
         <translation>חלון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="197"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="183"/>
         <source>Custom Window Decorations</source>
         <translation>עיצוב חלון מותאם אישית</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="222"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="206"/>
         <source>Window decoration changes apply after restarting %1.</source>
         <translation>שינויים בעיצוב החלון ייכנסו לתוקף לאחר הפעלה מחדש של %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="231"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="215"/>
         <source>Files</source>
         <translation>קבצים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="247"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="225"/>
         <source>Workspace Folder</source>
         <translation>תיקיית סביבת עבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="282"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="246"/>
+        <source>Choose the workspace folder</source>
+        <translation>בחר את תיקיית מרחב העבודה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="264"/>
         <source>API &amp; Plugins</source>
         <translation>API ותוספים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="298"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="275"/>
         <source>Enable API Server</source>
         <translation>הפעל שרת API</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="325"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="303"/>
         <source>API Server Port</source>
         <translation>פורט שרת API</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="352"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="336"/>
         <source>Allow External API Connections</source>
         <translation>אפשר חיבורי API חיצוניים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="379"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="364"/>
         <source>API Access Token</source>
         <translation>אסימון גישה ל-API</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="413"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="384"/>
+        <source>Generate a new token</source>
+        <translation>צור אסימון חדש</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="402"/>
         <source>Export Protobuf File</source>
         <translation>ייצא קובץ Protobuf</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="417"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="406"/>
         <source>Export…</source>
         <translation>ייצא…</translation>
     </message>
@@ -28298,77 +28536,77 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsLayoutPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="51"/>
         <source>Dashboard Font</source>
         <translation>גופן לוח בקרה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="61"/>
         <source>Font Family</source>
         <translation>משפחת גופן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="97"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="85"/>
         <source>Font Size</source>
         <translation>גודל גופן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Small</source>
         <translation>קטן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Normal</source>
         <translation>רגיל</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Large</source>
         <translation>גדול</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Extra Large</source>
         <translation>גדול במיוחד</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Custom</source>
         <translation>מותאם אישית</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="172"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="162"/>
         <source>Layout</source>
         <translation>פריסה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="187"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="173"/>
         <source>Layout Margin</source>
         <translation>שולי פריסה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="214"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="200"/>
         <source>Layout Spacing</source>
         <translation>ריווח פריסה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="241"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="227"/>
         <source>Show Actions Panel</source>
         <translation>הצג לוח פעולות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="259"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="245"/>
         <source>Auto-Hide Toolbar</source>
         <translation>הסתר סרגל כלים אוטומטית</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="285"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="271"/>
         <source>Show Menu Bar</source>
         <translation>הצג שורת תפריטים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="311"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="297"/>
         <source>Show Alignment Guides</source>
         <translation>הצג קווי יישור</translation>
     </message>
@@ -28376,32 +28614,32 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsNotificationsPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="60"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="44"/>
         <source>Delivery</source>
         <translation>מסירה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="54"/>
         <source>System Notifications</source>
         <translation>התראות מערכת</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="98"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="75"/>
         <source>Show Warning/Critical events as OS desktop notifications when Serial Studio is not the foreground window.</source>
         <translation>הצג אירועי אזהרה/קריטיים כהתראות שולחן עבודה של מערכת ההפעלה כאשר Serial Studio אינו בחלון הקדמי.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="108"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="83"/>
         <source>Application Logs</source>
         <translation>יומני יישום</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="123"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="93"/>
         <source>Route Warnings to Notifications</source>
         <translation>נתב אזהרות להתראות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="146"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="114"/>
         <source>Off by default, because Serial Studio logs many minor warnings that would bury real alarms. Critical messages are always sent to notifications.</source>
         <translation>כבוי כברירת מחדל, מכיוון ש-Serial Studio רושם אזהרות קטנות רבות שיכולות להטמין התראות אמיתיות. הודעות קריטיות תמיד נשלחות להודעות.</translation>
     </message>
@@ -28409,37 +28647,37 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsPlottingPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="43"/>
         <source>Data Plotting</source>
         <translation>שרטוט נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="52"/>
         <source>Time Range</source>
         <translation>טווח זמן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="127"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="106"/>
         <source>Point Count</source>
         <translation>מספר נקודות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="154"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="133"/>
         <source>UI Refresh Rate (Hz)</source>
         <translation>קצב רענון ממשק (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="185"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="162"/>
         <source>Quick Plot</source>
         <translation>תרשים מהיר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="200"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="171"/>
         <source>Ask Devices for Their Dashboard</source>
         <translation>בקש מהמכשירים את לוח הבקרה שלהם</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="223"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="192"/>
         <source>On connect in Quick Plot, sends one request line so a device that uses the Serial Studio library answers with its dashboard declaration.</source>
         <translation>בעת התחברות בעלילה מהירה, שולח שורת בקשה אחת כך שמכשיר המשתמש בספריית Serial Studio יענה בהצהרת לוח הבקרה שלו.</translation>
     </message>
@@ -28552,92 +28790,92 @@ Add absolute addresses above to poll the controller.</source>
         <translation>שימוש בצליל המובנה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="235"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="204"/>
         <source>Output</source>
         <translation>פלט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="239"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="214"/>
         <source>Enable Sounds</source>
         <translation>הפעלת צלילים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="273"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="234"/>
         <source>Volume</source>
         <translation>עוצמת קול</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="288"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="253"/>
         <source>Output Device</source>
         <translation>התקן פלט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="306"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="275"/>
         <source>The selected device is not available; sounds play on the system default.</source>
         <translation>ההתקן שנבחר אינו זמין; צלילים מושמעים בהתקן ברירת המחדל של המערכת.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="309"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="284"/>
         <source>Alarms</source>
         <translation>אזעקות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="313"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="296"/>
         <source>Sequence (ISA-18.1)</source>
         <translation>רצף (ISA-18.1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="319"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="302"/>
         <source>A-4 - Automatic reset, no lock-in</source>
         <translation>A-4 - איפוס אוטומטי, ללא נעילה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="320"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="303"/>
         <source>A - Automatic reset, lock-in until acknowledged</source>
         <translation>A - איפוס אוטומטי, נעילה עד לאישור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="321"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="304"/>
         <source>M-4 - Manual reset, no lock-in</source>
         <translation>M-4 - איפוס ידני, ללא נעילה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="322"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="305"/>
         <source>M - Manual reset, lock-in until acknowledged</source>
         <translation>M - איפוס ידני, נעילה עד אישור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="323"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="306"/>
         <source>R-4 - Ringback, no lock-in</source>
         <translation>R-4 - צלצול חוזר, ללא נעילה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="324"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="307"/>
         <source>R - Ringback, lock-in until acknowledged</source>
         <translation>R - צלצול חוזר, נעילה עד אישור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="338"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="321"/>
         <source>Warning Repeat (ms)</source>
         <translation>חזרה על אזהרה (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="353"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="336"/>
         <source>Caution Repeat (ms)</source>
         <translation>חזרה על זהירות (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="367"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="356"/>
         <source>Events</source>
         <translation>אירועים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="399"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="396"/>
         <source>Test</source>
         <translation>בדיקה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="409"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="405"/>
         <source>Reset to Bundled Sounds</source>
         <translation>אפס לצלילים מובנים</translation>
     </message>
@@ -28645,82 +28883,82 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsStartupPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="62"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="54"/>
         <source>Graphics</source>
         <translation>גרפיקה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="80"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="64"/>
         <source>Rendering Backend</source>
         <translation>מנגנון רינדור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="100"/>
         <source>Display Scaling</source>
         <translation>קנה מידה של תצוגה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="150"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="135"/>
         <source>Custom Scale (%)</source>
         <translation>קנה מידה מותאם אישית (%)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="184"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="170"/>
         <source>HDR Output</source>
         <translation>פלט HDR</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="218"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="205"/>
         <source>System</source>
         <translation>מערכת</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="233"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="215"/>
         <source>SIMD Instruction Set</source>
         <translation>ערכת פקודות SIMD</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="265"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="248"/>
         <source>Reduce Motion</source>
         <translation>הפחת תנועה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="291"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="274"/>
         <source>Apply Performance Hints</source>
         <translation>החל רמזי ביצועים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="316"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="299"/>
         <source>Keep Display Awake</source>
         <translation>שמור על תצוגה פעילה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="347"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="328"/>
         <source>Runs Serial Studio at a higher priority and keeps the system from slowing it down to save power. Takes effect the next time Serial Studio starts.</source>
         <translation>מריץ את Serial Studio בעדיפות גבוהה יותר ומונע מהמערכת להאט אותו כדי לחסוך חשמל. השפעה תופעל בפעם הבאה שבה Serial Studio מתחיל.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="357"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="340"/>
         <source>Updates &amp; News</source>
         <translation>עדכונים וחדשות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="373"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="351"/>
         <source>Automatically Check for Updates</source>
         <translation>בדוק עדכונים באופן אוטומטי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="398"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="376"/>
         <source>Check for Extension Updates</source>
         <translation>בדיקת עדכוני הרחבות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="424"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="402"/>
         <source>Install Extension Updates Automatically</source>
         <translation>התקן עדכוני הרחבות באופן אוטומטי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="456"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="432"/>
         <source>Installed extensions and themes are checked when Serial Studio starts, together with application updates. Serial Studio asks before installing them unless automatic installation is enabled.</source>
         <translation>הרחבות ועיצובים מותקנים נבדקים בעת הפעלת Serial Studio, יחד עם עדכוני האפליקציה. Serial Studio שואל לפני התקנתם אלא אם כן הופעלה התקנה אוטומטית.</translation>
     </message>
@@ -28728,77 +28966,77 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsTaskbarPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="54"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="45"/>
         <source>Behavior</source>
         <translation>התנהגות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="55"/>
         <source>Always Show Taskbar Buttons</source>
         <translation>הצג תמיד כפתורי שורת משימות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="101"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="81"/>
         <source>Show Search Field</source>
         <translation>הצג שדה חיפוש</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="127"/>
-        <source>Auto-hide Taskbar</source>
-        <translation>הסתר אוטומטית שורת משימות</translation>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="107"/>
+        <source>Auto-Hide Taskbar</source>
+        <translation>הסתר סרגל משימות אוטומטית</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="156"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="136"/>
         <source>Hide Delay (ms)</source>
         <translation>עיכוב הסתרה (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="191"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="171"/>
         <source>Pinned Buttons</source>
         <translation>כפתורים מוצמדים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="209"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="182"/>
         <source>Drag a pinned button on the taskbar to reorder it.</source>
         <translation>גרור כפתור מוצמד בשורת המשימות כדי לשנות את סדרו.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="230"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="203"/>
         <source>Settings</source>
         <translation>הגדרות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="231"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="204"/>
         <source>Console</source>
         <translation>קונסול</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="232"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="205"/>
         <source>Notifications</source>
         <translation>התראות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="233"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="206"/>
         <source>Clock</source>
         <translation>שעון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="234"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="207"/>
         <source>Stopwatch</source>
         <translation>שעון עצר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="235"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="208"/>
         <source>Pause / Resume</source>
         <translation>השהה / המשך</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="236"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="209"/>
         <source>File Transmission</source>
         <translation>שידור קובץ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="237"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="210"/>
         <source>AI Assistant</source>
         <translation>עוזר AI</translation>
     </message>
@@ -28806,112 +29044,121 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Setup</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="34"/>
-        <source>Device Setup</source>
-        <translation>הגדרת התקן</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="94"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="198"/>
         <source>Operation Mode</source>
         <translation>מצב תפעול</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="108"/>
-        <source>Console Only (No Parsing)</source>
-        <translation>קונסול בלבד (ללא ניתוח)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="110"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="272"/>
         <source>Shows incoming data as text or hex. Nothing is parsed or plotted.</source>
         <translation>מציג נתונים נכנסים כטקסט או הקס. לא מתבצעת ניתוח או תרשום.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="122"/>
-        <source>Quick Plot (Auto-Detected Format)</source>
-        <translation>תרשים מהיר (זיהוי פורמט אוטומטי)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="125"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="282"/>
         <source>Plots every line the device sends. Values separated by commas, tabs, or spaces, name and value pairs, units, and one-line JSON are detected automatically.</source>
         <translation>משרטט כל שורה שהמכשיר שולח. ערכים המופרדים בפסיקים, טבים או רווחים, זוגות שם וערך, יחידות ו-JSON בשורה אחת מזוהים באופן אוטומטי.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="145"/>
-        <source>Parse via Project File</source>
-        <translation>ניתוח באמצעות קובץ פרויקט</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="148"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="294"/>
         <source>Builds the dashboard from a project made in the Project Editor.</source>
         <translation>בונה את לוח הבקרה מפרויקט שנוצר בעורך הפרויקט.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="167"/>
-        <source>Change Project File (%1)</source>
-        <translation>שינוי קובץ פרויקט (%1)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="168"/>
-        <source>Select Project File</source>
-        <translation>בחירת קובץ פרויקט</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="179"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="326"/>
         <source>Use Device Dashboard</source>
         <translation>השתמש בלוח בקרה של המכשיר</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="188"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="335"/>
         <source>Keep Project</source>
         <translation>שמור על פרויקט</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="206"/>
-        <source>Data Export</source>
-        <translation>ייצוא נתונים</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="232"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="354"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="362"/>
         <source>CSV Spreadsheet</source>
         <translation>גיליון אלקטרוני CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="254"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="375"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="380"/>
         <source>Historian Database</source>
         <translation>מסד נתוני היסטוריון</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="340"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="464"/>
         <source>Connection: %1</source>
         <translation>חיבור: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="435"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="559"/>
         <source>Each device has its own connection settings. Configure them in the Project Editor under Devices.</source>
         <translation>לכל מכשיר הגדרות חיבור משלו. ניתן להגדיר אותן בעורך הפרויקט תחת הלשונית מכשירים.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="275"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="396"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="402"/>
         <source>MDF4 Recording</source>
         <translation>הקלטת MDF4</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="293"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="34"/>
+        <source>Setup</source>
+        <translation>הגדרה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="268"/>
+        <source>Console</source>
+        <translation>קונסול</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="278"/>
+        <source>Quick Plot</source>
+        <translation>גרף מהיר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="290"/>
+        <source>Project</source>
+        <translation>פרויקט</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="311"/>
+        <source>Change Project File</source>
+        <translation>שנה קובץ פרויקט</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="316"/>
+        <source>Select Project File…</source>
+        <translation>בחירת קובץ פרויקט…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="347"/>
+        <source>Record</source>
+        <translation>הקלטה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="414"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="419"/>
         <source>Console Log</source>
         <translation>יומן קונסול</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="409"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="432"/>
+        <source>Device</source>
+        <translation>התקן</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="533"/>
         <source>Multi-Device Project</source>
         <translation>פרויקט רב-מכשירי</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="422"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="546"/>
         <source>This project streams data from %1 independent devices.</source>
         <translation>פרויקט זה מזרים נתונים מ־%1 מכשירים עצמאיים.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="456"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="580"/>
         <source>Open Project Editor</source>
         <translation>פתח עורך פרויקט</translation>
     </message>
@@ -28919,299 +29166,304 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>ShortcutGenerator</name>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="25"/>
-        <source>New Deployment</source>
-        <translation>פריסה חדשה</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="250"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="256"/>
         <source>Choose an Icon</source>
         <translation>בחר סמל</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="195"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="266"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="201"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="272"/>
         <source>Save Deployment</source>
         <translation>שמור פריסה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="353"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="434"/>
         <source>General</source>
         <translation>כללי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="359"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="442"/>
         <source>Taskbar</source>
         <translation>שורת משימות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="365"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="449"/>
         <source>Logging</source>
         <translation>רישום</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="512"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="573"/>
         <source>Identity</source>
         <translation>זהות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="575"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="631"/>
         <source>Click to choose an icon</source>
         <translation>לחץ לבחירת סמל</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="534"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="590"/>
         <source>Deployment Name</source>
         <translation>שם פריסה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="581"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="637"/>
         <source>Change Icon…</source>
         <translation>שנה סמל…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="462"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="527"/>
         <source>Project</source>
         <translation>פרויקט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="61"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="27"/>
+        <source>Deploy Operator App</source>
+        <translation>פרוס אפליקציית מפעיל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="67"/>
         <source>%1 B</source>
         <translation>%1 B</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="64"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="70"/>
         <source>%1 KB</source>
         <translation>%1 KB</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="66"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="72"/>
         <source>%1 MB</source>
         <translation>%1 MB</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="178"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="184"/>
         <source>Save Deployment Package</source>
         <translation>שמור חבילת פריסה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="182"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="188"/>
         <source>Serial Studio Deployment Package (*.ssdeploy)</source>
         <translation>חבילת פריסה של Serial Studio (*.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="213"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="219"/>
         <source>Add Files</source>
         <translation>הוסף קבצים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="216"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="222"/>
         <source>Images (*.png *.jpg *.jpeg *.bmp *.gif *.svg *.webp)</source>
         <translation>תמונות (*.png *.jpg *.jpeg *.bmp *.gif *.svg *.webp)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="217"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="223"/>
         <source>All files (*)</source>
         <translation>כל הקבצים (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="228"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="234"/>
         <source>Add Resource Files</source>
         <translation>הוסף קבצי משאבים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="239"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="245"/>
         <source>Add Resource Folder</source>
         <translation>הוסף תיקיית משאבים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="371"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="457"/>
         <source>Contents</source>
         <translation>תוכן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="430"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="500"/>
         <source>Output</source>
         <translation>פלט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="445"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="510"/>
         <source>Format</source>
         <translation>עיצוב</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="454"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="519"/>
         <source>Deployment package (.ssdeploy)</source>
         <translation>חבילת פריסה (.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="455"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="520"/>
         <source>Shortcut to the project file</source>
         <translation>קיצור דרך לקובץ הפרויקט</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="472"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="537"/>
         <source>Choose a project file to begin</source>
         <translation>בחר קובץ פרויקט כדי להתחיל</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="492"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="550"/>
+        <source>Choose another project</source>
+        <translation>בחר פרויקט אחר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="558"/>
         <source>Desktop Shortcut</source>
         <translation>קיצור דרך לשולחן העבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="527"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="582"/>
         <source>Name</source>
         <translation>שם</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="539"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="595"/>
         <source>Icon</source>
         <translation>סמל</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="601"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="652"/>
         <source>Behavior</source>
         <translation>התנהגות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="616"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="661"/>
         <source>Theme</source>
         <translation>ערכת נושא</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="624"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="670"/>
         <source>Same as Serial Studio</source>
         <translation>זהה ל-Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="636"/>
-        <source>Fullscreen</source>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="682"/>
+        <source>Full Screen</source>
         <translation>מסך מלא</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="647"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="773"/>
+        <source>Auto-Hide</source>
+        <translation>הסתר אוטומטית</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="951"/>
+        <source>CSV Spreadsheet</source>
+        <translation>גיליון אלקטרוני CSV</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="962"/>
+        <source>MDF4 Recording</source>
+        <translation>הקלטת MDF4</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="973"/>
+        <source>Historian Database</source>
+        <translation>מסד נתוני היסטוריון</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="693"/>
         <source>Actions Panel</source>
         <translation>לוח פעולות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="659"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="889"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="705"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="902"/>
         <source>File Transmission</source>
         <translation>שידור קובץ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="677"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="723"/>
         <source>Opens straight to the live dashboard, with no toolbar, no setup pane, and no way to view or export the project. Serial Studio quits when the device disconnects.</source>
         <translation>נפתח ישירות ללוח המחוונים הלייב, ללא סרגל כלים, ללא חלונית הגדרות, וללא אפשרות להציג או לייצא את הפרויקט. Serial Studio יסגר כאשר ההתקן מתנתק.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="680"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="726"/>
         <source>Opens the project straight to the live dashboard, with no toolbar or setup pane. Serial Studio quits when the device disconnects.</source>
         <translation>נפתח את הפרויקט ישירות ללוח המחוונים הלייב, ללא סרגל כלים או חלונית הגדרות. Serial Studio יסגר כאשר ההתקן מתנתק.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="724"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="756"/>
         <source>Visibility</source>
         <translation>נראות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="739"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="765"/>
         <source>Mode</source>
         <translation>מצב</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="746"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="772"/>
         <source>Always shown</source>
         <translation>מוצג תמיד</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="747"/>
-        <source>Auto-hide</source>
-        <translation>הסתרה אוטומטית</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="748"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="774"/>
         <source>Hidden</source>
         <translation>מוסתר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="756"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="782"/>
         <source>Search Bar</source>
         <translation>סרגל חיפוש</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="778"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="804"/>
         <source>Hiding the taskbar removes window minimize/maximize/close buttons and forces auto-layout, so the dashboard always fills the available area.</source>
         <translation>הסתרת סרגל המשימות מסירה את כפתורי מזעור/הגדלה/סגירה של החלון ומאלצת פריסה אוטומטית, כך ש-Dashboard תמיד ממלא את השטח הזמין.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="782"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="808"/>
         <source>The taskbar slides in when the user moves the cursor near the bottom edge.</source>
         <translation>סרגל המשימות מופיע כאשר המשתמש מזיז את הסמן לקצה התחתון.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="784"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="810"/>
         <source>The taskbar is permanently visible at the bottom of the dashboard.</source>
         <translation>סרגל המשימות נראה באופן קבוע בתחתית ה-Dashboard.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="797"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="818"/>
         <source>Pinned Buttons</source>
         <translation>כפתורים מוצמדים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="814"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="827"/>
         <source>Console</source>
         <translation>קונסול</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="829"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="842"/>
         <source>Notifications</source>
         <translation>התראות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="844"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="857"/>
         <source>Clock</source>
         <translation>שעון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="859"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="872"/>
         <source>Stopwatch</source>
         <translation>שעון עצר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="874"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="887"/>
         <source>Pause</source>
         <translation>השהה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="940"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="942"/>
         <source>Recorders</source>
         <translation>מקליטים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="955"/>
-        <source>CSV File</source>
-        <translation>קובץ CSV</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="966"/>
-        <source>MDF4 File</source>
-        <translation>קובץ MDF4</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="977"/>
-        <source>Historian</source>
-        <translation>היסטוריון</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="988"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="984"/>
         <source>Console Log</source>
         <translation>יומן קונסול</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1005"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1001"/>
         <source>Recordings are saved in the Serial Studio workspace folder</source>
         <translation>הקלטות נשמרות בתיקיית עבודה של Serial Studio</translation>
     </message>
@@ -29226,104 +29478,104 @@ Add absolute addresses above to poll the controller.</source>
         <translation>%1 בסה"כ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1093"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1204"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1092"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1202"/>
         <source>Remove</source>
         <translation>הסר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1114"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1113"/>
         <source>Add images a Canvas script loads at run time.</source>
         <translation>הוסף תמונות שסקריפט Canvas טוען בזמן ריצה.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1118"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1230"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1117"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1228"/>
         <source>Add Files…</source>
         <translation>הוסף קבצים…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1135"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1134"/>
         <source>Helper Programs</source>
         <translation>תוכניות עזר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1167"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1166"/>
         <source>The project's Control Loop can start programs on the operator's computer, such as a simulator. Serial Studio asks the operator once before the first one starts. Resources are copied to the operator's disk while the package runs, and can be read there.</source>
         <translation>לולאת הבקרה של הפרויקט יכולה להפעיל תוכניות במחשב של המפעיל, כגון סימולטור. Serial Studio שואל את המפעיל פעם אחת לפני שהראשונה מתחילה. משאבים מועתקים לדיסק של המפעיל בזמן הפעלת החבילה, וניתן לקרוא אותם שם.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1171"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1170"/>
         <source>Turn this on to let the project's Control Loop start programs on the operator's computer, such as a simulator.</source>
         <translation>הפעל זאת כדי לאפשר ללולאת הבקרה של הפרויקט להפעיל תוכניות במחשב של המפעיל, כגון סימולטור.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1195"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1194"/>
         <source>%1 files, %2</source>
         <translation>%1 קבצים, %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1225"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1223"/>
         <source>Add the files and folders the programs need. They must be inside the project's folder.</source>
         <translation>הוסף את הקבצים והתיקיות שהתוכניות זקוקות להן. הם חייבים להיות בתוך תיקיית הפרויקט.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1238"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1236"/>
         <source>Add Folder…</source>
         <translation>הוסף תיקייה…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1251"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1249"/>
         <source>Missing Files</source>
         <translation>קבצים חסרים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1288"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1286"/>
         <source>Export is blocked until these files exist.</source>
         <translation>הייצוא חסום עד שקבצים אלה יהיו קיימים.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1296"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1294"/>
         <source>External Dependencies</source>
         <translation>תלויות חיצוניות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1333"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1331"/>
         <source>The target machine must provide these.</source>
         <translation>המכונה היעד חייבת לספק אלה.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1342"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1340"/>
         <source>Credentials and Private Keys</source>
         <translation>אישורים ומפתחות פרטיים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1373"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1371"/>
         <source>Packages are encoded, not encrypted. Anyone with the file can recover the items you include.</source>
         <translation>החבילות מקודדות, לא מוצפנות. כל מי שיש לו את הקובץ יכול להחזיר את הפריטים שאתה כולל.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1407"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1411"/>
         <source>Saved %1</source>
         <translation>שמור %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1417"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1421"/>
         <source>Open Package</source>
         <translation>פתח חבילה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1429"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1433"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1429"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1433"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1434"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1440"/>
         <source>Save</source>
         <translation>שמור</translation>
     </message>
@@ -29331,49 +29583,54 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SourceFrameParserView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="242"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="241"/>
         <source>Undo</source>
         <translation>בטל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="253"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="251"/>
         <source>Redo</source>
         <translation>בצע שוב</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="269"/>
         <source>Cut</source>
         <translation>גזור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="282"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="278"/>
         <source>Copy</source>
         <translation>העתק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="292"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="287"/>
         <source>Paste</source>
         <translation>הדבק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="222"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="223"/>
         <source>Reset</source>
         <translation>אפס</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="307"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="300"/>
         <source>Validate</source>
         <translation>אמת</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="311"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="304"/>
         <source>Verify that the script compiles correctly</source>
         <translation>אמת שהסקריפט מתקמפל כראוי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="226"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="227"/>
         <source>Reset to the default parsing script</source>
         <translation>אפס לסקריפט ניתוח ברירת המחדל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="122"/>
+        <source>Platform</source>
+        <translation>פלטפורמה</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="232"/>
@@ -29381,57 +29638,52 @@ Add absolute addresses above to poll the controller.</source>
         <translation>פתח</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="237"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="236"/>
         <source>Import a script file for data parsing</source>
         <translation>ייבא קובץ סקריפט לניתוח נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="246"/>
         <source>Undo the last code edit</source>
         <translation>בטל את עריכת הקוד האחרונה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="258"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="256"/>
         <source>Redo the previously undone edit</source>
         <translation>בצע שוב את העריכה שבוטלה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="276"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="273"/>
         <source>Cut selected code to clipboard</source>
         <translation>גזור קוד מסומן ללוח</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="286"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="282"/>
         <source>Copy selected code to clipboard</source>
         <translation>העתק קוד מסומן ללוח</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="296"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="291"/>
         <source>Paste code from clipboard</source>
         <translation>הדבק קוד מהלוח</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="172"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="173"/>
         <source>Help</source>
         <translation>עזרה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="121"/>
-        <source>Platform:</source>
-        <translation>פלטפורמה:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="130"/>
         <source>Built-In</source>
         <translation>מקורי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="148"/>
         <source>Select Template…</source>
         <translation>בחר תבנית…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="164"/>
         <source>Test With Sample Data</source>
         <translation>בדוק עם נתוני דוגמה</translation>
     </message>
@@ -29439,27 +29691,27 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SourceView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="128"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="104"/>
         <source>Duplicate</source>
         <translation>שכפל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="107"/>
         <source>Create a copy of this device</source>
         <translation>צור עותק של מכשיר זה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="119"/>
         <source>Remove this device</source>
         <translation>הסר מכשיר זה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="120"/>
         <source>The primary device cannot be removed</source>
         <translation>לא ניתן להסיר את המכשיר הראשי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="142"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="114"/>
         <source>Delete</source>
         <translation>מחק</translation>
     </message>
@@ -29553,6 +29805,21 @@ Add absolute addresses above to poll the controller.</source>
         <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="829"/>
         <source>Hide</source>
         <translation>הסתר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="833"/>
+        <source>Delete "%1"?</source>
+        <translation>למחוק את "%1"?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="834"/>
+        <source>The workspace and its widget layout are removed from the project.</source>
+        <translation>מרחב העבודה ופריסת הווידג'טים שלו הוסרו מהפרויקט.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="835"/>
+        <source>Delete Workspace</source>
+        <translation>מחיקת סביבת עבודה</translation>
     </message>
 </context>
 <context>
@@ -29673,12 +29940,12 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>TableDelegate</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="157"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="171"/>
         <source>Parameter</source>
         <translation>פרמטר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="178"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="192"/>
         <source>Value</source>
         <translation>ערך</translation>
     </message>
@@ -29688,33 +29955,48 @@ Add absolute addresses above to poll the controller.</source>
         <translation>(סמל מותאם אישית)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="621"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="569"/>
+        <source>Choose an icon</source>
+        <translation>בחר סמל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="622"/>
         <source>Choose Dataset Color</source>
         <translation>בחר צבע מערך נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="641"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="642"/>
         <source>Automatic</source>
         <translation>אוטומטי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="804"/>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="810"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="672"/>
+        <source>Choose a color</source>
+        <translation>בחר צבע</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="687"/>
+        <source>Use the automatic color</source>
+        <translation>השתמש בצבע אוטומטי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="807"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="813"/>
         <source>Auto</source>
         <translation>אוטומטי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1023"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1026"/>
         <source>No</source>
         <translation>לא</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1023"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1026"/>
         <source>Yes</source>
         <translation>כן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1225"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1228"/>
         <source>No options match your search.</source>
         <translation>אין אפשרויות התואמות לחיפוש.</translation>
     </message>
@@ -29735,6 +30017,11 @@ Add absolute addresses above to poll the controller.</source>
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="40"/>
         <source>Add a sub-folder inside this folder</source>
         <translation>הוסף תת-תיקייה בתוך תיקייה זו</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="42"/>
+        <source>This folder is empty. Use the buttons above to add a table or sub-folder.</source>
+        <translation>התיקייה ריקה. השתמש בכפתורים למעלה כדי להוסיף טבלה או תת-תיקייה.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="39"/>
@@ -29775,11 +30062,6 @@ Add absolute addresses above to poll the controller.</source>
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="35"/>
         <source>Variables</source>
         <translation>משתנים</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="42"/>
-        <source>This folder is empty. Use the toolbar to add a table or sub-folder.</source>
-        <translation>תיקייה זו ריקה. השתמש בסרגל הכלים כדי להוסיף טבלה או תת-תיקייה.</translation>
     </message>
 </context>
 <context>
@@ -29840,72 +30122,92 @@ Add absolute addresses above to poll the controller.</source>
         <translation>חיפוש… (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="965"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="737"/>
+        <source>Scroll left</source>
+        <translation>גלול שמאלה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="823"/>
+        <source>Scroll right</source>
+        <translation>גלול ימינה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="936"/>
+        <source>Arrange windows</source>
+        <translation>סדר חלונות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="974"/>
         <source>Data is arriving faster than the scripts can process it, so some frames are being skipped. See the Problem Center for details.</source>
         <translation>נתונים מגיעים מהר יותר ממה שהסקריפטים יכולים לעבד, לכן חלק מהמסגרות מדולללות. ראה את מרכז הבעיות לפרטים.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="989"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="998"/>
         <source>Unfreeze Dashboard</source>
         <translation>בטל הקפאת לוח בקרה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="990"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="999"/>
         <source>Freeze Dashboard</source>
         <translation>הקפא לוח בקרה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1034"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1010"/>
+        <source>Edit this workspace</source>
+        <translation>ערוך את מרחב העבודה הזה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1046"/>
         <source>MQTT: Connected to %1</source>
         <translation>MQTT: מחובר אל %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1035"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1047"/>
         <source>MQTT: Not connected</source>
         <translation>MQTT: לא מחובר</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1061"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1073"/>
         <source>MQTT Publisher</source>
         <translation>מפרסם MQTT</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1071"/>
-        <source>Status:</source>
-        <translation>מצב:</translation>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1083"/>
+        <source>Status</source>
+        <translation>סטטוס</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1079"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1099"/>
+        <source>Broker</source>
+        <translation>Broker</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1112"/>
+        <source>Mode</source>
+        <translation>מצב</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1125"/>
+        <source>Messages sent</source>
+        <translation>הודעות שנשלחו</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1091"/>
         <source>Connected</source>
         <translation>מחובר</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1080"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1092"/>
         <source>Disconnected</source>
         <translation>מנותק</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1087"/>
-        <source>Broker:</source>
-        <translation>Broker:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1100"/>
-        <source>Mode:</source>
-        <translation>מצב:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1113"/>
-        <source>Messages sent:</source>
-        <translation>הודעות שנשלחו:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1129"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1141"/>
         <source>Open MQTT Settings</source>
         <translation>פתח הגדרות MQTT</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1193"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1205"/>
         <source>Remove from Workspace</source>
         <translation>הסר ממרחב העבודה</translation>
     </message>
@@ -29916,11 +30218,6 @@ Add absolute addresses above to poll the controller.</source>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="224"/>
         <source>Copy</source>
         <translation>העתק</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="232"/>
-        <source>Select all</source>
-        <translation>בחר הכל</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="238"/>
@@ -29949,42 +30246,37 @@ Add absolute addresses above to poll the controller.</source>
         <translation>הגדרות קונסול</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="673"/>
-        <source>Find in console</source>
-        <translation>חיפוש בקונסול</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="710"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="714"/>
         <source>%1 of %2</source>
         <translation>%1 מתוך %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="711"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="715"/>
         <source>No results</source>
         <translation>אין תוצאות</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="725"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="729"/>
         <source>Match case</source>
         <translation>התאמת אותיות גדולות/קטנות</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="739"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="743"/>
         <source>Previous match</source>
         <translation>התאמה קודמת</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="749"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="753"/>
         <source>Next match</source>
         <translation>התאמה הבאה</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="758"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="762"/>
         <source>Close search</source>
         <translation>סגירת חיפוש</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="826"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="830"/>
         <source>Send a file to the connected device</source>
         <translation>שליחת קובץ להתקן המחובר</translation>
     </message>
@@ -29992,6 +30284,11 @@ Add absolute addresses above to poll the controller.</source>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="305"/>
         <source>Search console output</source>
         <translation>חיפוש בפלט הקונסול</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="232"/>
+        <source>Select All</source>
+        <translation>בחר הכול</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="287"/>
@@ -30085,7 +30382,7 @@ Add absolute addresses above to poll the controller.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="442"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1001"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1006"/>
         <source>Hex</source>
         <translation>הקס</translation>
     </message>
@@ -30095,57 +30392,62 @@ Add absolute addresses above to poll the controller.</source>
         <translation>מצב תצוגה הקסדצימלי</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="544"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="499"/>
+        <source>Show Timestamps</source>
+        <translation>הצג חותמות זמן</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="548"/>
         <source>Scrollback Lines</source>
         <translation>שורות גלילה אחורה</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="575"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="579"/>
         <source>Cyclic Send Interval (ms)</source>
         <translation>מרווח שליחה מחזורי (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="866"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="677"/>
+        <source>Find in console…</source>
+        <translation>חפש בקונסול…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="870"/>
         <source>Command library (history, pins and actions)</source>
         <translation>ספריית פקודות (היסטוריה, סיכות ופעולות)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="892"/>
-        <source>Send Data to Device</source>
-        <translation>שלח נתונים למכשיר</translation>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="896"/>
+        <source>Send Data to Device…</source>
+        <translation>שלח נתונים למכשיר…</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1062"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1069"/>
         <source>Stop cyclic send</source>
         <translation>עצור שליחה מחזורית</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1063"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1070"/>
         <source>Repeat the current command every %1 ms</source>
         <translation>חזור על הפקודה הנוכחית כל %1 ms</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1082"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1089"/>
         <source>Send data to the device</source>
         <translation>שלח נתונים למכשיר</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="495"/>
-        <source>Show Timestamp</source>
-        <translation>הצג חותמת זמן</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="503"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="507"/>
         <source>Echo</source>
         <translation>הד</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="520"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="524"/>
         <source>Emulate VT-100</source>
         <translation>אמולציה של VT-100</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="533"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="537"/>
         <source>ANSI Colors</source>
         <translation>צבעי ANSI</translation>
     </message>
@@ -30392,72 +30694,72 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>TransmitCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="45"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="47"/>
         <source>Transmit Function Editor</source>
         <translation>עורך פונקציית שידור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="161"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="163"/>
         <source>Select Template</source>
         <translation>בחר תבנית</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="173"/>
-        <source>Import</source>
-        <translation>ייבוא</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="179"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="180"/>
         <source>Import a transmit function from a .js file</source>
         <translation>ייבא פונקציית שידור מקובץ .js</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="186"/>
         <source>Validate</source>
         <translation>אמת</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="191"/>
         <source>Verify that the script compiles and defines transmit(value)</source>
         <translation>אמת שהסקריפט מתקמפל ומגדיר transmit(value)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="228"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="229"/>
         <source>Produced Bytes</source>
         <translation>בתים שהופקו</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="250"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="251"/>
         <source>Interact with the control to see its output</source>
         <translation>בצע אינטראקציה עם הפקד כדי לראות את הפלט שלו</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="279"/>
         <source>%1 bytes, from the last version that compiled</source>
         <translation>%1 בתים, מהגרסה האחרונה שהתקמפלה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="279"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="280"/>
         <source>%1 bytes</source>
         <translation>%1 בתים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="301"/>
-        <source>Save</source>
-        <translation>שמור</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="310"/>
+        <source>Apply</source>
+        <translation>החל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="313"/>
         <source>Validate and store the transmit function</source>
         <translation>אמת ושמור את פונקציית השידור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="301"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="316"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="175"/>
+        <source>Import…</source>
+        <translation>ייבוא…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="304"/>
         <source>Close without storing this edit</source>
         <translation>סגור מבלי לשמור עריכה זו</translation>
     </message>
@@ -30470,133 +30772,133 @@ Add absolute addresses above to poll the controller.</source>
         <translation>הגדרות טריגר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="177"/>
         <source>Trigger</source>
         <translation>טריגר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="127"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="131"/>
         <source>Mode</source>
         <translation>מצב</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Auto</source>
         <translation>אוטומטי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Normal</source>
         <translation>רגיל</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Single</source>
         <translation>בודד</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="175"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="166"/>
         <source>Auto free-runs when nothing crosses the level.</source>
         <translation>Auto רץ חופשי כאשר שום דבר לא חוצה את הרמה.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="176"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="167"/>
         <source>Normal waits for a crossing.</source>
         <translation>Normal ממתין לחציה.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="177"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="168"/>
         <source>Single captures one sweep, then stops.</source>
         <translation>Single לוכד סריקה אחת ואז עוצר.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="260"/>
-        <source>Slope:</source>
-        <translation>שיפוע:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="292"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="270"/>
         <source>Trigger on a downward crossing</source>
         <translation>טריגר על חציה יורדת</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="338"/>
-        <source>Timebase:</source>
-        <translation>בסיס זמן:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="409"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="368"/>
         <source>Leave Timebase empty to use the plot's time range, or lower it to zoom in on a fast signal. Holdoff waits a moment after each trigger before another one can fire.</source>
         <translation>השאר בסיס זמן ריק כדי להשתמש בטווח הזמן של הגרף, או הקטן אותו כדי להתקרב לאות מהיר. Holdoff מחכה רגע אחרי כל טריגר לפני שטריגר אחר יכול להיכנס.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="248"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="223"/>
         <source>Value to cross</source>
         <translation>ערך לחציה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="273"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="188"/>
+        <source>Source</source>
+        <translation>מקור</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="209"/>
+        <source>Level</source>
+        <translation>רמה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="235"/>
+        <source>Slope</source>
+        <translation>שיפוע</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="249"/>
         <source>Rising</source>
         <translation>עולה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="277"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="253"/>
         <source>Trigger on an upward crossing</source>
         <translation>טריגר על חציה עולה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="288"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="266"/>
         <source>Falling</source>
         <translation>יורד</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="311"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="285"/>
         <source>Timing</source>
         <translation>תזמון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="351"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="299"/>
+        <source>Timebase</source>
+        <translation>בסיס זמן</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="313"/>
         <source>Match time range</source>
         <translation>התאמה לטווח זמן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="365"/>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="396"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="327"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="358"/>
         <source>ms</source>
         <translation>ms</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="371"/>
-        <source>Holdoff:</source>
-        <translation>Holdoff:</translation>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="332"/>
+        <source>Holdoff</source>
+        <translation>השהיה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="384"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="346"/>
         <source>0</source>
         <translation>0</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="425"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="383"/>
         <source>Capture Next</source>
         <translation>לכידת הבא</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="427"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="385"/>
         <source>Arm for one more single-shot capture</source>
         <translation>חימוש ללכידה חד-פעמית נוספת</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="235"/>
-        <source>Level:</source>
-        <translation>רמה:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="214"/>
-        <source>Source:</source>
-        <translation>מקור:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="440"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="400"/>
         <source>Close</source>
         <translation>סגור</translation>
     </message>
@@ -30614,22 +30916,22 @@ Add absolute addresses above to poll the controller.</source>
         <translation>יציאה טורית</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="155"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="154"/>
         <source>Baud Rate</source>
         <translation>קצב באוד</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="242"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="241"/>
         <source>Data Bits</source>
         <translation>סיביות נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="262"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="261"/>
         <source>Parity</source>
         <translation>זוגיות</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="284"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="283"/>
         <source>Stop Bits</source>
         <translation>סיביות עצירה</translation>
     </message>
@@ -31151,7 +31453,7 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>USB</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="50"/>
         <source>USB Device</source>
         <translation>התקן USB</translation>
     </message>
@@ -31181,7 +31483,7 @@ Add absolute addresses above to poll the controller.</source>
         <translation>מפרטי USB (USB.org)</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="130"/>
         <source>IN Endpoint</source>
         <translation>נקודת קצה IN</translation>
     </message>
@@ -31302,7 +31604,7 @@ Add absolute addresses above to poll the controller.</source>
         <translation>OUT · מארח → התקן</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UsbControlComposer.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UsbControlComposer.qml" line="136"/>
         <source>Data</source>
         <translation>נתונים</translation>
     </message>
@@ -31330,24 +31632,9 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>UserTableView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="164"/>
-        <source>Insert Constant</source>
-        <translation>הוספת קבוע</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="165"/>
         <source>Insert constant</source>
         <translation>הוספת קבוע</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="174"/>
-        <source>Import</source>
-        <translation>ייבוא</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="184"/>
-        <source>Export</source>
-        <translation>ייצוא</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="154"/>
@@ -31360,87 +31647,102 @@ Add absolute addresses above to poll the controller.</source>
         <translation>הוסף משתנה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="162"/>
+        <source>Insert Constant…</source>
+        <translation>הוספת קבוע…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="170"/>
+        <source>Import…</source>
+        <translation>ייבוא…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="173"/>
         <source>Import variables from CSV</source>
         <translation>ייבוא משתנים מ-CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="187"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="178"/>
+        <source>Export…</source>
+        <translation>ייצא…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="181"/>
         <source>Export variables to CSV</source>
         <translation>ייצוא משתנים ל-CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="199"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="191"/>
         <source>Rename</source>
         <translation>שנה שם</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="194"/>
         <source>Rename table</source>
         <translation>שינוי שם טבלה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="209"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="199"/>
         <source>Delete</source>
         <translation>מחק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="212"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="202"/>
         <source>Delete table</source>
         <translation>מחק טבלה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="226"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="215"/>
         <source>Help</source>
         <translation>עזרה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="231"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="219"/>
         <source>Open help documentation for variables</source>
         <translation>פתח תיעוד עזרה עבור משתנים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="260"/>
         <source>Variable Name</source>
         <translation>שם משתנה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="502"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="490"/>
         <source>Delete variable</source>
         <translation>מחק משתנה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="520"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="508"/>
         <source>No variables.</source>
         <translation>אין משתנים.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="570"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="558"/>
         <source>Variable access code copied</source>
         <translation>קוד גישה למשתנה הועתק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="271"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="259"/>
         <source>Permissions</source>
         <translation>הרשאות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="273"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="261"/>
         <source>Default Value</source>
         <translation>ערך ברירת מחדל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="319"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="307"/>
         <source>Read-Only</source>
         <translation>קריאה בלבד</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="319"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="307"/>
         <source>Read/Write</source>
         <translation>קריאה/כתיבה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="469"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="457"/>
         <source>Copy access code %1 to clipboard</source>
         <translation>העתק קוד גישה %1 ללוח</translation>
     </message>
@@ -31448,217 +31750,217 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>ValueLabelsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="39"/>
         <source>Value Labels</source>
         <translation>תוויות ערכים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>Off / On</source>
         <translation>כבוי / דולק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>Off</source>
         <translation>כבוי</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>On</source>
         <translation>דולק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Closed / Open</source>
         <translation>סגור / פתוח</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Closed</source>
         <translation>סגור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Open</source>
         <translation>פתח</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Stopped / Running</source>
         <translation>עצור / פעיל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Stopped</source>
         <translation>עצור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Running</source>
         <translation>פועל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>No / Yes</source>
         <translation>לא / כן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>No</source>
         <translation>לא</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>Yes</source>
         <translation>כן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Low / Medium / High</source>
         <translation>נמוך / בינוני / גבוה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Low</source>
         <translation>נמוך</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Medium</source>
         <translation>בינוני</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>High</source>
         <translation>גבוה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>OK / Warning / Fault</source>
         <translation>בסדר / אזהרה / תקלה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>OK</source>
         <translation>אישור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>Warning</source>
         <translation>אזהרה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>Fault</source>
         <translation>תקלה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="151"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="153"/>
         <source>Show words instead of numbers. For example, when this dataset reports 1, the dashboard can show "Running" instead. Plots, alarms, and exports still use the number.</source>
         <translation>הצג מילים במקום מספרים. לדוגמה, כאשר מערך נתונים זה מדווח 1, לוח המחוונים יכול להציג "פעיל" במקום זאת. עלילות, התראות וייצוא עדיין משתמשים במספר.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="166"/>
         <source>Start From a Preset</source>
         <translation>התחל מהגדרה קבועה מראש</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="188"/>
         <source>Preset</source>
         <translation>ערכה מוגדרת</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="202"/>
-        <source>Choose a preset…</source>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="204"/>
+        <source>Choose preset…</source>
         <translation>בחר הגדרה קבועה מראש…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="217"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="219"/>
         <source>Replaces the labels below.</source>
         <translation>מחליף את התוויות למטה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="238"/>
         <source>Labels</source>
         <translation>תוויות</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="249"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="251"/>
         <source>Add Label</source>
         <translation>הוסף תווית</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="255"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="257"/>
         <source>Add a row for the next number.</source>
         <translation>הוסף שורה למספר הבא.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="282"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="284"/>
         <source>Number</source>
         <translation>מספר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="289"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="291"/>
         <source>Shown As</source>
         <translation>מוצג בתור</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="354"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="356"/>
         <source>For example, Running</source>
         <translation>לדוגמה, Running</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="367"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="369"/>
         <source>Remove this label.</source>
         <translation>הסר תווית זו.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="385"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="387"/>
         <source>No labels yet. Choose a preset or click Add Label.</source>
         <translation>אין תוויות עדיין. בחר בעיצוב מוגדר מראש או לחץ על הוסף תווית.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="398"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="400"/>
         <source>A number appears more than once. Only its first row is kept when you click Apply.</source>
         <translation>מספר מופיע יותר מפעם אחת. רק השורה הראשונה שלו נשמרת כאשר לוחצים על החל.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="400"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="402"/>
         <source>Numbers with decimals are rounded to the nearest whole number before they are matched.</source>
         <translation>מספרים עם עשרוניות מעוגלים למספר שלם הקרוב ביותר לפני התאמתם.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="413"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="415"/>
         <source>Other Numbers</source>
         <translation>מספרים אחרים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="437"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="439"/>
         <source>Any number not listed</source>
         <translation>כל מספר שלא מופיע ברשימה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="447"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="449"/>
         <source>Leave empty to show the number</source>
         <translation>השאר ריק כדי להציג את המספר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="468"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="469"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="472"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="473"/>
         <source>Discard changes.</source>
         <translation>ביטול השינויים.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="480"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="482"/>
         <source>Apply</source>
         <translation>החל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="484"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="486"/>
         <source>Save the labels to this dataset.</source>
         <translation>שמירת התוויות למערך הנתונים זה.</translation>
     </message>
@@ -31667,33 +31969,33 @@ Add absolute addresses above to poll the controller.</source>
     <name>Waterfall</name>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="226"/>
-        <source>Show Colorbar</source>
+        <source>Show colorbar</source>
         <translation>הצג סרגל צבעים</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="233"/>
-        <source>Show Axes &amp; Grid</source>
+        <source>Show axes &amp; grid</source>
         <translation>הצג צירים ורשת</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="246"/>
-        <source>Show Crosshair</source>
-        <translation>הצג כוונת</translation>
+        <source>Show crosshair</source>
+        <translation>הצג קו חציית</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="253"/>
-        <source>Show Frequency Markers</source>
+        <source>Show frequency markers</source>
         <translation>הצג סמני תדר</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="271"/>
-        <source>Record Audio</source>
-        <translation>הקלטת אודיו</translation>
+        <source>Record audio</source>
+        <translation>הקלט אודיו</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="285"/>
-        <source>Open Recordings Folder</source>
-        <translation>פתח תיקיית הקלטות</translation>
+        <source>Open recordings folder</source>
+        <translation>פתיחת תיקיית הקלטות</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="301"/>
@@ -31727,157 +32029,157 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Welcome</name>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="458"/>
         <source>Demo data</source>
         <translation>נתונים דמו</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="458"/>
         <source>Not connected</source>
         <translation>לא מחובר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="474"/>
-        <source>Motor Speed (rpm)</source>
-        <translation>מהירות מנוע (סל"ד)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="493"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="494"/>
         <source>Setpoint</source>
         <translation>נקודת ייחוס</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="505"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="506"/>
         <source>Measured</source>
         <translation>נמדד</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="626"/>
-        <source>rpm</source>
-        <translation>סל"ד</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="475"/>
+        <source>Motor Speed (RPM)</source>
+        <translation>מהירות מנוע (RPM)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="628"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="627"/>
+        <source>RPM</source>
+        <translation>RPM</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="629"/>
         <source>Speed</source>
         <translation>מהירות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="633"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
         <source>A</source>
         <translation>A</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="635"/>
         <source>Phase Current</source>
         <translation>זרם פאזה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="686"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="687"/>
         <source>Checking your trial…</source>
         <translation>בדיקת הניסיון שלך…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="689"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="690"/>
         <source>Your trial has ended</source>
         <translation>תקופת הניסיון שלך הסתיימה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="692"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="693"/>
         <source>Welcome to %1</source>
         <translation>ברוכים הבאים ל-%1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="694"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
         <source>Last day of your trial</source>
         <translation>יום אחרון של הניסיון שלך</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="696"/>
         <source>%1 days left in your trial</source>
         <translation>נותרו %1 ימים בניסיון שלך</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="708"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="709"/>
         <source>One moment while %1 confirms this version's trial.</source>
         <translation>רגע אחד בזמן ש-%1 מאשרת את הניסיון של גרסה זו</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="711"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="712"/>
         <source>%1 still opens, but it no longer connects to a device.</source>
         <translation>%1 עדיין נפתח, אך הוא כבר לא מתחבר להתקן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="714"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="715"/>
         <source>Every feature stays unlocked until the trial ends. A license keeps it that way.</source>
         <translation>כל התכונות נשארות פתוחות עד שהניסיון מסתיים. רישיון שומר על זה כך</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="717"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="718"/>
         <source>See what your device is sending, live. Try every feature free for %1 days.</source>
         <translation>ראה מה ההתקן שלך שולח, בזמן אמת. נסה כל תכונה בחינם למשך %1 ימים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="731"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
         <source>Everything is unlocked</source>
         <translation>הכל פתוח</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="733"/>
         <source>Every driver, widget and export, with nothing held back.</source>
         <translation>כל נהג, widget וייצוא, ללא שום דבר מוחזק בחזרה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="736"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
         <source>No account, no card</source>
         <translation>ללא חשבון, ללא כרטיס</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="738"/>
         <source>The trial starts on this computer with one click.</source>
         <translation>הניסיון מתחיל במחשב זה בלחיצה אחת.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="741"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
         <source>Open source at the core</source>
         <translation>קוד פתוח בליבה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="743"/>
         <source>The GPLv3 edition is always free to build from source.</source>
         <translation>מהדורת GPLv3 תמיד חינמית לבנייה מקוד מקור.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="783"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="784"/>
         <source>Day %1 of %2</source>
         <translation>יום %1 מתוך %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="792"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="793"/>
         <source>Personal, non-commercial use</source>
         <translation>שימוש אישי, לא מסחרי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="803"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="804"/>
         <source>When the trial ends</source>
         <translation>כאשר הניסיון מסתיים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="813"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="814"/>
         <source>Play back recorded files</source>
         <translation>השמעה חוזרת של קבצים מוקלטים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="817"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="818"/>
         <source>Open and edit projects</source>
         <translation>פתיחה ועריכה של פרויקטים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="822"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
         <source>Connect to a device</source>
         <translation>התחברות להתקן</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="824"/>
         <source>Needs a license, or the GPLv3 edition built from source.</source>
         <translation>דורש רישיון, או מהדורת GPLv3 שנבנתה מקוד מקור.</translation>
     </message>
@@ -32270,42 +32572,42 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>WorkspaceDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="52"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="54"/>
         <source>Edit Workspace</source>
         <translation>עריכת סביבת עבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="53"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="55"/>
         <source>New Workspace</source>
         <translation>סביבת עבודה חדשה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="177"/>
-        <source>Name:</source>
-        <translation>שם:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="186"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="190"/>
         <source>My Workspace</source>
         <translation>סביבת העבודה שלי</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="201"/>
-        <source>Select widgets to include:</source>
-        <translation>בחירת ווידג'טים לכלול:</translation>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="179"/>
+        <source>Name</source>
+        <translation>שם</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="209"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="204"/>
+        <source>Select widgets to include</source>
+        <translation>בחר Widgets להכללה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="215"/>
         <source>Filter widgets…</source>
         <translation>סנן Widgets…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="319"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="329"/>
         <source>Cancel</source>
         <translation>ביטול</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="326"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="340"/>
         <source>OK</source>
         <translation>אישור</translation>
     </message>
@@ -32326,6 +32628,11 @@ Add absolute addresses above to poll the controller.</source>
         <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="41"/>
         <source>Add a sub-folder inside this folder</source>
         <translation>הוסף תת-תיקייה בתוך תיקייה זו</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="42"/>
+        <source>This folder is empty. Use the buttons above to add a workspace or sub-folder.</source>
+        <translation>התיקייה ריקה. השתמש בכפתורים למעלה כדי להוסיף סביבת עבודה או תת-תיקייה.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="36"/>
@@ -32367,11 +32674,6 @@ Add absolute addresses above to poll the controller.</source>
         <source>Contents</source>
         <translation>תוכן</translation>
     </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="42"/>
-        <source>This folder is empty. Use the toolbar to add a workspace or sub-folder.</source>
-        <translation>תיקייה זו ריקה. השתמש בסרגל הכלים כדי להוסיף סביבת עבודה או תת-תיקייה.</translation>
-    </message>
 </context>
 <context>
     <name>WorkspaceView</name>
@@ -32381,133 +32683,133 @@ Add absolute addresses above to poll the controller.</source>
         <translation>סביבת עבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="125"/>
-        <source>Add Widget</source>
-        <translation>הוסף Widget</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="126"/>
         <source>Add widget to workspace</source>
         <translation>הוסף widget לסביבת העבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="136"/>
         <source>Move Up</source>
         <translation>העבר למעלה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="137"/>
         <source>Move workspace up</source>
         <translation>העבר סביבת עבודה למעלה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="146"/>
         <source>Move Down</source>
         <translation>העבר למטה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="147"/>
         <source>Move workspace down</source>
         <translation>העבר מרחב עבודה למטה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="162"/>
-        <source>Change Icon</source>
-        <translation>שנה סמל</translation>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="125"/>
+        <source>Add Widget…</source>
+        <translation>הוסף Widget…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="156"/>
+        <source>Change Icon…</source>
+        <translation>שנה סמל…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="157"/>
         <source>Change workspace icon</source>
         <translation>שנה סמל מרחב עבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="179"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="171"/>
         <source>Rename</source>
         <translation>שנה שם</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="181"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="172"/>
         <source>Rename workspace</source>
         <translation>שנה שם סביבת עבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="180"/>
         <source>Delete</source>
         <translation>מחק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="192"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="181"/>
         <source>Delete workspace</source>
         <translation>מחק סביבת עבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="214"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="222"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="203"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="211"/>
         <source>Group</source>
         <translation>קבוצה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="215"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="223"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="212"/>
         <source>Widget</source>
         <translation>Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="216"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="205"/>
         <source>Display Title</source>
         <translation>הצג כותרת</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="217"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="206"/>
         <source>Freeze Title</source>
         <translation>הקפא כותרת</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="218"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="224"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="207"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="213"/>
         <source>Type</source>
         <translation>סוג</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="268"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="384"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="257"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="373"/>
         <source>(unknown)</source>
         <translation>(לא ידוע)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="286"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="275"/>
         <source>(group widget)</source>
         <translation>(widget קבוצה)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="346"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="335"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="337"/>
         <source>Title Bar</source>
         <translation>סרגל כותרת</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="346"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="335"/>
         <source>Painted Title</source>
         <translation>כותרת מצוירת</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="347"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="336"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="337"/>
         <source>Hidden</source>
         <translation>מוסתר</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="347"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="336"/>
         <source>Title Bar + Painted</source>
         <translation>סרגל כותרת + כותרת מצוירת</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="414"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="403"/>
         <source>Remove widget from workspace</source>
         <translation>הסר widget ממרחב העבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="434"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="423"/>
         <source>No widgets in this workspace.</source>
         <translation>אין widgets במרחב עבודה זה.</translation>
     </message>
@@ -32520,102 +32822,102 @@ Add absolute addresses above to poll the controller.</source>
         <translation>מרחבי עבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="124"/>
         <source>Add Folder</source>
         <translation>הוסף תיקייה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="125"/>
         <source>Add a top-level folder</source>
         <translation>הוסף תיקייה ברמה העליונה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="157"/>
         <source>Customize</source>
         <translation>התאמה אישית</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="158"/>
         <source>Edit workspaces manually</source>
         <translation>ערוך מרחבי עבודה באופן ידני</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="136"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="133"/>
         <source>Add Workspace</source>
         <translation>הוסף מרחב עבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="134"/>
         <source>Add workspace</source>
         <translation>הוסף מרחב עבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="179"/>
-        <source>Cleanup</source>
-        <translation>נקה</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="182"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="172"/>
         <source>Remove %1 widget reference(s) whose target group or dataset no longer exists</source>
         <translation>הסר %1 הפניות לווידג'טים שקבוצת היעד או מערך הנתונים שלהם אינם קיימים עוד</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="175"/>
         <source>No stale widget references in any workspace</source>
         <translation>אין הפניות מיושנות לווידג'טים באף מרחב עבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="228"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="218"/>
         <source>Profiles</source>
         <translation>פרופילים</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="241"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="231"/>
         <source>A profile lists the folders an operator sees; a project with two or more asks which one to show when it opens.</source>
         <translation>פרופיל מפרט את התיקיות שמפעיל רואה; פרויקט עם שניים או יותר שואל איזה להציג בעת פתיחה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="142"/>
         <source>Add Profile</source>
         <translation>הוסף פרופיל</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="143"/>
         <source>Add a workspace profile</source>
         <translation>הוסף פרופיל מרחב עבודה</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="288"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="170"/>
+        <source>Clean Up</source>
+        <translation>ניקוי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="277"/>
         <source>Rename</source>
         <translation>שנה שם</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="297"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="284"/>
         <source>Delete</source>
         <translation>מחק</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="299"/>
         <source>Title</source>
         <translation>כותרת</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="314"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="300"/>
         <source>Contents</source>
         <translation>תוכן</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="409"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="395"/>
         <source>This project has no groups to show yet. Add a group with widgets to fill the workspaces.</source>
         <translation>לפרויקט זה אין קבוצות להצגה כרגע. הוסף קבוצה עם ווידג'טים כדי למלא סביבות עבודה.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="407"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="393"/>
         <source>No workspaces. Add one with the toolbar above, or reset to the auto layout.</source>
         <translation>אין סביבות עבודה. הוסף אחת באמצעות סרגל הכלים למעלה, או אפס לפריסה אוטומטית.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="415"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="401"/>
         <source>Reset to Auto Layout</source>
         <translation>אפס לפריסה אוטומטית</translation>
     </message>

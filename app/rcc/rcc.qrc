@@ -426,6 +426,20 @@
         <file>themes/millennium-dark.json</file>
         <file>themes/millennium.json</file>
         <file>themes/starliner.json</file>
+        <file>themes/widgets/check-accent.svg</file>
+        <file>themes/widgets/chevron-right-accent.svg</file>
+        <file>themes/widgets/dark/check.svg</file>
+        <file>themes/widgets/dark/chevron-down.svg</file>
+        <file>themes/widgets/dark/chevron-right.svg</file>
+        <file>themes/widgets/dark/spin-down.svg</file>
+        <file>themes/widgets/dark/spin-up.svg</file>
+        <file>themes/widgets/dash-accent.svg</file>
+        <file>themes/widgets/light/check.svg</file>
+        <file>themes/widgets/light/chevron-down.svg</file>
+        <file>themes/widgets/light/chevron-right.svg</file>
+        <file>themes/widgets/light/spin-down.svg</file>
+        <file>themes/widgets/light/spin-up.svg</file>
+        <file>themes/widgets/widgets.qss</file>
         <file>vendor/highlight-github-dark.min.css</file>
         <file>vendor/highlight-github.min.css</file>
         <file>vendor/highlight.LICENSE</file>

@@ -42,7 +42,7 @@ TabButton {
     anchors {
       leftMargin: 2
       rightMargin: 2
-      bottomMargin: -1
+      bottomMargin: 4
       left: parent.left
       right: parent.right
       bottom: parent.bottom
@@ -58,7 +58,7 @@ TabButton {
     anchors {
       leftMargin: 4
       rightMargin: 4
-      bottomMargin: 1
+      bottomMargin: 6
       left: parent.left
       right: parent.right
       bottom: parent.bottom

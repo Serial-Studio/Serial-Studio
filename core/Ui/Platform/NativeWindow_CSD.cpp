@@ -356,6 +356,14 @@ NativeWindow::NativeWindow(QObject* parent)
 }
 
 /**
+ * @brief Windows and Linux keep a scroll bar visible whenever the content overflows.
+ */
+bool NativeWindow::overlayScrollBars() const
+{
+  return false;
+}
+
+/**
  * @brief Always true here: Windows (10 and 11) and Linux can all draw the custom CSD chrome.
  */
 bool NativeWindow::csdAvailable() const
@@ -454,11 +462,19 @@ void NativeWindow::bringAllToFront() {}
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Returns the height of the title bar in pixels.
+ * @brief Returns the caption height the QML content must keep clear: zero unless the window runs
+ *        its content under an overlay caption.
  */
 int NativeWindow::titlebarHeight(QObject* window)
 {
-  (void)window;
+  auto* w = qobject_cast<QWindow*>(window);
+  if (!w || !m_csdEnabled)
+    return 0;
+
+  auto* decorator = s_decorators.value(w, nullptr);
+  if (decorator && decorator->captionOverlay())
+    return decorator->titleBarHeight();
+
   return 0;
 }
 
@@ -475,7 +491,7 @@ int NativeWindow::frameTopInset(QObject* window)
     return 0;
 
   if (auto* decorator = s_decorators.value(w, nullptr))
-    return decorator->titleBarHeight();
+    return decorator->captionOverlay() ? 0 : decorator->titleBarHeight();
 
   return CSD::TitleBarHeight;
 }

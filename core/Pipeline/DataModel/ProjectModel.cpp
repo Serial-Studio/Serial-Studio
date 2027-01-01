@@ -746,12 +746,14 @@ void DataModel::ProjectModel::setupExternalConnections()
     });
 
   connect(&AppState::instance(), &AppState::operationModeChanged, this, [this] {
-    const auto opMode = AppState::instance().operationMode();
-    if (opMode == SerialStudio::ProjectFile)
-      m_workspaces.clearSessionWorkspaces();
-    else
+    if (AppState::instance().operationMode() != SerialStudio::ProjectFile) {
       m_workspaces.rebuildSessionWorkspaces();
+      Q_EMIT activeWorkspacesChanged();
+      return;
+    }
 
+    m_workspaces.enterProjectMode();
+    Q_EMIT editorWorkspacesChanged();
     Q_EMIT activeWorkspacesChanged();
   });
 

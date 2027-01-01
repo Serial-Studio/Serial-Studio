@@ -264,7 +264,7 @@ Popup {
             implicitHeight: 26
             Layout.fillWidth: true
             visible: pinRow.renaming
-            placeholderText: qsTr("Pin name") + "..."
+            placeholderText: qsTr("Pin name…")
             onVisibleChanged: {
               if (visible) {
                 text = pinRow.modelData.title

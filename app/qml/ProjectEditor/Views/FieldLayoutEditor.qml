@@ -479,7 +479,7 @@ Item {
       }
 
       Label {
-        text: qsTr("Sample frame:")
+        text: qsTr("Sample frame")
         font: Cpp_Misc_CommonFonts.uiFont
         Layout.alignment: Qt.AlignVCenter
       }

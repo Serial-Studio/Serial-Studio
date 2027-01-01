@@ -88,7 +88,7 @@ Item {
   //
   // Tooltip
   //
-  ToolTip.delay: 500
+  ToolTip.delay: 700
   ToolTip.visible: root.hovered && ToolTip.text !== ""
 
   //

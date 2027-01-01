@@ -65,8 +65,8 @@ Item {
     // Mode selector
     //
     Label {
+      text: qsTr("Mode")
       enabled: app.ioEnabled
-      text: qsTr("Mode") + ":"
       opacity: enabled ? 1 : 0.5
     } Widgets.Combo {
       id: modeCombo
@@ -100,8 +100,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Executable")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Executable") + ":"
       visible: modeCombo.currentIndex === 0
     } RowLayout {
       spacing: 4
@@ -136,7 +136,7 @@ Item {
       Widgets.PushButton {
         objectName: "setup.process.browseExecutable"
 
-        text: qsTr("Browse")
+        text: qsTr("Browse…")
         enabled: app.ioEnabled
         opacity: enabled ? 1 : 0.5
         onClicked: Cpp_IO_Process.browseExecutable()
@@ -148,8 +148,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Arguments")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Arguments") + ":"
       visible: modeCombo.currentIndex === 0
     } Widgets.LineField {
       id: argsField
@@ -182,8 +182,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Working Dir")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Working Dir") + ":"
       visible: modeCombo.currentIndex === 0
     } RowLayout {
       spacing: 4
@@ -218,7 +218,7 @@ Item {
       Widgets.PushButton {
         objectName: "setup.process.browseWorkingDir"
 
-        text: qsTr("Browse")
+        text: qsTr("Browse…")
         enabled: app.ioEnabled
         opacity: enabled ? 1 : 0.5
         onClicked: Cpp_IO_Process.browseWorkingDir()
@@ -232,8 +232,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Pipe Path")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Pipe Path") + ":"
       visible: modeCombo.currentIndex === 1
     } RowLayout {
       spacing: 4
@@ -270,7 +270,7 @@ Item {
       Widgets.PushButton {
         objectName: "setup.process.browsePipePath"
 
-        text: qsTr("Browse")
+        text: qsTr("Browse…")
         enabled: app.ioEnabled
         opacity: enabled ? 1 : 0.5
         onClicked: Cpp_IO_Process.browsePipePath()

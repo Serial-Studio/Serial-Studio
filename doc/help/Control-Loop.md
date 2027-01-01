@@ -17,7 +17,7 @@ The Control Loop is free; nothing in it checks a license. Three things a script 
 
 It was previously called the Control Script, and the API keeps that name (`controlScript.*` commands).
 
-It automates a device you have **already set up and connected**. It isn't the place to create or connect a device, so choose the Connection, the device, and its settings in the Device Setup pane first.
+It automates a device you have **already set up and connected**. It isn't the place to create or connect a device, so choose the Connection, the device, and its settings in the Setup pane first.
 
 A project has one Control Loop. If the project has several devices, the calls that talk to a device take an optional `{ sourceId: n }`, and the default is source 0.
 

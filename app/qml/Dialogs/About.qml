@@ -41,268 +41,242 @@ Widgets.SmartDialog {
   readonly property string buildIdentity: root.appName + " " + Cpp_AppVersion + " ("
                                           + (Cpp_AppCommit !== "" ? Cpp_AppCommit : buildTag)
                                           + ")"
+  readonly property bool licensed: Cpp_CommercialBuild && Cpp_Licensing_Polar.isActivated
 
   //
   // Window options
   //
+  preferredWidth: 420
   title: qsTr("About")
-
-  //
-  // Direct CSD size hints (bypasses Page implicit-size propagation)
-  //
-  preferredWidth: layout.implicitWidth
   preferredHeight: layout.implicitHeight
 
   //
   // Window controls
   //
-  dialogContent: ColumnLayout {
-    id: layout
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: layout.implicitHeight
 
-    spacing: 4
-    anchors.centerIn: parent
+    ColumnLayout {
+      id: layout
 
+      spacing: 0
+      anchors.fill: parent
+
+      //
+      // Identity: logo, name, version and license status
+      //
       RowLayout {
-        id: _logo
-
-        spacing: 8
+        spacing: 16
+        Layout.topMargin: 4
         Layout.fillWidth: true
 
-        Item {
-          Layout.minimumWidth: 144
-          Layout.maximumWidth: 144
-          Layout.minimumHeight: 144
-          Layout.maximumHeight: 144
+        Image {
+          mipmap: true
+          smooth: true
+          Layout.preferredWidth: 72
+          Layout.preferredHeight: 72
+          sourceSize: Qt.size(144, 144)
           Layout.alignment: Qt.AlignVCenter
-
-          Image {
-            mipmap: true
-            smooth: true
-            sourceSize.width: 128
-            anchors.centerIn: parent
-            source: Qt.platform.os === "osx" ? "qrc:/logo/icon-macOS.png" :
-                                               "qrc:/logo/icon.svg"
-          }
+          source: Qt.platform.os === "osx" ? "qrc:/logo/icon-macOS.png" :
+                                             "qrc:/logo/icon.svg"
         }
 
         ColumnLayout {
-          spacing: 0
+          spacing: 4
           Layout.fillWidth: true
           Layout.alignment: Qt.AlignVCenter
 
           Label {
-            rightPadding: 16
             text: root.appName
-            font: Cpp_Misc_CommonFonts.customUiFont(2, true)
+            Layout.fillWidth: true
+            elide: Label.ElideRight
+            color: Cpp_ThemeManager.colors["text"]
+            font: Cpp_Misc_CommonFonts.customUiFont(1.7, true)
           }
 
-          Item {
-            implicitHeight: 2
-          }
+          RowLayout {
+            spacing: 8
+            Layout.fillWidth: true
 
-          Label {
-            id: _version
+            Label {
+              text: qsTr("Version %1").arg(Cpp_AppVersion)
+              color: Cpp_ThemeManager.colors["placeholder_text"]
+              font: Cpp_Misc_CommonFonts.customUiFont(1.08, false)
+            }
 
-            opacity: 0.8
-            font: Cpp_Misc_CommonFonts.customUiFont(1.5, false)
-            text: qsTr("Version %1 (%2)").arg(Cpp_AppVersion).arg(root.buildTag)
+            Rectangle {
+              id: _build
 
-            ToolTip.delay: 500
-            ToolTip.visible: _versionMouse.containsMouse
-            ToolTip.text: qsTr("Click to copy build identity")
+              border.width: 1
+              color: "transparent"
+              radius: height / 2
+              implicitHeight: 22
+              implicitWidth: _buildLabel.implicitWidth + 18
+              border.color: Cpp_ThemeManager.colors["groupbox_border"]
 
-            MouseArea {
-              id: _versionMouse
+              ToolTip.delay: 700
+              ToolTip.visible: _buildMouse.containsMouse
+              ToolTip.text: qsTr("Click to copy build identity")
 
-              hoverEnabled: true
-              anchors.fill: parent
-              cursorShape: Qt.PointingHandCursor
-              onClicked: Cpp_Misc_Utilities.copyText(root.buildIdentity)
+              Label {
+                id: _buildLabel
+
+                anchors.centerIn: parent
+                color: Cpp_ThemeManager.colors["placeholder_text"]
+                font: Cpp_Misc_CommonFonts.customMonoFont(0.85, false)
+                text: _copied.running ? qsTr("Copied") : root.buildTag
+              }
+
+              Timer {
+                id: _copied
+
+                interval: 1500
+              }
+
+              MouseArea {
+                id: _buildMouse
+
+                hoverEnabled: true
+                anchors.fill: parent
+                cursorShape: Qt.PointingHandCursor
+                onClicked: {
+                  Cpp_Misc_Utilities.copyText(root.buildIdentity)
+                  _copied.restart()
+                }
+              }
+            }
+
+            Item {
+              Layout.fillWidth: true
             }
           }
 
-          Item {
-            implicitHeight: 4
-          }
+          RowLayout {
+            spacing: 6
+            Layout.topMargin: 2
+            Layout.fillWidth: true
 
-          Label {
-            opacity: 0.8
-            text: qsTr("Copyright © %1 %2").arg(root.year).arg(Cpp_AppOrganization)
-          }
+            Label {
+              Layout.fillWidth: true
+              elide: Label.ElideRight
+              color: Cpp_ThemeManager.colors["placeholder_text"]
+              text: {
+                if (!Cpp_CommercialBuild)
+                  return qsTr("GPLv3 edition")
 
-          Label {
-            opacity: 0.8
-            visible: Cpp_CommercialBuild
-            text: qsTr("All Rights Reserved")
+                return root.licensed ? qsTr("Licensed for commercial use")
+                                     : qsTr("Personal and evaluation use only")
+              }
+            }
           }
         }
       }
 
       //
-      // GPLv3 License label for Qt open source build
+      // This copy: license and updates
+      //
+      Widgets.ActionGroup {
+        Layout.topMargin: 22
+
+        Widgets.ActionRow {
+          objectName: "about.manageLicense"
+
+          text: qsTr("Manage License")
+          onClicked: app.showLicenseDialog()
+          visible: Cpp_CommercialBuild && !app.runtimeMode
+        }
+
+        Widgets.ActionRow {
+          objectName: "about.donate"
+
+          text: qsTr("Donate")
+          visible: !app.proVersion
+          onClicked: donateDialog.activate()
+        }
+
+        Widgets.ActionRow {
+          objectName: "about.checkForUpdates"
+
+          last: true
+          text: qsTr("Check for Updates")
+          onClicked: app.checkForUpdates()
+        }
+      }
+
+      //
+      // The project: links, credits and the benchmark
+      //
+      Widgets.ActionGroup {
+        Layout.topMargin: 12
+
+        Widgets.ActionRow {
+          objectName: "about.website"
+
+          text: qsTr("Website")
+          onClicked: Qt.openUrlExternally("https://serial-studio.com/")
+        }
+
+        Widgets.ActionRow {
+          objectName: "about.reportBug"
+
+          text: qsTr("Report Bug")
+          onClicked: Qt.openUrlExternally("https://github.com/Serial-Studio/Serial-Studio/issues")
+        }
+
+        Widgets.ActionRow {
+          objectName: "about.licenseAgreement"
+
+          last: app.runtimeMode
+          text: qsTr("License Agreement")
+          onClicked: Qt.openUrlExternally("https://github.com/Serial-Studio/Serial-Studio/blob/master/LICENSE.md")
+        }
+
+        Widgets.ActionRow {
+          objectName: "about.acknowledgements"
+
+          visible: !app.runtimeMode
+          text: qsTr("Acknowledgements")
+          onClicked: app.showAcknowledgements()
+        }
+
+        Widgets.ActionRow {
+          objectName: "about.benchmark"
+
+          last: true
+          text: qsTr("Benchmark")
+          visible: !app.runtimeMode
+          onClicked: app.showBenchmarkDialog()
+          detail: qsTr("Measure how many frames per second this computer can process.")
+        }
+      }
+
+      //
+      // Legal notice
       //
       Label {
-        opacity: 0.8
+        lineHeight: 1.15
+        Layout.topMargin: 18
         Layout.fillWidth: true
-        Layout.minimumWidth: 360
-        visible: !Cpp_CommercialBuild
-        Layout.maximumWidth: _logo.implicitWidth
-        wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-        text: qsTr("%1 is free software: you can redistribute it and/or modify " +
-                   "it under the terms of the GNU General Public License as " +
-                   "published by the Free Software Foundation; either version " +
-                   "3 of the License, or (at your option) any later version.\n\n" +
-                   "%1 is distributed in the hope that it will be useful, but " +
-                   "WITHOUT ANY WARRANTY; without even the implied warranty of " +
-                   "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. " +
-                   "See the GNU General Public License for more details.").arg(Cpp_AppName)
+        wrapMode: Label.WordWrap
+        color: Cpp_ThemeManager.colors["placeholder_text"]
+        font: Cpp_Misc_CommonFonts.customUiFont(0.88, false)
+        text: Cpp_CommercialBuild
+              ? qsTr("Provided as is, without warranty of any kind.")
+              : qsTr("Free software under the GNU General Public License, version 3 or later. Distributed without any warranty.")
       }
 
-      //
-      // License label for activated commercial-build
-      //
       Label {
-        opacity: 0.8
+        Layout.topMargin: 4
         Layout.fillWidth: true
-        Layout.maximumWidth: _logo.implicitWidth
-        wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-        visible: Cpp_CommercialBuild && Cpp_Licensing_Polar.isActivated
-        text: qsTr("This configuration is licensed for commercial and proprietary use. " +
-                   "It may be used in closed-source and commercial applications, " +
-                   "subject to the terms of the commercial license.")
-      }
-
-      //
-      // License label for non-activated commercial-build
-      //
-      Label {
-        opacity: 0.8
-        Layout.fillWidth: true
-        Layout.maximumWidth: _logo.implicitWidth
-        wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-        visible: Cpp_CommercialBuild && !Cpp_Licensing_Polar.isActivated
-        text: qsTr("This configuration is for personal and evaluation purposes only. " +
-                   "Commercial use is prohibited unless a valid commercial " +
-                   "license is activated.")
-      }
-
-      //
-      // License label for all commercial builds
-      //
-      Label {
-        opacity: 0.7
-        Layout.fillWidth: true
-        visible: Cpp_CommercialBuild
-        Layout.maximumWidth: _logo.implicitWidth
-        wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-        text: qsTr("This software is provided 'as is' without warranty of " +
-                   "any kind, express or implied, including but not limited " +
-                   "to the warranties of merchantability or fitness for a " +
-                   "particular purpose. In no event shall the author be " +
-                   "liable for any damages arising from the use of this " +
-                   "software.")
-      }
-
-      //
-      // Spacer
-      //
-      Item {
-        implicitHeight: 8
-      }
-
-      //
-      // License management
-      //
-      Widgets.PushButton {
-        Layout.fillWidth: true
-        enabled: !app.runtimeMode
-        text: qsTr("Manage License")
-        onClicked: app.showLicenseDialog()
-        visible: Cpp_CommercialBuild && !app.runtimeMode
-      }
-
-      //
-      // Donate button (free & GPL3)
-      //
-      Widgets.PushButton {
-        text: qsTr("Donate")
-        Layout.fillWidth: true
-        visible: !app.proVersion
-        onClicked: donateDialog.activate()
-      }
-
-      //
-      // Check for updates
-      //
-      Widgets.PushButton {
-        Layout.fillWidth: true
-        text: qsTr("Check for Updates")
-        onClicked: app.checkForUpdates()
-      }
-
-      //
-      // License Agreement
-      //
-      Widgets.PushButton {
-        Layout.fillWidth: true
-        text: qsTr("License Agreement")
-        onClicked: Qt.openUrlExternally("https://github.com/Serial-Studio/Serial-Studio/blob/master/LICENSE.md")
-      }
-
-      //
-      // Report bug
-      //
-      Widgets.PushButton {
-        Layout.fillWidth: true
-        text: qsTr("Report Bug")
-        onClicked: Qt.openUrlExternally("https://github.com/Serial-Studio/Serial-Studio/issues")
-      }
-
-      //
-      // Acknowledgements
-      //
-      Widgets.PushButton {
-        Layout.fillWidth: true
-        enabled: !app.runtimeMode
-        visible: !app.runtimeMode
-        text: qsTr("Acknowledgements")
-        onClicked: app.showAcknowledgements()
-      }
-
-      //
-      // Hotpath benchmark
-      //
-      Widgets.PushButton {
-        Layout.fillWidth: true
-        text: qsTr("Benchmark")
-        enabled: !app.runtimeMode
-        visible: !app.runtimeMode
-        onClicked: app.showBenchmarkDialog()
-      }
-
-      //
-      // Website
-      //
-      Widgets.PushButton {
-        text: qsTr("Website")
-        Layout.fillWidth: true
-        onClicked: Qt.openUrlExternally("https://serial-studio.com/")
-      }
-
-      //
-      // Spacer
-      //
-      Item {
-        implicitHeight: 8
-      }
-
-      //
-      // Close button
-      //
-      Widgets.PushButton {
-        text: qsTr("Close")
-        Layout.fillWidth: true
-        onClicked: root.close()
+        wrapMode: Label.WordWrap
+        color: Cpp_ThemeManager.colors["placeholder_text"]
+        font: Cpp_Misc_CommonFonts.customUiFont(0.88, false)
+        text: Cpp_CommercialBuild
+              ? qsTr("Copyright © %1 %2").arg(root.year).arg(Cpp_AppOrganization)
+                + ". " + qsTr("All Rights Reserved")
+              : qsTr("Copyright © %1 %2").arg(root.year).arg(Cpp_AppOrganization)
       }
     }
+  }
 }

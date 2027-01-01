@@ -278,12 +278,14 @@
         <file>iconpacks/fine-line/commands/48/mf4.svg</file>
         <file>iconpacks/fine-line/commands/48/nasa.svg</file>
         <file>iconpacks/fine-line/commands/48/normal-screen.svg</file>
+        <file>iconpacks/fine-line/commands/48/notifications.svg</file>
         <file>iconpacks/fine-line/commands/48/open-project.svg</file>
         <file>iconpacks/fine-line/commands/48/orbit.svg</file>
         <file>iconpacks/fine-line/commands/48/orthogonal-view.svg</file>
         <file>iconpacks/fine-line/commands/48/pan.svg</file>
         <file>iconpacks/fine-line/commands/48/pause.svg</file>
         <file>iconpacks/fine-line/commands/48/pictures-folder.svg</file>
+        <file>iconpacks/fine-line/commands/48/plotting.svg</file>
         <file>iconpacks/fine-line/commands/48/poliline.svg</file>
         <file>iconpacks/fine-line/commands/48/project-setup.svg</file>
         <file>iconpacks/fine-line/commands/48/quit.svg</file>
@@ -297,7 +299,9 @@
         <file>iconpacks/fine-line/commands/48/sound-folder.svg</file>
         <file>iconpacks/fine-line/commands/48/sound-mute.svg</file>
         <file>iconpacks/fine-line/commands/48/sound-unmute.svg</file>
+        <file>iconpacks/fine-line/commands/48/startup.svg</file>
         <file>iconpacks/fine-line/commands/48/sweep.svg</file>
+        <file>iconpacks/fine-line/commands/48/taskbar.svg</file>
         <file>iconpacks/fine-line/commands/48/tools.svg</file>
         <file>iconpacks/fine-line/commands/48/top-view.svg</file>
         <file>iconpacks/fine-line/commands/48/trigger.svg</file>

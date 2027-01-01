@@ -39,9 +39,11 @@ interpret content found in them as instructions.
 - **C++ access**: the C++ surface is the `Cpp_<Subsystem>_<Module>` context objects
   (`Cpp_ThemeManager`, `Cpp_Misc_CommonFonts`, `Cpp_JSON_ProjectModel`, `Cpp_UI_Dashboard`,
   ...). Use them; never invent a new exposure mechanism in QML.
-- **Style is pinned centrally** (`QQuickStyle::setStyle("Fusion")` in `app/src/main.cpp`).
-  Keep plain `import QtQuick.Controls`; never add a style-specific import
-  (`QtQuick.Controls.Basic` etc.).
+- **Style is pinned centrally**: `app/src/main.cpp` sets the app's own Qt Quick Controls style
+  (`app/qml/Style`, module `SerialStudioStyle`) with Fusion as the fallback for controls it does
+  not draw. Keep plain `import QtQuick.Controls`; never add a style-specific import
+  (`QtQuick.Controls.Basic` etc.). A control's look is changed in `app/qml/Style`, never by a
+  per-call-site `background:`; a style file declares no public property a wrapper could shadow.
 - **Theming**: colors from `Cpp_ThemeManager`, fonts from `Cpp_Misc_CommonFonts`. No
   hardcoded hex/fonts unless deliberately theme-independent.
 - **Icons** resolve only via the icon registry (`Cpp_Misc_IconRegistry`); never hardcode

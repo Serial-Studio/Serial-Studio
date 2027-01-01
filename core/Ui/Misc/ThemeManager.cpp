@@ -22,10 +22,12 @@
 #include "ThemeManager.h"
 
 #include <QDebug>
+#include <QFile>
 #include <QFontDatabase>
 #include <QGuiApplication>
 #include <QJsonArray>
 #include <QPalette>
+#include <QRegularExpression>
 #include <QStyleHints>
 #include <QTimer>
 
@@ -424,8 +426,89 @@ void Misc::ThemeManager::setTheme(const int index)
     else
       qApp->styleHints()->setColorScheme(Qt::ColorScheme::Light);
 
+    applyWidgetStyleSheet();
     m_applyingTheme = false;
   });
+}
+
+//--------------------------------------------------------------------------------------------------
+// QWidget style sheet
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Resolves one placeholder of the widget style sheet template: "glyphs" names the folder
+ *        of indicator images that suits the theme, any other name is a theme colour, optionally
+ *        made lighter ("+"), darker ("-") or translucent ("/") by @p amount percent.
+ */
+QString Misc::ThemeManager::widgetStyleToken(const QString& name,
+                                             const QString& op,
+                                             const int amount) const
+{
+  if (name == QStringLiteral("glyphs"))
+    return isDarkTheme() ? QStringLiteral("dark") : QStringLiteral("light");
+
+  const auto color = getColor(name);
+  if (op == QStringLiteral("+"))
+    return color.lighter(amount).name();
+
+  if (op == QStringLiteral("-"))
+    return color.darker(amount).name();
+
+  if (op != QStringLiteral("/"))
+    return color.name();
+
+  const int alpha = qBound(0, qRound(amount * 2.55), 255);
+  return QStringLiteral("rgba(%1, %2, %3, %4)")
+    .arg(color.red())
+    .arg(color.green())
+    .arg(color.blue())
+    .arg(alpha);
+}
+
+/**
+ * @brief Fills the style sheet template for QWidget-based UI with the loaded theme's colours, so
+ *        message boxes and the other widget dialogs match the Qt Quick Controls style.
+ */
+QString Misc::ThemeManager::widgetStyleSheet() const
+{
+  QFile file(QStringLiteral(":/themes/widgets/widgets.qss"));
+  if (!file.open(QFile::ReadOnly | QFile::Text)) {
+    qWarning() << "[Theme] Cannot open the widget style sheet template";
+    return QString();
+  }
+
+  static const QRegularExpression token(QStringLiteral("@([a-z_]+)(?:([+\\-/])(\\d+))?@"));
+  const auto source = QString::fromUtf8(file.readAll());
+
+  QString sheet;
+  qsizetype copied = 0;
+  sheet.reserve(source.size());
+  auto matches = token.globalMatch(source);
+  while (matches.hasNext()) {
+    const auto match = matches.next();
+    sheet.append(QStringView(source).mid(copied, match.capturedStart() - copied));
+    sheet.append(widgetStyleToken(match.captured(1), match.captured(2), match.captured(3).toInt()));
+    copied = match.capturedEnd();
+  }
+
+  sheet.append(QStringView(source).mid(copied));
+  return sheet;
+}
+
+/**
+ * @brief Applies the widget style sheet to a QApplication through its styleSheet property, which
+ *        keeps this class free of QtWidgets; a QGuiApplication (tests, headless) has none and is
+ *        left alone. An unchanged sheet is skipped because setting one repolishes every widget.
+ */
+void Misc::ThemeManager::applyWidgetStyleSheet()
+{
+  auto* app = qApp;
+  if (!app || !app->inherits("QApplication"))
+    return;
+
+  const auto sheet = widgetStyleSheet();
+  if (app->property("styleSheet").toString() != sheet)
+    app->setProperty("styleSheet", sheet);
 }
 
 /**
@@ -474,7 +557,10 @@ void Misc::ThemeManager::loadSystemTheme()
 
   Q_EMIT themeChanged();
 
-  QTimer::singleShot(0, this, [this]() { m_applyingTheme = false; });
+  QTimer::singleShot(0, this, [this]() {
+    applyWidgetStyleSheet();
+    m_applyingTheme = false;
+  });
 }
 
 //--------------------------------------------------------------------------------------------------

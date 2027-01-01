@@ -16,7 +16,7 @@ Buy a license in the store at <https://serial-studio.com/buy>. To activate a key
 
 ### Donate
 
-Serial Studio accepts one-time PayPal donations: <https://www.paypal.com/donate?hosted_button_id=XN68J47QJKYDE>. Without an active Pro license, **About**, then **Donate** opens a dialog with a **Donate** button (the PayPal link) and a **Get Serial Studio Pro** button (the store). The About button is hidden once Pro is active.
+Serial Studio accepts one-time PayPal donations: <https://www.paypal.com/donate?hosted_button_id=XN68J47QJKYDE>. Without an active Pro license, **About**, then **Donate** opens a dialog with a **Donate with PayPal** button (the PayPal link) and a **Get Serial Studio Pro** button (the store). The About button is hidden once Pro is active.
 
 ### Contribute code
 

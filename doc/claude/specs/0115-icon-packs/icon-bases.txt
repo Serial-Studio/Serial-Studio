@@ -195,3 +195,7 @@ frequency-markers|spectrum with two marker lines on its peaks|frequency markers;
 joystick|arcade stick with a red ball, or a game controller where the style has no stick|joystick;game controller;gamepad|commands/joysticks
 select-all|lines of text inside a dashed selection frame|select all;selection;select text|code/select-all
 menu-bar|three stacked bars, the menu glyph|menu;menu bar;hamburger|commands/menu-bar
+taskbar|window with a bar along its bottom edge|navigation toolbar bottom;taskbar;show bottom panel|commands/taskbar
+rocket|rocket in flight|rocket;launch;startup|commands/startup
+line-chart|two line series with point markers|line chart;graph;plot|commands/plotting
+bell|golden bell|notification;bell;alarm|commands/notifications

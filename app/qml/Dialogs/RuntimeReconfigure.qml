@@ -22,12 +22,11 @@ Widgets.SmartDialog {
 
   objectName: "runtimeReconfigure"
 
-
   //
-  // Direct CSD size hints (bypasses Page implicit-size propagation)
+  // Fixed width; the height follows the layout
   //
-  preferredWidth: layout.implicitWidth
-  preferredHeight: layout.implicitHeight
+  preferredWidth: 480
+  preferredHeight: root.pageIndex === 0 ? summaryPage.implicitHeight : pickerPage.implicitHeight
 
   //
   // dialogMode: "failed" = auto-connect never settled; "lost" = drop mid-session.
@@ -57,90 +56,95 @@ Widgets.SmartDialog {
     }
   }
 
-  dialogContent: ColumnLayout {
-    id: layout
-
-    spacing: 12
-    anchors.centerIn: parent
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: root.preferredHeight
 
     StackLayout {
-      Layout.fillWidth: true
-      Layout.fillHeight: true
+
+      anchors.fill: parent
       currentIndex: root.pageIndex
 
       //
       // Page 0: failure / loss summary
       //
-      RowLayout {
+      ColumnLayout {
+        id: summaryPage
+
         spacing: 16
 
-        Image {
-          Layout.preferredWidth: 64
-          Layout.preferredHeight: 64
-          sourceSize: Qt.size(64, 64)
-          Layout.alignment: Qt.AlignTop
-          fillMode: Image.PreserveAspectFit
-          source: Cpp_Misc_IconRegistry.icon("notifications", "warning", 48)
+        RowLayout {
+          spacing: 14
+          Layout.fillWidth: true
+
+          Widgets.StatusMark {
+            size: 40
+            kind: "warn"
+            Layout.alignment: Qt.AlignTop
+          }
+
+          ColumnLayout {
+            spacing: 8
+            Layout.fillWidth: true
+
+            Label {
+              wrapMode: Label.Wrap
+              Layout.fillWidth: true
+              color: Cpp_ThemeManager.colors["text"]
+              font: Cpp_Misc_CommonFonts.customUiFont(1.3, true)
+              text: root.isLost
+                    ? qsTr("The connection to your device was lost.")
+                    : qsTr("Serial Studio couldn't reach your device.")
+            }
+
+            Label {
+              Layout.fillWidth: true
+              wrapMode: Text.WordWrap
+              color: Cpp_ThemeManager.colors["placeholder_text"]
+              text: root.isLost
+                    ? qsTr("Check the cable, power, and that no other application "
+                         + "has taken over the device. You can try reconnecting, "
+                         + "switch to a different device, or quit.")
+                    : qsTr("Make sure it's plugged in, powered on, and not already in use "
+                         + "by another app. You can try again, pick a different device, "
+                         + "or quit.")
+            }
+          }
         }
 
-        ColumnLayout {
-          spacing: 12
+        RowLayout {
+          spacing: 8
+          Layout.topMargin: 4
           Layout.fillWidth: true
-          Layout.fillHeight: true
 
-          Label {
-            wrapMode: Label.Wrap
-            Layout.fillWidth: true
-            font: Cpp_Misc_CommonFonts.boldUiFont
-            text: root.isLost
-                  ? qsTr("The connection to your device was lost.")
-                  : qsTr("Serial Studio couldn't reach your device.")
+          Widgets.IconButton {
+            objectName: "runtimeReconfigure.quit"
+
+            text: qsTr("Quit")
+            onClicked: app.quitApplication()
+            icon.source: "qrc:/icons/buttons/close.svg"
           }
 
-          Label {
+          Item {
             Layout.fillWidth: true
-            Layout.maximumWidth: 320
-            wrapMode: Text.WordWrap
-            font: Cpp_Misc_CommonFonts.uiFont
-            text: root.isLost
-                  ? qsTr("Check the cable, power, and that no other application "
-                       + "has taken over the device. You can try reconnecting, "
-                       + "switch to a different device, or quit.")
-                  : qsTr("Make sure it's plugged in, powered on, and not already in use "
-                       + "by another app. You can try again, pick a different device, "
-                       + "or quit.")
           }
 
-          Item { Layout.fillHeight: true }
+          Widgets.IconButton {
+            objectName: "runtimeReconfigure.pickDevice"
 
-          RowLayout {
-            spacing: 12
-            Layout.fillWidth: true
+            text: qsTr("Pick Different Device")
+            onClicked: root.pageIndex = 1
+            icon.source: "qrc:/icons/buttons/wrench.svg"
+          }
 
-            Widgets.IconButton {
-              text: qsTr("Quit")
-              font: Cpp_Misc_CommonFonts.uiFont
-              onClicked: app.quitApplication()
-              icon.source: "qrc:/icons/buttons/close.svg"
-            }
+          Widgets.IconButton {
+            objectName: "runtimeReconfigure.retry"
 
-            Item { Layout.fillWidth: true }
-
-            Widgets.IconButton {
-              font: Cpp_Misc_CommonFonts.uiFont
-              text: qsTr("Pick Different Device")
-              onClicked: root.pageIndex = 1
-              icon.source: "qrc:/icons/buttons/wrench.svg"
-            }
-
-            Widgets.IconButton {
-              highlighted: true
-              font: Cpp_Misc_CommonFonts.uiFont
-              enabled: !Cpp_IO_Manager.isConnected
-              onClicked: Cpp_IO_Manager.connectDevice()
-              icon.source: "qrc:/icons/buttons/refresh.svg"
-              text: root.isLost ? qsTr("Reconnect") : qsTr("Try Again")
-            }
+            highlighted: true
+            enabled: !Cpp_IO_Manager.isConnected
+            onClicked: Cpp_IO_Manager.connectDevice()
+            icon.source: "qrc:/icons/buttons/refresh.svg"
+            text: root.isLost ? qsTr("Reconnect") : qsTr("Try Again")
           }
         }
       }
@@ -149,16 +153,21 @@ Widgets.SmartDialog {
       // Page 1: driver picker
       //
       ColumnLayout {
-        spacing: 8
+        id: pickerPage
+
+        spacing: 12
 
         Label {
           wrapMode: Label.Wrap
           Layout.fillWidth: true
-          font: Cpp_Misc_CommonFonts.uiFont
+          color: Cpp_ThemeManager.colors["text"]
+          font: Cpp_Misc_CommonFonts.customUiFont(1.3, true)
           text: qsTr("Pick the correct device, then press Connect.")
         }
 
         Widgets.Combo {
+          objectName: "runtimeReconfigure.busType"
+
           Layout.fillWidth: true
           opacity: enabled ? 1 : 0.5
           enabled: !Cpp_IO_Manager.isConnected
@@ -172,33 +181,43 @@ Widgets.SmartDialog {
         }
 
         ScrollView {
+          id: hardwareScroll
+
           clip: true
           Layout.fillWidth: true
           Layout.fillHeight: true
+          Layout.preferredHeight: 320
           contentWidth: availableWidth
+          contentHeight: availableHeight
 
           SetupPanes.Hardware {
-            width: parent.width
+            width: hardwareScroll.availableWidth
+            height: hardwareScroll.availableHeight
           }
         }
 
         RowLayout {
-          spacing: 12
+          spacing: 8
+          Layout.topMargin: 8
           Layout.fillWidth: true
 
           Widgets.IconButton {
+            objectName: "runtimeReconfigure.quitFromPicker"
+
             text: qsTr("Quit")
-            font: Cpp_Misc_CommonFonts.uiFont
             onClicked: app.quitApplication()
             icon.source: "qrc:/icons/buttons/close.svg"
           }
 
-          Item { Layout.fillWidth: true }
+          Item {
+            Layout.fillWidth: true
+          }
 
           Widgets.IconButton {
+            objectName: "runtimeReconfigure.connect"
+
             highlighted: true
             text: qsTr("Connect")
-            font: Cpp_Misc_CommonFonts.uiFont
             onClicked: Cpp_IO_Manager.connectDevice()
             icon.source: "qrc:/icons/buttons/connected.svg"
             enabled: Cpp_IO_Manager.configurationOk && !Cpp_IO_Manager.isConnected

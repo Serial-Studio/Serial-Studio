@@ -43,7 +43,7 @@ The first limit belongs to the control: the Setpoint field refuses a value outsi
 
 1. Flash `AcknowledgedCommands.ino` onto the board.
 2. In Serial Studio, choose **Parse via Project File** under **Operation Mode** and open `AcknowledgedCommands.ssproj`.
-3. In **Device Setup**, pick the board's port and 115200 baud, then press **Connect**.
+3. In **Setup**, pick the board's port and 115200 baud, then press **Connect**.
 4. Press **Blink**. The LED lights for 200 ms and the control reads "acknowledged".
 5. Type `50` in the Setpoint field and press Return: acknowledged. Type `90`: refused, "above limit".
 6. Unplug the board's TX line (or reset it mid-command) and press **Blink** again: after the Confirm Within time of 1000 ms the control reads "unanswered".

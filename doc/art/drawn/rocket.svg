@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<radialGradient id="s"><stop offset="0" stop-color="#000" stop-opacity=".4"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#abacae"/><stop offset=".35" stop-color="#fafafa"/><stop offset=".7" stop-color="#d4d4d4"/><stop offset="1" stop-color="#95a3ab"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a10705"/><stop offset=".4" stop-color="#ed5353"/><stop offset="1" stop-color="#a10705"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8cd5ff"/><stop offset="1" stop-color="#3689e6"/></linearGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe16b"/><stop offset=".5" stop-color="#f37329"/><stop offset="1" stop-color="#c6262e"/></linearGradient>
+</defs>
+<ellipse cx="20" cy="44" rx="15" ry="2.6" fill="url(#s)"/>
+<g transform="rotate(45 24 24)">
+<path d="M19.5,36 Q24,50 24,50 Q24,50 28.5,36 Z" fill="url(#f)" stroke="#a62100" stroke-opacity=".6" stroke-linejoin="round"/>
+<path d="M17.5,24 L10.5,33 V39 L17.5,35 Z" fill="url(#r)" stroke="#7a0000" stroke-opacity=".7" stroke-linejoin="round"/>
+<path d="M30.5,24 L37.5,33 V39 L30.5,35 Z" fill="url(#r)" stroke="#7a0000" stroke-opacity=".7" stroke-linejoin="round"/>
+<path d="M24,1 C30,6 31.5,13 31.5,20 V36.5 H16.5 V20 C16.5,13 18,6 24,1 Z" fill="url(#b)" stroke="#485a6c" stroke-opacity=".8" stroke-linejoin="round"/>
+<path d="M24,1 C27.6,4 29.6,7.6 30.6,11.5 H17.4 C18.4,7.6 20.4,4 24,1 Z" fill="url(#r)" stroke="#7a0000" stroke-opacity=".7" stroke-linejoin="round"/>
+<path d="M19.5,13.5 V34" fill="none" stroke="#fff" stroke-opacity=".8" stroke-linecap="round"/>
+<circle cx="24" cy="19.5" r="4" fill="url(#w)" stroke="#0d52bf" stroke-opacity=".8" stroke-width="1.4"/>
+<path d="M21.6,18.6 A2.6,2.6 0 0 1 24.6,16.9" fill="none" stroke="#fff" stroke-opacity=".8" stroke-linecap="round"/>
+<rect x="16.5" y="33" width="15" height="3.5" fill="#667885" stroke="#273445" stroke-opacity=".7"/>
+</g>
+</svg>

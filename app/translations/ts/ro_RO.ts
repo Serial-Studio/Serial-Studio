@@ -581,7 +581,7 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
 <context>
     <name>About</name>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="48"/>
+        <location filename="../../qml/Dialogs/About.qml" line="50"/>
         <source>About</source>
         <translation>Despre</translation>
     </message>
@@ -591,93 +591,100 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>compilare locală</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="108"/>
-        <source>Version %1 (%2)</source>
-        <translation>Versiunea %1 (%2)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="112"/>
+        <location filename="../../qml/Dialogs/About.qml" line="120"/>
         <source>Click to copy build identity</source>
         <translation>Clic pentru a copia identitatea compilării</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="130"/>
+        <location filename="../../qml/Dialogs/About.qml" line="250"/>
+        <source>Measure how many frames per second this computer can process.</source>
+        <translation>Măsurați câte cadre pe secundă poate procesa acest computer.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="265"/>
+        <source>Provided as is, without warranty of any kind.</source>
+        <translation>Furnizat ca atare, fără garanție de niciun fel.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="266"/>
+        <source>Free software under the GNU General Public License, version 3 or later. Distributed without any warranty.</source>
+        <translation>Software liber sub Licența Publică Generală GNU, versiunea 3 sau mai nouă. Distribuit fără nicio garanție.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="276"/>
+        <location filename="../../qml/Dialogs/About.qml" line="278"/>
         <source>Copyright © %1 %2</source>
         <translation>Copyright © %1 %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="136"/>
+        <location filename="../../qml/Dialogs/About.qml" line="277"/>
         <source>All Rights Reserved</source>
         <translation>Toate Drepturile Rezervate</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="151"/>
-        <source>%1 is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.
-
-%1 is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</source>
-        <translation>%1 este software liber: îl puteți redistribui și/sau modifica conform termenilor Licenței Publice Generale GNU publicată de Free Software Foundation; fie versiunea 3 a Licenței, fie (la alegerea dumneavoastră) orice versiune ulterioară.
-
-%1 este distribuit în speranța că va fi util, dar FĂRĂ NICIO GARANȚIE; fără nici măcar garanția implicită de VANDABILITATE sau POTRIVIRE PENTRU UN ANUMIT SCOP. Consultați Licența Publică Generală GNU pentru mai multe detalii.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="170"/>
-        <source>This configuration is licensed for commercial and proprietary use. It may be used in closed-source and commercial applications, subject to the terms of the commercial license.</source>
-        <translation>Această configurație este licențiată pentru uz comercial și proprietar. Poate fi utilizată în aplicații cu sursă închisă și comerciale, sub rezerva termenilor licenței comerciale.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="184"/>
-        <source>This configuration is for personal and evaluation purposes only. Commercial use is prohibited unless a valid commercial license is activated.</source>
-        <translation>Această configurație este destinată exclusiv uzului personal și evaluării. Utilizarea comercială este interzisă decât dacă este activată o licență comercială validă.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="198"/>
-        <source>This software is provided 'as is' without warranty of any kind, express or implied, including but not limited to the warranties of merchantability or fitness for a particular purpose. In no event shall the author be liable for any damages arising from the use of this software.</source>
-        <translation>Acest software este furnizat „ca atare" fără nicio garanție de orice fel, expresă sau implicită, inclusiv, dar fără a se limita la, garanțiile de vandabilitate sau potrivire pentru un anumit scop. În niciun caz autorul nu va fi răspunzător pentru daune rezultate din utilizarea acestui software.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="219"/>
+        <location filename="../../qml/Dialogs/About.qml" line="185"/>
         <source>Manage License</source>
         <translation>Gestionare Licență</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="228"/>
+        <location filename="../../qml/Dialogs/About.qml" line="193"/>
         <source>Donate</source>
         <translation>Donează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="239"/>
+        <location filename="../../qml/Dialogs/About.qml" line="202"/>
         <source>Check for Updates</source>
         <translation>Verificare Actualizări</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="248"/>
+        <location filename="../../qml/Dialogs/About.qml" line="231"/>
         <source>License Agreement</source>
         <translation>Acord de Licență</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="257"/>
+        <location filename="../../qml/Dialogs/About.qml" line="223"/>
         <source>Report Bug</source>
         <translation>Raportează Eroare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="268"/>
+        <location filename="../../qml/Dialogs/About.qml" line="103"/>
+        <source>Version %1</source>
+        <translation>Versiune %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="128"/>
+        <source>Copied</source>
+        <translation>Copiat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="166"/>
+        <source>GPLv3 edition</source>
+        <translation>Ediție GPLv3</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="168"/>
+        <source>Licensed for commercial use</source>
+        <translation>Licențiat pentru utilizare comercială</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="169"/>
+        <source>Personal and evaluation use only</source>
+        <translation>Doar pentru utilizare personală și de evaluare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="239"/>
         <source>Acknowledgements</source>
         <translation>Mulțumiri</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="277"/>
+        <location filename="../../qml/Dialogs/About.qml" line="247"/>
         <source>Benchmark</source>
         <translation>Benchmark</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="287"/>
+        <location filename="../../qml/Dialogs/About.qml" line="216"/>
         <source>Website</source>
         <translation>Site Web</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="303"/>
-        <source>Close</source>
-        <translation>Închide</translation>
     </message>
 </context>
 <context>
@@ -722,37 +729,37 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Configurare Accelerometru</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="112"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="114"/>
         <source>Configure the accelerometer display range and input units.</source>
         <translation>Configurează intervalul de afișare și unitățile de intrare ale accelerometrului.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="126"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="122"/>
         <source>Display Range</source>
         <translation>Interval de Afișare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="147"/>
-        <source>Max G:</source>
-        <translation>G Maxim:</translation>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="131"/>
+        <source>Max G</source>
+        <translation>G MAXIM</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="161"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="146"/>
         <source>Enter max G value</source>
         <translation>Introduceți valoarea G maximă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="181"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="160"/>
         <source>Input Configuration</source>
         <translation>Configurare Intrare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="201"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="168"/>
         <source>Input already in G</source>
         <translation>Intrarea este deja în G</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="235"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="200"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -765,12 +772,12 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Mulțumiri</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="77"/>
+        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="89"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="88"/>
+        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="77"/>
         <source>About Qt…</source>
         <translation>Despre QT…</translation>
     </message>
@@ -778,32 +785,32 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
 <context>
     <name>ActionView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="130"/>
-        <source>Change Icon</source>
-        <translation>Schimbă Pictograma</translation>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="75"/>
+        <source>Change Icon…</source>
+        <translation>Schimbă Pictograma…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="77"/>
         <source>Change the icon used for this action</source>
         <translation>Schimbă pictograma utilizată pentru această acțiune</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="87"/>
         <source>Duplicate</source>
         <translation>Duplică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="90"/>
         <source>Duplicate this action with all its settings</source>
         <translation>Duplică această acțiune cu toate setările sale</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="95"/>
         <source>Delete</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="98"/>
         <source>Delete this action from the project</source>
         <translation>Șterge această acțiune din proiect</translation>
     </message>
@@ -811,77 +818,77 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
 <context>
     <name>AddWidgetDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="47"/>
         <source>Add Widget</source>
         <translation>Adaugă Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="203"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="130"/>
         <source>Available Widgets</source>
         <translation>Widget-uri Disponibile</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="212"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="139"/>
         <source>Click a row to add it to the workspace.</source>
         <translation>Faceți clic pe un rând pentru a-l adăuga în spațiul de lucru.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="220"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="147"/>
         <source>Search…</source>
         <translation>Căutare…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="239"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="166"/>
         <source>Widget</source>
         <translation>Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="167"/>
         <source>Group</source>
         <translation>Grup</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="241"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="168"/>
         <source>Name</source>
         <translation>Nume</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="235"/>
         <source>(entire group)</source>
         <translation>(grup întreg)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="343"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="270"/>
         <source>Already in workspace</source>
         <translation>Deja în spațiul de lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="271"/>
         <source>Add to workspace</source>
         <translation>Adaugă în spațiul de lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="374"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="301"/>
         <source>No widgets available.</source>
         <translation>Niciun widget disponibil.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="375"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="302"/>
         <source>No widgets match.</source>
         <translation>Niciun widget nu corespunde.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="392"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="320"/>
         <source>%1 widgets</source>
         <translation>%1 widget-uri</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="393"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="321"/>
         <source>%1 of %2 widgets</source>
         <translation>%1 din %2 widget-uri</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="397"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="325"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -889,374 +896,374 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
 <context>
     <name>AlarmBandsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="39"/>
         <source>Alarm Bands</source>
         <translation>Benzi de Alarmă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="74"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="76"/>
         <source>Info</source>
         <translation>Info</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="75"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="155"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="157"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="76"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="158"/>
         <source>Warning</source>
         <translation>Avertisment</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="77"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="157"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="159"/>
         <source>Critical</source>
         <translation>Critic</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="86"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="88"/>
         <source>Tachometer</source>
         <translation>Tahometru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="88"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="90"/>
         <source>Idle</source>
         <translation>Inactiv</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="91"/>
         <source>Operating</source>
         <translation>Funcționare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="92"/>
         <source>Caution</source>
         <translation>Atenție</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="93"/>
         <source>Redline</source>
         <translation>Zonă Roșie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="95"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="97"/>
         <source>Speedometer</source>
         <translation>Turometru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="97"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="99"/>
         <source>Cruise</source>
         <translation>Croazieră</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="98"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="100"/>
         <source>Fast</source>
         <translation>Rapid</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="99"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="101"/>
         <source>Top Speed</source>
         <translation>Viteză Maximă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="103"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="105"/>
         <source>Engine Temperature</source>
         <translation>Temperatură Motor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="105"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="107"/>
         <source>Cold</source>
         <translation>Rece</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="106"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="115"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="108"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="117"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="149"/>
         <source>Normal</source>
         <translation>Normal</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="107"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="109"/>
         <source>Warm</source>
         <translation>Cald</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="108"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="110"/>
         <source>Overheat</source>
         <translation>Supraîncălzire</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="112"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="114"/>
         <source>Pressure</source>
         <translation>Presiune</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="116"/>
         <source>Vacuum</source>
         <translation>Vid</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="116"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="118"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="127"/>
         <source>High</source>
         <translation>Ridicat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="117"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="119"/>
         <source>Burst</source>
         <translation>Explozie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="121"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="123"/>
         <source>Battery Voltage</source>
         <translation>Tensiune Baterie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="123"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="125"/>
         <source>Low</source>
         <translation>Scăzut</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="124"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="126"/>
         <source>Nominal</source>
         <translation>Nominal</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="131"/>
         <source>Fuel Level</source>
         <translation>Nivel Combustibil</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="131"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="133"/>
         <source>Empty</source>
         <translation>Gol</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="134"/>
         <source>Reserve</source>
         <translation>Rezervă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="139"/>
         <source>Signal Strength</source>
         <translation>Putere Semnal</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="139"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="141"/>
         <source>No Signal</source>
         <translation>Fără Semnal</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="142"/>
         <source>Weak</source>
         <translation>Slab</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="143"/>
         <source>Good</source>
         <translation>Bun</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="147"/>
         <source>CPU / System Load</source>
         <translation>Încărcare CPU / Sistem</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="150"/>
         <source>Busy</source>
         <translation>Ocupat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="151"/>
         <source>Overload</source>
         <translation>Supraîncărcare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="155"/>
         <source>OK / Warning / Critical</source>
         <translation>OK / Avertisment / Critic</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="161"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="163"/>
         <source>Indicator (On / Off)</source>
         <translation>Indicator (Pornit / Oprit)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="165"/>
         <source>On</source>
         <translation>Pornit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="169"/>
         <source>Fault Indicator</source>
         <translation>Indicator de Defecțiune</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="169"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="171"/>
         <source>Fault</source>
         <translation>Defecțiune</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
         <source>Select Alarm Sound</source>
         <translation>Selectați Sunetul de Alarmă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="289"/>
         <source>WAV audio (*.wav)</source>
         <translation>Audio WAV (*.WAV)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="289"/>
         <source>All files (*)</source>
         <translation>Toate fișierele (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="322"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="324"/>
         <source>Choose Band Color</source>
         <translation>Alege Culoarea Benzii</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="349"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="351"/>
         <source>Presets</source>
         <translation>Presetări</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="372"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="374"/>
         <source>Preset</source>
         <translation>Presetare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="387"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="389"/>
         <source>Choose preset…</source>
         <translation>Alege presetare…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="498"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="499"/>
         <source>Blink</source>
         <translation>Clipire</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="505"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="506"/>
         <source>Sound</source>
         <translation>Sunet</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="626"/>
-        <source>Reset to severity default</source>
-        <translation>Resetează la valoarea implicită a severității</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="640"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="641"/>
         <source>Click to choose a color. Right-click to reset to severity default.</source>
         <translation>Clic pentru a alege o culoare. Clic dreapta pentru a reseta la valoarea implicită a severității.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="641"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="642"/>
         <source>Click to choose a custom color.</source>
         <translation>Clic pentru a alege o culoare personalizată.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="672"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="673"/>
         <source>Flash the LED while the value sits in this band.</source>
         <translation>Clipește LED-ul în timp ce valoarea se află în această bandă.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="700"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="701"/>
         <source>Pick a WAV file to play for this band.</source>
         <translation>Alegeți un fișier WAV pentru redare la această bandă.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="716"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="717"/>
         <source>Use the priority's default sound.</source>
         <translation>Utilizați sunetul implicit al priorității.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="789"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="790"/>
         <source>No bands defined. Pick a preset above or add a band to get started.</source>
         <translation>Nicio bandă definită. Alege o presetare mai sus sau adaugă o bandă pentru a începe.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="913"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="914"/>
         <source>Apply</source>
         <translation>Aplică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="916"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="917"/>
         <source>Apply changes to the dataset.</source>
         <translation>Aplică modificările la setul de date.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="399"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="400"/>
         <source>Range</source>
         <translation>Interval</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="427"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="428"/>
         <source>Bands</source>
         <translation>Benzi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="438"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="439"/>
         <source>Add Band</source>
         <translation>Adaugă Bandă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="442"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="443"/>
         <source>Add a new band continuing from the last one.</source>
         <translation>Adaugă o bandă nouă continuând de la ultima.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="473"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="474"/>
         <source>Min</source>
         <translation>Min</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="479"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="480"/>
         <source>Max</source>
         <translation>Max</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="485"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="486"/>
         <source>Severity</source>
         <translation>Severitate</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="491"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="492"/>
         <source>Color</source>
         <translation>Culoare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="512"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="513"/>
         <source>Label</source>
         <translation>Etichetă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="726"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="627"/>
+        <source>Reset to Severity Default</source>
+        <translation>Resetare la Valoarea Implicită a Severității</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="727"/>
         <source>(optional)</source>
         <translation>(opțional)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="743"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="744"/>
         <source>Move up.</source>
         <translation>Mută în sus.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="762"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="763"/>
         <source>Move down.</source>
         <translation>Mută în jos.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="775"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="776"/>
         <source>Remove this band.</source>
         <translation>Elimină această bandă.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="806"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="807"/>
         <source>Preview</source>
         <translation>Previzualizare</translation>
     </message>
@@ -1333,8 +1340,8 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
     </message>
     <message>
         <location filename="../../qml/Commands/AppCommandBindings.qml" line="253"/>
-        <source>Select a device in Device Setup and complete its settings to connect.</source>
-        <translation>Selectați un dispozitiv în Configurare Dispozitiv și completați setările acestuia pentru a vă conecta.</translation>
+        <source>Select a device in Setup and complete its settings to connect.</source>
+        <translation>Selectați un dispozitiv în Configurare și completați setările acestuia pentru a vă conecta.</translation>
     </message>
     <message>
         <location filename="../../qml/Commands/AppCommandBindings.qml" line="255"/>
@@ -1569,67 +1576,67 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
 <context>
     <name>AssistantPanel</name>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="34"/>
-        <source>Assistant</source>
-        <translation>Asistent</translation>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="36"/>
+        <source>AI Assistant</source>
+        <translation>Asistent AI</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="145"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="147"/>
         <source>Context may be degraded</source>
         <translation>Contextul poate fi degradat</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="161"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="163"/>
         <source>Start fresh chat</source>
         <translation>Începe un chat nou</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="212"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="214"/>
         <source>Remember (%1)?</source>
         <translation>Memorează (%1)?</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="217"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="219"/>
         <source>Remember</source>
         <translation>Memorează</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="226"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="228"/>
         <source>Dismiss</source>
         <translation>Renunță</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="258"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="260"/>
         <source>Continuing from your previous chat. Its recent context was carried over.</source>
         <translation>Se continuă de la conversația anterioară. Contextul recent a fost preluat.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="314"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="316"/>
         <source>PDF</source>
         <translation>PDF</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="315"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="317"/>
         <source>Image</source>
         <translation>Imagine</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="316"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="318"/>
         <source>Text</source>
         <translation>Text</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="317"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="319"/>
         <source>Folder</source>
         <translation>Folder</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="318"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="320"/>
         <source>Unsupported</source>
         <translation>Nesuportat</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="370"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="372"/>
         <source>Remove attachment</source>
         <translation>Elimină atașament</translation>
     </message>
@@ -1663,53 +1670,53 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
     </message>
     <message>
         <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="191"/>
-        <source>Auto-approve edits</source>
-        <translation>Aprobă automat editările</translation>
+        <source>Auto-Approve Edits</source>
+        <translation>Aprobă Automat Modificările</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="205"/>
+        <source>Allow Device Control</source>
+        <translation>Permiteți Controlul Dispozitivului</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="223"/>
+        <source>Context Health Check</source>
+        <translation>Verificare Sănătate Context</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="239"/>
+        <source>Assistant Memory</source>
+        <translation>Memoria Asistentului</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="255"/>
+        <source>Carry Context Into New Chats</source>
+        <translation>Păstrează Contextul în Conversații Noi</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="271"/>
+        <source>Preload Skills Automatically</source>
+        <translation>Preîncarcă Competențe Automat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="287"/>
+        <source>Verify Edits Automatically</source>
+        <translation>Verifică Automat Modificările</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="302"/>
+        <source>Manage Memory…</source>
+        <translation>Gestionează Memorie…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="307"/>
+        <source>Manage API Keys…</source>
+        <translation>Gestionează Chei API…</translation>
     </message>
     <message>
         <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="196"/>
         <source>Reversible project edits run without asking. A backup copy goes to your backups folder, and the project file on disk changes only when you save.</source>
         <translation>Editările reversibile ale proiectului rulează fără confirmare. O copie de backup merge în dosarul de backup, iar fișierul proiectului de pe disc se modifică doar când salvezi.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="205"/>
-        <source>Allow device control</source>
-        <translation>Permite controlul dispozitivului</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="223"/>
-        <source>Context health check</source>
-        <translation>Verificare Stare Context</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="239"/>
-        <source>Assistant memory</source>
-        <translation>Memorie Asistent</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="255"/>
-        <source>Carry context into new chats</source>
-        <translation>Transferă Contextul în Conversații Noi</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="271"/>
-        <source>Preload skills automatically</source>
-        <translation>Preîncarcă Abilitățile Automat</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="287"/>
-        <source>Verify edits automatically</source>
-        <translation>Verifică Editările Automat</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="302"/>
-        <source>Manage memory…</source>
-        <translation>Gestionează Memoria…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="307"/>
-        <source>Manage API keys…</source>
-        <translation>Gestionează cheile API…</translation>
     </message>
 </context>
 <context>
@@ -1746,8 +1753,8 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Format Eșantion</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="149"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="266"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="148"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="265"/>
         <source>Channels</source>
         <translation>Canale</translation>
     </message>
@@ -1765,51 +1772,51 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Configurare Interval Axă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="206"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="208"/>
         <source>Configure the visible range for the plot axes. Values update in real-time as you type.</source>
         <translation>Configurează intervalul vizibil pentru axele graficului. Valorile se actualizează în timp real pe măsură ce tastezi.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="214"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="212"/>
         <source>X Axis</source>
         <translation>Axa X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="239"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="310"/>
-        <source>Minimum:</source>
-        <translation>Minim:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="251"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="322"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="236"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="292"/>
         <source>Enter min value</source>
         <translation>Introduceți valoarea minimă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="260"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="331"/>
-        <source>Maximum:</source>
-        <translation>Maxim:</translation>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="223"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="279"/>
+        <source>Minimum</source>
+        <translation>Minim</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="272"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="343"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="245"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="301"/>
+        <source>Maximum</source>
+        <translation>Maxim</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="258"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="314"/>
         <source>Enter max value</source>
         <translation>Introduceți valoarea maximă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="287"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="269"/>
         <source>Y Axis</source>
         <translation>Axa Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="362"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="332"/>
         <source>Reset</source>
         <translation>Resetează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="372"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="344"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -1817,178 +1824,178 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
 <context>
     <name>BackupRecovery</name>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="33"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="36"/>
         <source>Recover Backup</source>
         <translation>Recuperează Copia de Siguranță</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="96"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="167"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="168"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="98"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="169"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="170"/>
         <source>Untitled</source>
         <translation>Fără Titlu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="99"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="101"/>
         <source>Project Loaded</source>
         <translation>Proiect Încărcat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="100"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="102"/>
         <source>Auto-save</source>
         <translation>Salvare Automată</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="101"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="121"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="103"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="123"/>
         <source>Before Restore</source>
         <translation>Înainte de Restaurare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="102"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="108"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="104"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="110"/>
         <source>Before Delete Dataset</source>
         <translation>Înainte de Ștergerea Setului de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="103"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="109"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="105"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="111"/>
         <source>Before Delete Group</source>
         <translation>Înainte de Ștergerea Grupului</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="104"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="106"/>
         <source>Before New Project</source>
         <translation>Înainte de Proiect Nou</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="105"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="107"/>
         <source>Before Open Project</source>
         <translation>Înainte de Deschiderea Proiectului</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="106"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="108"/>
         <source>Before Load JSON</source>
         <translation>Înainte de Încărcarea JSON</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="107"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="109"/>
         <source>Before Apply Template</source>
         <translation>Înainte de Aplicarea Șablonului</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="110"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="112"/>
         <source>Before Delete Action</source>
         <translation>Înainte de Ștergerea Acțiunii</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="111"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="113"/>
         <source>Before Delete Output Widget</source>
         <translation>Înainte de Ștergerea Widget-ului de Ieșire</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="112"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="114"/>
         <source>Before Move Dataset</source>
         <translation>Înainte de Mutarea Setului de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="113"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="115"/>
         <source>Before Move Group</source>
         <translation>Înainte de Mutarea Grupului</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="114"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="116"/>
         <source>Before Delete Workspace</source>
         <translation>Înainte de Ștergerea Spațiului de Lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="115"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="117"/>
         <source>Before Clear All Workspaces</source>
         <translation>Înainte de Ștergerea Tuturor Spațiilor de Lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="116"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="118"/>
         <source>Before Remove Widget</source>
         <translation>Înainte de Eliminarea Widget-ului</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="117"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="119"/>
         <source>Before Reorder Workspaces</source>
         <translation>Înainte de Reordonarea Spațiilor de Lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="118"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="119"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="120"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="121"/>
         <source>Before Batch Operation</source>
         <translation>Înainte de Operația în Lot</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="120"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="122"/>
         <source>Before Add Tile</source>
         <translation>Înainte de Adăugarea Caroului</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="144"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="146"/>
         <source>%1 (and %2 more)</source>
         <translation>%1 (și încă %2)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="161"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="163"/>
         <source> The frame parser code also differs and will be replaced.</source>
         <translation>Codul analizorului de trame diferă de asemenea și va fi înlocuit.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="166"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="168"/>
         <source>Title changes from “%1” to “%2”. Group structure unchanged.</source>
         <translation>Titlul se schimbă de la "%1" la "%2". Structura grupului rămâne neschimbată.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="171"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="173"/>
         <source>Same groups and datasets, but the frame parser code differs — restoring will replace it.</source>
         <translation>Aceleași grupuri și seturi de date, dar codul analizorului de trame diferă — restaurarea îl va înlocui.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="173"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="175"/>
         <source>Same groups and datasets as your current project. Restoring may still revert field-level edits.</source>
         <translation>Aceleași grupuri și seturi de date ca proiectul curent. Restaurarea poate totuși anula modificările la nivel de câmp.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="180"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="182"/>
         <source>Restoring removes %1 and brings back %2.</source>
         <translation>Restaurarea elimină %1 și readuce %2.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="183"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="185"/>
         <source>Restoring removes %1.</source>
         <translation>Restaurarea elimină %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="185"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="187"/>
         <source>Restoring brings back %1.</source>
         <translation>Restaurarea readuce %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="211"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="216"/>
         <source>Pick a backup to restore. The current project is saved automatically first, so the restore is reversible.</source>
         <translation>Alege o copie de siguranță pentru restaurare. Proiectul curent este salvat automat mai întâi, astfel încât restaurarea este reversibilă.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="294"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="301"/>
         <source>No backups for this project yet. Edit or save the project to start the rolling backup.</source>
         <translation>Nicio copie de siguranță pentru acest proiect încă. Editează sau salvează proiectul pentru a porni copia de siguranță rotativă.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="322"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="339"/>
         <source>Open Folder</source>
         <translation>Deschide Folder</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="330"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="351"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="336"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="362"/>
         <source>Restore</source>
         <translation>Restaurează</translation>
     </message>
@@ -2001,177 +2008,177 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Benchmark</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="83"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="87"/>
         <source>%1 frames/s</source>
         <translation>%1 cadre/s</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="87"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="91"/>
         <source>%1 s</source>
         <translation>%1 s</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="92"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="96"/>
         <source>n/a</source>
         <translation>n/d</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="94"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="98"/>
         <source>Pass</source>
         <translation>Trecut</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="94"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="98"/>
         <source>Fail</source>
         <translation>Eșuat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="124"/>
         <source>Hotpath Benchmark</source>
         <translation>Benchmark Hotpath</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="126"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="134"/>
         <source>Measures how fast this computer can extract, parse, and visualize frames through Serial Studio's data pipeline.</source>
         <translation>Măsoară cât de rapid poate acest calculator să extragă, să analizeze și să vizualizeze cadrele prin pipeline-ul de date al Serial Studio.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="172"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="178"/>
         <source>The interface will freeze while running</source>
         <translation>Interfața va îngheța în timpul rulării</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="239"/>
-        <source>Frames per phase:</source>
-        <translation>Cadre per fază:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="256"/>
-        <source>Minimum duration:</source>
-        <translation>Durată minimă:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="288"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="304"/>
         <source>Stages</source>
         <translation>Etape</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="296"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="314"/>
         <source>Parsers</source>
         <translation>Parsere</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="308"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="328"/>
         <source>Data export</source>
         <translation>Export date</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="319"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="341"/>
         <source>Dashboard</source>
         <translation>Tablou de Bord</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="334"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="356"/>
         <source>Data</source>
         <translation>Date</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="344"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="368"/>
         <source>Numeric only</source>
         <translation>Doar valori numerice</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="355"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="381"/>
         <source>Mixed (numeric + text)</source>
         <translation>Mixt (numeric + text)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="375"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="402"/>
         <source>Select at least one stage and one data type to run a benchmark.</source>
         <translation>Selectați cel puțin o etapă și un tip de date pentru a rula un benchmark.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="213"/>
-        <source>Running %1...</source>
-        <translation>În Execuție %1...</translation>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="663"/>
+        <source>Running…</source>
+        <translation>În Execuție…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="183"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="189"/>
         <source>The window stops responding while the benchmark runs. Your project reloads automatically when it finishes.</source>
         <translation>Fereastra încetează să răspundă în timp ce benchmark-ul rulează. Proiectul tău se reîncarcă automat când se termină.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="214"/>
-        <source>Preparing...</source>
-        <translation>Se Pregătește...</translation>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="219"/>
+        <source>Running %1…</source>
+        <translation>Se Execută %1…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="390"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="220"/>
+        <source>Preparing…</source>
+        <translation>Se Pregătește…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="254"/>
+        <source>Frames per phase</source>
+        <translation>Frame-uri pe fază</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="272"/>
+        <source>Minimum duration</source>
+        <translation>Durată minimă</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="416"/>
         <source>Disconnect the active device before running a benchmark.</source>
         <translation>Deconectați dispozitivul activ înainte de a rula un test de performanță.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="391"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="417"/>
         <source>Close the open recording before running a benchmark.</source>
         <translation>Închideți înregistrarea deschisă înainte de a rula un test de performanță.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="423"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="447"/>
         <source>Pipeline</source>
         <translation>Pipeline</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="435"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="459"/>
         <source>Throughput</source>
         <translation>Debit</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="447"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="471"/>
         <source>Time</source>
         <translation>Timp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="459"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="483"/>
         <source>Result</source>
         <translation>Rezultat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="560"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="584"/>
         <source>Run a test to see results</source>
         <translation>Rulați un test pentru a vedea rezultatele</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="577"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="601"/>
         <source>Peak memory: %1</source>
         <translation>Memorie vârf: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="591"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="614"/>
         <source>A stage passes when it keeps up with the speed a fast device needs: about a million frames per second for the data pipeline and the built-in parsers, down to 64 thousand for JavaScript with mixed data. The export and dashboard rows are for information only.</source>
         <translation>O etapă reușește când ține pasul cu viteza de care are nevoie un dispozitiv rapid: aproximativ un milion de frame-uri pe secundă pentru conducta de date și parsere-le încorporate, până la 64 de mii pentru JavaScript cu date mixte. Rândurile de export și dashboard sunt doar pentru informare.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="606"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
         <source>Copy</source>
         <translation>Copiază</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="613"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="640"/>
         <source>Clear</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="622"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="651"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
-        <source>Running...</source>
-        <translation>Se Execută...</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="663"/>
         <source>Run Benchmark</source>
         <translation>Execută Benchmark</translation>
     </message>
@@ -2399,37 +2406,42 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="116"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="94"/>
+        <source>Scan for devices</source>
+        <translation>Scanează dispozitive</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="117"/>
         <source>Service</source>
         <translation>Serviciu</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="154"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="155"/>
         <source>Characteristic</source>
         <translation>Caracteristică</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="214"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="215"/>
         <source>Scanning…</source>
         <translation>Se Scanează…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="250"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="251"/>
         <source>No Bluetooth Adapter Detected</source>
         <translation>Niciun Adaptor Bluetooth Detectat</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="261"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="262"/>
         <source>Connect a Bluetooth adapter or check your system settings</source>
         <translation>Conectează un adaptor Bluetooth sau verifică setările sistemului</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="288"/>
-        <source>This OS is not Supported Yet.</source>
-        <translation>Acest Sistem de Operare nu Este Suportat Încă.</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="289"/>
+        <source>This OS is not supported yet.</source>
+        <translation>Acest sistem de operare nu este încă suportat.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="299"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="300"/>
         <source>Bluetooth LE is not supported on this operating system yet. Support will come in a future update.</source>
         <translation>Bluetooth LE nu este încă acceptat pe acest sistem de operare. Suportul va veni într-o actualizare viitoare.</translation>
     </message>
@@ -2660,112 +2672,112 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
 <context>
     <name>ChannelSoundsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="40"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="42"/>
         <source>Notification Channel Sounds</source>
         <translation>Sunete pentru Canalele de Notificare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
         <source>Select Sound File</source>
         <translation>Selectează Fișier Sunet</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="104"/>
         <source>WAV audio (*.wav)</source>
         <translation>Audio WAV (*.WAV)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="104"/>
         <source>All files (*)</source>
         <translation>Toate fișierele (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="235"/>
         <source>Channel</source>
         <translation>Canal</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="242"/>
         <source>Warning</source>
         <translation>Avertisment</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="249"/>
         <source>Caution</source>
         <translation>Atenție</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="256"/>
         <source>Advisory</source>
         <translation>Avizare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="330"/>
         <source>Remove this channel.</source>
         <translation>Elimină acest canal.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="204"/>
         <source>Add Channel</source>
         <translation>Adaugă Canal</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="131"/>
         <source>From Preferences</source>
         <translation>Din Preferințe</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="143"/>
         <source>Choose a WAV file.</source>
         <translation>Alege un fișier WAV.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="170"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="172"/>
         <source>Give a notification channel its own alert sounds. For example, notifications sent to the "Engine" channel can play a horn instead of the standard tone.</source>
         <translation>Atribuie unui canal de notificare sunete de alertă proprii. De exemplu, notificările trimise canalului „Engine" pot reda un claxon în loc de tonul standard.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="187"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="189"/>
         <source>Channels</source>
         <translation>Canale</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="206"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="208"/>
         <source>Add a row for another channel.</source>
         <translation>Adaugă un rând pentru alt canal.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="311"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="313"/>
         <source>For example, Engine</source>
         <translation>De exemplu, Engine</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="346"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="348"/>
         <source>No channels yet. Click Add Channel to give one its own sounds.</source>
         <translation>Niciun canal încă. Fă clic pe Adaugă Canal pentru a-i atribui sunete proprii.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="359"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="361"/>
         <source>A Critical notification plays the Warning sound, a Warning notification the Caution sound, and an Info notification the Advisory sound. A sound left empty uses the one from Preferences.</source>
         <translation>O notificare Critică redă sunetul Avertisment, o notificare Avertisment redă sunetul Precauție, iar o notificare Info redă sunetul Consultativ. Un sunet lăsat gol folosește cel din Preferințe.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="380"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="381"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="383"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="384"/>
         <source>Discard changes.</source>
         <translation>Renunță la modificări.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="392"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="394"/>
         <source>Apply</source>
         <translation>Aplică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="396"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="398"/>
         <source>Save the channel sounds to this project.</source>
         <translation>Salvează sunetele canalului în acest proiect.</translation>
     </message>
@@ -2790,13 +2802,13 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="149"/>
-        <source>Rename...</source>
+        <source>Rename…</source>
         <translation>Redenumește…</translation>
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="160"/>
-        <source>Continue in new chat</source>
-        <translation>Continuă într-un chat nou</translation>
+        <source>Continue in New Chat</source>
+        <translation>Continuă în Chat Nou</translation>
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="167"/>
@@ -2804,17 +2816,32 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="206"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="169"/>
+        <source>Delete this chat?</source>
+        <translation>Ștergi acest chat?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="170"/>
+        <source>The conversation is removed for good.</source>
+        <translation>Conversația este ștearsă permanent.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="171"/>
+        <source>Delete Chat</source>
+        <translation>Șterge Chat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="215"/>
         <source>Rename chat</source>
         <translation>Redenumește chat-ul</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="226"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="235"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="231"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="240"/>
         <source>Rename</source>
         <translation>Redenumește</translation>
     </message>
@@ -2865,7 +2892,7 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
 <context>
     <name>CodeEditorToolbar</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="60"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="61"/>
         <source>Reset</source>
         <translation>Resetează</translation>
     </message>
@@ -2875,62 +2902,62 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Deschide</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="79"/>
         <source>Undo</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="84"/>
         <source>Undo the last code edit</source>
         <translation>Anulează ultima editare de cod</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="89"/>
         <source>Redo</source>
         <translation>Refă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="94"/>
         <source>Redo the previously undone edit</source>
         <translation>Refă editarea anulată anterior</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="107"/>
         <source>Cut</source>
         <translation>Decupează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="111"/>
         <source>Cut selected code to clipboard</source>
         <translation>Decupează codul selectat în clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="120"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="116"/>
         <source>Copy</source>
         <translation>Copiază</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="124"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="120"/>
         <source>Copy selected code to clipboard</source>
         <translation>Copiază codul selectat în clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="125"/>
         <source>Paste</source>
         <translation>Lipește</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="134"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="129"/>
         <source>Paste code from clipboard</source>
         <translation>Lipește codul din clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="143"/>
         <source>Help</source>
         <translation>Ajutor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="155"/>
         <source>Validate</source>
         <translation>Validează</translation>
     </message>
@@ -3516,11 +3543,6 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Magistrala CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="139"/>
-        <source>CSV File</source>
-        <translation>Fișier CSV</translation>
-    </message>
-    <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="140"/>
         <source>Canvas</source>
         <translation>Canvas</translation>
@@ -3666,19 +3688,14 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Ecou Consolă</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="174"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="175"/>
         <source>Console Only Mode</source>
         <translation>Mod Doar Consolă</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="175"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="176"/>
         <source>Console Timestamps</source>
         <translation>Marcaje Temporale Consolă</translation>
-    </message>
-    <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="176"/>
-        <source>Console Transcript</source>
-        <translation>Transcriere Consolă</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="178"/>
@@ -3811,72 +3828,77 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Exportă variabilele acestui tabel în CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
         <source>IEC 60870-5-104</source>
         <translation>IEC 60870-5-104</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
         <source>Import Variables</source>
         <translation>Importă Variabilele</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
         <source>Import this table's variables from CSV</source>
         <translation>Importă variabilele acestui tabel din CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
         <source>InfluxDB Sink</source>
         <translation>Destinație Influxdb</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
         <source>LED Panel</source>
         <translation>Panou LED</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <source>MDF4 Recording</source>
+        <translation>Înregistrare MDF4</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
         <source>Mark named frequencies on this dataset's FFT plot and waterfall</source>
         <translation>Marchează frecvențele denumite pe diagrama FFT și cascada acestui set de date</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
         <source>Minimize Widget Window</source>
         <translation>Minimizează Fereastra Widget</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
         <source>Mute Sounds</source>
         <translation>Dezactivează Sunetele</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
         <source>OPC UA</source>
         <translation>OPC UA</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
         <source>Open the frame parser for this device</source>
         <translation>Deschide parserul de frame pentru acest dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
         <source>Open the historian documentation</source>
         <translation>Deschide documentația pentru istoric</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
         <source>Set the value ranges that color this dataset's widget and raise alarms</source>
         <translation>Setează intervalele de valori care colorează widgetul acestui set de date și declanșează alarme</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
         <source>Show words instead of numbers for this dataset's values</source>
         <translation>Afișează cuvinte în loc de numere pentru valorile acestui set de date</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="395"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="396"/>
         <source>Switch to Quick Plot mode (auto-detected line format)</source>
         <translation>Comută la Mod Grafic Rapid (format de linie detectat automat)</translation>
     </message>
@@ -3894,6 +3916,11 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="131"/>
         <source>Bring All to Front</source>
         <translation>Aduce Toate în Prim-Plan</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="139"/>
+        <source>CSV Spreadsheet</source>
+        <translation>Foaie de Calcul CSV</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="147"/>
@@ -3919,6 +3946,11 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="170"/>
         <source>Connection</source>
         <translation>Conexiune</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="174"/>
+        <source>Console Log</source>
+        <translation>Jurnal Consolă</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="177"/>
@@ -4101,827 +4133,827 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Istoric</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <source>Historian Database</source>
+        <translation>Bază de Date Istoric</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
         <source>Image</source>
         <translation>Imagine</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
         <source>Image View</source>
         <translation>Vizualizare Imagine</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
         <source>Import Protobuf Schema</source>
         <translation>Importă Schemă Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
         <source>Joystick Control</source>
         <translation>Controlul Joystick</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
         <source>Joysticks</source>
         <translation>Joystick-uri</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
         <source>Knob</source>
         <translation>Buton Rotativ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
         <source>Lay another session over the selected one</source>
         <translation>Suprapune o altă sesiune peste cea selectată</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
         <source>Let joysticks move the output controls they are bound to</source>
         <translation>Permite joystick-urilor să mute comenzile de ieșire la care sunt legate</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
         <source>License Management</source>
         <translation>Gestionare Licență</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
         <source>Lock</source>
         <translation>Blochează</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
         <source>Lock Project Editor</source>
         <translation>Blochează Editorul de Proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
-        <source>MDF4 File</source>
-        <translation>Fișier MDF4</translation>
-    </message>
-    <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
         <source>MQTT Publisher</source>
         <translation>Publisher MQTT</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
         <source>Macros</source>
         <translation>Macrocomenzi</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
         <source>Make every hidden group visible again</source>
         <translation>Fă din nou vizibile toate grupurile ascunse</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
         <source>Manage your Serial Studio Pro license</source>
         <translation>Gestionează licența Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
         <source>Mark</source>
         <translation>Marcaj</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
         <source>Menu Bar</source>
         <translation>Bara de Meniu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
         <source>Meter</source>
         <translation>Contor</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
         <source>Minimize</source>
         <translation>Minimizează</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
         <source>Modbus</source>
         <translation>Modbus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
         <source>Move Down</source>
         <translation>Mută în Jos</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
         <source>Move Up</source>
         <translation>Mută în Sus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
         <source>Move this item down among its siblings</source>
         <translation>Mută acest element în jos printre elementele sale de același nivel</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
         <source>Move this item out of every folder</source>
         <translation>Mută acest element în afara tuturor dosarelor</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
         <source>Move this item up among its siblings</source>
         <translation>Mută acest element în sus printre elementele sale de același nivel</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
         <source>Move to Folder</source>
         <translation>Mută în Dosar</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
         <source>Multi-Plot</source>
         <translation>Grafic Multiplu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
         <source>Navigate Back</source>
         <translation>Navighează Înapoi</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
         <source>Navigate Forward</source>
         <translation>Navigare Înainte</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
         <source>Network</source>
         <translation>Rețea</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
         <source>New</source>
         <translation>Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
         <source>New Folder</source>
         <translation>Dosar Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
         <source>New Project</source>
         <translation>Proiect Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
         <source>New Sub-Folder</source>
         <translation>Sub-dosar Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
         <source>Next Workspace</source>
         <translation>Spațiul de Lucru Următor</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
         <source>Notifications</source>
         <translation>Notificări</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
         <source>Open</source>
         <translation>Deschide</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
         <source>Open CSV</source>
         <translation>Deschide CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
         <source>Open MDF4</source>
         <translation>Deschide MDF4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
         <source>Open Project</source>
         <translation>Deschide Proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
         <source>Open a session file</source>
         <translation>Deschide un fișier de sesiune</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
         <source>Open an existing JSON project</source>
         <translation>Deschide un proiect JSON existent</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
         <source>Open application settings and preferences</source>
         <translation>Deschide setările și preferințele aplicației</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
         <source>Open the Assistant</source>
         <translation>Deschide Asistentul</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
         <source>Open the Project Editor documentation</source>
         <translation>Deschide documentația Editorului de Proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
         <source>Open the Project Editor to create or modify your JSON layout</source>
         <translation>Deschide Editorul de Proiect pentru a crea sau modifica aspectul JSON</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
         <source>Open the canvas script for this group</source>
         <translation>Deschide scriptul de canvas pentru acest grup</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
         <source>Open the project control loop</source>
         <translation>Deschide bucla de control a proiectului</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
         <source>Open the value transform for this dataset</source>
         <translation>Deschide transformarea de valoare pentru acest set de date</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
         <source>Open the variables documentation</source>
         <translation>Deschide documentația pentru variabile</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
         <source>Open this workspace to edit its widgets</source>
         <translation>Deschide acest spațiu de lucru pentru a edita widget-urile</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
         <source>Output</source>
         <translation>Ieșire</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
         <source>Output Panel</source>
         <translation>Panou de Ieșire</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
         <source>Paste</source>
         <translation>Lipește</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
         <source>Pause</source>
         <translation>Pauză</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
         <source>Place a mark in the session being recorded</source>
         <translation>Plasează un marcaj în sesiunea înregistrată</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
         <source>Play a CSV file as if it were live sensor data</source>
         <translation>Redă un fișier CSV ca și cum ar fi date live de la senzori</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
         <source>Play an MDF4 file as if it were live sensor data (Pro)</source>
         <translation>Redă un fișier MDF4 ca și cum ar fi date live de la senzori (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
         <source>Play every alarm priority sound and walk the annunciator</source>
         <translation>Redă fiecare sunet de prioritate alarmă și parcurge anunțătorul</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
         <source>Plot</source>
         <translation>Grafic</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
         <source>Preferences</source>
         <translation>Preferințe</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
         <source>Previous Workspace</source>
         <translation>Spațiul de Lucru Anterior</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
         <source>Problem Center</source>
         <translation>Centru Probleme</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
         <source>Process</source>
         <translation>Proces</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
         <source>Project</source>
         <translation>Proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
         <source>Project Editor</source>
         <translation>Editor de Proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
         <source>Project File Mode</source>
         <translation>Mod Fișier de Proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
         <source>Protobuf</source>
         <translation>Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
         <source>Quick Plot Mode</source>
         <translation>Mod Grafic Rapid</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
         <source>Quit</source>
         <translation>Ieșire</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
         <source>Rebuild the automatic workspace layout</source>
         <translation>Reconstruiește aspectul automat al spațiului de lucru</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
         <source>Redo</source>
         <translation>Refă</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
         <source>Redo the last undone project edit</source>
         <translation>Refă ultima modificare anulată a proiectului</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
         <source>Remote Dashboard</source>
         <translation>Tablou de Bord la Distanță</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
         <source>Remove Transform</source>
         <translation>Elimină Transformare</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
         <source>Remove every user workspace</source>
         <translation>Elimină toate spațiile de lucru ale utilizatorului</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
         <source>Remove the value transform from this dataset</source>
         <translation>Elimină transformarea de valoare din acest set de date</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
         <source>Rename</source>
         <translation>Redenumește</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
         <source>Rename this item</source>
         <translation>Redenumește acest element</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
         <source>Replay</source>
         <translation>Redare</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
         <source>Replay selected session on the dashboard</source>
         <translation>Redă sesiunea selectată pe tabloul de bord</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
         <source>Reset</source>
         <translation>Resetează</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
         <source>Reset Alarms</source>
         <translation>Resetează Alarmele</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
         <source>Reset to Auto Layout</source>
         <translation>Resetează la Aspect Automat</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
         <source>Restore</source>
         <translation>Restaurează</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
         <source>Restore Backup</source>
         <translation>Restaurează Copie de Siguranță</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
         <source>Restore Project</source>
         <translation>Restaurează Proiectul</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
         <source>Restore a recent automatic snapshot of the current project</source>
         <translation>Restaurează un instantaneu automat recent al proiectului curent</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
         <source>Restore the project file from this session file</source>
         <translation>Restaurează fișierul proiect din acest fișier de sesiune</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
         <source>Resume</source>
         <translation>Reia</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
         <source>Review project, link, and script diagnostics</source>
         <translation>Revizuiește diagnosticele proiectului, legăturii și scriptului</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
         <source>Run API commands and script macros interactively</source>
         <translation>Execută comenzi API și macrocomenzi de script în mod interactiv</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
         <source>Save</source>
         <translation>Salvează</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
         <source>Save As</source>
         <translation>Salvează Ca</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
         <source>Save Project</source>
         <translation>Salvează Proiectul</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
         <source>Save Project As</source>
         <translation>Salvează Proiectul Ca</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
         <source>Save as Project</source>
         <translation>Salvează ca Proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
         <source>Search</source>
         <translation>Căutare</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
         <source>Search and run any Serial Studio command</source>
         <translation>Caută și execută orice comandă Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
         <source>Seed Aliases from Titles</source>
         <translation>Generează Alias-uri din Titluri</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
         <source>Select All</source>
         <translation>Selectează Tot</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
         <source>Select Bluetooth Low Energy communication</source>
         <translation>Selectează comunicația Bluetooth Low Energy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
         <source>Select CAN Bus communication (Pro)</source>
         <translation>Selectează comunicație magistrală CAN (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
         <source>Select EtherNet/IP communication (Pro)</source>
         <translation>Selectează comunicarea EtherNet/IP (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
         <source>Select HID device communication (Pro)</source>
         <translation>Selectează comunicație dispozitiv HID (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
         <source>Select IEC 60870-5-104 communication (Pro)</source>
         <translation>Selectează comunicarea IEC 60870-5-104 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
         <source>Select MODBUS communication (Pro)</source>
         <translation>Selectează comunicație MODBUS (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
         <source>Select OPC UA communication (Pro)</source>
         <translation>Selectează comunicarea OPC UA (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
         <source>Select Serial port (UART) communication</source>
         <translation>Selectează comunicație port serial (UART)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
         <source>Select Siemens S7comm communication (Pro)</source>
         <translation>Selectează comunicarea Siemens S7comm (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
         <source>Select TCP/UDP network communication</source>
         <translation>Selectează comunicație rețea TCP/UDP</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
         <source>Select audio input device (Pro)</source>
         <translation>Selectează dispozitiv de intrare audio (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
         <source>Select process pipe communication (Pro)</source>
         <translation>Selectează comunicație conductă de proces (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
         <source>Select raw USB communication (Pro)</source>
         <translation>Selectează comunicație USB brută (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
         <source>Set a password and lock the Project Editor</source>
         <translation>Setează o parolă și blochează Editorul de Proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
         <source>Set a password to prevent session deletions</source>
         <translation>Setați o parolă pentru a preveni ștergerea sesiunilor</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
         <source>Set up joysticks and bind them to output controls</source>
         <translation>Configurează joystick-urile și leagă-le de comenzile de ieșire</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
         <source>Show</source>
         <translation>Afișează</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
         <source>Show All Hidden Groups</source>
         <translation>Afișează Toate Grupurile Ascunse</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
         <source>Show application info and license details</source>
         <translation>Afișează informații despre aplicație și detalii licență</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
         <source>Show or hide the menu bar</source>
         <translation>Afișează sau ascunde bara de meniu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
         <source>Show the whole run of the selected session</source>
         <translation>Afișează întreaga rulare a sesiunii selectate</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
         <source>Show this dataset as a 2D plot</source>
         <translation>Afișează acest set de date ca grafic 2D</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
         <source>Show this dataset as a bar or level</source>
         <translation>Afișează acest set de date ca bară sau nivel</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
         <source>Show this dataset as a compass</source>
         <translation>Afișează acest set de date ca busolă</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
         <source>Show this dataset as a gauge</source>
         <translation>Afișează acest set de date ca indicator</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
         <source>Show this dataset as a waterfall plot</source>
         <translation>Afișează acest set de date ca grafic cascadă</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
         <source>Show this dataset as an FFT plot</source>
         <translation>Afișează acest set de date ca un grafic FFT</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
         <source>Show this dataset as an analog meter</source>
         <translation>Afișează acest set de date ca un indicator analogic</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
         <source>Show timestamps in the console</source>
         <translation>Afișează marcaje temporale în consolă</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
         <source>Siemens S7</source>
         <translation>Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="386"/>
         <source>Silence Alarms</source>
         <translation>Silențiază Alarmele</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="386"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="387"/>
         <source>Silence every alarm and event sound</source>
         <translation>Silențiază fiecare sunet de alarmă și eveniment</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="387"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="388"/>
         <source>Slider</source>
         <translation>Cursor</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="388"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="389"/>
         <source>Smooth or clean up this dataset's value with a built-in filter</source>
         <translation>Curață sau netezește valoarea acestui set de date cu un filtru încorporat</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="389"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="390"/>
         <source>Start Menu</source>
         <translation>Meniu Start</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="390"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="391"/>
         <source>Stop Joystick Control</source>
         <translation>Oprește Controlul Joystick</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="391"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="392"/>
         <source>Stop the alarm sound; points stay unacknowledged and a new alarm re-sounds</source>
         <translation>Oprește sunetul de alarmă; punctele rămân neconfirmate și o alarmă nouă va suna din nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="392"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="393"/>
         <source>Stopwatch</source>
         <translation>Cronometru</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="393"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="394"/>
         <source>Switch to Console Only mode (no parsing)</source>
         <translation>Comută la modul Doar Consolă (fără parsare)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="394"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="395"/>
         <source>Switch to Project File mode (parse via a project)</source>
         <translation>Comută la modul Fișier Proiect (parsare prin proiect)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="396"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="397"/>
         <source>Table</source>
         <translation>Tabel</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="397"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="398"/>
         <source>Test Alarm Sounds</source>
         <translation>Testează Sunetele de Alarmă</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="398"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="399"/>
         <source>Text Field</source>
         <translation>Câmp Text</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="399"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="400"/>
         <source>Toggle</source>
         <translation>Comutator</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="400"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="401"/>
         <source>Toggle hexadecimal console display</source>
         <translation>Comutare afișare consolă hexazecimală</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="401"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="402"/>
         <source>Tools</source>
         <translation>Instrumente</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="402"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="403"/>
         <source>Top Level</source>
         <translation>Nivel Superior</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="403"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="404"/>
         <source>Turn the running Quick Plot session into a project you can edit</source>
         <translation>Transformă sesiunea Quick Plot în curs de execuție într-un proiect pe care îl poți edita</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="404"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="405"/>
         <source>UART</source>
         <translation>UART</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="405"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="406"/>
         <source>USB</source>
         <translation>USB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="406"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="407"/>
         <source>Undo</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="407"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="408"/>
         <source>Undo the last project edit</source>
         <translation>Anulează ultima modificare a proiectului</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="408"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="409"/>
         <source>Unlock</source>
         <translation>Deblochează</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="409"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="410"/>
         <source>Unmute Sounds</source>
         <translation>Activează Sunetele</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="410"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="411"/>
         <source>Variables Help</source>
         <translation>Ajutor Variabile</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="411"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="412"/>
         <source>View</source>
         <translation>Vizualizare</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="412"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="413"/>
         <source>View detailed documentation and ask questions on DeepWiki</source>
         <translation>Vizualizare documentație detaliată și adresare întrebări pe DeepWiki</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="413"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="414"/>
         <source>Visualizations</source>
         <translation>Vizualizări</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="414"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="415"/>
         <source>Watch another Serial Studio instance's dashboard over the network</source>
         <translation>Urmărește tabloul de bord al altei instanțe Serial Studio prin rețea</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="415"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="416"/>
         <source>Waterfall</source>
         <translation>Waterfall</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="416"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="417"/>
         <source>Web View</source>
         <translation>Vizualizare Web</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="417"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="418"/>
         <source>Window</source>
         <translation>Fereastră</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="418"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="419"/>
         <source>Zoom</source>
         <translation>Mărire/micșorare</translation>
     </message>
@@ -4939,82 +4971,82 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Sesiune</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="142"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="143"/>
         <source>Compare</source>
         <translation>Compară</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="153"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="154"/>
         <source>This session file holds no other completed session.</source>
         <translation>Acest fișier de sesiune nu conține alte sesiuni finalizate.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="167"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="168"/>
         <source>Alignment</source>
         <translation>Aliniere</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="182"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="183"/>
         <source>Choose a session and click Compare to line the two up.</source>
         <translation>Alege o sesiune și fă clic pe Compară pentru a le alinia.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="194"/>
         <source>Starts</source>
         <translation>Începuturi</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="197"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="198"/>
         <source>Both sessions begin at zero.</source>
         <translation>Ambele sesiuni încep de la zero.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="206"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="207"/>
         <source>Marks</source>
         <translation>Marcaje</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="233"/>
         <source>Align Marks</source>
         <translation>Aliniază Marcaje</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="241"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="242"/>
         <source>Offset (s)</source>
         <translation>Decalaj (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="252"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="253"/>
         <source>Apply</source>
         <translation>Aplică</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="200"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="201"/>
         <source>Align Starts</source>
         <translation>Aliniază Începuturi</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="102"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="103"/>
         <source>Lay another session of this file over the one you are exploring. Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
         <translation>Suprapune o altă sesiune din acest fișier peste cea pe care o explorezi. Seturile de date sunt asociate după identitate, apoi după nume și unitate. Fiecare pereche este desenată într-o culoare, cealaltă sesiune mai estompată.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="116"/>
         <source>Other Session</source>
         <translation>Altă Sesiune</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="260"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="261"/>
         <source>Aligning by marks needs at least one mark in each session.</source>
         <translation>Alinierea după marcaje necesită cel puțin un marcaj în fiecare sesiune.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="277"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="278"/>
         <source>Stop Comparing</source>
         <translation>Oprește Comparația</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="287"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="289"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -5066,209 +5098,209 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
 <context>
     <name>ConnectionSequenceEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="36"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="38"/>
         <source>Connection Sequence</source>
         <translation>Secvență de Conexiune</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="67"/>
         <source>Send BREAK</source>
         <translation>Trimite BREAK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="68"/>
         <source>Wait</source>
         <translation>Așteptare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="67"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="69"/>
         <source>Set Control Line</source>
         <translation>Setează Linie de Control</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="68"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="70"/>
         <source>Send Data</source>
         <translation>Trimite Date</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="69"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="71"/>
         <source>Expect Reply</source>
         <translation>Așteptă Răspuns</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="70"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="72"/>
         <source>Clear Received Data</source>
         <translation>Șterge Datele Primite</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="71"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="73"/>
         <source>Set Baud Rate</source>
         <translation>Setează Rată Baud</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="72"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="74"/>
         <source>Set Flow Control</source>
         <translation>Setează Control Flux</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="82"/>
         <source>No Line Ending</source>
         <translation>Fără Terminare de Linie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="83"/>
         <source>New Line</source>
         <translation>Linie Nouă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="82"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="84"/>
         <source>Carriage Return</source>
         <translation>Retur de Car</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="85"/>
         <source>CR + NL</source>
         <translation>CR + NL</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="290"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="292"/>
         <source>Some devices need a few steps before they start sending data, such as a reset, a wake-up command, or a reply to wait for. These steps run in order every time Serial Studio connects. If one fails, the connection stops and the console says which step failed.</source>
         <translation>Unele dispozitive necesită câțiva pași înainte să înceapă trimiterea de date, cum ar fi o resetare, o comandă de trezire sau un răspuns de așteptat. Acești pași se execută în ordine de fiecare dată când Serial Studio se conectează. Dacă unul eșuează, conexiunea se oprește și consola indică care pas a eșuat.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="309"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="311"/>
         <source>Steps</source>
         <translation>Pași</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="322"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="324"/>
         <source>Add Step</source>
         <translation>Adaugă Pas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="328"/>
         <source>Append a step at the end of the sequence.</source>
         <translation>Adaugă un pas la sfârșitul secvenței.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="438"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="440"/>
         <source>Move up.</source>
         <translation>Mută în sus.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="458"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="460"/>
         <source>Move down.</source>
         <translation>Mută în jos.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="476"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="478"/>
         <source>Remove this step.</source>
         <translation>Elimină acest pas.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="506"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="638"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="790"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="508"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="640"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="792"/>
         <source>ms</source>
         <translation>ms</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="538"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="540"/>
         <source>High</source>
         <translation>Ridicat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="538"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="540"/>
         <source>Low</source>
         <translation>Scăzut</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="561"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="563"/>
         <source>e.g. 15 15</source>
         <translation>de exemplu 15 15</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="561"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="563"/>
         <source>e.g. AT<byte value="xd"/></source>
         <translation>de exemplu AT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="568"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="570"/>
         <source>Hex</source>
         <translation>Hex</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="614"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="616"/>
         <source>Reply in hex, for example 06</source>
         <translation>Răspuns în hex, de exemplu 06</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="615"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="617"/>
         <source>The bytes the device should send back, in hex. Write ?? for a byte that can be anything. To accept more than one reply, separate them with a vertical bar, for example 06 | 15.</source>
         <translation>Octeții pe care dispozitivul ar trebui să-i trimită înapoi, în hex. Scrieți ?? pentru un octet care poate fi orice. Pentru a accepta mai mult de un răspuns, separați-le cu o bară verticală, de exemplu 06 | 15.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="623"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="625"/>
         <source>wait up to</source>
         <translation>așteptați până la</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="648"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="650"/>
         <source>Continue If No Reply</source>
         <translation>Continuă Dacă Nu Există Răspuns</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="649"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="651"/>
         <source>If no matching reply arrives in time, note it in the console and go on to the next step instead of stopping the connection.</source>
         <translation>Dacă nu sosește niciun răspuns corespunzător la timp, notați-l în consolă și treceți la pasul următor în loc să opriți conexiunea.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="666"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="668"/>
         <source>Throws away anything the device has sent so far.</source>
         <translation>Elimină orice a trimis dispozitivul până acum.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="693"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="695"/>
         <source>baud until disconnected</source>
         <translation>viteza de transmisie până la deconectare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="732"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="734"/>
         <source>No steps. Serial Studio starts reading data as soon as the port opens.</source>
         <translation>Niciun pas. Serial Studio începe să citească date imediat ce portul se deschide.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="748"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="750"/>
         <source>Step %1: %2</source>
         <translation>Pas %1: %2</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="762"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="764"/>
         <source>Time Limit</source>
         <translation>Limită de Timp</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="765"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="767"/>
         <source>All steps must finish within this time, or the connection stops.</source>
         <translation>Toți pașii trebuie să se termine în acest timp, altfel conexiunea se oprește.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="802"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="803"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="804"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="805"/>
         <source>Discard changes.</source>
         <translation>Renunță la modificări.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="815"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="817"/>
         <source>Apply</source>
         <translation>Aplică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="819"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="821"/>
         <source>Apply the sequence; it runs on the next connection.</source>
         <translation>Aplică secvența; se execută la următoarea conexiune.</translation>
     </message>
@@ -6031,8 +6063,8 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="433"/>
-        <source>Quiet time:</source>
-        <translation>Timp de tăcere:</translation>
+        <source>Quiet time</source>
+        <translation>Timp de tăcere</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="449"/>
@@ -6084,13 +6116,13 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="140"/>
-        <source>Response timeout:</source>
-        <translation>Timeout răspuns:</translation>
+        <source>Response timeout</source>
+        <translation>Timeout răspuns</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="160"/>
-        <source>Quiet time:</source>
-        <translation>Timp de tăcere:</translation>
+        <source>Quiet time</source>
+        <translation>Timp de tăcere</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="178"/>
@@ -6182,8 +6214,8 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="135"/>
-        <source>Each rule colours a word wherever it appears in the console. Only the display changes: copied text and the console log stay as received. Where two rules overlap, the one higher in the list wins.</source>
-        <translation>Fiecare regulă colorează un cuvânt oriunde apare în consolă. Doar afișajul se schimbă: textul copiat și jurnalul consolei rămân așa cum au fost primite. Unde două reguli se suprapun, cea mai sus în listă câștigă.</translation>
+        <source>Each rule colors a word wherever it appears in the console. Only the display changes: copied text and the console log stay as received. Where two rules overlap, the one higher in the list wins.</source>
+        <translation>Fiecare regulă colorează un cuvânt oriunde apare în consolă. Doar afișajul se schimbă: textul copiat și jurnalul consolei rămân așa cum au fost primite. Unde două reguli se suprapun, cea mai sus din listă câștigă.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="151"/>
@@ -6237,7 +6269,7 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="367"/>
-        <source>No rules yet. Add one and type the word to colour.</source>
+        <source>No rules yet. Add one and type the word to color.</source>
         <translation>Nicio regulă încă. Adaugă una și tastează cuvântul de colorat.</translation>
     </message>
     <message>
@@ -6336,8 +6368,8 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="267"/>
-        <source>Pin name</source>
-        <translation>Nume pin</translation>
+        <source>Pin name…</source>
+        <translation>Nume pin…</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="291"/>
@@ -6378,240 +6410,240 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
 <context>
     <name>ConstantsLibraryDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="44"/>
         <source>Insert Constant</source>
         <translation>Inserează Constantă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="130"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="132"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="134"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="67"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="68"/>
         <source>Fundamental</source>
         <translation>Fundamental</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="63"/>
         <source>Speed of light in vacuum</source>
         <translation>Viteza luminii în vid</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="64"/>
         <source>Planck constant</source>
         <translation>Constanta Planck</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="65"/>
         <source>Elementary charge</source>
         <translation>Sarcina elementară</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="133"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="66"/>
         <source>Avogadro constant</source>
         <translation>Constanta Avogadro</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="134"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="67"/>
         <source>Boltzmann constant</source>
         <translation>Constanta Boltzmann</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="68"/>
         <source>Stefan-Boltzmann constant</source>
         <translation>Constanta Stefan-Boltzmann</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="137"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="70"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="71"/>
         <source>Mechanics</source>
         <translation>Mecanică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="70"/>
         <source>Standard gravity</source>
         <translation>Gravitație standard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="71"/>
         <source>Gravitational constant</source>
         <translation>Constanta gravitațională</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="140"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="73"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="74"/>
         <source>Pressure</source>
         <translation>Presiune</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="73"/>
         <source>Standard atmosphere</source>
         <translation>Atmosferă standard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="74"/>
         <source>Sea-level barometric pressure</source>
         <translation>Presiune barometrică la nivelul mării</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="143"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="144"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="76"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="78"/>
         <source>Temperature</source>
         <translation>Temperatură</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="76"/>
         <source>Absolute zero (Celsius)</source>
         <translation>Zero absolut (Celsius)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="144"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="77"/>
         <source>Water freezing point</source>
         <translation>Punct de îngheț al apei</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="78"/>
         <source>Water boiling point (1 atm)</source>
         <translation>Punct de fierbere al apei (1 atm)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="147"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="148"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="149"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="150"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="151"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="152"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="82"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="84"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="86"/>
         <source>Gases &amp; Fluids</source>
         <translation>Gaze și Fluide</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="80"/>
         <source>Universal gas constant</source>
         <translation>Constantă universală a gazelor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="81"/>
         <source>Specific gas constant (dry air)</source>
         <translation>Constantă specifică a gazelor (aer uscat)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="82"/>
         <source>Specific gas constant (water vapor)</source>
         <translation>Constantă specifică a gazelor (vapori de apă)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="83"/>
         <source>Air density (sea level, 15°C)</source>
         <translation>Densitate aer (nivel mării, 15°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="151"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="84"/>
         <source>Water density (4°C)</source>
         <translation>Densitatea apei (4°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="85"/>
         <source>Speed of sound in air (20°C)</source>
         <translation>Viteza sunetului în aer (20°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="86"/>
         <source>Heat capacity ratio (dry air)</source>
         <translation>Raportul capacităților termice (aer uscat)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="155"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="88"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="89"/>
         <source>Electromagnetism</source>
         <translation>Electromagnetism</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="155"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="88"/>
         <source>Vacuum permittivity</source>
         <translation>Permitivitatea vidului</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="89"/>
         <source>Vacuum permeability</source>
         <translation>Permeabilitatea vidului</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="158"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="159"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="92"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="93"/>
         <source>Math</source>
         <translation>Matematică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="158"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="91"/>
         <source>Pi</source>
         <translation>Pi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="92"/>
         <source>Euler's number</source>
         <translation>Numărul lui Euler</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="93"/>
         <source>Golden ratio</source>
         <translation>Raportul de aur</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="195"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="122"/>
         <source>Physics Constants</source>
         <translation>Constante Fizice</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
         <source>SI-unit preset values. Click a row to insert it into %1.</source>
         <translation>Valori predefinite în unități SI. Faceți clic pe un rând pentru a-l insera în %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="214"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
         <source>Search…</source>
         <translation>Căutare…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
         <source>Symbol</source>
         <translation>Simbol</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="161"/>
         <source>Name</source>
         <translation>Nume</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="235"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="162"/>
         <source>Value</source>
         <translation>Valoare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="163"/>
         <source>Category</source>
         <translation>Categorie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="272"/>
         <source>No constants match.</source>
         <translation>Nicio constantă nu corespunde.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="366"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="294"/>
         <source>%1 constants</source>
         <translation>%1 constante</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="367"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="295"/>
         <source>%1 of %2 constants</source>
         <translation>%1 din %2 constante</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="371"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="299"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -6647,52 +6679,62 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
 <context>
     <name>CrashRecovery</name>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="33"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="34"/>
         <source>Recovery Options</source>
         <translation>Opțiuni de Recuperare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="59"/>
-        <source>Serial Studio has closed unexpectedly several times in a row.</source>
-        <translation>Serial Studio s-a închis neașteptat de mai multe ori la rând.</translation>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="76"/>
+        <source>Serial Studio keeps crashing</source>
+        <translation>Serial Studio se blochează în mod repetat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="84"/>
-        <source>Consecutive crashes: %1</source>
-        <translation>Blocări consecutive: %1</translation>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="87"/>
+        <source>It has closed unexpectedly %1 times in a row. Pick a fix; Serial Studio quits after applying it so the next launch starts clean.</source>
+        <translation>S-a închis în mod neașteptat de %1 ori la rând. Alegeți o soluție; Serial Studio se va închide după aplicarea acesteia, astfel încât următoarea lansare să pornească curat.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="92"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="104"/>
+        <source>Reset the Rendering Backend</source>
+        <translation>Resetează Backend-ul de Randare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="105"/>
+        <source>Go back to the default graphics backend.</source>
+        <translation>Revino la backend-ul grafic implicit.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="113"/>
+        <source>Skip the Last Project</source>
+        <translation>Omite Ultimul Proiect</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="114"/>
+        <source>Start without reopening the project that was loaded.</source>
+        <translation>Pornește fără a redeschide proiectul care a fost încărcat.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="124"/>
+        <source>Reset All Preferences</source>
+        <translation>Resetează Toate Preferințele</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="125"/>
+        <source>Return every setting to its default. Your license stays activated.</source>
+        <translation>Restabilește fiecare setare la valoarea implicită. Licența dvs. rămâne activată.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="156"/>
         <source>Last reported stage: %1</source>
         <translation>Ultima etapă raportată: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="100"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="165"/>
         <source>Detected at: %1</source>
         <translation>Detectat la: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="115"/>
-        <source>Pick a recovery action. Serial Studio will quit after applying it so the next launch starts clean.</source>
-        <translation>Alege o acțiune de recuperare. Serial Studio se va închide după aplicare pentru ca următoarea pornire să fie curată.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="129"/>
-        <source>Reset Rendering Backend to Default</source>
-        <translation>Resetează Backend-ul de Randare la Implicit</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="137"/>
-        <source>Skip Restoring the Last Opened Project</source>
-        <translation>Sari peste Restaurarea Ultimului Proiect Deschis</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="144"/>
-        <source>Reset all Preferences</source>
-        <translation>Resetează toate preferințele</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="162"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="184"/>
         <source>Continue Anyway</source>
         <translation>Continuă Oricum</translation>
     </message>
@@ -6713,67 +6755,67 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Previzualizare Fișier DBC</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="71"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="62"/>
         <source>DBC File: %1</source>
         <translation>Fișier DBC: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="79"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="70"/>
         <source>Review the CAN messages and signals to import into a new Serial Studio project.</source>
         <translation>Revizuiește mesajele și semnalele CAN pentru import într-un proiect nou Serial Studio.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="87"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="78"/>
         <source>Messages</source>
         <translation>Mesaje</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="121"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="112"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="122"/>
         <source>Message Name</source>
         <translation>Nume Mesaj</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="128"/>
         <source>CAN ID</source>
         <translation>ID CAN</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="144"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="135"/>
         <source>Signals</source>
         <translation>Semnale</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="225"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="216"/>
         <source>No messages found in DBC file.</source>
         <translation>Nu s-au găsit mesaje în fișierul DBC.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="243"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="235"/>
         <source>Total: %1 messages, %2 signals</source>
         <translation>Total: %1 mesaje, %2 semnale</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="252"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="244"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="264"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="256"/>
         <source>Add to Project</source>
         <translation>Adaugă la Proiect</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="269"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="261"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>Adaugă sursa generată, grupurile, tabelele și spațiile de lucru la proiectul deschis, în loc să creezi un fișier nou</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="282"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="274"/>
         <source>Create Project</source>
         <translation>Creează Proiect</translation>
     </message>
@@ -6986,7 +7028,7 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
     <name>DataModel::ControlScriptEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/ControlScriptEditor.cpp" line="157"/>
-        <source>Select Javascript file to import</source>
+        <source>Select JavaScript file to import</source>
         <translation>Selectează fișier JavaScript de importat</translation>
     </message>
     <message>
@@ -7288,6 +7330,75 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Formatează Selecția	ctrl+i</translation>
     </message>
     <message>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="765"/>
+        <source>#
+# An arithmetic expression evaluated once per sample. No function,
+# no statements: the value of the expression is the new reading.
+# Lines starting with # are comments.
+#
+# Inputs:
+#    v     this sample's raw value
+#    t     seconds since the frame stream started
+#    dt    seconds since the previous sample
+#    n     sample index, starting at 0
+#    pi, e, nan, inf
+#
+# Other datasets of the same source by Script Alias, or by
+# dataset id in braces, plus history up to 256 samples back:
+#    v * shunt_current            by alias
+#    v * {12}                     by dataset id
+#    v - sample(shunt_current, 1) one sample ago
+#
+# Variables are readable (never writable):
+#    v * table(calibration, scale)
+#
+# Operators: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
+# Functions: abs floor ceil round sqrt cbrt exp log log10 log2
+#            sin cos tan asin acos atan sinh cosh tanh deg rad
+#            min max pow atan2 hypot clamp lerp
+#
+# Examples:
+#    v * 0.01 + 273.15            scale and offset
+#    clamp(v, 0, 100)             limit to a range
+#    v &gt; 50 ? 50 : v              conditional
+#
+v
+</source>
+        <translation>#
+# O expresie aritmetică evaluată o dată pe eșantion. Fără funcție,
+# fără instrucțiuni: valoarea expresiei este noua citire.
+# Liniile care încep cu # sunt comentarii.
+#
+# Intrări:
+#    v     valoarea brută a acestui eșantion
+#    t     secunde de la începutul fluxului de cadre
+#    dt    secunde de la eșantionul anterior
+#    n     indexul eșantionului, începând de la 0
+#    pi, e, nan, inf
+#
+# Alte seturi de date din aceeași sursă după Script Alias, sau după
+# id-ul setului de date între acolade, plus istoric până la 256 eșantioane înapoi:
+#    v * shunt_current            după alias
+#    v * {12}                     după id-ul setului de date
+#    v - sample(shunt_current, 1) un eșantion înapoi
+#
+# Variabilele sunt citibile (niciodată inscriptibile):
+#    v * table(calibration, scale)
+#
+# Operatori: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
+# Funcții: abs floor ceil round sqrt cbrt exp log log10 log2
+#          sin cos tan asin acos atan sinh cosh tanh deg rad
+#          min max pow atan2 hypot clamp lerp
+#
+# Exemple:
+#    v * 0.01 + 273.15            scalare și offset
+#    clamp(v, 0, 100)             limitare la un interval
+#    v &gt; 50 ? 50 : v              condiționat
+#
+v
+</translation>
+    </message>
+    <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="799"/>
         <source>--
 -- Define a transform(value) function that receives the live
@@ -7473,75 +7584,6 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Deschide Biblioteca Javascript</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="765"/>
-        <source>#
-# An arithmetic expression evaluated once per sample. No function,
-# no statements: the value of the expression is the new reading.
-# Lines starting with # are comments.
-#
-# Inputs:
-#    v     this sample's raw value
-#    t     seconds since the frame stream started
-#    dt    seconds since the previous sample
-#    n     sample index, starting at 0
-#    pi, e, nan, inf
-#
-# Other datasets of the same source by Script Alias, or by
-# dataset id in braces, plus history up to 256 samples back:
-#    v * shunt_current            by alias
-#    v * {12}                     by dataset id
-#    v - sample(shunt_current, 1) one sample ago
-#
-# Data-table registers are readable (never writable):
-#    v * table(calibration, scale)
-#
-# Operators: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
-# Functions: abs floor ceil round sqrt cbrt exp log log10 log2
-#            sin cos tan asin acos atan sinh cosh tanh deg rad
-#            min max pow atan2 hypot clamp lerp
-#
-# Examples:
-#    v * 0.01 + 273.15            scale and offset
-#    clamp(v, 0, 100)             limit to a range
-#    v &gt; 50 ? 50 : v              conditional
-#
-v
-</source>
-        <translation>#
-# O expresie aritmetică evaluată o dată per eșantion. Fără funcții,
-# fără instrucțiuni: valoarea expresiei este noua citire.
-# Liniile care încep cu # sunt comentarii.
-#
-# Intrări:
-#    v     valoarea brută a acestui eșantion
-#    t     secunde de la începerea fluxului de trame
-#    dt    secunde de la eșantionul anterior
-#    n     indexul eșantionului, începând de la 0
-#    pi, e, nan, inf
-#
-# Alte seturi de date din aceeași sursă după Alias Script, sau după
-# id-ul setului de date în acolade, plus istoric până la 256 de eșantioane înapoi:
-#    v * shunt_current            după alias
-#    v * {12}                     după id-ul setului de date
-#    v - sample(shunt_current, 1) un eșantion în urmă
-#
-# Registrele tabelului de date sunt citibile (niciodată inscriptibile):
-#    v * table(calibration, scale)
-#
-# Operatori: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! și a ? b : c
-# Funcții: abs floor ceil round sqrt cbrt exp log log10 log2
-#          sin cos tan asin acos atan sinh cosh tanh deg rad
-#          min max pow atan2 hypot clamp lerp
-#
-# Exemple:
-#    v * 0.01 + 273.15            scalare și decalaj
-#    clamp(v, 0, 100)             limitare la un interval
-#    v &gt; 50 ? 50 : v              condiționat
-#
-v
-</translation>
-    </message>
-    <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="1095"/>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="1132"/>
         <source>Error: transform() not defined</source>
@@ -7700,13 +7742,13 @@ Orice modificări nesalvate se pierd. Continuați?</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/JsCodeEditor.cpp" line="270"/>
-        <source>Select Javascript file to import</source>
-        <translation>Selectează fișier JavaScript de importat</translation>
+        <source>Select Lua file to import</source>
+        <translation>Selectează fișier Lua de importat</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/JsCodeEditor.cpp" line="270"/>
-        <source>Select Lua file to import</source>
-        <translation>Selectează fișier Lua de importat</translation>
+        <source>Select JavaScript file to import</source>
+        <translation>Selectează fișier JavaScript de importat</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/JsCodeEditor.cpp" line="297"/>
@@ -7895,8 +7937,8 @@ Orice modificări nesalvate se pierd. Continuați?</translation>
     <name>DataModel::OutputCodeEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/OutputCodeEditor.cpp" line="234"/>
-        <source>Select Javascript file to import</source>
-        <translation>Selectează fișier JavaScript pentru import</translation>
+        <source>Select JavaScript file to import</source>
+        <translation>Selectează fișier JavaScript de importat</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/OutputCodeEditor.cpp" line="416"/>
@@ -7950,7 +7992,7 @@ Orice modificări nesalvate se pierd. Continuați?</translation>
     <name>DataModel::PainterCodeEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/PainterCodeEditor.cpp" line="217"/>
-        <source>Select Javascript file to import</source>
+        <source>Select JavaScript file to import</source>
         <translation>Selectează fișier JavaScript de importat</translation>
     </message>
     <message>
@@ -8952,12 +8994,12 @@ Adaugă %4 set(uri) de date folosind valorile implicite ale șablonului?</transl
         <translation>Proiect Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1082"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1084"/>
         <source>Edit Control Loop</source>
         <translation>Editează Bucla de Control</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1288"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1290"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -8981,97 +9023,97 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
         <translation>Modifică Sunetele de Alarmă</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1066"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1068"/>
         <source>Change Project Title</source>
         <translation>Modificare Titlu Proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1101"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1103"/>
         <source>Edit Shared Library</source>
         <translation>Editează Biblioteca Partajată</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1118"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1120"/>
         <source>Edit JavaScript Library</source>
         <translation>Editează Biblioteca Javascript</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1134"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1136"/>
         <source>Change Point Count</source>
         <translation>Modificare Număr de Puncte</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1152"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1154"/>
         <source>Change Plot Time Range</source>
         <translation>Schimbă Intervalul de Timp Al Graficului</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1174"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1176"/>
         <source>Toggle Freeze</source>
         <translation>Comută Înghețare</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1189"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1191"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>Comută Transformări Conduse de Schimbare</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1206"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1208"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>Comutare Execuție Lua Rapidă</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1223"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1225"/>
         <source>Toggle Joystick Control on Connect</source>
         <translation>Activează Controlul Joystick la Conectare</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1239"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1241"/>
         <source>Toggle Compact Session Storage</source>
         <translation>Comutare Stocare Sesiune Compactă</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1255"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1257"/>
         <source>Toggle 32-Bit Session Samples</source>
         <translation>Comutare Eșantioane Sesiune 32-Bit</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1289"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>Activare Execuție Lua Rapidă?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1294"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1296"/>
         <source>Fast Lua Execution</source>
         <translation>Execuție Lua Rapidă</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1323"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1325"/>
         <source>Change Frame Start Sequence</source>
         <translation>Schimbă Secvența de Start A Cadrului</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1342"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1344"/>
         <source>Change Frame End Sequence</source>
         <translation>Schimbă Secvența de Sfârșit A Cadrului</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1361"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1363"/>
         <source>Change Checksum</source>
         <translation>Schimbă Checksum</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1380"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1382"/>
         <source>Change Frame Detection</source>
         <translation>Schimbă Detectare Cadru</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1399"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1401"/>
         <source>Change Decoder</source>
         <translation>Schimbă Decodor</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1418"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1420"/>
         <source>Toggle Hex Delimiters</source>
         <translation>Comută Delimitatori Hex</translation>
     </message>
@@ -9133,12 +9175,12 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
         <translation>Fișiere Proiect Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="888"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="890"/>
         <source>Untitled Project</source>
         <translation>Proiect Fără Titlu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="909"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="911"/>
         <source>Device A</source>
         <translation>Dispozitiv A</translation>
     </message>
@@ -9439,43 +9481,43 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
     <name>DataTablesView</name>
     <message>
         <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="35"/>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="201"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="196"/>
         <source>Variables</source>
         <translation>Variabile</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="164"/>
         <source>Add Folder</source>
         <translation>Adaugă Folder</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="165"/>
         <source>Add a top-level folder</source>
         <translation>Adaugă un folder de nivel superior</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="175"/>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="172"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="173"/>
         <source>Add Variables Table</source>
         <translation>Adăugați Tabel de Variabile</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="294"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="289"/>
         <source>No Variables tables.</source>
         <translation>Niciun tabel de variabile.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="182"/>
         <source>Help</source>
         <translation>Ajutor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="191"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="186"/>
         <source>Open help documentation for variables</source>
         <translation>Deschide documentația de ajutor pentru variabile</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="200"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="195"/>
         <source>Title</source>
         <translation>Titlu</translation>
     </message>
@@ -9534,67 +9576,67 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
 <context>
     <name>DatasetFilterEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="40"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="42"/>
         <source>Filter: %1</source>
         <translation>Filtru: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="41"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="43"/>
         <source>Filter</source>
         <translation>Filtru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="98"/>
         <source>A filter cleans up this dataset's value after its transform runs, so the dashboard, the alarms and the exports all see the filtered value. Pick one on the left and set it up on the right. Frequencies are in hertz: Serial Studio measures how fast the value arrives and tunes the filter to match.</source>
         <translation>Un filtru curață valoarea acestui set de date după ce transformarea acestuia se execută, deci tabloul de bord, alarmele și exporturile văd toate valoarea filtrată. Alegeți unul din stânga și configurați-l pe dreapta. Frecvențele sunt în hertz: Serial Studio măsoară cât de repede sosește valoarea și reglează filtrul pentru a se potrivi.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="116"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="118"/>
         <source>Filters</source>
         <translation>Filtre</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="144"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="146"/>
         <source>No Filter</source>
         <translation>Fără Filtru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="195"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="197"/>
         <source>Setup</source>
         <translation>Configurare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="283"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="285"/>
         <source>This dataset has no filter, so its value passes through unchanged. Pick a filter to see how it works and how to tune it.</source>
         <translation>Acest set de date nu are filtru, deci valoarea acestuia trece neschimbată. Alegeți un filtru pentru a vedea cum funcționează și cum să-l reglați.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="287"/>
         <source>Dataset filters are not part of this build of Serial Studio.</source>
         <translation>Filtrele seturilor de date nu fac parte din această compilare a Serial Studio.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="327"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="329"/>
         <source>Discard changes.</source>
         <translation>Renunță la modificări.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="338"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="340"/>
         <source>Apply</source>
         <translation>Aplică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="346"/>
         <source>Filter this dataset with these settings.</source>
         <translation>Filtrează acest set de date cu aceste setări.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="347"/>
         <source>Remove the filter from this dataset.</source>
         <translation>Elimină filtrul din acest set de date.</translation>
     </message>
@@ -10084,157 +10126,152 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
         <translation>Acesta este un set de date calculat: transformarea acestuia calculează valoarea, deci nu citește o poziție în cadru. Un set de date devine calculat când transformarea acestuia nu utilizează valoarea primită.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="145"/>
-        <source>Plots</source>
-        <translation>Grafice</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="159"/>
         <source>Plot</source>
         <translation>Grafic</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="161"/>
         <source>Show or hide a plot of this value over time.</source>
         <translation>Afișează sau ascunde un grafic al acestei valori în timp.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="170"/>
         <source>Show or hide a plot of the signal's frequencies.</source>
         <translation>Afișează sau ascunde un grafic al frecvențelor semnalului.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="179"/>
         <source>Show or hide a scrolling picture of the frequencies over time. Uses the FFT settings.</source>
         <translation>Afișează sau ascunde o imagine derulantă a frecvențelor în timp. Utilizează setările FFT.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="200"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="188"/>
         <source>Show or hide a bar for this value.</source>
         <translation>Afișează sau ascunde o bară pentru această valoare.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="213"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="198"/>
         <source>Show or hide a round gauge for this value.</source>
         <translation>Afișează sau ascunde un indicator rotund pentru această valoare.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="225"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="208"/>
         <source>Show or hide a compass for a direction value.</source>
         <translation>Afișează sau ascunde o busolă pentru o valoare de direcție.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="237"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="218"/>
         <source>Show or hide a half-circle meter for this value.</source>
         <translation>Afișează sau ascunde un indicator semicircular pentru această valoare.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="265"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="242"/>
         <source>Color ranges of the value, such as normal, warning and critical, and choose which ones raise alarms. Available for Bar, Gauge, Meter, LED, and Bar Panel datasets.</source>
         <translation>Intervale de culori ale valorii, cum ar fi normal, avertizare și critic, și alege care dintre acestea declanșează alarme. Disponibil pentru seturile de date Bar, Gauge, Meter, LED și Bar Panel.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="247"/>
+        <source>Frequency Markers</source>
+        <translation>Marcatori de Frecvență</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="252"/>
         <source>Mark named frequencies or ranges on the FFT plot and waterfall, with optional warning and alarm levels.</source>
         <translation>Fixează frecvențe sau intervale etichetate pe graficul FFT și cascadă, cu niveluri opționale de avertizare și alarmă.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="256"/>
         <source>Labels</source>
         <translation>Etichete</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="290"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="261"/>
         <source>Show words instead of numbers, such as Running for 1. Plots and alarms keep the number.</source>
         <translation>Afișează cuvinte în loc de numere, cum ar fi Running pentru 1. Graficele și alarmele păstrează numărul.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="301"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="270"/>
         <source>Calibrate, filter, or convert the value with a short formula or script.</source>
         <translation>Calibrează, filtrează sau convertește valoarea cu o formulă scurtă sau script.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="274"/>
         <source>Filter</source>
         <translation>Filtru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="314"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="281"/>
         <source>Smooth the value or remove noise with a built-in filter, such as a low-pass, a median or a Kalman filter. Runs after the transform.</source>
         <translation>Netezește valoarea sau elimină zgomotul cu un filtru încorporat, cum ar fi un filtru trece-jos, un filtru median sau un filtru Kalman. Se execută după transformare.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="334"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="136"/>
         <source>Make a copy of this dataset with the same settings.</source>
         <translation>Fă o copie a acestui set de date cu aceleași setări.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="342"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="143"/>
         <source>Remove this dataset from the group.</source>
         <translation>Elimină acest set de date din grup.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="162"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="150"/>
+        <source>Show on the Dashboard As</source>
+        <translation>Afișează pe Tabloul de Bord Ca</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="168"/>
         <source>FFT Plot</source>
         <translation>Grafic FFT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="173"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="177"/>
         <source>Waterfall</source>
         <translation>Waterfall</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="191"/>
-        <source>Widgets</source>
-        <translation>Widget-uri</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="186"/>
         <source>Bar</source>
         <translation>Bară</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="208"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="196"/>
         <source>Gauge</source>
         <translation>Indicator</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="221"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="206"/>
         <source>Compass</source>
         <translation>Busolă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="232"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="216"/>
         <source>Meter</source>
         <translation>Contor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="273"/>
-        <source>Freq. Markers</source>
-        <translation>Marcatori Frec.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="231"/>
         <source>Behavior</source>
         <translation>Comportament</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="260"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="237"/>
         <source>Alarm Bands</source>
         <translation>Benzi de Alarmă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="297"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="266"/>
         <source>Transform</source>
         <translation>Transformare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="329"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="132"/>
         <source>Duplicate</source>
         <translation>Duplică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="339"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="141"/>
         <source>Delete</source>
         <translation>Șterge</translation>
     </message>
@@ -10303,23 +10340,23 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="146"/>
-        <source>Type:</source>
-        <translation>Tip:</translation>
+        <source>Type</source>
+        <translation>Tip</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="159"/>
-        <source>Author:</source>
-        <translation>Autor:</translation>
+        <source>Author</source>
+        <translation>Autor</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="171"/>
-        <source>Version:</source>
-        <translation>Versiune:</translation>
+        <source>Version</source>
+        <translation>Versiune</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="183"/>
-        <source>License:</source>
-        <translation>Licență:</translation>
+        <source>License</source>
+        <translation>Licență</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="244"/>
@@ -10456,37 +10493,58 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
 <context>
     <name>Donate</name>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="37"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="38"/>
         <source>Support Serial Studio</source>
         <translation>Susține Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="92"/>
-        <source>Support the development of %1!</source>
-        <translation>Susține dezvoltarea %1!</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="124"/>
+        <source>Keep Serial Studio moving</source>
+        <translation>Ține Serial Studio în mișcare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="103"/>
-        <source>Serial Studio is free and open-source software supported by volunteers. Consider donating or getting a Pro license to support its development.</source>
-        <translation>Serial Studio este un software gratuit și open-source susținut de voluntari. Ia în considerare o donație sau obținerea unei licențe Pro pentru a susține dezvoltarea acestuia.</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="136"/>
+        <source>Serial Studio is free and open source. These are the ways to help it along.</source>
+        <translation>Serial Studio este gratuit și cu sursă deschisă. Acestea sunt modalitățile de a-l ajuta.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="116"/>
-        <source>You can also support this project by sharing it, reporting bugs and proposing new features!</source>
-        <translation>Poți susține acest proiect și prin distribuire, raportarea erorilor și propunerea de funcționalități noi!</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="145"/>
+        <source>Funds development and unlocks every feature.</source>
+        <translation>Finanțează dezvoltarea și deblochează fiecare funcție.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="130"/>
-        <source>Close</source>
-        <translation>Închide</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="150"/>
+        <source>Any amount, through PayPal.</source>
+        <translation>Orice sumă, prin PayPal.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="141"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="154"/>
+        <source>Spread the word</source>
+        <translation>Răspândește cuvântul</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="155"/>
+        <source>Share the project, report bugs and propose features.</source>
+        <translation>Partajează proiectul, raportează erori și propune funcții.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="185"/>
+        <source>Donate with PayPal</source>
+        <translation>Donează cu PayPal</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="196"/>
+        <source>Not Now</source>
+        <translation>Nu Acum</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="149"/>
         <source>Donate</source>
         <translation>Donează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="156"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="144"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="166"/>
         <source>Get Serial Studio Pro</source>
         <translation>Obține Serial Studio Pro</translation>
     </message>
@@ -10786,7 +10844,7 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
         <translation>...și încă %1 valori modificate.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="315"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="316"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -12393,99 +12451,95 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
         <translation>Etichete Ethernet/IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="68"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="57"/>
         <source>Name tags exactly as the controller does, for example MotorSpeed or Program:MainProgram.Counter. Leave the element index empty for a scalar tag.</source>
         <translation>Denumiți etichetele exact ca în controler, de exemplu MotorSpeed sau Program:MainProgram.Counter. Lăsați indexul elementului gol pentru o etichetă scalară.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="65"/>
         <source>Add New Tag</source>
         <translation>Adaugă Etichetă Nouă</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="100"/>
-        <source>Name:</source>
-        <translation>Nume:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="109"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="98"/>
         <source>Channel name</source>
         <translation>Nume canal</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="113"/>
-        <source>Tag:</source>
-        <translation>Etichetă:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="123"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="112"/>
         <source>Controller tag name</source>
         <translation>Nume etichetă controler</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="128"/>
-        <source>Type:</source>
-        <translation>Tip:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="151"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="140"/>
         <source>Element</source>
         <translation>Element</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="158"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="147"/>
         <source>Add Tag</source>
         <translation>Adaugă Etichetă</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="171"/>
         <source>Configured Tags</source>
         <translation>Etichete Configurate</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="216"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="205"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="223"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="102"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="212"/>
         <source>Tag</source>
         <translation>Etichetă</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="231"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="88"/>
+        <source>Name</source>
+        <translation>Nume</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="116"/>
+        <source>Type</source>
+        <translation>Tip</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="220"/>
         <source>Action</source>
         <translation>Acțiune</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="280"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="269"/>
         <source>Remove</source>
         <translation>Elimină</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="293"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="282"/>
         <source>No tags configured.
 Add controller tags above to poll them.</source>
         <translation>Nicio etichetă configurată.
 Adăugați etichete de controler mai sus pentru a le interoga.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="311"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="301"/>
         <source>Total tags: %1</source>
         <translation>Total etichete: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="317"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="307"/>
         <source>Generate Project</source>
         <translation>Generează Proiect</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="325"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="315"/>
         <source>Clear All</source>
         <translation>Șterge Tot</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="333"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="323"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -12493,7 +12547,7 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
 <context>
     <name>EthernetIp</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="49"/>
         <source>Gateway</source>
         <translation>Gateway</translation>
     </message>
@@ -12503,7 +12557,7 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
         <translation>Adresă IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="77"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="76"/>
         <source>CIP Path</source>
         <translation>Cale CIP</translation>
     </message>
@@ -12513,7 +12567,7 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
         <translation>1,0</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="103"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="102"/>
         <source>Controller</source>
         <translation>Controler</translation>
     </message>
@@ -12561,102 +12615,102 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
 <context>
     <name>ExamplesBrowser</name>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="35"/>
-        <source>Examples Browser</source>
-        <translation>Navigator Exemple</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="121"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="125"/>
         <source>Back</source>
         <translation>Înapoi</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="153"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="156"/>
         <source>Pro</source>
         <translation>Pro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="174"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="178"/>
         <source>Download &amp;&amp; Open</source>
         <translation>Descarcă și Deschide</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="189"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="194"/>
         <source>View on GitHub</source>
         <translation>Vizualizare pe GitHub</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="92"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="94"/>
         <source>Search in Examples…</source>
         <translation>Căutare în Exemple…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="246"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="35"/>
+        <source>Examples</source>
+        <translation>Exemple</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="251"/>
         <source>Fetching examples…</source>
         <translation>Se preiau exemple…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="569"/>
-        <source>Loading...</source>
-        <translation>Se Încarcă...</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="572"/>
+        <source>Loading…</source>
+        <translation>Se Încarcă…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="570"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="573"/>
         <source>No README available.</source>
         <translation>Niciun README disponibil.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="610"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="613"/>
         <source>Copied to Clipboard</source>
         <translation>Copiat în Clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="673"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="676"/>
         <source>No screenshot available</source>
         <translation>Nicio captură de ecran disponibilă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="705"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="704"/>
         <source>Details</source>
         <translation>Detalii</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="734"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="733"/>
         <source>Info</source>
         <translation>Info</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="757"/>
-        <source>Category:</source>
-        <translation>Categorie:</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="756"/>
+        <source>Category</source>
+        <translation>Categorie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="770"/>
-        <source>Difficulty:</source>
-        <translation>Dificultate:</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="769"/>
+        <source>Difficulty</source>
+        <translation>Dificultate</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="788"/>
-        <source>Project:</source>
-        <translation>Proiect:</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="787"/>
+        <source>Project</source>
+        <translation>Proiect</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="830"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="829"/>
         <source>No Results Found</source>
         <translation>Niciun Rezultat Găsit</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="841"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="840"/>
         <source>Check the spelling or try a different search term.</source>
         <translation>Verifică ortografia sau încearcă un alt termen de căutare.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="856"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="855"/>
         <source>%1 examples</source>
         <translation>%1 exemple</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="865"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="866"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -12669,47 +12723,47 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
         <translation>Permite Extensia Widget?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="165"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="158"/>
         <source>Identifier</source>
         <translation>Identificator</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="166"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="159"/>
         <source>Author</source>
         <translation>Autor</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="167"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="160"/>
         <source>Version</source>
         <translation>Versiune</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="168"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="161"/>
         <source>License</source>
         <translation>Licență</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="169"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="162"/>
         <source>Installed in</source>
         <translation>Instalat în</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="213"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="203"/>
         <source>This widget runs inside Serial Studio with the same privileges as the application itself. It can read and change files on this computer, use the network, and do anything Serial Studio can do. Serial Studio does not restrict what it does, and cannot undo what it does.</source>
         <translation>Acest widget rulează în interiorul Serial Studio cu aceleași privilegii ca aplicația însăși. Poate citi și modifica fișiere pe acest computer, poate utiliza rețeaua și poate face orice poate face Serial Studio. Serial Studio nu restricționează ce face și nu poate anula ce face.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="225"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="214"/>
         <source>Allow it only if you trust its author. Your answer is remembered for this version of the package; a later update asks again.</source>
         <translation>Permiteți-l doar dacă aveți încredere în autor. Răspunsul este reținut pentru această versiune a pachetului; o actualizare ulterioară va întreba din nou.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="243"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="234"/>
         <source>Don't Allow</source>
         <translation>Nu Permite</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="251"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="244"/>
         <source>Allow</source>
         <translation>Permite</translation>
     </message>
@@ -12717,92 +12771,107 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
 <context>
     <name>ExtensionManager</name>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="34"/>
-        <source>Extension Manager</source>
-        <translation>Manager de Extensii</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="121"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="128"/>
         <source>Refresh</source>
         <translation>Reîmprospătează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="135"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="143"/>
         <source>Repos</source>
         <translation>Depozite</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="165"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="173"/>
         <source>Repository Settings</source>
         <translation>Setări Depozit</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="177"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="187"/>
         <source>Back</source>
         <translation>Înapoi</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="218"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="228"/>
         <source>Install</source>
         <translation>Instalează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="235"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="246"/>
         <source>Uninstall</source>
         <translation>Dezinstalează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="262"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="250"/>
+        <source>Uninstall this extension?</source>
+        <translation>Dezinstalezi această extensie?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="251"/>
+        <source>Its files are removed from this computer.</source>
+        <translation>Fișierele sale sunt eliminate din acest computer.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="252"/>
+        <source>Uninstall Extension</source>
+        <translation>Dezinstalează Extensie</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="280"/>
         <source>Run</source>
         <translation>Rulează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="286"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="305"/>
         <source>Stop</source>
         <translation>Oprește</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="320"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="339"/>
         <source>Reset</source>
         <translation>Resetează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="80"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="82"/>
         <source>Search extensions…</source>
         <translation>Căutare extensii…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="370"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="34"/>
+        <source>Extensions</source>
+        <translation>Extensii</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="389"/>
         <source>Fetching extensions…</source>
         <translation>Se preiau extensii…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="426"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="445"/>
         <source>No Results Found</source>
         <translation>Niciun Rezultat Găsit</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="437"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="456"/>
         <source>Check the spelling or try a different search term.</source>
         <translation>Verificați ortografia sau încercați un alt termen de căutare.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="461"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="480"/>
         <source>No Extensions Available</source>
         <translation>Nicio Extensie Disponibilă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="472"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="491"/>
         <source>Add a repository URL or local path in the Repos settings, then refresh.</source>
         <translation>Adăugați un URL de depozit sau o cale locală în setările Repos, apoi reîmprospătați.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="487"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="506"/>
         <source>%1 extensions</source>
         <translation>%1 extensii</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="496"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="517"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -12885,38 +12954,48 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="195"/>
-        <source>Show Area Under Plot</source>
-        <translation>Afișează Aria Sub Grafic</translation>
+        <source>Show area under plot</source>
+        <translation>Afișează aria sub grafic</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="213"/>
-        <source>Show X Axis Label</source>
-        <translation>Afișează Eticheta Axei X</translation>
+        <source>Show X axis label</source>
+        <translation>Afișează eticheta axei X</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="225"/>
-        <source>Show Y Axis Label</source>
-        <translation>Afișează Eticheta Axei Y</translation>
+        <source>Show Y axis label</source>
+        <translation>Afișează eticheta axei Y</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="242"/>
-        <source>Show Crosshair</source>
-        <translation>Afișează Cursor Încrucișat</translation>
+        <source>Show crosshair</source>
+        <translation>Afișează cursor de referință</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="250"/>
-        <source>Show Frequency Markers</source>
-        <translation>Afișează Marcatorii de Frecvență</translation>
+        <source>Show frequency markers</source>
+        <translation>Afișează Marcatori de Frecvență</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="279"/>
+        <source>Reset view</source>
+        <translation>Resetează vizualizare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="285"/>
+        <source>Axis range settings</source>
+        <translation>Configurare Interval Axă</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="302"/>
-        <source>Record Audio</source>
-        <translation>Înregistrează Audio</translation>
+        <source>Record audio</source>
+        <translation>Înregistrează audio</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="316"/>
-        <source>Open Recordings Folder</source>
-        <translation>Deschide Dosarul de Înregistrări</translation>
+        <source>Open recordings folder</source>
+        <translation>Deschide folder-ul înregistrărilor</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="332"/>
@@ -12942,16 +13021,6 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="770"/>
         <source>Not available on a Remote Dashboard. This widget needs every raw sample, and a Remote Dashboard receives only the displayed values.</source>
         <translation>Nu este disponibil pe un Tablou de Bord Distant. Acest widget necesită fiecare eșantion brut, iar un Tablou de Bord Distant primește doar valorile afișate.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="279"/>
-        <source>Reset View</source>
-        <translation>Resetează Vizualizarea</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="285"/>
-        <source>Axis Range Settings</source>
-        <translation>Setări Interval Axă</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="361"/>
@@ -13083,8 +13152,8 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="482"/>
-        <source>Sample frame:</source>
-        <translation>Trama de exemplu:</translation>
+        <source>Sample frame</source>
+        <translation>Trama de exemplu</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="494"/>
@@ -13108,93 +13177,93 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
         <translation>Transmisie Fișier</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="103"/>
-        <source>Transfer Protocol:</source>
-        <translation>Protocol de Transfer:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="136"/>
-        <source>File Selection:</source>
-        <translation>Selectare Fișier:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="153"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="149"/>
         <source>Select File…</source>
         <translation>Selectează Fișier…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="171"/>
-        <source>Transmission Interval:</source>
-        <translation>Interval de Transmisie:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="197"/>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="273"/>
-        <source>msecs</source>
-        <translation>ms</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="207"/>
-        <source>Block Size:</source>
-        <translation>Dimensiune Bloc:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="235"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="230"/>
         <source>bytes</source>
         <translation>octeți</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="245"/>
-        <source>Timeout:</source>
-        <translation>Timeout:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="283"/>
-        <source>Max Retries:</source>
-        <translation>Reîncercări Maxime:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="341"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="387"/>
         <source>Progress: %1%</source>
         <translation>Progres: %1%</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="374"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="407"/>
         <source>%1 / %2 bytes</source>
         <translation>%1 / %2 octeți</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="382"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="413"/>
         <source>Errors: %1</source>
         <translation>Erori: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="462"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="327"/>
         <source>Activity Log</source>
         <translation>Jurnal de Activitate</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="466"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="101"/>
+        <source>Transfer Protocol</source>
+        <translation>Protocol de Transfer</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="129"/>
+        <source>File Selection</source>
+        <translation>Selecție Fișier</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="162"/>
+        <source>Transmission Interval</source>
+        <translation>Interval de Transmisie</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="190"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="270"/>
+        <source>ms</source>
+        <translation>ms</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="200"/>
+        <source>Block Size</source>
+        <translation>Dimensiune Bloc</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="240"/>
+        <source>Timeout</source>
+        <translation>Timeout</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="280"/>
+        <source>Max Retries</source>
+        <translation>Reîncercări Maxime</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="335"/>
         <source>Clear</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="420"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="460"/>
         <source>Pause Transmission</source>
         <translation>Pauză Transmisie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="421"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="461"/>
         <source>Resume Transmission</source>
         <translation>Reia Transmisia</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="424"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="464"/>
         <source>Stop Transmission</source>
         <translation>Oprește Transmisia</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="425"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="465"/>
         <source>Begin Transmission</source>
         <translation>Începe Transmisia</translation>
     </message>
@@ -13210,7 +13279,7 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
 <context>
     <name>FrameParserTest</name>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="41"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="39"/>
         <source>Test Frame Parser</source>
         <translation>Testează Parserul de Cadre</translation>
     </message>
@@ -13221,7 +13290,7 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/FrameParserTest.qml" line="115"/>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="237"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="234"/>
         <source>Decoder</source>
         <translation>Decodor</translation>
     </message>
@@ -13255,99 +13324,99 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
         <translation>nu se află în această trama</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="192"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="194"/>
         <source>Pipeline Configuration</source>
         <translation>Configurare Pipeline</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="214"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="209"/>
         <source>Detection</source>
         <translation>Detecție</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="260"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="259"/>
         <source>Start</source>
         <translation>Start</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="281"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="282"/>
         <source>End</source>
         <translation>Sfârșit</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="302"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="305"/>
         <source>Checksum</source>
         <translation>Checksum</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="327"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="334"/>
         <source>Hex Delimiters</source>
         <translation>Delimitatori Hex</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="344"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="351"/>
         <source>Frame Data Input</source>
         <translation>Introducere Date Trame</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="371"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="373"/>
         <source>Enter hex bytes (e.g. 01 A2 FF)</source>
         <translation>Introduceți octeți hex (ex. 01 A2 FF)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="372"/>
-        <source>Enter raw stream bytes here...</source>
-        <translation>Introduceți octeții fluxului brut aici...</translation>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="374"/>
+        <source>Enter raw stream bytes here…</source>
+        <translation>Introdu aici octeții fluxului brut…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="391"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="395"/>
         <source>Hex</source>
         <translation>Hex</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="417"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="421"/>
         <source>The sample does not contain the configured frame delimiters, so no frame will be extracted. Type them into the sample (e.g. 
  for a newline) or adjust the detection mode.</source>
         <translation>Eșantionul nu conține delimitatorii de trame configurați, astfel încât nicio tramă nu va fi extrasă. Introduceți-i în eșantion (ex. 
  pentru linie nouă) sau ajustați modul de detecție.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="437"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="441"/>
         <source>Pipeline Results</source>
         <translation>Rezultate Pipeline</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="510"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="509"/>
         <source>Stage</source>
         <translation>Pregătire</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="517"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="516"/>
         <source>Value</source>
         <translation>Valoare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="561"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="560"/>
         <source>Extraction did not produce a complete frame. Check the start / end delimiters and the detection mode.</source>
         <translation>Extracția nu a produs o tramă completă. Verificați delimitatorii de început / sfârșit și modul de detecție.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="563"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="562"/>
         <source>Enter sample data above and press Evaluate to preview the parsed output</source>
         <translation>Introduceți date de probă mai sus și apăsați Evaluează pentru a previzualiza rezultatul analizat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="645"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="649"/>
         <source>Clear</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="656"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="662"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="663"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="672"/>
         <source>Evaluate</source>
         <translation>Evaluează</translation>
     </message>
@@ -13355,231 +13424,231 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
 <context>
     <name>FrequencyMarkersEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="39"/>
         <source>Frequency Markers</source>
         <translation>Marcatori de Frecvență</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="73"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="75"/>
         <source>Mains Hum (50 Hz + harmonics)</source>
         <translation>Zgomot de Rețea (50 Hz + armonici)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="75"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="85"/>
         <source>Mains</source>
         <translation>Rețea</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="76"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="84"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="86"/>
         <source>Mains 2x</source>
         <translation>Rețea 2x</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="77"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="87"/>
         <source>Mains 3x</source>
         <translation>Rețea 3x</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="83"/>
         <source>Mains Hum (60 Hz + harmonics)</source>
         <translation>Zgomot de Rețea (60 Hz + armonici)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="91"/>
         <source>Octave Bands (31.5 Hz - 16 kHz)</source>
         <translation>Benzi de Octavă (31,5 Hz - 16 kHz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="93"/>
         <source>31.5 Hz</source>
         <translation>31,5 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="92"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="94"/>
         <source>63 Hz</source>
         <translation>63 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="93"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="95"/>
         <source>125 Hz</source>
         <translation>125 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="94"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="96"/>
         <source>250 Hz</source>
         <translation>250 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="95"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="97"/>
         <source>500 Hz</source>
         <translation>500 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="98"/>
         <source>1 kHz</source>
         <translation>1 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="97"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="99"/>
         <source>2 kHz</source>
         <translation>2 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="98"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="100"/>
         <source>4 kHz</source>
         <translation>4 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="99"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="101"/>
         <source>8 kHz</source>
         <translation>8 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="102"/>
         <source>16 kHz</source>
         <translation>16 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="248"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="250"/>
         <source>Choose Marker Color</source>
         <translation>Alege Culoarea Marcajului</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="275"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="277"/>
         <source>Presets</source>
         <translation>Presetări</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="298"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="300"/>
         <source>Preset</source>
         <translation>Presetare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="315"/>
         <source>Choose preset…</source>
         <translation>Alege presetare…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="325"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="326"/>
         <source>Frequency range</source>
         <translation>Interval de frecvență</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="332"/>
         <source>0 - %1 Hz</source>
         <translation>0 - %1 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="354"/>
         <source>Markers</source>
         <translation>Marcaje</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="364"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="365"/>
         <source>Add Marker</source>
         <translation>Adaugă Marker</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="368"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="369"/>
         <source>Add a new point marker; set an end frequency to turn it into a band.</source>
         <translation>Adaugă un marker de punct nou; setează o frecvență de sfârșit pentru a-l transforma într-o bandă.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="399"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="400"/>
         <source>Start (Hz)</source>
         <translation>Start (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="405"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="406"/>
         <source>End (Hz)</source>
         <translation>Sfârșit (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="411"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="412"/>
         <source>Warn (dB)</source>
         <translation>Avertizare (dB)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="417"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="418"/>
         <source>Alarm (dB)</source>
         <translation>Alarmă (dB)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="423"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="424"/>
         <source>Color</source>
         <translation>Culoare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="430"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="431"/>
         <source>Label</source>
         <translation>Etichetă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="502"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="503"/>
         <source>(point)</source>
         <translation>(punct)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="519"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="533"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="520"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="534"/>
         <source>(off)</source>
         <translation>(oprit)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="567"/>
-        <source>Reset to automatic color</source>
-        <translation>Resetează la culoare automată</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="568"/>
+        <source>Reset to Automatic Color</source>
+        <translation>Resetează la Culoare Automată</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="581"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="582"/>
         <source>Click to choose a color. Right-click to reset to automatic.</source>
         <translation>Clic pentru a alege o culoare. Clic-dreapta pentru a reseta la automat.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="582"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="583"/>
         <source>Click to choose a custom color.</source>
         <translation>Clic pentru a alege o culoare personalizată.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="603"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="604"/>
         <source>(optional)</source>
         <translation>(opțional)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="620"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="621"/>
         <source>Move up.</source>
         <translation>Mută în sus.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="639"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="640"/>
         <source>Move down.</source>
         <translation>Mută în jos.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="652"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="653"/>
         <source>Remove this marker.</source>
         <translation>Elimină acest marcaj.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="666"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="667"/>
         <source>No markers defined. Pick a preset above or add a marker to get started.</source>
         <translation>Niciun marcaj definit. Alege o presetare de mai sus sau adaugă un marcaj pentru a începe.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="683"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="684"/>
         <source>Preview</source>
         <translation>Previzualizare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="759"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="760"/>
         <source>0 Hz</source>
         <translation>0 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="765"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="766"/>
         <source>%1 Hz</source>
         <translation>%1 Hz</translation>
     </message>
@@ -13594,12 +13663,12 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
         <translation>Renunță la modificări.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="798"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="799"/>
         <source>Apply</source>
         <translation>Aplică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="801"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="802"/>
         <source>Apply changes to the dataset.</source>
         <translation>Aplică modificările la setul de date.</translation>
     </message>
@@ -13660,39 +13729,39 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
 <context>
     <name>GPS</name>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="183"/>
-        <source>Auto Center</source>
-        <translation>Centrare Automată</translation>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="111"/>
+        <source>Base Map: %1</source>
+        <translation>Hartă de Bază: %1</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="131"/>
-        <source>Plot Trajectory</source>
-        <translation>Trasează Traiectoria</translation>
+        <source>Plot trajectory</source>
+        <translation>Trasează traiectoria</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="147"/>
+        <source>Show weather</source>
+        <translation>Afișează meteo</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="163"/>
+        <source>NASA weather overlay</source>
+        <translation>Suprapunere meteo NASA</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="183"/>
+        <source>Auto center</source>
+        <translation>Centrare automată</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="192"/>
-        <source>Zoom In</source>
+        <source>Zoom in</source>
         <translation>Mărește</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="201"/>
-        <source>Zoom Out</source>
+        <source>Zoom out</source>
         <translation>Micșorează</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="147"/>
-        <source>Show Weather</source>
-        <translation>Afișează Vremea</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="163"/>
-        <source>NASA Weather Overlay</source>
-        <translation>Suprapunere Meteo NASA</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="111"/>
-        <source>Base Map: %1</source>
-        <translation>Hartă de Bază: %1</translation>
     </message>
 </context>
 <context>
@@ -13736,6 +13805,11 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
         <translation>Adaugă un sub-folder în interiorul acestui folder</translation>
     </message>
     <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="41"/>
+        <source>This folder is empty. Use the buttons above to add a group or sub-folder.</source>
+        <translation>Acest folder este gol. Folosește butoanele de mai sus pentru a adăuga un grup sau un subfolder.</translation>
+    </message>
+    <message>
         <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="35"/>
         <source>Add Group</source>
         <translation>Adaugă Grup</translation>
@@ -13775,96 +13849,81 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
         <source>Contents</source>
         <translation>Conținut</translation>
     </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="41"/>
-        <source>This folder is empty. Use the toolbar to add a group or sub-folder.</source>
-        <translation>Acest folder este gol. Folosește bara de instrumente pentru a adăuga un grup sau un sub-folder.</translation>
-    </message>
 </context>
 <context>
     <name>GroupView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="157"/>
-        <source>Datasets</source>
-        <translation>Seturi de Date</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="180"/>
         <source>Dataset</source>
         <translation>Set de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="182"/>
         <source>Add a generic dataset to the current group</source>
         <translation>Adaugă un set de date generic la grupul curent</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="174"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="190"/>
         <source>Plot</source>
         <translation>Grafic</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="178"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="192"/>
         <source>Add a 2D plot to visualize numeric data</source>
         <translation>Adaugă un grafic 2D pentru vizualizarea datelor numerice</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="200"/>
         <source>FFT Plot</source>
         <translation>Grafic FFT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="191"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="202"/>
         <source>Add an FFT plot for frequency domain visualization</source>
         <translation>Adaugă un grafic FFT pentru vizualizarea în domeniul frecvenței</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="197"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="210"/>
         <source>Waterfall</source>
         <translation>Waterfall</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="212"/>
         <source>Add a waterfall (spectrogram) plot — uses the FFT settings</source>
         <translation>Adaugă un grafic în cascadă (spectrogramă) — folosește setările FFT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="218"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="230"/>
         <source>Gauge</source>
         <translation>Indicator</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="223"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="232"/>
         <source>Add a gauge widget for analog-style visualization</source>
         <translation>Adaugă un widget indicator pentru vizualizare în stil analogic</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="230"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="240"/>
         <source>Compass</source>
         <translation>Busolă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="242"/>
         <source>Add a compass to display directional or angular data</source>
         <translation>Adaugă o busolă pentru afișarea datelor direcționale sau unghiulare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="250"/>
         <source>Meter</source>
         <translation>Contor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="244"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="252"/>
         <source>Add an analog meter (half-arc) widget</source>
         <translation>Adaugă un widget contor analogic (semi-arc)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="258"/>
-        <source>Controls</source>
-        <translation>Controale</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="144"/>
         <source>Edit the JavaScript that draws this canvas widget</source>
         <translation>Editează codul JavaScript care desenează acest widget canvas</translation>
     </message>
@@ -13874,87 +13933,97 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
         <translation>Acest widget nu afișează nimic deocamdată. %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="207"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="167"/>
+        <source>Add a Dataset</source>
+        <translation>Adaugă Set de Date</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="220"/>
         <source>Bar</source>
         <translation>Bară</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="210"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="222"/>
         <source>Add a bar for scaled values</source>
         <translation>Adaugă o bară pentru valori scalate</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="264"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="263"/>
+        <source>Add a Control</source>
+        <translation>Adaugă un Control</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="276"/>
         <source>Button</source>
         <translation>Buton</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="268"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="278"/>
         <source>Add a button that sends a command on click</source>
         <translation>Adaugă un buton care trimite o comandă la clic</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="274"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="285"/>
         <source>Slider</source>
         <translation>Cursor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="287"/>
         <source>Add a slider for sending scaled numeric values</source>
         <translation>Adaugă un cursor pentru trimiterea valorilor numerice scalate</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="284"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="294"/>
         <source>Toggle</source>
         <translation>Comutator</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="288"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="296"/>
         <source>Add a toggle switch for on/off commands</source>
         <translation>Adaugă un comutator pentru comenzi pornit/oprit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="295"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="303"/>
         <source>Text Field</source>
         <translation>Câmp Text</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="298"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="305"/>
         <source>Add a text field for typing and sending commands</source>
         <translation>Adaugă un câmp text pentru tastarea și trimiterea comenzilor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="312"/>
         <source>Knob</source>
         <translation>Buton Rotativ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="314"/>
         <source>Add a rotary knob for setpoint control</source>
         <translation>Adaugă un buton rotativ pentru controlul punctului de setare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="327"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="140"/>
         <source>Edit Code</source>
         <translation>Editează Cod</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="148"/>
         <source>Duplicate</source>
         <translation>Duplică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="151"/>
         <source>Duplicate the current group and its contents</source>
         <translation>Duplică grupul curent și conținutul său</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="156"/>
         <source>Delete</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="358"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="159"/>
         <source>Delete the current group and all contained datasets</source>
         <translation>Șterge grupul curent și toate seturile de date conținute</translation>
     </message>
@@ -13967,39 +14036,39 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
         <translation>Widget-uri Tablou de Bord</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="124"/>
         <source>Add Folder</source>
         <translation>Adaugă Dosar</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="125"/>
         <source>Add a top-level folder</source>
         <translation>Adaugă un dosar de nivel superior</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="132"/>
         <source>Add Group</source>
         <translation>Adaugă Grup</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="133"/>
         <source>Add a group from a template</source>
         <translation>Adaugă un grup dintr-un șablon</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="148"/>
         <source>Title</source>
         <translation>Titlu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="149"/>
         <source>Contents</source>
         <translation>Conținut</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="243"/>
-        <source>No groups yet. Use the toolbar to add a group or a folder.</source>
-        <translation>Niciun grup încă. Folosește bara de instrumente pentru a adăuga un grup sau un dosar.</translation>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="239"/>
+        <source>No groups yet. Use the buttons above to add a group or a folder.</source>
+        <translation>Niciun grup încă. Folosește butoanele de mai sus pentru a adăuga un grup sau un folder.</translation>
     </message>
 </context>
 <context>
@@ -14023,7 +14092,7 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
 <context>
     <name>HID</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/HID.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/HID.qml" line="50"/>
         <source>HID Device</source>
         <translation>Dispozitiv HID</translation>
     </message>
@@ -14087,37 +14156,37 @@ Adăugați etichete de controler mai sus pentru a le interoga.</translation>
         <translation>Se încarcă paginile de ajutor…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="189"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="192"/>
         <source>Search…</source>
         <translation>Căutare…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="307"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="309"/>
         <source>Loading…</source>
         <translation>Se Încarcă…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="351"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="353"/>
         <source>Select a page from the sidebar</source>
         <translation>Selectați o pagină din bara laterală</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="381"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="383"/>
         <source>Copied to Clipboard</source>
         <translation>Copiat în Clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="413"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="417"/>
         <source>View Online</source>
         <translation>Vizualizare Online</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="425"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="429"/>
         <source>%1 pages</source>
         <translation>%1 pagini</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="434"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="440"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -17913,22 +17982,22 @@ Un alt driver sau aplicație ar putea să îl dețină deja deschis. Pe Linux, �
 <context>
     <name>IconPicker</name>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="43"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="45"/>
         <source>Select Icon</source>
         <translation>Selectează Pictogramă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="120"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="125"/>
         <source>Search Online…</source>
         <translation>Căutare Online…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="133"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="150"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="145"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="140"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
@@ -17936,7 +18005,7 @@ Un alt driver sau aplicație ar putea să îl dețină deja deschis. Pe Linux, �
 <context>
     <name>Iec104</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="50"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="49"/>
         <source>Host</source>
         <translation>Gazdă</translation>
     </message>
@@ -17946,7 +18015,7 @@ Un alt driver sau aplicație ar putea să îl dețină deja deschis. Pe Linux, �
         <translation>Adresă IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="75"/>
         <source>Port</source>
         <translation>Port</translation>
     </message>
@@ -18074,29 +18143,29 @@ Un alt driver sau aplicație ar putea să îl dețină deja deschis. Pe Linux, �
         <translation>Chihlimbar</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="244"/>
-        <source>Export Images</source>
-        <translation>Exportă Imagini</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="254"/>
-        <source>Open Export Folder</source>
-        <translation>Deschide Dosarul de Export</translation>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="194"/>
+        <source>Show crosshair</source>
+        <translation>Afișează firul de păianjen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="212"/>
-        <source>Zoom In</source>
+        <source>Zoom in</source>
         <translation>Mărește</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="225"/>
-        <source>Zoom Out</source>
+        <source>Zoom out</source>
         <translation>Micșorează</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="194"/>
-        <source>Show Crosshair</source>
-        <translation>Afișează Cursor Încrucișat</translation>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="244"/>
+        <source>Export images</source>
+        <translation>Exportă imagini</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="254"/>
+        <source>Open export folder</source>
+        <translation>Deschide folder-ul de export</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="566"/>
@@ -18138,17 +18207,17 @@ Un alt driver sau aplicație ar putea să îl dețină deja deschis. Pe Linux, �
         <translation>Destinație Influxdb</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="87"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="73"/>
         <source>Writing to InfluxDB</source>
         <translation>Se scrie în InfluxDB</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="76"/>
         <source>Not writing</source>
         <translation>Nu se scrie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="81"/>
         <source>%1 written, %2 dropped, %3 errors</source>
         <translation>%1 scrise, %2 abandonate, %3 erori</translation>
     </message>
@@ -18156,132 +18225,132 @@ Un alt driver sau aplicație ar putea să îl dețină deja deschis. Pe Linux, �
 <context>
     <name>JoystickDeviceView</name>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Up</source>
         <translation>Sus</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Right</source>
         <translation>Dreapta</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Down</source>
         <translation>Jos</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Left</source>
         <translation>Stânga</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="49"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="50"/>
         <source>Centered</source>
         <translation>Centrat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="54"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="55"/>
         <source>%1°</source>
         <translation>%1°</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="239"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="242"/>
         <source>%1 · Vendor %2 · Product %3</source>
         <translation>%1 · Producător %2 · Produs %3</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="257"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="260"/>
         <source>Number</source>
         <translation>Număr</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="266"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="269"/>
         <source>Joystick %1</source>
         <translation>Joystick %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="274"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="277"/>
         <source>Layout</source>
         <translation>Aspect</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="286"/>
         <source>Standard gamepad</source>
         <translation>Gamepad standard</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="286"/>
         <source>This joystick only</source>
         <translation>Doar acest joystick</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="293"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="296"/>
         <source>Sticks and buttons are known by name, so a control bound here works with any standard gamepad on any computer.</source>
         <translation>Butoanele și axele sunt cunoscute după nume, deci o comandă legată aici funcționează cu orice gamepad standard pe orice computer.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="295"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="298"/>
         <source>This joystick has no standard layout, so its inputs are numbered. A control bound here works with this joystick on this computer.</source>
         <translation>Acest joystick nu are o schemă standard, deci intrările sale sunt numerotate. O comandă legată aici funcționează cu acest joystick pe acest computer.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="302"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="305"/>
         <source>Test Rumble</source>
         <translation>Testează Vibrația</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="307"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="310"/>
         <source>Shakes this joystick for a moment. Nothing happens on a joystick that has no rumble motor.</source>
         <translation>Vibrează acest joystick pentru o clipă. Nu se întâmplă nimic pe un joystick care nu are motor de vibrație.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="337"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="340"/>
         <source>Left Trigger</source>
         <translation>Declanșator Stâng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="344"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="347"/>
         <source>Right Trigger</source>
         <translation>Declanșator Drept</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="360"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="363"/>
         <source>Left Stick</source>
         <translation>Stick Stâng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="361"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="364"/>
         <source>Left Stick X</source>
         <translation>Stick Stâng X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="362"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="365"/>
         <source>Left Stick Y</source>
         <translation>Stick Stâng Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="368"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="371"/>
         <source>Right Stick</source>
         <translation>Stick Drept</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="369"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="372"/>
         <source>Right Stick X</source>
         <translation>Stick Drept X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="370"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="373"/>
         <source>Right Stick Y</source>
         <translation>Stick Drept Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="390"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="393"/>
         <source>Axis %1</source>
         <translation>Axa %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="406"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="409"/>
         <source>Hat %1</source>
         <translation>Pălărie %1</translation>
     </message>
@@ -18345,57 +18414,57 @@ Un alt driver sau aplicație ar putea să îl dețină deja deschis. Pe Linux, �
         <translation>Intrarea joystick nu este disponibilă pe acest computer.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="283"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="287"/>
         <source>Turn off to ignore this joystick completely.</source>
         <translation>Opriți pentru a ignora complet acest joystick.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="323"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="325"/>
         <source>Live Input</source>
         <translation>Intrare Activ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="357"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="359"/>
         <source>Controls</source>
         <translation>Controale</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="380"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="382"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>Acest proiect nu are încă cursoare, butoane de reglare, butoane sau comutatoare. Adaugă mai întâi un panou de ieșire în Editorul de Proiect.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="436"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="438"/>
         <source>Move a stick or press a button…</source>
         <translation>Mișcă un stick sau apasă un buton…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="470"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="472"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="470"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="472"/>
         <source>Learn</source>
         <translation>Învață</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="473"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="475"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>Leagă această comandă la următorul stick pe care îl mișți sau buton pe care îl apasă.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="503"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="505"/>
         <source>Remove this control's joystick binding.</source>
         <translation>Elimină legarea joystick-ului acestei comenzi.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="517"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="519"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>Zona moartă, inversare, modul de rată și Hold se setează pe pagina fiecărei comenzi din Editorul de Proiect.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="538"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="539"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -18503,52 +18572,67 @@ Un alt driver sau aplicație ar putea să îl dețină deja deschis. Pe Linux, �
         <translation>Elimină cheia stocată pentru %1</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="279"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="262"/>
+        <source>Remove the stored key?</source>
+        <translation>Elimini cheia stocată?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="263"/>
+        <source>The assistant cannot use this provider until you enter a key again.</source>
+        <translation>Asistentul nu poate folosi acest furnizor până nu introduci din nou o cheie.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="264"/>
+        <source>Remove API Key</source>
+        <translation>Elimină Cheie API</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="284"/>
         <source>http://localhost:11434/v1</source>
         <translation>http://localhost:11434/v1</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="283"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="288"/>
         <source>Install Ollama</source>
         <translation>Instalează Ollama</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="284"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="289"/>
         <source>Open the Ollama download page</source>
         <translation>Deschide pagina de descărcare Ollama</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="295"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="300"/>
         <source>Apply</source>
         <translation>Aplică</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="310"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="315"/>
         <source>Re-query the model list</source>
         <translation>Reinterogare listă modele</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="331"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="336"/>
         <source>Context window</source>
         <translation>Fereastră de context</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="340"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="345"/>
         <source>Tokens the model accepts, e.g. 8192</source>
         <translation>Token-uri acceptate de model, de ex. 8192</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="388"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="393"/>
         <source>No API keys configured yet. Add a key to get started.</source>
         <translation>Nicio cheie API configurată încă. Adaugă o cheie pentru a începe.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="391"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="396"/>
         <source>One provider is ready.</source>
         <translation>Un furnizor este pregătit.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="393"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="398"/>
         <source>%1 providers are ready.</source>
         <translation>%1 furnizori sunt pregătiți.</translation>
     </message>
@@ -18604,153 +18688,181 @@ Un alt driver sau aplicație ar putea să îl dețină deja deschis. Pe Linux, �
 <context>
     <name>LicenseManagement</name>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="39"/>
-        <source>Licensing</source>
-        <translation>Licențiere</translation>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="38"/>
+        <source>License Management</source>
+        <translation>Gestionare Licență</translation>
+    </message>
+</context>
+<context>
+    <name>LicensePanel</name>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="80"/>
+        <source>Copied</source>
+        <translation>Copiat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="86"/>
-        <source>Please wait…</source>
-        <translation>Vă rugăm așteptați…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="126"/>
-        <source>Activate Serial Studio Pro</source>
-        <translation>Activează Serial Studio Pro</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="133"/>
-        <source>Paste your license key below to unlock Pro features like MQTT, 3D plotting, and more.</source>
-        <translation>Lipește cheia ta de licență mai jos pentru a debloca funcțiile Pro precum MQTT, grafice 3D și altele.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="140"/>
-        <source>Yearly is the best value; Monthly and Lifetime plans are also available.</source>
-        <translation>Anual este cea mai bună valoare; sunt disponibile și planuri Lunare și pe Viață.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="152"/>
-        <source>Paste your license key here…</source>
-        <translation>Lipește cheia ta de licență aici…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="179"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="348"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="397"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="80"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="180"/>
         <source>Copy</source>
         <translation>Copiază</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="185"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="118"/>
+        <source>Activate Serial Studio Pro</source>
+        <translation>Activare Serial Studio Pro</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="131"/>
+        <source>Paste the license key from your purchase email.</source>
+        <translation>Lipește cheia de licență din e-mailul tău de cumpărare.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="151"/>
+        <source>Paste your license key here…</source>
+        <translation>Lipește cheia de licență aici…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="186"/>
         <source>Paste</source>
         <translation>Lipește</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="191"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="354"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="403"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="192"/>
         <source>Select All</source>
         <translation>Selectează Tot</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="244"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="441"/>
-        <source>Product</source>
-        <translation>Produs</translation>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="202"/>
+        <source>Hide the license key</source>
+        <translation>Ascunde cheia de licență</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="251"/>
-        <source>Serial Studio %1</source>
-        <translation>Serial Studio %1</translation>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="202"/>
+        <source>Show the license key</source>
+        <translation>Afișează cheia de licență</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="262"/>
-        <source>Licensee</source>
-        <translation>Licențiat</translation>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="227"/>
+        <source>Please wait…</source>
+        <translation>Așteptare…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="281"/>
-        <source>Licensee E-Mail</source>
-        <translation>E-mail Licențiat</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="298"/>
-        <source>Device Usage</source>
-        <translation>Utilizare Dispozitive</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
-        <source>Unlimited devices</source>
-        <translation>Dispozitive nelimitate</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
-        <source>Up to %1 devices</source>
-        <translation>Până la %1 dispozitive</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="311"/>
-        <source>%1 devices in use (Unlimited plan)</source>
-        <translation>%1 dispozitive în uz (plan Nelimitat)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="312"/>
-        <source>%1 of %2 devices used</source>
-        <translation>%1 din %2 dispozitive utilizate</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="323"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="458"/>
-        <source>Device ID</source>
-        <translation>ID Dispozitiv</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="370"/>
-        <source>License Key</source>
-        <translation>Cheie de Licență</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="448"/>
-        <source>Serial Studio %1 (Offline)</source>
-        <translation>Serial Studio %1 (Offline)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="475"/>
-        <source>Expires</source>
-        <translation>Expiră</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="482"/>
-        <source>%1 (%2 days left)</source>
-        <translation>%1 (%2 zile rămase)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="495"/>
-        <source>Your offline license expires soon. Request a new certificate to stay activated.</source>
-        <translation>Licența offline expiră în curând. Solicitați un certificat nou pentru a rămâne activat.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="512"/>
-        <source>Customer Portal</source>
-        <translation>Portal Client</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="523"/>
-        <source>Buy License</source>
-        <translation>Cumpără Licență</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="530"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="227"/>
         <source>Activate</source>
         <translation>Activează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="541"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="243"/>
         <source>Activate Offline…</source>
         <translation>Activare Offline…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="550"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="252"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="497"/>
+        <source>See Plans</source>
+        <translation>Vezi Planuri</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="263"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="489"/>
+        <source>Customer Portal</source>
+        <translation>Portalul Clienților</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="291"/>
+        <source>Serial Studio Pro is active</source>
+        <translation>Serial Studio Pro este activ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="304"/>
+        <source>Your offline license expires soon. Request a new certificate to stay activated.</source>
+        <translation>Licența ta offline expiră în curând. Solicită un nou certificat pentru a rămâne activat.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="307"/>
+        <source>Offline license, valid for %1 more days.</source>
+        <translation>Licență offline, valabilă pentru %1 zile în plus.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="311"/>
+        <source>Licensed to %1.</source>
+        <translation>Licențiat pentru %1.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="313"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="341"/>
+        <source>Serial Studio %1</source>
+        <translation>Serial Studio %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="340"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="445"/>
+        <source>Product</source>
+        <translation>Produs</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="345"/>
+        <source>Licensee</source>
+        <translation>Licențiat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="351"/>
+        <source>Licensee E-Mail</source>
+        <translation>E-mail Licențiat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="360"/>
+        <source>Device Usage</source>
+        <translation>Utilizare Dispozitiv</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="398"/>
+        <source>Unlimited devices</source>
+        <translation>Dispozitive nelimitate</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="398"/>
+        <source>Up to %1 devices</source>
+        <translation>Până la %1 dispozitive</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="400"/>
+        <source>%1 devices in use (Unlimited plan)</source>
+        <translation>%1 dispozitive în utilizare (plan nelimitat)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="401"/>
+        <source>%1 of %2 devices used</source>
+        <translation>%1 din %2 dispozitive utilizate</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="409"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="452"/>
+        <source>Device ID</source>
+        <translation>ID Dispozitiv</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="416"/>
+        <source>License Key</source>
+        <translation>Cheia de Licență</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="446"/>
+        <source>Serial Studio %1 (Offline)</source>
+        <translation>Serial Studio %1 (Offline)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="457"/>
+        <source>Expires</source>
+        <translation>Expirează</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="458"/>
+        <source>%1 (%2 days left)</source>
+        <translation>%1 (%2 zile rămase)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="475"/>
         <source>Deactivate</source>
         <translation>Dezactivează</translation>
     </message>
@@ -19090,11 +19202,6 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
         <translation>Deconectare de la dispozitiv?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/MDF4/Player.cpp" line="305"/>
-        <source>You must disconnect from the current device before opening a MDF4 file.</source>
-        <translation>Trebuie să te deconectezi de la dispozitivul curent înainte de a deschide un fișier MDF4.</translation>
-    </message>
-    <message>
         <location filename="../../../core/Storage/MDF4/Player.cpp" line="527"/>
         <source>MDF4 data may be incomplete</source>
         <translation>Datele MDF4 pot fi incomplete</translation>
@@ -19110,6 +19217,11 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
         <translation>Fără date în fișier</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/MDF4/Player.cpp" line="305"/>
+        <source>You must disconnect from the current device before opening an MDF4 file.</source>
+        <translation>Trebuie să te deconectezi de la dispozitivul curent înainte de a deschide un fișier MDF4.</translation>
+    </message>
+    <message>
         <location filename="../../../core/Storage/MDF4/Player.cpp" line="497"/>
         <source>The MDF4 file contains no measurement data.</source>
         <translation>Fișierul MDF4 nu conține date de măsurare.</translation>
@@ -19118,7 +19230,7 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
 <context>
     <name>MQTT</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="103"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="102"/>
         <source>Hostname</source>
         <translation>Nume Gazdă</translation>
     </message>
@@ -19128,7 +19240,7 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
         <translation>ex. broker.hivemq.com</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="120"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="119"/>
         <source>Port</source>
         <translation>Port</translation>
     </message>
@@ -19143,7 +19255,7 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
         <translation>ex. sensors/#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="161"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="160"/>
         <source>Client ID</source>
         <translation>ID Client</translation>
     </message>
@@ -19153,17 +19265,17 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
         <translation>Regenerează</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="192"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="191"/>
         <source>Username</source>
         <translation>Nume de Utilizator</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="209"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="208"/>
         <source>Password</source>
         <translation>Parolă</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="227"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="225"/>
         <source>Version</source>
         <translation>Versiune</translation>
     </message>
@@ -19183,7 +19295,7 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
         <translation>Sparkplug</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="331"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="330"/>
         <source>Group ID</source>
         <translation>ID Grup</translation>
     </message>
@@ -19208,22 +19320,22 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
         <translation>Utilizare SSL/TLS</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="401"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="400"/>
         <source>SSL Protocol</source>
         <translation>Protocol SSL</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="433"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="432"/>
         <source>Peer Verify</source>
         <translation>Verificare Peer</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="467"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="466"/>
         <source>Verify Depth</source>
         <translation>Adâncime Verificare</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="490"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="489"/>
         <source>CA Certificates</source>
         <translation>Certificate CA</translation>
     </message>
@@ -19249,7 +19361,7 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
         <translation>Răsfoiește…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="542"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="541"/>
         <source>Private Key</source>
         <translation>Cheie Privată</translation>
     </message>
@@ -19259,7 +19371,7 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
         <translation>Implicit fișierul certificatului</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="577"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="576"/>
         <source>Key Passphrase</source>
         <translation>Frază de Acces Cheie</translation>
     </message>
@@ -19689,112 +19801,112 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
         <translation>[macro] încărcat %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="325"/>
-        <source>Search commands...</source>
-        <translation>Caută comenzi...</translation>
+        <location filename="../../qml/Dialogs/Macros.qml" line="327"/>
+        <source>Search commands…</source>
+        <translation>Căutare comenzi…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="460"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="462"/>
         <source>Parameters</source>
         <translation>Parametri</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="461"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="463"/>
         <source>No parameters</source>
         <translation>Fără parametri</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="522"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="525"/>
         <source>Terminal</source>
         <translation>Terminal</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="528"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="533"/>
         <source>Script</source>
         <translation>Script</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="619"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="626"/>
         <source>Type a command below to get started</source>
         <translation>Tastează o comandă mai jos pentru a începe</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="644"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="651"/>
         <source>Copy</source>
         <translation>Copiază</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="650"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="657"/>
         <source>Select All</source>
         <translation>Selectează Tot</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="656"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="663"/>
         <source>Clear</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="697"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="706"/>
         <source>command.name { "parameter": value }</source>
         <translation>nume.comandă { "parametru": valoare }</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="847"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="860"/>
         <source>Run command</source>
         <translation>Execută comanda</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="857"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="872"/>
         <source>Clear output</source>
         <translation>Șterge ieșirea</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="890"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="905"/>
         <source>[macro] verify: no syntax errors</source>
         <translation>[macro] verificare: fără erori de sintaxă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="892"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="907"/>
         <source>[macro] verify failed: %1</source>
         <translation>[macro] verificare eșuată: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="931"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="948"/>
         <source>JavaScript</source>
         <translation>Javascript</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="931"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="948"/>
         <source>Lua</source>
         <translation>Lua</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="946"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="965"/>
         <source>Load macro</source>
         <translation>Încarcă macro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="955"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="976"/>
         <source>Save macro</source>
         <translation>Salvează macro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="961"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="984"/>
         <source>Verify macro</source>
         <translation>Verifică macro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="969"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="994"/>
         <source>Run macro</source>
         <translation>Rulează macro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="978"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="1005"/>
         <source>Stop macro</source>
         <translation>Oprește macro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="983"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="1012"/>
         <source>Clear editor</source>
         <translation>Șterge editor</translation>
     </message>
@@ -19973,67 +20085,67 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
 <context>
     <name>MarksFromDataDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="21"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="23"/>
         <source>Marks from Data</source>
         <translation>Marcaje din Date</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="77"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="79"/>
         <source>This session cannot be marked right now.</source>
         <translation>Această sesiune nu poate fi marcată acum.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="97"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="99"/>
         <source>%1 marks added.</source>
         <translation>%1 marcaje adăugate.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="136"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="138"/>
         <source>Find the moments a dataset changed and add a mark at each one. Marks made this way can be renamed or deleted like any other.</source>
         <translation>Găsește momentele în care un set de date s-a schimbat și adaugă un marcaj la fiecare. Marcajele făcute în acest fel pot fi redenumite sau șterse ca oricare altul.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="148"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="150"/>
         <source>Mark When</source>
         <translation>Marcaj Când</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="181"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="183"/>
         <source>Changes to</source>
         <translation>Modificări la</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="195"/>
         <source>Any value</source>
         <translation>Orice valoare</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="199"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
         <source>Every change of the dataset gets a mark.</source>
         <translation>Fiecare modificare a setului de date primește un marcaj.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="203"/>
         <source>A mark is added each time the dataset becomes this number.</source>
         <translation>Un marcaj se adaugă de fiecare dată când setul de date devine acest număr.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="204"/>
         <source>A mark is added each time the dataset becomes this text.</source>
         <translation>Un marcaj se adaugă de fiecare dată când setul de date devine acest text.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="168"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="170"/>
         <source>Dataset</source>
         <translation>Set de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="249"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="251"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="257"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="261"/>
         <source>Add Marks</source>
         <translation>Adaugă Marcaje</translation>
     </message>
@@ -20167,22 +20279,37 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
         <translation>referință</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="76"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="75"/>
         <source>Something the assistant should remember…</source>
         <translation>Ceva ce asistentul ar trebui să rețină…</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="80"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="79"/>
         <source>Remember</source>
         <translation>Reține</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="149"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="148"/>
         <source>Forget this fact</source>
         <translation>Uită acest fapt</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="165"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="152"/>
+        <source>Forget this fact?</source>
+        <translation>Uiți acest fapt?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="153"/>
+        <source>The assistant no longer remembers it.</source>
+        <translation>Asistentul nu mai ține minte.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="154"/>
+        <source>Forget Fact</source>
+        <translation>Uită Fapt</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="169"/>
         <source>Nothing remembered yet. Add a fact above, or approve one when the assistant proposes it in chat.</source>
         <translation>Nimic reținut încă. Adaugă un fapt mai sus sau aprobă unul când asistentul îl propune în chat.</translation>
     </message>
@@ -20261,28 +20388,28 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="362"/>
-        <source>Remember this…</source>
-        <translation>Reține asta…</translation>
+        <source>Remember This</source>
+        <translation>Memorează Aceasta</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="365"/>
-        <source>As a preference about me</source>
-        <translation>Ca preferință despre mine</translation>
+        <source>As a Preference About Me</source>
+        <translation>Ca o Preferință Despre Mine</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="369"/>
-        <source>As a correction / lesson</source>
-        <translation>Ca corecție / lecție</translation>
+        <source>As a Correction / Lesson</source>
+        <translation>Ca o Corecție / Lecție</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="373"/>
-        <source>As a fact about this project</source>
-        <translation>Ca un fapt despre acest proiect</translation>
+        <source>As a Fact About This Project</source>
+        <translation>Ca un Fapt Despre Acest Proiect</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="377"/>
-        <source>As a reference</source>
-        <translation>Ca o referință</translation>
+        <source>As a Reference</source>
+        <translation>Ca o Referință</translation>
     </message>
 </context>
 <context>
@@ -20397,6 +20524,24 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
         <location filename="../../qml/AI/MessageWebView.qml" line="86"/>
         <source>+%1 more</source>
         <translation>+%1 mai mult</translation>
+    </message>
+</context>
+<context>
+    <name>MiniWindow</name>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="479"/>
+        <source>Window menu</source>
+        <translation>Meniu Fereastră</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="534"/>
+        <source>Minimize</source>
+        <translation>Minimizează</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="590"/>
+        <source>Close</source>
+        <translation>Închide</translation>
     </message>
 </context>
 <context>
@@ -20979,8 +21124,8 @@ Doriți să deschideți pagina de descărcare?</translation>
     <name>Misc::Utilities</name>
     <message>
         <location filename="../../../core/Ui/Misc/Utilities.cpp" line="276"/>
-        <source>Ok</source>
-        <translation>Ok</translation>
+        <source>OK</source>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/Misc/Utilities.cpp" line="278"/>
@@ -21079,37 +21224,37 @@ Doriți să deschideți pagina de descărcare?</translation>
 <context>
     <name>Modbus</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="50"/>
         <source>Protocol</source>
         <translation>Protocol</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="72"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="71"/>
         <source>Serial Port</source>
         <translation>Port Serial</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="95"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="94"/>
         <source>Baud Rate</source>
         <translation>Rată de Transmisie</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="181"/>
         <source>Parity</source>
         <translation>Paritate</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="206"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="205"/>
         <source>Data Bits</source>
         <translation>Biți de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="229"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="228"/>
         <source>Stop Bits</source>
         <translation>Biți de Stop</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="251"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="250"/>
         <source>Host</source>
         <translation>Gazdă</translation>
     </message>
@@ -21119,7 +21264,7 @@ Doriți să deschideți pagina de descărcare?</translation>
         <translation>Adresă IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="279"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="278"/>
         <source>Port</source>
         <translation>Port</translation>
     </message>
@@ -21177,114 +21322,114 @@ Doriți să deschideți pagina de descărcare?</translation>
         <translation>Grupuri Registre Modbus</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="66"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="55"/>
         <source>Configure multiple register groups to poll different register types in sequence.</source>
         <translation>Configurează mai multe grupuri de registre pentru a interoga diferite tipuri de registre în secvență.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="74"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="63"/>
         <source>Add New Group</source>
         <translation>Adaugă Grup Nou</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="98"/>
-        <source>Register Type:</source>
-        <translation>Tip Registru:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="112"/>
-        <source>Start Address:</source>
-        <translation>Adresă Inițială:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="121"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="110"/>
         <source>0-65535</source>
         <translation>0-65535</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="127"/>
-        <source>Register Count:</source>
-        <translation>Număr Registre:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="136"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="125"/>
         <source>1-125</source>
         <translation>1-125</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="142"/>
-        <source>Slave Address:</source>
-        <translation>Adresă Slave:</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="87"/>
+        <source>Register Type</source>
+        <translation>Tip de Registru</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="155"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="101"/>
+        <source>Start Address</source>
+        <translation>Adresă de Început</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="116"/>
+        <source>Register Count</source>
+        <translation>Numărul de Registre</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="131"/>
+        <source>Slave Address</source>
+        <translation>Adresă Slave</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="144"/>
         <source>Leave empty to use the device address</source>
         <translation>Lăsați gol pentru a folosi adresa dispozitivului</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="162"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="151"/>
         <source>Add Group</source>
         <translation>Adaugă Grup</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="187"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="176"/>
         <source>Configured Groups</source>
         <translation>Grupuri Configurate</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="221"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="210"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="228"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="217"/>
         <source>Type</source>
         <translation>Tip</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="236"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="225"/>
         <source>Start</source>
         <translation>Start</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="243"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="232"/>
         <source>Count</source>
         <translation>Număr</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="250"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="239"/>
         <source>Action</source>
         <translation>Acțiune</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="327"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="316"/>
         <source>Remove</source>
         <translation>Elimină</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="339"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="328"/>
         <source>No groups configured.
 Add groups above to poll multiple register types.</source>
         <translation>Niciun grup configurat.
 Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="357"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="347"/>
         <source>Total groups: %1</source>
         <translation>Total grupuri: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="363"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="353"/>
         <source>Generate Project</source>
         <translation>Generează Proiect</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="371"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="361"/>
         <source>Clear All</source>
         <translation>Șterge Tot</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="379"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="369"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -21297,77 +21442,77 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Previzualizare Hartă Registre Modbus</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="57"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="48"/>
         <source>File: %1</source>
         <translation>Fișier: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="65"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="56"/>
         <source>Review the registers to import into a new Serial Studio project.</source>
         <translation>Revizuiește registrele pentru import într-un proiect nou Serial Studio.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="73"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="64"/>
         <source>Registers</source>
         <translation>Registre</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="107"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="98"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="114"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="105"/>
         <source>Name</source>
         <translation>Nume</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="123"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="114"/>
         <source>Address</source>
         <translation>Adresă</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="129"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="120"/>
         <source>Type</source>
         <translation>Tip</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="128"/>
         <source>Data Type</source>
         <translation>Tip Date</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="144"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="135"/>
         <source>Units</source>
         <translation>Unități</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="245"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="236"/>
         <source>No registers found in file.</source>
         <translation>Niciun registru găsit în fișier.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="263"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="255"/>
         <source>Total: %1 registers in %2 groups</source>
         <translation>Total: %1 registre în %2 grupuri</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="271"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="263"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="284"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="276"/>
         <source>Add to Project</source>
         <translation>Adaugă în Proiect</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="289"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="281"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>Adaugă sursa, grupurile, tabelele și spațiile de lucru generate în proiectul deschis, în loc să creezi un fișier nou</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="302"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="294"/>
         <source>Create Project</source>
         <translation>Creează Proiect</translation>
     </message>
@@ -21380,74 +21525,79 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Publisher MQTT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="113"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="117"/>
         <source>Connected to broker</source>
         <translation>Conectat la broker</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="118"/>
         <source>Not connected</source>
         <translation>Neconectat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="84"/>
         <source>Test Connection</source>
         <translation>Testează Conexiunea</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="89"/>
         <source>Probe the broker with the current settings</source>
         <translation>Testează broker-ul cu setările curente</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="50"/>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="101"/>
         <source>Enable publishing first</source>
         <translation>Activează publicarea mai întâi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="94"/>
         <source>Edit Script</source>
         <translation>Editează Script</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="100"/>
         <source>Edit the publisher script (Lua or JavaScript)</source>
         <translation>Editează scriptul de publicare (Lua sau JavaScript)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="158"/>
-        <source>Load CA Certs</source>
-        <translation>Încarcă Certificate CA</translation>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="123"/>
+        <source>TLS Files</source>
+        <translation>Fișiere TLS</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="130"/>
         <source>Add PEM certificates from a folder</source>
         <translation>Adaugă certificate PEM dintr-un folder</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="51"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="49"/>
         <source>Enable SSL/TLS first</source>
         <translation>Activează SSL/TLS mai întâi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="128"/>
+        <source>Load CA Certs…</source>
+        <translation>Încarcă Certificatele CA…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="135"/>
         <source>Client Certificate</source>
         <translation>Certificat Client</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="168"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="138"/>
         <source>Select the PEM client certificate for mutual TLS</source>
         <translation>Selectează certificatul client PEM pentru TLS mutual</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="176"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="143"/>
         <source>Private Key</source>
         <translation>Cheie Privată</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="146"/>
         <source>Select the PEM private key for mutual TLS</source>
         <translation>Selectează cheia privată PEM pentru TLS mutual</translation>
     </message>
@@ -21461,23 +21611,43 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="410"/>
-        <source>Show X Axis Label</source>
-        <translation>Afișează Eticheta Axei X</translation>
+        <source>Show X axis label</source>
+        <translation>Afișează eticheta axei X</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="421"/>
-        <source>Show Y Axis Label</source>
-        <translation>Afișează Eticheta Axei Y</translation>
+        <source>Show Y axis label</source>
+        <translation>Afișează eticheta axei Y</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="432"/>
-        <source>Show Crosshair</source>
-        <translation>Afișează Cursor Încrucișat</translation>
+        <source>Show crosshair</source>
+        <translation>Afișează firul de referință</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="442"/>
         <source>Lanes: one band per channel, each with its own Y range</source>
         <translation>Benzi: o bandă per canal, fiecare cu propriul interval Y</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="460"/>
+        <source>Sweep / trigger mode</source>
+        <translation>Mod Sweep / Declanșare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="471"/>
+        <source>Trigger settings</source>
+        <translation>Setări Declanșare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="496"/>
+        <source>Reset view</source>
+        <translation>Resetează Vizualizarea</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="502"/>
+        <source>Axis range settings</source>
+        <translation>Setări Interval Axă</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="515"/>
@@ -21489,26 +21659,6 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <source>Resume</source>
         <translation>Reia</translation>
     </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="460"/>
-        <source>Sweep / Trigger Mode</source>
-        <translation>Mod Baleiaj / Declanșare</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="471"/>
-        <source>Trigger Settings</source>
-        <translation>Setări Declanșare</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="496"/>
-        <source>Reset View</source>
-        <translation>Resetează Vizualizarea</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="502"/>
-        <source>Axis Range Settings</source>
-        <translation>Setări Interval Axă</translation>
-    </message>
 </context>
 <context>
     <name>MultiSelectionView</name>
@@ -21518,122 +21668,117 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>%1 elemente selectate</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="105"/>
-        <source>Plots</source>
-        <translation>Grafice</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="143"/>
         <source>Plot</source>
         <translation>Grafic</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="146"/>
         <source>Toggle 2D plot for every selected dataset</source>
         <translation>Comutare grafic 2D pentru fiecare set de date selectat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="126"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="152"/>
         <source>FFT Plot</source>
         <translation>Grafic FFT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="155"/>
         <source>Toggle FFT plot for every selected dataset</source>
         <translation>Comută graficul FFT pentru fiecare set de date selectat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="161"/>
         <source>Waterfall</source>
         <translation>Waterfall</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="163"/>
         <source>Toggle waterfall for every selected dataset</source>
         <translation>Comută waterfall pentru fiecare set de date selectat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="160"/>
-        <source>Widgets</source>
-        <translation>Widget-uri</translation>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="133"/>
+        <source>Show on the Dashboard As</source>
+        <translation>Afișat pe Tablou de Bord Ca</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="170"/>
         <source>Bar</source>
         <translation>Bară</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="169"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="173"/>
         <source>Set bar/level for every selected dataset</source>
         <translation>Setează bară/nivel pentru fiecare set de date selectat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="180"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="179"/>
         <source>Gauge</source>
         <translation>Indicator</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="183"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="181"/>
         <source>Set gauge for every selected dataset</source>
         <translation>Setează indicator pentru fiecare set de date selectat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="188"/>
         <source>Compass</source>
         <translation>Busolă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="198"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="190"/>
         <source>Set compass for every selected dataset</source>
         <translation>Setează busolă pentru fiecare set de date selectat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="210"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="197"/>
         <source>Meter</source>
         <translation>Contor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="213"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="199"/>
         <source>Set meter for every selected dataset</source>
         <translation>Setează contor pentru fiecare set de date selectat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="230"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="209"/>
         <source>Behavior</source>
         <translation>Comportament</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="218"/>
         <source>Alarm Bands</source>
         <translation>Benzi de Alarmă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="223"/>
         <source>Define colored value ranges and apply them to the selected Bar, Gauge, Meter, LED, and Bar Panel datasets.</source>
         <translation>Definește intervale de valori colorate și aplică-le seturilor de date selectate Bar, Gauge, Meter, LED și Bar Panel.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="259"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="103"/>
         <source>Duplicate</source>
         <translation>Duplică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="261"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="106"/>
         <source>Duplicate every selected dataset</source>
         <translation>Duplică fiecare set de date selectat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="269"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="113"/>
         <source>Delete</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="116"/>
         <source>Delete every selected dataset</source>
         <translation>Șterge fiecare set de date selectat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="312"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="126"/>
         <source>Editing %1 items. Shared fields apply to all; per-item fields are locked.</source>
         <translation>Se editează %1 elemente. Câmpurile comune se aplică tuturor; câmpurile individuale sunt blocate.</translation>
     </message>
@@ -22066,12 +22211,12 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
 <context>
     <name>Network</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="107"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="106"/>
         <source>Socket Type</source>
         <translation>Tip Socket</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="129"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="128"/>
         <source>Local Port</source>
         <translation>Port Local</translation>
     </message>
@@ -22081,13 +22226,13 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Introdu 0 pentru port automat</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="167"/>
         <source>Remote Address</source>
         <translation>Adresă la Distanță</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="200"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="239"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="199"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="238"/>
         <source>Remote Port</source>
         <translation>Port la Distanță</translation>
     </message>
@@ -22097,18 +22242,18 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Multicast</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="302"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="357"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="301"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="355"/>
         <source>URL</source>
         <translation>URL</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="335"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="334"/>
         <source>Send Format</source>
         <translation>Format Trimitere</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="389"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="387"/>
         <source>Method</source>
         <translation>Metodă</translation>
     </message>
@@ -22143,7 +22288,7 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>O pereche %1 per linie</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="516"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="515"/>
         <source>Ignore TLS Errors</source>
         <translation>Ignoră Erorile TLS</translation>
     </message>
@@ -22187,82 +22332,92 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
 <context>
     <name>OfflineActivation</name>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="39"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="40"/>
         <source>Activate Offline</source>
         <translation>Activare Offline</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="57"/>
-        <source>Activate Serial Studio Pro on a machine with no internet access. No account or connection is needed on this computer.</source>
-        <translation>Activează Serial Studio Pro pe o mașină fără acces la internet. Nu este necesar un cont sau o conexiune pe acest computer.</translation>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="134"/>
+        <source>Activate without internet</source>
+        <translation>Activează fără internet</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="88"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="147"/>
+        <source>Three steps. This computer never needs a connection or an account.</source>
+        <translation>Trei pași. Acest computer nu necesită niciodată o conexiune sau un cont.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="155"/>
         <source>Save your device file</source>
         <translation>Salvează fișierul dispozitivului</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="97"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="156"/>
         <source>Save this computer's device file. It identifies this machine and contains no personal information.</source>
         <translation>Salvează fișierul dispozitivului acestui computer. Acesta identifică această mașină și nu conține informații personale.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="104"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="163"/>
         <source>Save Device File…</source>
         <translation>Salvează Fișierul Dispozitivului…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="138"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="176"/>
         <source>Get your license file</source>
         <translation>Obține fișierul de licență</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="147"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="177"/>
         <source>On another computer with internet access, go to the address below, upload the device file, and enter your email and license key.</source>
         <translation>Pe un alt computer cu acces la internet, accesează adresa de mai jos, încarcă fișierul dispozitivului și introdu adresa de email și cheia de licență.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="159"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="191"/>
+        <source>Copy</source>
+        <translation>Copiază</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="199"/>
         <source>Open in Browser</source>
         <translation>Deschide în Browser</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="195"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="211"/>
         <source>Import your license</source>
         <translation>Importă licența</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="204"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="212"/>
         <source>Copy the license file to this computer and import it. Pro features unlock immediately.</source>
         <translation>Copiază fișierul de licență pe acest computer și importă-l. Funcțiile Pro se deblochează imediat.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="211"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="220"/>
         <source>Import License File…</source>
         <translation>Importă Fișierul de Licență…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="226"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
         <source>Save Device File</source>
         <translation>Salvează Fișier Dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="228"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="240"/>
         <source>Serial Studio device file (*.ssmachine)</source>
         <translation>Fișier dispozitiv Serial Studio (*.ssmachine)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="237"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="249"/>
         <source>Import License File</source>
         <translation>Importă Fișier Licență</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="250"/>
         <source>Serial Studio license (*.sslic)</source>
         <translation>Licență Serial Studio (*.sslic)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="250"/>
         <source>All files (*)</source>
         <translation>Toate fișierele (*)</translation>
     </message>
@@ -22303,37 +22458,37 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
 <context>
     <name>OnlineIconPicker</name>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="43"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="45"/>
         <source>Search Online Icons</source>
         <translation>Căutare Pictograme Online</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="83"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="85"/>
         <source>Download failed: %1</source>
         <translation>Descărcare eșuată: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="113"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="121"/>
         <source>Search icons (e.g. temperature, arrow, play)…</source>
         <translation>Căutare pictograme (ex. temperatură, săgeată, redare)…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="126"/>
-        <source>Search…</source>
-        <translation>Căutare…</translation>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="132"/>
+        <source>Search</source>
+        <translation>Căutare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="164"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="168"/>
         <source>Search for icons above to get started</source>
         <translation>Caută pictograme mai sus pentru a începe</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="282"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="297"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="292"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="287"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
@@ -22341,7 +22496,7 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
 <context>
     <name>OpcUa</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="53"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="52"/>
         <source>Endpoint</source>
         <translation>Endpoint</translation>
     </message>
@@ -22361,7 +22516,7 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>10-60000</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="117"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="116"/>
         <source>Security</source>
         <translation>Securitate</translation>
     </message>
@@ -22371,12 +22526,12 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Acest endpoint nu oferă niciun token de identitate utilizator pe care modul de autentificare selectat să îl poată prezenta</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="169"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="168"/>
         <source>Policy</source>
         <translation>Politică</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="187"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="186"/>
         <source>Mode</source>
         <translation>Mod</translation>
     </message>
@@ -22391,7 +22546,7 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Această politică este depreciată de OPC Foundation (SHA-1 / RSA-1.5). Utilizați-o doar pentru controlere care nu suportă nimic mai bun.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="281"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="280"/>
         <source>Certificate</source>
         <translation>Certificat</translation>
     </message>
@@ -22407,7 +22562,7 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Răsfoiește…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="310"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="309"/>
         <source>Private Key</source>
         <translation>Cheie Privată</translation>
     </message>
@@ -22432,7 +22587,7 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Trimite parola oricum pe acest canal necriptat</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="371"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="370"/>
         <source>Identity</source>
         <translation>Identitate</translation>
     </message>
@@ -22494,12 +22649,12 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Autentificare</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="242"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="241"/>
         <source>Username</source>
         <translation>Nume de Utilizator</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="261"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="260"/>
         <source>Password</source>
         <translation>Parolă</translation>
     </message>
@@ -22527,47 +22682,47 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
 <context>
     <name>OpcUaTagBrowser</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="47"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="42"/>
         <source>OPC UA Tag Browser</source>
         <translation>Navigator Etichete OPC UA</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="163"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="83"/>
         <source>Expand folders to browse the server. Tick the variables to subscribe to; ticking a folder selects every readable variable beneath it.</source>
         <translation>Extindeți dosarele pentru a răsfoi serverul. Bifați variabilele la care doriți să vă abonați; bifarea unui dosar selectează fiecare variabilă citibilă din interiorul acestuia.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="102"/>
         <source>More than 512 channels selected; very wide frames slow the dashboard.</source>
         <translation>Peste 512 canale selectate; cadrele foarte largi încetinesc tabloul de bord.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="190"/>
-        <source>Reading the address space...</source>
-        <translation>Se citește spațiul de adrese...</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="110"/>
+        <source>Reading the address space…</source>
+        <translation>Se citește spațiul de adrese…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="200"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="120"/>
         <source>Filter by name…</source>
         <translation>Filtrează după nume…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="417"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="338"/>
         <source>%1 tag(s), %2 channel(s) selected</source>
         <translation>%1 etichetă/etichete, %2 canal/canale selectate</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="426"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="347"/>
         <source>Select All Readable</source>
         <translation>Selectează Toate Cele Lizibile</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="435"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="356"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="444"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="365"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
@@ -22580,49 +22735,62 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Server OPC UA Neautorizat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="85"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="104"/>
         <source>Check the fingerprint against the one the server operator gave you before accepting. Accepting records the decision for this installation; it does not reconnect, so press Connect again afterwards.</source>
         <translation>Verifică amprenta digitală cu cea furnizată de operatorul serverului înainte de acceptare. Acceptarea înregistrează decizia pentru această instalare; nu reconectează automat, așa că apasă din nou Conectare după aceea.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="109"/>
-        <source>Subject:</source>
-        <translation>Subiect:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="122"/>
+        <source>Subject</source>
+        <translation>Subiect</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="120"/>
-        <source>Issuer:</source>
-        <translation>Emitent:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="133"/>
+        <source>Issuer</source>
+        <translation>Emitent</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="131"/>
-        <source>Application URI:</source>
-        <translation>URI Aplicație:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="144"/>
+        <source>Application URI</source>
+        <translation>URI Aplicație</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="142"/>
-        <source>Fingerprint:</source>
-        <translation>Amprentă Digitală:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="155"/>
+        <source>Fingerprint</source>
+        <translation>Amprentă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="153"/>
-        <source>Valid From:</source>
-        <translation>Valabil de La:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="166"/>
+        <source>Valid From</source>
+        <translation>Valid Din</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="163"/>
-        <source>Valid Until:</source>
-        <translation>Valabil Până La:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="176"/>
+        <source>Valid Until</source>
+        <translation>Valid Până La</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="189"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="201"/>
         <source>Reject</source>
         <translation>Respinge</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="194"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="209"/>
         <source>Trust This Server</source>
         <translation>Acordă Încredere Acestui Server</translation>
+    </message>
+</context>
+<context>
+    <name>OptionTile</name>
+    <message>
+        <location filename="../../qml/Widgets/OptionTile.qml" line="33"/>
+        <source>Shown</source>
+        <translation>Afișat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/OptionTile.qml" line="34"/>
+        <source>Hidden</source>
+        <translation>Ascuns</translation>
     </message>
 </context>
 <context>
@@ -22633,52 +22801,57 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Widget-urile de ieșire necesită o licență Pro.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="119"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="124"/>
+        <source>Control Type</source>
+        <translation>Tip de Control</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="134"/>
         <source>Button</source>
         <translation>Buton</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="123"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="136"/>
         <source>Send a command on click</source>
         <translation>Trimite o comandă la clic</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="128"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="144"/>
         <source>Slider</source>
         <translation>Cursor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="146"/>
         <source>Send scaled numeric values</source>
         <translation>Trimite valori numerice scalate</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="154"/>
         <source>Toggle</source>
         <translation>Comutator</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="156"/>
         <source>Send on/off commands</source>
         <translation>Trimite comenzi pornit/oprit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="146"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="164"/>
         <source>Text Field</source>
         <translation>Câmp Text</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="166"/>
         <source>Type and send arbitrary commands</source>
         <translation>Tastează și trimite comenzi arbitrare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="174"/>
         <source>Knob</source>
         <translation>Buton Rotativ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="176"/>
         <source>Rotary input for setpoints</source>
         <translation>Intrare rotativă pentru valori de referință</translation>
     </message>
@@ -22688,32 +22861,32 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Poți configura widget-uri de ieșire, dar acestea apar pe tabloul de bord doar cu o licență Pro.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="176"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="101"/>
         <source>Edit Code</source>
         <translation>Editează Cod</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="180"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="104"/>
         <source>Edit the JavaScript that turns this control into bytes</source>
         <translation>Editați JavaScript-ul care transformă acest control în octeți</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="189"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="108"/>
         <source>Duplicate</source>
         <translation>Duplică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="192"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="111"/>
         <source>Duplicate this output widget</source>
         <translation>Duplică acest widget de ieșire</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="116"/>
         <source>Delete</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="119"/>
         <source>Delete this output widget</source>
         <translation>Șterge acest widget de ieșire</translation>
     </message>
@@ -22729,62 +22902,62 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
 <context>
     <name>PainterCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="80"/>
         <source>paint(ctx, w, h)</source>
         <translation>paint(ctx, w, h)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="88"/>
-        <source>Import</source>
-        <translation>Importă</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="101"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="103"/>
         <source>Template</source>
         <translation>Șablon</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="112"/>
         <source>Format</source>
         <translation>Formatează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="35"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="37"/>
         <source>Canvas Widget Code Editor</source>
         <translation>Editor Cod Widget Canvas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="93"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="91"/>
+        <source>Import…</source>
+        <translation>Importă…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="95"/>
         <source>Import canvas code from a .js file</source>
         <translation>Importă cod canvas dintr-un fișier .js</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="104"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="106"/>
         <source>Select a built-in canvas template</source>
         <translation>Selectează un șablon canvas predefinit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="115"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="117"/>
         <source>Reformat the canvas code</source>
         <translation>Reformatează codul canvas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="121"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="123"/>
         <source>Test</source>
         <translation>Testează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="126"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="128"/>
         <source>Open a live preview with simulated dataset values</source>
         <translation>Deschide o previzualizare live cu valori simulate de dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="131"/>
         <source>Preview</source>
         <translation>Previzualizare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="184"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="186"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -22792,43 +22965,43 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
 <context>
     <name>PainterTestDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="33"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="35"/>
         <source>Canvas Live Preview</source>
         <translation>Previzualizare Live Canvas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="36"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="41"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="38"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="43"/>
         <source>Preview</source>
         <translation>Previzualizare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="118"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="120"/>
         <source>Simulated datasets</source>
         <translation>Seturi de date simulate</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="187"/>
         <source>Runtime OK</source>
         <translation>Runtime OK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="186"/>
-        <source>Awaiting first frame...</source>
-        <translation>Se așteaptă primul cadru...</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="188"/>
+        <source>Awaiting first frame…</source>
+        <translation>Se Așteaptă Primul Cadru…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="199"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="201"/>
         <source>Console</source>
         <translation>Consolă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="241"/>
-        <source>Clear console</source>
-        <translation>Șterge consola</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="243"/>
+        <source>Clear Console</source>
+        <translation>Șterge Consola</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="250"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="253"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -22920,12 +23093,32 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
 <context>
     <name>PlayerDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="185"/>
         <source>Previous mark</source>
         <translation>Marcajul anterior</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="226"/>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="194"/>
+        <source>Previous frame</source>
+        <translation>Cadrul Anterior</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="206"/>
+        <source>Pause</source>
+        <translation>Pauză</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="206"/>
+        <source>Play</source>
+        <translation>Redare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="221"/>
+        <source>Next frame</source>
+        <translation>Cadrul următor</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="234"/>
         <source>Next mark</source>
         <translation>Marcajul următor</translation>
     </message>
@@ -22939,23 +23132,33 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="388"/>
-        <source>Show Area Under Plot</source>
-        <translation>Afișează Aria Sub Grafic</translation>
+        <source>Show area under plot</source>
+        <translation>Afișează aria sub grafic</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="407"/>
-        <source>Show X Axis Label</source>
-        <translation>Afișează Eticheta Axei X</translation>
+        <source>Show X axis label</source>
+        <translation>Afișează eticheta axei X</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="418"/>
-        <source>Show Y Axis Label</source>
-        <translation>Afișează Eticheta Axei Y</translation>
+        <source>Show Y axis label</source>
+        <translation>Afișează eticheta axei Y</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="429"/>
-        <source>Show Crosshair</source>
-        <translation>Afișează Cursor Încrucișat</translation>
+        <source>Show crosshair</source>
+        <translation>Afișează firul de referință</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="445"/>
+        <source>Sweep / trigger mode</source>
+        <translation>Mod Sweep / Declanșare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="457"/>
+        <source>Trigger settings</source>
+        <translation>Setări Declanșare</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="485"/>
@@ -22968,6 +23171,16 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Păstrează mai multe treceri anterioare</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="530"/>
+        <source>Reset view</source>
+        <translation>Resetează vizualizarea</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="536"/>
+        <source>Axis range settings</source>
+        <translation>Setări Interval Axă</translation>
+    </message>
+    <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="549"/>
         <source>Pause</source>
         <translation>Pauză</translation>
@@ -22976,26 +23189,6 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="549"/>
         <source>Resume</source>
         <translation>Reia</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="445"/>
-        <source>Sweep / Trigger Mode</source>
-        <translation>Mod Baleiaj / Declanșare</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="457"/>
-        <source>Trigger Settings</source>
-        <translation>Setări Declanșare</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="530"/>
-        <source>Reset View</source>
-        <translation>Resetează Vizualizarea</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="536"/>
-        <source>Axis Range Settings</source>
-        <translation>Setări Interval Axă</translation>
     </message>
 </context>
 <context>
@@ -23007,48 +23200,48 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="211"/>
-        <source>Orbit Navigation</source>
-        <translation>Navigare Orbitală</translation>
+        <source>Orbit navigation</source>
+        <translation>Navigare în Orbită</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="221"/>
-        <source>Pan Navigation</source>
-        <translation>Navigare Panoramare</translation>
+        <source>Pan navigation</source>
+        <translation>Navigare Pan</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="231"/>
-        <source>Orthogonal View</source>
+        <source>Orthogonal view</source>
         <translation>Vizualizare Ortogonală</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="237"/>
-        <source>Top View</source>
+        <source>Top view</source>
         <translation>Vizualizare de Sus</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="243"/>
-        <source>Left View</source>
+        <source>Left view</source>
         <translation>Vizualizare din Stânga</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="249"/>
-        <source>Front View</source>
+        <source>Front view</source>
         <translation>Vizualizare Frontală</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="261"/>
-        <source>Auto Center</source>
+        <source>Auto center</source>
         <translation>Centrare Automată</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="289"/>
+        <source>Invert eye positions</source>
+        <translation>Inversează Poziții Ochi</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="277"/>
         <source>Anaglyph 3D</source>
         <translation>3D Anaglifă</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="289"/>
-        <source>Invert Eye Positions</source>
-        <translation>Inversează Pozițiile Ochilor</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="348"/>
@@ -23127,23 +23320,23 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
 <context>
     <name>PlotMarkerPopup</name>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="52"/>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="61"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="56"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="65"/>
         <source>M%1</source>
         <translation>M%1</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="69"/>
-        <source>Marker name:</source>
-        <translation>Nume marcaj:</translation>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="73"/>
+        <source>Marker name</source>
+        <translation>Nume Marker</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="81"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="85"/>
         <source>Add</source>
         <translation>Adaugă</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="86"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="90"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
@@ -23152,8 +23345,8 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
     <name>PlotRulerMenu</name>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="49"/>
-        <source>Add marker here...</source>
-        <translation>Adaugă marcaj aici...</translation>
+        <source>Add Marker Here…</source>
+        <translation>Adaugă Marker Aici…</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="56"/>
@@ -23162,13 +23355,23 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="62"/>
-        <source>Clear all markers</source>
-        <translation>Șterge toate marcajele</translation>
+        <source>Clear All Markers</source>
+        <translation>Șterge Toate Markerele</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="71"/>
-        <source>Set time zero here</source>
-        <translation>Setează timpul zero aici</translation>
+        <source>Set Time Zero Here</source>
+        <translation>Setează Timp Zero Aici</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
+        <source>Reset Time Zero</source>
+        <translation>Resetează Timp Zero</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="85"/>
+        <source>Hover Marker</source>
+        <translation>Marcator la Trecere</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="71"/>
@@ -23177,18 +23380,8 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
-        <source>Reset time zero</source>
-        <translation>Resetează timpul zero</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
         <source>Reset zero</source>
         <translation>Resetează zero</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="85"/>
-        <source>Hover marker</source>
-        <translation>Marcaj la cursor</translation>
     </message>
 </context>
 <context>
@@ -23227,30 +23420,30 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Această compilație include setul de funcționalități gratuite, deci aceste părți sunt afișate cu widget-uri de rezervă mai simple. Compilația oficială Serial Studio le execută conform designului.</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="118"/>
-        <source>Needs Pro: %1</source>
-        <translation>Necesită Pro: %1</translation>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="148"/>
+        <source>See Plans</source>
+        <translation>Vezi Planuri</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="130"/>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="163"/>
+        <source>Enter License Key</source>
+        <translation>Introdu Cheia de Licență</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="172"/>
         <source>Visit Website</source>
         <translation>Vizitează Site-ul Web</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="138"/>
-        <source>Buy License</source>
-        <translation>Cumpără Licență</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="151"/>
-        <source>Activate</source>
-        <translation>Activează</translation>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="184"/>
+        <source>Hide this notice</source>
+        <translation>Ascunde această notificare</translation>
     </message>
 </context>
 <context>
     <name>ProblemCenter</name>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="42"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="41"/>
         <source>Problem Center</source>
         <translation>Centru Probleme</translation>
     </message>
@@ -23270,62 +23463,62 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Informație</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="192"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="194"/>
         <source>%1 errors, %2 warnings, %3 notices</source>
         <translation>%1 erori, %2 avertismente, %3 notificări</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="208"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="212"/>
         <source>All Severities</source>
         <translation>Toate Severitățile</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="229"/>
-        <source>Running Diagnostics</source>
-        <translation>Se Execută Diagnosticul</translation>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="234"/>
+        <source>Running Diagnostics…</source>
+        <translation>Rulare Diagnostice…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="230"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="235"/>
         <source>Run Diagnostics</source>
         <translation>Execută Diagnostic</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="236"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="242"/>
         <source>Refresh</source>
         <translation>Reîmprospătează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="243"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="250"/>
         <source>Clear</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="366"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="372"/>
         <source>Go To</source>
         <translation>Mergi La</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="404"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="410"/>
         <source>No problems match the current filter</source>
         <translation>Nicio problemă nu corespunde filtrului curent</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="405"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="411"/>
         <source>No problems detected</source>
         <translation>Nu s-au detectat probleme</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="414"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="420"/>
         <source>Project, link and script checks run automatically.</source>
         <translation>Verificările de proiect, legătură și script rulează automat.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="430"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="437"/>
         <source>Last checked at %1</source>
         <translation>Ultima verificare la %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="439"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="447"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -23333,7 +23526,7 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
 <context>
     <name>Process</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="69"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="68"/>
         <source>Mode</source>
         <translation>Mod</translation>
     </message>
@@ -23348,7 +23541,7 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Pipe Numit</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="104"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="103"/>
         <source>Executable</source>
         <translation>Executabil</translation>
     </message>
@@ -23361,11 +23554,11 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="139"/>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="221"/>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="273"/>
-        <source>Browse</source>
-        <translation>Răsfoiește</translation>
+        <source>Browse…</source>
+        <translation>Răsfoiește…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="152"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="151"/>
         <source>Arguments</source>
         <translation>Argumente</translation>
     </message>
@@ -23375,7 +23568,7 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>--arg1 valoare1 --arg2 valoare2</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="186"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="185"/>
         <source>Working Dir</source>
         <translation>Director de Lucru</translation>
     </message>
@@ -23385,7 +23578,7 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>(opțional) /director/de/lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="236"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="235"/>
         <source>Pipe Path</source>
         <translation>Cale Pipe</translation>
     </message>
@@ -23413,64 +23606,64 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Selectează Proces în Execuție</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="109"/>
         <source>Select a running process to derive a named-pipe path suggestion.</source>
         <translation>Selectează un proces în execuție pentru a deriva o sugestie de cale pentru pipe-ul cu nume.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="115"/>
         <source>Filter Processes</source>
         <translation>Filtrează Procesele</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="153"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
         <source>Type to filter by name…</source>
         <translation>Tastează pentru a filtra după nume…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="159"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
         <source>Refresh</source>
         <translation>Reîmprospătează</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="167"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="145"/>
         <source>Running Processes</source>
         <translation>Procese în Execuție</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="205"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="183"/>
         <source>Process</source>
         <translation>Proces</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="212"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="190"/>
         <source>PID</source>
         <translation>PID</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="307"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="285"/>
         <source>No processes match the filter.</source>
         <translation>Niciun proces nu corespunde filtrului.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="308"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="286"/>
         <source>No running processes found.
 Click Refresh to update the list.</source>
         <translation>Niciun proces activ găsit.
 Faceți clic pe Reîmprospătare pentru a actualiza lista.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="324"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="303"/>
         <source>%1 process(es)</source>
         <translation>%1 proces(e)</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="330"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="309"/>
         <source>Select</source>
         <translation>Selectează</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="338"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="317"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -23481,6 +23674,11 @@ Faceți clic pe Reîmprospătare pentru a actualiza lista.</translation>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="52"/>
         <source>modified</source>
         <translation>modificat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="106"/>
+        <source>The Project Editor works on project files. To go back, choose another Operation Mode in Setup.</source>
+        <translation>Editorul de Proiect funcționează pe fișiere de proiect. Pentru a reveni, alegeți alt Mod de Operare în Configurare.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="581"/>
@@ -23501,11 +23699,6 @@ Faceți clic pe Reîmprospătare pentru a actualiza lista.</translation>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="105"/>
         <source>Switched to Project File mode</source>
         <translation>Comutare la modul Fișier de Proiect</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="106"/>
-        <source>The Project Editor works on project files. To go back, choose another Operation Mode in Device Setup.</source>
-        <translation>Editorul de Proiect funcționează pe fișiere de proiect. Pentru a reveni, alegeți alt Mod de Operare în Configurarea Dispozitivului.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="584"/>
@@ -23760,7 +23953,7 @@ Faceți clic pe Reîmprospătare pentru a actualiza lista.</translation>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectBulkOps.cpp" line="313"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="513"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="540"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="848"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="860"/>
         <source>This action cannot be undone.</source>
         <translation>Această acțiune nu poate fi anulată.</translation>
     </message>
@@ -24040,22 +24233,22 @@ Reload it?</source>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="118"/>
-        <source>This action cannot be undone. Do you wish to proceed?</source>
-        <translation>Această acțiune nu poate fi anulată. Doriți să continuați?</translation>
+        <source>It is removed from the project. You can undo this afterwards.</source>
+        <translation>Este eliminat din proiect. Puteți anula aceasta mai târziu.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="259"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="260"/>
         <source>Delete Output Widget</source>
         <translation>Șterge Widget-ul de Ieșire</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="296"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="297"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="370"/>
         <source>Duplicate Output Widget</source>
         <translation>Duplică Widget-ul de Ieșire</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="398"/>
         <source>Move Output Widget</source>
         <translation>Mută Widget-ul de Ieșire</translation>
     </message>
@@ -24081,183 +24274,183 @@ Reload it?</source>
         <translation>Eșantioane</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="165"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="166"/>
         <source>Edit Group</source>
         <translation>Editează Grup</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="212"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="213"/>
         <source>Remove Transform</source>
         <translation>Elimină Transformare</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="228"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="229"/>
         <source>Edit Dataset</source>
         <translation>Editează Set de Date</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="271"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="272"/>
         <source>Edit Action</source>
         <translation>Editează Acțiune</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="292"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="293"/>
         <source>Seed Dataset Aliases</source>
         <translation>Inițializează Aliasuri Set de Date</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="329"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="330"/>
         <source>Toggle Group</source>
         <translation>Comută Grup</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="352"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="353"/>
         <source>Toggle Dataset</source>
         <translation>Comută Set de Date</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="381"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="382"/>
         <source>Do you want to delete group "%1"?</source>
         <translation>Doriți să ștergeți grupul "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="388"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="389"/>
         <source>Delete Group</source>
         <translation>Șterge Grup</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="415"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="416"/>
         <source>Do you want to delete action "%1"?</source>
         <translation>Doriți să ștergeți acțiunea "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="423"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="424"/>
         <source>Delete Action</source>
         <translation>Șterge Acțiune</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="442"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="443"/>
         <source>Do you want to delete dataset "%1"?</source>
         <translation>Doriți să ștergeți setul de date "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="456"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="457"/>
         <source>Delete Dataset</source>
         <translation>Șterge Set de Date</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="513"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1212"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="514"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1213"/>
         <source>Duplicate Group</source>
         <translation>Duplică Grup</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="551"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1330"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1331"/>
         <source>Duplicate Action</source>
         <translation>Duplică Acțiune</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="580"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1273"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="581"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1274"/>
         <source>Duplicate Dataset</source>
         <translation>Duplică Set de Date</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="633"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="879"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="634"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="880"/>
         <source>Add Group</source>
         <translation>Adaugă Grup</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="658"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="659"/>
         <source>Group</source>
         <translation>Grup</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="667"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="668"/>
         <source>Add Dataset</source>
         <translation>Adaugă Set de Date</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="679"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="680"/>
         <source>New Dataset</source>
         <translation>Set de Date Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="682"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="683"/>
         <source>New Plot</source>
         <translation>Grafic Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="686"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="687"/>
         <source>New FFT Plot</source>
         <translation>Grafic FFT Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="690"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="691"/>
         <source>New Bar</source>
         <translation>Grafic Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="694"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="695"/>
         <source>New Gauge</source>
         <translation>Indicator Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="698"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="699"/>
         <source>New Compass</source>
         <translation>Busolă Nouă</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="704"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="705"/>
         <source>New Meter</source>
         <translation>Contor Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="708"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="709"/>
         <source>New Waterfall</source>
         <translation>Waterfall Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="734"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="735"/>
         <source>Edit Canvas Datasets</source>
         <translation>Editează Seturi de Date Canvas</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="755"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="756"/>
         <source>Channel %1</source>
         <translation>Canal %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="778"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="779"/>
         <source>Change Dataset Option</source>
         <translation>Modifică Opțiunea Set de Date</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="828"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="851"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="829"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="852"/>
         <source>Add Action</source>
         <translation>Adaugă Acțiune</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="832"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="857"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="833"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="858"/>
         <source>New Action</source>
         <translation>Acțiune Nouă</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="912"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="913"/>
         <source>Change Group Widget</source>
         <translation>Schimbă Widget-ul Grupului</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="961"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
         <source>Are you sure you want to change the group-level widget?</source>
         <translation>Sigur doriți să schimbați widget-ul la nivel de grup?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="963"/>
         <source>Existing datasets for this group are deleted</source>
         <translation>Seturile de date existente pentru acest grup sunt șterse</translation>
     </message>
@@ -24309,23 +24502,23 @@ Reload it?</source>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1038"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1039"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="696"/>
         <source>Move Group</source>
         <translation>Mută Grup</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1095"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1096"/>
         <source>Move Dataset</source>
         <translation>Mută Setul de Date</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1137"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1138"/>
         <source>Move Action</source>
         <translation>Mută Acțiunea</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1357"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1358"/>
         <source>Rename Group</source>
         <translation>Redenumire Grup</translation>
     </message>
@@ -24373,9 +24566,9 @@ Reload it?</source>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="422"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="451"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="475"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="826"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="296"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="811"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="838"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="89"/>
         <source>Name:</source>
         <translation>Nume:</translation>
@@ -24406,12 +24599,12 @@ Reload it?</source>
         <translation>Afișează spațiile de lucru ale:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1379"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1380"/>
         <source>Rename Dataset</source>
         <translation>Redenumire Set de Date</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1398"/>
         <source>Rename Action</source>
         <translation>Redenumire Acțiune</translation>
     </message>
@@ -24471,7 +24664,7 @@ Reload it?</source>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="518"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="539"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="847"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="859"/>
         <source>Delete "%1"?</source>
         <translation>Șterge "%1"?</translation>
     </message>
@@ -24523,114 +24716,114 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="129"/>
-        <source>Groups using this device will move to the first device. This action cannot be undone.</source>
-        <translation>Grupurile care utilizează acest dispozitiv vor fi mutate la primul dispozitiv. Această acțiune nu poate fi anulată.</translation>
+        <source>Groups using this device will move to the first device. You can undo this afterwards.</source>
+        <translation>Grupurile care utilizează acest dispozitiv se vor muta pe primul dispozitiv. Puteți anula aceasta mai târziu.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="138"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="139"/>
         <source>Delete Device</source>
         <translation>Șterge Dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="176"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="177"/>
         <source>Duplicate Device</source>
         <translation>Duplică Dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="218"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="337"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="370"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="219"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="338"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="371"/>
         <source>Edit Device</source>
         <translation>Editează Dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="250"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="294"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="251"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <source>Rename Device</source>
         <translation>Redenumește Dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="266"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="386"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="267"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="387"/>
         <source>Change Bus Type</source>
         <translation>Schimbă Tip Magistrală</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="422"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="482"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="620"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="423"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="483"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="621"/>
         <source>Edit Frame Parser</source>
         <translation>Editează Analizor de Trame</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="434"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="496"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="435"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="497"/>
         <source>Change Parser Language</source>
         <translation>Schimbă Limbaj Analizor</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="450"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="523"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="575"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="451"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="524"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="576"/>
         <source>Change Parser Template</source>
         <translation>Schimbă Șablon Analizor</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="462"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="547"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="463"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="548"/>
         <source>Change Parser Parameters</source>
         <translation>Schimbă Parametri Analizor</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="591"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="592"/>
         <source>Change Stream Lane</source>
         <translation>Schimbă Linia de Flux</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="813"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>Workspace</source>
         <translation>Spațiu de Lucru</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="810"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>New Workspace</source>
         <translation>Spațiu de Lucru Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="837"/>
         <source>Rename Workspace</source>
         <translation>Redenumește Spațiul de Lucru</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="850"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="862"/>
         <source>Delete Workspace</source>
         <translation>Șterge Spațiul de Lucru</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="912"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="924"/>
         <source>Overview</source>
         <translation>Prezentare Generală</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="921"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="933"/>
         <source>All Data</source>
         <translation>Toate Datele</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1195"/>
-        <source>Discard workspace customisations?</source>
-        <translation>Renunță la personalizările spațiului de lucru?</translation>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1207"/>
+        <source>Discard workspace customizations?</source>
+        <translation>Renunțați la personalizările spațiului de lucru?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1196"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1208"/>
         <source>Switching off Customize discards your edits and rebuilds the workspace list from the project's groups.</source>
         <translation>Dezactivarea personalizării renunță la modificările tale și reconstruiește lista de spații de lucru din grupurile proiectului.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1199"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1211"/>
         <source>Customize Workspaces</source>
         <translation>Personalizează Spațiile de Lucru</translation>
     </message>
@@ -24835,7 +25028,7 @@ Reload it?</source>
         <translation>Căutare…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Sections/ProjectStructure.qml" line="400"/>
+        <location filename="../../qml/ProjectEditor/Sections/ProjectStructure.qml" line="402"/>
         <source>Move Here</source>
         <translation>Mută Aici</translation>
     </message>
@@ -24846,11 +25039,6 @@ Reload it?</source>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="34"/>
         <source>Project Summary</source>
         <translation>Rezumat Proiect</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="97"/>
-        <source>Project Title:</source>
-        <translation>Titlu Proiect:</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="108"/>
@@ -24868,192 +25056,197 @@ Reload it?</source>
         <translation>Setări Proiect</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="156"/>
-        <source>Time Range:</source>
-        <translation>Interval Timp:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="204"/>
-        <source>Point Count:</source>
-        <translation>Număr de Puncte:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="223"/>
-        <source>Change-Driven Transforms:</source>
-        <translation>Transformări Conduse de Schimbare:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="242"/>
-        <source>Fast Lua Execution:</source>
-        <translation>Execuție Lua Rapidă:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="341"/>
-        <source>Alarm Sequence:</source>
-        <translation>Secvență Alarmă:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="352"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
         <source>App preference</source>
         <translation>Preferință aplicație</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="455"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="459"/>
         <source>Device</source>
         <translation>Dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="456"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="460"/>
         <source>Devices</source>
         <translation>Dispozitive</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="371"/>
-        <source>Channel Sounds:</source>
-        <translation>Sunete Canal:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="377"/>
-        <source>Edit...</source>
-        <translation>Editează...</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="237"/>
         <source>Runs a dataset's transform only when one of its inputs changes. Speeds up large projects that use Variables. Off by default.</source>
         <translation>Execută transformarea unui set de date doar când una dintre intrările sale se schimbă. Accelerează proiectele mari care utilizează Variabile. Dezactivat implicit.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="258"/>
         <source>Runs Lua scripts faster. A script stuck in an endless loop can no longer be stopped, which can freeze Serial Studio. Off by default.</source>
         <translation>Execută scripturile Lua mai rapid. Un script blocat într-o buclă infinită nu mai poate fi oprit, ceea ce poate îngheța Serial Studio. Dezactivat implicit.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="272"/>
-        <source>Joystick Control on Connect:</source>
-        <translation>Controlul Joystick la Conectare:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="284"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="288"/>
         <source>Turns Joystick Control on each time this project connects, so you do not have to. The first time, and whenever a different joystick is plugged in, you turn it on once yourself. Off by default.</source>
         <translation>Activează Controlul Joystick de fiecare dată când acest proiect se conectează, pentru ca tu să nu trebuie să o faci. Prima dată, și ori de câte ori este conectat un joystick diferit, îl activezi o dată singur. Dezactivat implicit.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="298"/>
-        <source>Compact Session Storage:</source>
-        <translation>Stocarea Compactă A Sesiunilor:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="309"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="313"/>
         <source>Stores a value that repeats once per block of samples in the Historian. Much smaller recordings for projects with many slow datasets. Applies to the next session. Off by default.</source>
         <translation>Stochează o valoare care se repetă o dată pe bloc de eșantioane în Istoric. Înregistrări mult mai mici pentru proiecte cu multe seturi de date lente. Se aplică următoarei sesiuni. Dezactivat implicit.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="319"/>
-        <source>32-Bit Session Samples:</source>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="97"/>
+        <source>Project Title</source>
+        <translation>Titlu Proiect</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="160"/>
+        <source>Time Range</source>
+        <translation>Interval de Timp</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="208"/>
+        <source>Point Count</source>
+        <translation>Număr de Puncte</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="227"/>
+        <source>Change-Driven Transforms</source>
+        <translation>Transformări Conduse de Schimbare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="245"/>
+        <source>Fast Lua Execution</source>
+        <translation>Execuție Lua Rapidă</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="276"/>
+        <source>Joystick Control on Connect</source>
+        <translation>Controlul Joystick la Conectare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="302"/>
+        <source>Compact Session Storage</source>
+        <translation>Stocare Sesiune Compactă</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="323"/>
+        <source>32-Bit Session Samples</source>
         <translation>Eșantioane Sesiune 32-Bit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="330"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="334"/>
         <source>Stores audio and other dense samples as 32-bit numbers in the Historian, halving their size. Keeps about seven significant digits. Applies to the next session. Off by default.</source>
         <translation>Stochează audio și alte eșantioane dense ca numere 32-bit în Istoric, reducând dimensiunea lor la jumătate. Păstrează aproximativ șapte cifre semnificative. Se aplică următoarei sesiuni. Dezactivat implicit.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="345"/>
+        <source>Alarm Sequence</source>
+        <translation>Secvență de Alarmă</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
         <source>Automatic reset, no lock-in (A-4)</source>
         <translation>A-4 - Resetare automată, fără blocare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="354"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
         <source>Automatic reset, lock-in until acknowledged (A)</source>
         <translation>A - Resetare automată, blocare până la confirmare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="355"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="359"/>
         <source>Manual reset, no lock-in (M-4)</source>
         <translation>M-4 - Resetare manuală, fără blocare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="360"/>
         <source>Manual reset, lock-in until acknowledged (M)</source>
         <translation>M - Resetare manuală, blocare până la confirmare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="361"/>
         <source>Ringback, no lock-in (R-4)</source>
         <translation>R-4 - Ringback, fără blocare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="362"/>
         <source>Ringback, lock-in until acknowledged (R)</source>
         <translation>R - Ringback, blocare până la confirmare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="364"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="368"/>
         <source>What an alarm does after it clears. Automatic reset ends it by itself, manual reset waits for someone to reset it, and ringback sounds a short tone when it clears. Lock-in keeps it showing until it is acknowledged.</source>
         <translation>Ce face o alarmă după ce se șterge. Resetarea automată o termină de la sine, resetarea manuală așteaptă ca cineva să o reseteze, iar ringback emite un ton scurt când se șterge. Blocarea o ține afișată până când este confirmată.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="461"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="375"/>
+        <source>Channel Sounds</source>
+        <translation>Sunete pentru Canale</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="381"/>
+        <source>Edit…</source>
+        <translation>Editează…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="465"/>
         <source>Group</source>
         <translation>Grup</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="462"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="466"/>
         <source>Groups</source>
         <translation>Grupuri</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="467"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="471"/>
         <source>Dataset</source>
         <translation>Set de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="468"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="472"/>
         <source>Datasets</source>
         <translation>Seturi de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="473"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="477"/>
         <source>Action</source>
         <translation>Acțiune</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="474"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="478"/>
         <source>Actions</source>
         <translation>Acțiuni</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="562"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="566"/>
         <source>Drag a block from the palette onto the diagram, or right-click to add one. Click a block to edit it; double-click opens its page.</source>
         <translation>Trageți un bloc din paletă pe diagramă, sau faceți clic dreapta pentru a adăuga unul. Faceți clic pe un bloc pentru a-l edita; dublu-clic deschide pagina acestuia.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="589"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
         <source>Palette</source>
         <translation>Paletă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="590"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
         <source>Show or hide the block palette</source>
         <translation>Afișați sau ascundeți paleta de blocuri</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="591"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="595"/>
         <source>Links</source>
         <translation>Legături</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="592"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="596"/>
         <source>Show or hide table and computed dataset links</source>
         <translation>Afișează sau ascunde legăturile tabelului și ale setului de date calculat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="597"/>
         <source>Inspector</source>
         <translation>Inspector</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="598"/>
         <source>Show or hide the settings of the selected block</source>
         <translation>Afișează sau ascunde setările blocului selectat</translation>
     </message>
@@ -25061,72 +25254,72 @@ Reload it?</source>
 <context>
     <name>ProtoPreviewDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="43"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="41"/>
         <source>Protocol Buffers File Preview</source>
         <translation>Previzualizare Fișier Protocol Buffers</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="146"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="65"/>
         <source>Proto File: %1</source>
         <translation>Fișier Proto: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="73"/>
         <source>Browse the messages below, then create the project. Each message becomes a dashboard group: a message of similar numeric channels gets a Multi-Plot, and any other message gets a Data Grid.</source>
         <translation>Răsfoiți mesajele de mai jos, apoi creați proiectul. Fiecare mesaj devine un grup de tablou de bord: un mesaj cu canale numerice similare primește un Multi-Plot, iar orice alt mesaj primește o Grilă de Date.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="83"/>
         <source>Show fields for</source>
         <translation>Afișare câmpuri pentru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="109"/>
         <source>Fields</source>
         <translation>Câmpuri</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="224"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="143"/>
         <source>Tag</source>
         <translation>Etichetă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="153"/>
         <source>Field Name</source>
         <translation>Nume Câmp</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="239"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="158"/>
         <source>Type</source>
         <translation>Tip</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="245"/>
         <source>No fields in the selected message.</source>
         <translation>Niciun câmp în mesajul selectat.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="264"/>
         <source>Total: %1 messages, %2 fields</source>
         <translation>Total: %1 mesaje, %2 câmpuri</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="351"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="271"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="361"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="281"/>
         <source>Add to Project</source>
         <translation>Adaugă la Proiect</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="366"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="286"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>Adaugă sursa generată, grupurile, tabelele și spațiile de lucru la proiectul deschis, în loc să creeze un fișier nou</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="377"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="297"/>
         <source>Create Project</source>
         <translation>Creează Proiect</translation>
     </message>
@@ -25217,8 +25410,8 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="162"/>
-        <source>Tip: pick a device in Device Setup, then press Connect. %1 opens commands.</source>
-        <translation>Sfat: selectați un dispozitiv în Configurare Dispozitiv, apoi apăsați Conectare. %1 deschide comenzi.</translation>
+        <source>Tip: pick a device in Setup, then press Connect. %1 opens commands.</source>
+        <translation>Sfat: selectați un dispozitiv în Setup, apoi apăsați Conectare. %1 deschide comenzi.</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="175"/>
@@ -25294,7 +25487,7 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1066"/>
-        <source>Unsuported platform or operating system</source>
+        <source>Unsupported platform or operating system</source>
         <translation>Platformă sau sistem de operare nesuportat</translation>
     </message>
     <message>
@@ -26208,57 +26401,57 @@ Parametrul separator nu mai este necesar.</translation>
         <translation>Conectat la %1 - activ, %2 seturi de date la %3 Hz.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="134"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="147"/>
         <source>Watch another Serial Studio instance's dashboard over the network. The view is read-only: nothing you do here reaches the remote device.</source>
         <translation>Urmărește tabloul de bord al altei instanțe Serial Studio prin rețea. Vizualizarea este doar pentru citire: nimic din ce faceți aici nu ajunge la dispozitivul la distanță.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="148"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="164"/>
         <source>Recent</source>
         <translation>Recente</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="171"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="189"/>
         <source>Host</source>
         <translation>Gazdă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="181"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
         <source>Host name or IP address</source>
         <translation>Nume gazdă sau adresă IP</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="185"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="205"/>
         <source>Port</source>
         <translation>Port</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="228"/>
         <source>Token</source>
         <translation>Token</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="212"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="241"/>
         <source>Required only for connections from another machine</source>
         <translation>Necesar doar pentru conexiuni de pe o altă mașină</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="264"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="293"/>
         <source>The link is not encrypted. The token authorizes the connection but does not protect what travels over it, so use this on a trusted network or through a tunnel.</source>
         <translation>Legătura nu este criptată. Token-ul autorizează conexiunea, dar nu protejează ceea ce tranzitează prin ea, așa că folosiți-o într-o rețea de încredere sau printr-un tunel.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="282"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="313"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="291"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="321"/>
         <source>Detach</source>
         <translation>Detașează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="301"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="331"/>
         <source>Attach</source>
         <translation>Atașează</translation>
     </message>
@@ -26266,288 +26459,288 @@ Parametrul separator nu mai este necesar.</translation>
 <context>
     <name>ReportOptionsDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="30"/>
         <source>Generate PDF Report</source>
         <translation>Generează Raport PDF</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="30"/>
         <source>Generate Report</source>
         <translation>Generează Raport</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="82"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
         <source>Solid</source>
         <translation>Solid</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="83"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="85"/>
         <source>Dashed</source>
         <translation>Punctat</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="86"/>
         <source>Dotted</source>
         <translation>Punctat</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="106"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
         <source>A4 (210 × 297 mm)</source>
         <translation>A4 (210 × 297 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="107"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
         <source>A3 (297 × 420 mm)</source>
         <translation>A3 (297 × 420 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
         <source>A2 (420 × 594 mm)</source>
         <translation>A2 (420 × 594 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
         <source>A1 (594 × 841 mm)</source>
         <translation>A1 (594 × 841 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
         <source>A0 (841 × 1189 mm)</source>
         <translation>A0 (841 × 1189 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
         <source>A5 (148 × 210 mm)</source>
         <translation>A5 (148 × 210 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
         <source>A6 (105 × 148 mm)</source>
         <translation>A6 (105 × 148 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
         <source>B4 (250 × 353 mm)</source>
         <translation>B4 (250 × 353 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
         <source>B5 (176 × 250 mm)</source>
         <translation>B5 (176 × 250 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
         <source>Letter (8.5 × 11 in)</source>
         <translation>Letter (8,5 × 11 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
         <source>Legal (8.5 × 14 in)</source>
         <translation>Legal (8,5 × 14 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
         <source>Executive (7.25 × 10.5 in)</source>
         <translation>Executive (7,25 × 10,5 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="120"/>
         <source>Tabloid (11 × 17 in)</source>
         <translation>Tabloid (11 × 17 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="121"/>
         <source>Ledger (17 × 11 in)</source>
         <translation>Ledger (17 × 11 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="133"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
         <source>%1 — Session Report</source>
         <translation>%1 — Raport Sesiune</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="324"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="137"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="326"/>
         <source>Session Report</source>
         <translation>Raport Sesiune</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="234"/>
         <source>Branding</source>
         <translation>Branding</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="238"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="240"/>
         <source>Page</source>
         <translation>Pagină</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="244"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="246"/>
         <source>Sections</source>
         <translation>Secțiuni</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="250"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="252"/>
         <source>Datasets</source>
         <translation>Seturi de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="292"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="294"/>
         <source>Identity</source>
         <translation>Identitate</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="306"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="308"/>
         <source>Company</source>
         <translation>Companie</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="313"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="315"/>
         <source>e.g. Acme Test Systems</source>
         <translation>ex. Acme Test Systems</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="317"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="319"/>
         <source>Document title</source>
         <translation>Titlu document</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="328"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="330"/>
         <source>Author</source>
         <translation>Autor</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="335"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="337"/>
         <source>Prepared by (optional)</source>
         <translation>Pregătit de (opțional)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="344"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="346"/>
         <source>Logo</source>
         <translation>Logo</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="357"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="359"/>
         <source>File</source>
         <translation>Fișier</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="368"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
         <source>PNG, JPG or SVG (optional)</source>
         <translation>PNG, JPG sau SVG (opțional)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="372"/>
         <source>Browse…</source>
         <translation>Răsfoiește…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="373"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="375"/>
         <source>Clear</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="408"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="410"/>
         <source>Paper</source>
         <translation>Hârtie</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="420"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="422"/>
         <source>Page size</source>
         <translation>Dimensiune pagină</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="552"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="554"/>
         <source>Annotate min, max, and mean values on plots</source>
         <translation>Adnotează valorile minime, maxime și medii pe grafice</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="583"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="585"/>
         <source>Include datasets</source>
         <translation>Include seturi de date</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="597"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="599"/>
         <source>Expand All</source>
         <translation>Extinde Tot</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="606"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="608"/>
         <source>Collapse All</source>
         <translation>Restrânge Tot</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="618"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="620"/>
         <source>Search datasets</source>
         <translation>Căutare seturi de date</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="746"/>
-        <source>Loading datasets...</source>
-        <translation>Se încarcă seturi de date...</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="747"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="749"/>
         <source>No datasets match your search.</source>
         <translation>Niciun set de date nu corespunde căutării.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="767"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="770"/>
         <source>Select at least one dataset to include.</source>
         <translation>Selectează cel puțin un set de date de inclus.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="787"/>
         <source>Export HTML</source>
         <translation>Exportă HTML</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="532"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="534"/>
         <source>Cover page (logo, document title, test subtitle)</source>
         <translation>Pagină de copertă (logo, titlu document, subtitlu test)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="537"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="539"/>
         <source>Test information (project, timestamps, classification and notes)</source>
         <translation>Informații test (proiect, marcaje temporale, clasificare și note)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="542"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="544"/>
         <source>Measurement summary (min, max, mean, std. deviation per parameter)</source>
         <translation>Rezumat măsurători (min, max, medie, deviație std. per parametru)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="547"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="549"/>
         <source>Parameter trends (time-series chart per numeric parameter)</source>
         <translation>Tendințe parametri (grafic serie temporală per parametru numeric)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="436"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="438"/>
         <source>Plot appearance</source>
         <translation>Aspect grafic</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="450"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="452"/>
         <source>Line width</source>
         <translation>Grosime linie</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="482"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="484"/>
         <source>Line style</source>
         <translation>Stil linie</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="517"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="519"/>
         <source>Include</source>
         <translation>Include</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="776"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="748"/>
+        <source>Loading datasets…</source>
+        <translation>Se încarcă seturi de date…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="778"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="787"/>
         <source>Export PDF</source>
         <translation>Exportă PDF</translation>
     </message>
@@ -26593,17 +26786,37 @@ Parametrul separator nu mai este necesar.</translation>
         <translation>LOCAL</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="172"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="142"/>
+        <source>Remove this repository</source>
+        <translation>Elimină acest depozit</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="144"/>
+        <source>Remove this repository?</source>
+        <translation>Elimini acest depozit?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="145"/>
+        <source>Its extensions no longer appear in the list.</source>
+        <translation>Extensiile acesteia nu mai apar în listă.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="146"/>
+        <source>Remove Repository</source>
+        <translation>Elimină Depozitul</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="179"/>
         <source>URL or local path…</source>
         <translation>URL sau cale locală…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="180"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="186"/>
         <source>Add</source>
         <translation>Adaugă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="203"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="208"/>
         <source>Browse…</source>
         <translation>Răsfoiește…</translation>
     </message>
@@ -26611,12 +26824,12 @@ Parametrul separator nu mai este necesar.</translation>
 <context>
     <name>RuntimeReconfigure</name>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="40"/>
         <source>Connection Lost</source>
         <translation>Conexiune Pierdută</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="42"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
         <source>Device Unavailable</source>
         <translation>Dispozitiv Indisponibil</translation>
     </message>
@@ -26631,48 +26844,48 @@ Parametrul separator nu mai este necesar.</translation>
         <translation>Serial Studio nu a putut accesa dispozitivul.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="106"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="105"/>
         <source>Check the cable, power, and that no other application has taken over the device. You can try reconnecting, switch to a different device, or quit.</source>
         <translation>Verificați cablul, alimentarea și că nicio altă aplicație nu a preluat controlul dispozitivului. Puteți încerca reconectarea, comutarea la un alt dispozitiv sau ieșirea.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="109"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="108"/>
         <source>Make sure it's plugged in, powered on, and not already in use by another app. You can try again, pick a different device, or quit.</source>
         <translation>Asigură-te că este conectat, pornit și nu este deja utilizat de altă aplicație. Poți reîncerca, alege un alt dispozitiv sau închide.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="121"/>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="190"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="123"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="207"/>
         <source>Quit</source>
         <translation>Închide</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="131"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="135"/>
         <source>Pick Different Device</source>
         <translation>Alegeți Alt Dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="167"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="176"/>
         <source>Connection: %1</source>
         <translation>Conexiune: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="147"/>
         <source>Try Again</source>
         <translation>Încearcă din Nou</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="147"/>
         <source>Reconnect</source>
         <translation>Reconectare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="158"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="165"/>
         <source>Pick the correct device, then press Connect.</source>
         <translation>Alege dispozitivul corect, apoi apasă Conectare.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="200"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="220"/>
         <source>Connect</source>
         <translation>Conectare</translation>
     </message>
@@ -26680,7 +26893,7 @@ Parametrul separator nu mai este necesar.</translation>
 <context>
     <name>S7</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="50"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="49"/>
         <source>Host</source>
         <translation>Gazdă</translation>
     </message>
@@ -26690,7 +26903,7 @@ Parametrul separator nu mai este necesar.</translation>
         <translation>Adresă IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="75"/>
         <source>Rack</source>
         <translation>Rack</translation>
     </message>
@@ -26700,7 +26913,7 @@ Parametrul separator nu mai este necesar.</translation>
         <translation>0-7</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="100"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="99"/>
         <source>Slot</source>
         <translation>Slot</translation>
     </message>
@@ -26748,89 +26961,89 @@ Parametrul separator nu mai este necesar.</translation>
         <translation>Variabile Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="66"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="55"/>
         <source>Address absolute memory directly: DB5.DBD20:REAL, DB1.DBX0.3, MW10:INT, IB0, QW4.</source>
         <translation>Adresează memoria absolută direct: DB5.DBD20:REAL, DB1.DBX0.3, MW10:INT, IB0, QW4.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="74"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="63"/>
         <source>Add New Variable</source>
         <translation>Adaugă Variabilă Nouă</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="98"/>
-        <source>Name:</source>
-        <translation>Nume:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="108"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="97"/>
         <source>Channel name</source>
         <translation>Nume canal</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="113"/>
-        <source>Address:</source>
-        <translation>Adresă:</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="86"/>
+        <source>Name</source>
+        <translation>Nume</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="127"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="102"/>
+        <source>Address</source>
+        <translation>Adresă</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="116"/>
         <source>DB5.DBD20:REAL</source>
         <translation>DB5.DBD20:REAL</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="133"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="122"/>
         <source>Add Variable</source>
         <translation>Adaugă Variabilă</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="157"/>
         <source>Configured Variables</source>
         <translation>Variabile Configurate</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="202"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="191"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="210"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="199"/>
         <source>Variable</source>
         <translation>Variabilă</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="217"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="206"/>
         <source>Action</source>
         <translation>Acțiune</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="266"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="255"/>
         <source>Remove</source>
         <translation>Elimină</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="280"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="269"/>
         <source>No variables configured.
 Add absolute addresses above to poll the controller.</source>
         <translation>Nicio variabilă configurată.
 Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="298"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="288"/>
         <source>Total variables: %1</source>
         <translation>Total variabile: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="304"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="294"/>
         <source>Generate Project</source>
         <translation>Generează Proiect</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="312"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="302"/>
         <source>Clear All</source>
         <translation>Șterge Tot</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="321"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="311"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -26951,167 +27164,182 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>%1 eșantioane pe parcursul a %2 s, %3 seturi de date</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="283"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="324"/>
         <source>Select a session to view details.</source>
         <translation>Selectează o sesiune pentru a vizualiza detalii.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="370"/>
-        <source>Project:</source>
-        <translation>Proiect:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="383"/>
-        <source>Started:</source>
-        <translation>Început:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="396"/>
-        <source>Ended:</source>
-        <translation>Încheiat:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="402"/>
-        <source>(in progress)</source>
-        <translation>(în desfășurare)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="438"/>
-        <source>Data lost:</source>
-        <translation>Date pierdute:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="502"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="548"/>
         <source>Marks</source>
         <translation>Marcaje</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="510"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="553"/>
         <source>Marks from Data…</source>
         <translation>Marcaje din Date…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="523"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="566"/>
         <source>No marks. Use the Mark command while a session is being recorded.</source>
         <translation>Niciun marcaj. Utilizați comanda Marcare în timp ce o sesiune este înregistrată.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="612"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="656"/>
         <source>Name</source>
         <translation>Nume</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="624"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="668"/>
         <source>Note</source>
         <translation>Notă</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="633"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="679"/>
         <source>Replay from this mark</source>
         <translation>Redare din acest marcaj</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="641"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="689"/>
         <source>Rename or annotate</source>
         <translation>Redenumește sau adnotează</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="656"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="706"/>
         <source>Delete this mark</source>
         <translation>Șterge acest marcaj</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="665"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="710"/>
+        <source>Delete this mark?</source>
+        <translation>Șterge acest marcaj?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="711"/>
+        <source>The mark is removed from the session.</source>
+        <translation>Marcajul este eliminat din sesiune.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="712"/>
+        <source>Delete Mark</source>
+        <translation>Șterge Marcaj</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="722"/>
         <source>Save</source>
         <translation>Salvează</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="675"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="734"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="817"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="791"/>
+        <source>Remove this tag</source>
+        <translation>Elimină această etichetă</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="874"/>
         <source>Shows how the project open in the editor would decode this recording, and where its values differ from the recorded ones. Nothing is saved to the recording.</source>
         <translation>Arată cum ar decoda proiectul deschis în editor această înregistrare și unde valorile acestuia diferă de cele înregistrate. Nimic nu se salvează în înregistrare.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="458"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="514"/>
         <source>Notes</source>
         <translation>Notițe</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="473"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="421"/>
+        <source>%1  ·  Session %2</source>
+        <translation>%1  ·  Sesiunea %2</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="445"/>
+        <source>Data lost while recording: %1.</source>
+        <translation>Date pierdute în timpul înregistrării: %1.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="483"/>
+        <source>Started</source>
+        <translation>Început</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="488"/>
+        <source>Ended</source>
+        <translation>Încheiat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="489"/>
+        <source>In progress</source>
+        <translation>În curs de desfășurare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="493"/>
+        <source>Size</source>
+        <translation>Dimensiune</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="526"/>
         <source>Add session notes…</source>
         <translation>Adaugă notițe sesiune…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="474"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="527"/>
         <source>Notes are read-only for completed sessions.</source>
         <translation>Notițele sunt doar-citire pentru sesiunile finalizate.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="752"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="811"/>
         <source>New tag…</source>
         <translation>Etichetă nouă…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="839"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="896"/>
         <source>Candidate: %1 (%2)</source>
         <translation>Candidat: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="840"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="897"/>
         <source>untitled</source>
         <translation>fără titlu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="851"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="908"/>
         <source>Archived-configuration reproduction status: %1</source>
         <translation>Starea reproducerii configurației arhivate: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="905"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="962"/>
         <source>%1: only in the current project</source>
         <translation>%1: doar în proiectul curent</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="908"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="965"/>
         <source>%1: only in the recorded project</source>
         <translation>%1: doar în proiectul înregistrat</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="910"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="967"/>
         <source>%1: %2 of %3 values changed, %4 missing, %5 extra</source>
         <translation>%1: %2 din %3 valori modificate, %4 lipsă, %5 suplimentare</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="926"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="983"/>
         <source>…and %1 more datasets are affected.</source>
         <translation>…și încă %1 seturi de date sunt afectate.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="688"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="747"/>
         <source>Tags</source>
         <translation>Etichete</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="409"/>
-        <source>Size:</source>
-        <translation>Dimensiune:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="423"/>
-        <source>Stream data:</source>
-        <translation>Date flux:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="759"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="818"/>
         <source>Add</source>
         <translation>Adaugă</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="777"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="836"/>
         <source>Project Comparison</source>
         <translation>Comparare Proiecte</translation>
     </message>
@@ -27119,117 +27347,112 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>SessionExplorer</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="39"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
         <source>Session Explorer</source>
         <translation>Explorator de Sesiuni</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="41"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="44"/>
         <source>Session %1 and Session %2</source>
         <translation>Sesiunea %1 și Sesiunea %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="45"/>
         <source>Session %1</source>
         <translation>Sesiunea %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="243"/>
-        <source>Run Started %1</source>
-        <translation>Rulare Începută %1</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="261"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="577"/>
         <source>Whole Run</source>
         <translation>Întreaga Rulare</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="270"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
         <source>Cursors</source>
         <translation>Cursoare</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="277"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
         <source>Zoom to Cursors</source>
         <translation>Mărește la Cursoare</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="606"/>
         <source>Compare With…</source>
         <translation>Compară Cu…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="296"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="612"/>
         <source>Difference</source>
         <translation>Diferență</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="317"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="633"/>
         <source>Scroll to zoom, Shift+scroll to pan</source>
         <translation>Derulați pentru a mări, Shift+derulare pentru a panorama</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="334"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="256"/>
         <source>Other session shifted by %1 s. Drag here to move it.</source>
         <translation>Altă sesiune deplasată cu %1 s. Trage aici pentru a o muta.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="368"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
         <source>Time from start (s)</source>
         <translation>Timp de la început (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="519"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="441"/>
         <source>Choose a dataset in the list to draw it.</source>
         <translation>Alege un set de date din listă pentru a-l desena.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="581"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="503"/>
         <source>Between cursors: %1 s</source>
         <translation>Între cursoare: %1 s</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="583"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="505"/>
         <source>Click the plot to place a cursor</source>
         <translation>Clic pe grafic pentru a plasa un cursor</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="508"/>
         <source>At A</source>
         <translation>La A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="587"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="509"/>
         <source>At B</source>
         <translation>La B</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="588"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="510"/>
         <source>B - A</source>
         <translation>B - A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="589"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="511"/>
         <source>Minimum</source>
         <translation>Minim</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="590"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="512"/>
         <source>Maximum</source>
         <translation>Maxim</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="591"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="513"/>
         <source>Mean</source>
         <translation>Medie</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="592"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="514"/>
         <source>Samples</source>
         <translation>Eșantioane</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="515"/>
         <source>Mean - other</source>
         <translation>Medie - altă sesiune</translation>
     </message>
@@ -27237,24 +27460,24 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>SessionExplorerTraces</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="75"/>
-        <source>Check a dataset to draw it, up to 16 at once. Click a drawn dataset's name to put its scale on the value axis.</source>
-        <translation>Bifați un set de date pentru a-l desena, până la 16 simultan. Faceți clic pe numele unui set de date desenat pentru a plasa scala acestuia pe axa valorilor.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="116"/>
         <source>Ungrouped</source>
         <translation>Negrupat</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="162"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="169"/>
         <source>Own axis</source>
         <translation>Axa proprie</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="177"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="185"/>
         <source>%1 of %2 shown</source>
         <translation>%1 din %2 afișate</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="187"/>
+        <source>%1  ·  started %2</source>
+        <translation>%1  ·  început %2</translation>
     </message>
 </context>
 <context>
@@ -27285,32 +27508,22 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>%1 GB</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="93"/>
-        <source>Search</source>
-        <translation>Căutare</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="226"/>
+        <source>%1 sessions  ·  %2</source>
+        <translation>%1 sesiuni  ·  %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="113"/>
-        <source>Date</source>
-        <translation>Dată</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="114"/>
-        <source>Size</source>
-        <translation>Dimensiune</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="115"/>
-        <source>Tags</source>
-        <translation>Etichete</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="218"/>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="210"/>
         <source>No sessions found.</source>
         <translation>Nu s-au găsit sesiuni.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="219"/>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="102"/>
+        <source>Search…</source>
+        <translation>Căutare…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="211"/>
         <source>No session file open.</source>
         <translation>Niciun fișier de sesiune deschis.</translation>
     </message>
@@ -28041,140 +28254,155 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Preferințe</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="67"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="146"/>
         <source>General</source>
         <translation>General</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="194"/>
         <source>Export</source>
         <translation>Export</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="123"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="201"/>
         <source>Sounds</source>
         <translation>Sunete</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="107"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="186"/>
         <source>Console</source>
         <translation>Consolă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="99"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="178"/>
         <source>Taskbar</source>
         <translation>Bară de Activități</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="154"/>
         <source>Startup</source>
         <translation>Pornire</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="91"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="169"/>
         <source>Layout</source>
         <translation>Aspect</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="83"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="162"/>
         <source>Plotting</source>
         <translation>Reprezentare Grafică</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="132"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="210"/>
         <source>Notifications</source>
         <translation>Notificări</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="208"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="220"/>
+        <source>Licensing</source>
+        <translation>Licențiere</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="327"/>
         <source>Reset</source>
         <translation>Resetează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="271"/>
-        <source>Close</source>
-        <translation>Închide</translation>
+        <location filename="../../qml/Dialogs/Settings.qml" line="332"/>
+        <source>Reset all preferences?</source>
+        <translation>Resetează toate preferințele?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="281"/>
-        <source>Apply</source>
-        <translation>Aplică</translation>
+        <location filename="../../qml/Dialogs/Settings.qml" line="333"/>
+        <source>Every setting returns to its default. Your license is not affected.</source>
+        <translation>Fiecare setare revine la valoarea implicită. Licența nu este afectată.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="334"/>
+        <source>Reset Preferences</source>
+        <translation>Resetează Preferințele</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="394"/>
+        <source>Close</source>
+        <translation>Închide</translation>
     </message>
 </context>
 <context>
     <name>SettingsConsolePage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="50"/>
         <source>Display</source>
         <translation>Afișare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="61"/>
         <source>Display Mode</source>
         <translation>Mod Afișare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="97"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="85"/>
         <source>Font Family</source>
         <translation>Familie Font</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="121"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="109"/>
         <source>Font Size</source>
         <translation>Dimensiune Font</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="147"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="135"/>
         <source>Scrollback Lines</source>
         <translation>Linii Scrollback</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="174"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="162"/>
         <source>Show Timestamps</source>
         <translation>Afișează Marcaje Temporale</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="204"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="194"/>
         <source>Data Transmission</source>
         <translation>Transmisie Date</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="219"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="204"/>
         <source>Line Ending</source>
         <translation>Terminare de Linie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="243"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="228"/>
         <source>Input Mode</source>
         <translation>Mod Intrare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="267"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="252"/>
         <source>Text Encoding</source>
         <translation>Codificare Text</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="291"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="276"/>
         <source>Checksum</source>
         <translation>Checksum</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="315"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="300"/>
         <source>Echo Sent Data</source>
         <translation>Afișează Datele Trimise</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="345"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="332"/>
         <source>Escape Codes</source>
         <translation>Coduri de Escape</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="360"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="342"/>
         <source>VT100 Emulation</source>
         <translation>Emulare VT100</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="388"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="370"/>
         <source>ANSI Colors</source>
         <translation>Culori ANSI</translation>
     </message>
@@ -28182,27 +28410,27 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>SettingsExportPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="57"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="45"/>
         <source>CSV Export</source>
         <translation>Export CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="72"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="55"/>
         <source>Row Interval (ms)</source>
         <translation>Interval Rânduri (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="136"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="117"/>
         <source>Set to 0 to write a row for every frame received. Any other value writes one row with every channel at that interval, which keeps files small for fast or multi-device projects.</source>
         <translation>Setați la 0 pentru a scrie un rând pentru fiecare cadru primit. Orice altă valoare scrie un rând cu fiecare canal la acel interval, ceea ce ține fișierele mici pentru proiecte rapide sau multi-dispozitiv.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="149"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="129"/>
         <source>Video Export</source>
         <translation>Export Video</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="167"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="138"/>
         <source>Save Videos by Default</source>
         <translation>Salvează Videoclipuri în Mod Implicit</translation>
     </message>
@@ -28210,92 +28438,102 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>SettingsGeneralPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="51"/>
         <source>Appearance</source>
         <translation>Aspect</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="61"/>
         <source>Language</source>
         <translation>Limbaj</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="91"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="79"/>
         <source>Theme</source>
         <translation>Temă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="119"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="110"/>
         <source>Get Themes…</source>
         <translation>Obțineți Teme…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="126"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="118"/>
         <source>Icon Pack</source>
         <translation>Pachet de Pictograme</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="149"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="142"/>
         <source>Widget Toolbar Icons</source>
         <translation>Pictograme Bară de Instrumente Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="178"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="170"/>
         <source>Window</source>
         <translation>Fereastră</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="197"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="183"/>
         <source>Custom Window Decorations</source>
         <translation>Decorațiuni Personalizate Ale Ferestrei</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="222"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="206"/>
         <source>Window decoration changes apply after restarting %1.</source>
         <translation>Modificările decorațiunilor ferestrei se aplică după repornirea %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="231"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="215"/>
         <source>Files</source>
         <translation>Fișiere</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="247"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="225"/>
         <source>Workspace Folder</source>
         <translation>Dosar Spațiu de Lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="282"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="246"/>
+        <source>Choose the workspace folder</source>
+        <translation>Alege dosarul spațiului de lucru</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="264"/>
         <source>API &amp; Plugins</source>
         <translation>API și Plugin-uri</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="298"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="275"/>
         <source>Enable API Server</source>
         <translation>Activează Server API</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="325"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="303"/>
         <source>API Server Port</source>
         <translation>Port Server API</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="352"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="336"/>
         <source>Allow External API Connections</source>
         <translation>Permite Conexiuni API Externe</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="379"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="364"/>
         <source>API Access Token</source>
         <translation>Token de Acces API</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="413"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="384"/>
+        <source>Generate a new token</source>
+        <translation>Generează un nou token</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="402"/>
         <source>Export Protobuf File</source>
         <translation>Exportă Fișier Protobuf</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="417"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="406"/>
         <source>Export…</source>
         <translation>Export…</translation>
     </message>
@@ -28303,77 +28541,77 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>SettingsLayoutPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="51"/>
         <source>Dashboard Font</source>
         <translation>Font Tablou de Bord</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="61"/>
         <source>Font Family</source>
         <translation>Familie Font</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="97"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="85"/>
         <source>Font Size</source>
         <translation>Dimensiune Font</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Small</source>
         <translation>Mic</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Normal</source>
         <translation>Normal</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Large</source>
         <translation>Mare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Extra Large</source>
         <translation>Extra Mare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Custom</source>
         <translation>Personalizat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="172"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="162"/>
         <source>Layout</source>
         <translation>Aspect</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="187"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="173"/>
         <source>Layout Margin</source>
         <translation>Margine Aspect</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="214"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="200"/>
         <source>Layout Spacing</source>
         <translation>Spațiere Aspect</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="241"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="227"/>
         <source>Show Actions Panel</source>
         <translation>Afișează Panoul de Acțiuni</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="259"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="245"/>
         <source>Auto-Hide Toolbar</source>
         <translation>Ascunde Automat Bara de Unelte</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="285"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="271"/>
         <source>Show Menu Bar</source>
         <translation>Afișează Bara de Meniu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="311"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="297"/>
         <source>Show Alignment Guides</source>
         <translation>Afișează Ghiduri de Aliniere</translation>
     </message>
@@ -28381,32 +28619,32 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>SettingsNotificationsPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="60"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="44"/>
         <source>Delivery</source>
         <translation>Livrare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="54"/>
         <source>System Notifications</source>
         <translation>Notificări de Sistem</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="98"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="75"/>
         <source>Show Warning/Critical events as OS desktop notifications when Serial Studio is not the foreground window.</source>
         <translation>Afișează evenimentele de avertizare/critice ca notificări desktop ale sistemului de operare când Serial Studio nu este fereastra activă.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="108"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="83"/>
         <source>Application Logs</source>
         <translation>Jurnale Aplicație</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="123"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="93"/>
         <source>Route Warnings to Notifications</source>
         <translation>Redirecționează Avertizările către Notificări</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="146"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="114"/>
         <source>Off by default, because Serial Studio logs many minor warnings that would bury real alarms. Critical messages are always sent to notifications.</source>
         <translation>Dezactivat implicit, deoarece Serial Studio înregistrează multe avertismente minore care ar ascunde alarmele reale. Mesajele critice sunt întotdeauna trimise la notificări.</translation>
     </message>
@@ -28414,37 +28652,37 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>SettingsPlottingPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="43"/>
         <source>Data Plotting</source>
         <translation>Reprezentare Grafică Date</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="52"/>
         <source>Time Range</source>
         <translation>Interval de Timp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="127"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="106"/>
         <source>Point Count</source>
         <translation>Număr de Puncte</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="154"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="133"/>
         <source>UI Refresh Rate (Hz)</source>
         <translation>Rată de Reîmprospătare UI (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="185"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="162"/>
         <source>Quick Plot</source>
         <translation>Grafic Rapid</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="200"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="171"/>
         <source>Ask Devices for Their Dashboard</source>
         <translation>Cere Dispozitivelor Tabloul Lor de Bord</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="223"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="192"/>
         <source>On connect in Quick Plot, sends one request line so a device that uses the Serial Studio library answers with its dashboard declaration.</source>
         <translation>La conectare în Quick Plot, trimite o linie de cerere pentru ca un dispozitiv care utilizează biblioteca Serial Studio să răspundă cu declarația tabloului său de bord.</translation>
     </message>
@@ -28557,92 +28795,92 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Folosește sunetul inclus</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="235"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="204"/>
         <source>Output</source>
         <translation>Ieșire</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="239"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="214"/>
         <source>Enable Sounds</source>
         <translation>Activează Sunetele</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="273"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="234"/>
         <source>Volume</source>
         <translation>Volum</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="288"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="253"/>
         <source>Output Device</source>
         <translation>Dispozitiv de Ieșire</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="306"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="275"/>
         <source>The selected device is not available; sounds play on the system default.</source>
         <translation>Dispozitivul selectat nu este disponibil; sunetele se redau pe dispozitivul implicit al sistemului.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="309"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="284"/>
         <source>Alarms</source>
         <translation>Alarme</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="313"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="296"/>
         <source>Sequence (ISA-18.1)</source>
         <translation>Secvență (ISA-18.1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="319"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="302"/>
         <source>A-4 - Automatic reset, no lock-in</source>
         <translation>A-4 - Resetare automată, fără blocare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="320"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="303"/>
         <source>A - Automatic reset, lock-in until acknowledged</source>
         <translation>A - Resetare automată, blocare până la confirmare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="321"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="304"/>
         <source>M-4 - Manual reset, no lock-in</source>
         <translation>M-4 - Resetare manuală, fără blocare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="322"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="305"/>
         <source>M - Manual reset, lock-in until acknowledged</source>
         <translation>M - Resetare manuală, blocare până la confirmare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="323"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="306"/>
         <source>R-4 - Ringback, no lock-in</source>
         <translation>R-4 - Apel de Întoarcere, fără blocare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="324"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="307"/>
         <source>R - Ringback, lock-in until acknowledged</source>
         <translation>R - Apel de Întoarcere, blocare până la confirmare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="338"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="321"/>
         <source>Warning Repeat (ms)</source>
         <translation>Repetare Avertisment (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="353"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="336"/>
         <source>Caution Repeat (ms)</source>
         <translation>Repetare Atenție (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="367"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="356"/>
         <source>Events</source>
         <translation>Evenimente</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="399"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="396"/>
         <source>Test</source>
         <translation>Testează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="409"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="405"/>
         <source>Reset to Bundled Sounds</source>
         <translation>Resetează la Sunete Incluse</translation>
     </message>
@@ -28650,82 +28888,82 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>SettingsStartupPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="62"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="54"/>
         <source>Graphics</source>
         <translation>Grafică</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="80"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="64"/>
         <source>Rendering Backend</source>
         <translation>Backend de Randare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="100"/>
         <source>Display Scaling</source>
         <translation>Scalare Afișaj</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="150"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="135"/>
         <source>Custom Scale (%)</source>
         <translation>Scală Personalizată (%)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="184"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="170"/>
         <source>HDR Output</source>
         <translation>Ieșire HDR</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="218"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="205"/>
         <source>System</source>
         <translation>Sistem</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="233"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="215"/>
         <source>SIMD Instruction Set</source>
         <translation>Set de Instrucțiuni SIMD</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="265"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="248"/>
         <source>Reduce Motion</source>
         <translation>Reducere Mișcare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="291"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="274"/>
         <source>Apply Performance Hints</source>
         <translation>Aplică Sugestii de Performanță</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="316"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="299"/>
         <source>Keep Display Awake</source>
         <translation>Menține Ecranul Activ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="347"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="328"/>
         <source>Runs Serial Studio at a higher priority and keeps the system from slowing it down to save power. Takes effect the next time Serial Studio starts.</source>
         <translation>Rulează Serial Studio cu o prioritate mai mare și împiedică sistemul să o încetinească pentru a economisi energie. Intră în vigoare la următoarea pornire a Serial Studio.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="357"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="340"/>
         <source>Updates &amp; News</source>
         <translation>Actualizări și Noutăți</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="373"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="351"/>
         <source>Automatically Check for Updates</source>
         <translation>Verificare Automată a Actualizărilor</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="398"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="376"/>
         <source>Check for Extension Updates</source>
         <translation>Verifică Actualizări Extensii</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="424"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="402"/>
         <source>Install Extension Updates Automatically</source>
         <translation>Instalare Automată A Actualizărilor de Extensii</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="456"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="432"/>
         <source>Installed extensions and themes are checked when Serial Studio starts, together with application updates. Serial Studio asks before installing them unless automatic installation is enabled.</source>
         <translation>Extensiile și temele instalate sunt verificate la pornirea Serial Studio, împreună cu actualizările aplicației. Serial Studio solicită confirmare înainte de instalare, cu excepția cazului în care instalarea automată este activată.</translation>
     </message>
@@ -28733,77 +28971,77 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>SettingsTaskbarPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="54"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="45"/>
         <source>Behavior</source>
         <translation>Comportament</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="55"/>
         <source>Always Show Taskbar Buttons</source>
         <translation>Afișează Întotdeauna Butoanele din Bara de Activități</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="101"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="81"/>
         <source>Show Search Field</source>
         <translation>Afișează Câmp de Căutare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="127"/>
-        <source>Auto-hide Taskbar</source>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="107"/>
+        <source>Auto-Hide Taskbar</source>
         <translation>Ascunde Automat Bara de Activități</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="156"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="136"/>
         <source>Hide Delay (ms)</source>
         <translation>Întârziere Ascundere (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="191"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="171"/>
         <source>Pinned Buttons</source>
         <translation>Butoane Fixate</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="209"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="182"/>
         <source>Drag a pinned button on the taskbar to reorder it.</source>
         <translation>Trageți un buton fixat pe bara de activități pentru a-l reordona.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="230"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="203"/>
         <source>Settings</source>
         <translation>Setări</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="231"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="204"/>
         <source>Console</source>
         <translation>Consolă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="232"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="205"/>
         <source>Notifications</source>
         <translation>Notificări</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="233"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="206"/>
         <source>Clock</source>
         <translation>Ceas</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="234"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="207"/>
         <source>Stopwatch</source>
         <translation>Cronometru</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="235"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="208"/>
         <source>Pause / Resume</source>
         <translation>Pauză / Reia</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="236"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="209"/>
         <source>File Transmission</source>
         <translation>Transmisie Fișier</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="237"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="210"/>
         <source>AI Assistant</source>
         <translation>Asistent AI</translation>
     </message>
@@ -28811,112 +29049,121 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>Setup</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="34"/>
-        <source>Device Setup</source>
-        <translation>Configurare Dispozitiv</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="94"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="198"/>
         <source>Operation Mode</source>
         <translation>Mod de Operare</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="108"/>
-        <source>Console Only (No Parsing)</source>
-        <translation>Doar Consolă (Fără Parsare)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="110"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="272"/>
         <source>Shows incoming data as text or hex. Nothing is parsed or plotted.</source>
         <translation>Afișează datele primite ca text sau hex. Nimic nu este analizat sau reprezentat grafic.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="122"/>
-        <source>Quick Plot (Auto-Detected Format)</source>
-        <translation>Grafic Rapid (Format Detectat Automat)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="125"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="282"/>
         <source>Plots every line the device sends. Values separated by commas, tabs, or spaces, name and value pairs, units, and one-line JSON are detected automatically.</source>
         <translation>Trasează fiecare linie pe care o trimite dispozitivul. Valorile separate prin virgule, tabulații sau spații, perechi nume și valoare, unități și JSON pe o singură linie sunt detectate automat.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="145"/>
-        <source>Parse via Project File</source>
-        <translation>Analizează prin Fișier Proiect</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="148"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="294"/>
         <source>Builds the dashboard from a project made in the Project Editor.</source>
         <translation>Construiește tabloul de bord dintr-un proiect creat în Editorul de Proiect.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="167"/>
-        <source>Change Project File (%1)</source>
-        <translation>Schimbă Fișier Proiect (%1)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="168"/>
-        <source>Select Project File</source>
-        <translation>Selectează Fișier Proiect</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="179"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="326"/>
         <source>Use Device Dashboard</source>
         <translation>Utilizează Tabloul de Bord Al Dispozitivului</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="188"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="335"/>
         <source>Keep Project</source>
         <translation>Păstrează Proiectul</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="206"/>
-        <source>Data Export</source>
-        <translation>Export Date</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="232"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="354"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="362"/>
         <source>CSV Spreadsheet</source>
         <translation>Foaie de Calcul CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="254"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="375"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="380"/>
         <source>Historian Database</source>
         <translation>Bază de Date Istoric</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="340"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="464"/>
         <source>Connection: %1</source>
         <translation>Conexiune: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="435"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="559"/>
         <source>Each device has its own connection settings. Configure them in the Project Editor under Devices.</source>
         <translation>Fiecare dispozitiv are propriile setări de conexiune. Configurează-le în Editorul de Proiect sub fila Dispozitive.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="275"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="396"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="402"/>
         <source>MDF4 Recording</source>
         <translation>Înregistrare MDF4</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="293"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="34"/>
+        <source>Setup</source>
+        <translation>Configurare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="268"/>
+        <source>Console</source>
+        <translation>Consolă</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="278"/>
+        <source>Quick Plot</source>
+        <translation>Grafic Rapid</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="290"/>
+        <source>Project</source>
+        <translation>Proiect</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="311"/>
+        <source>Change Project File</source>
+        <translation>Schimbă Fișierul Proiectului</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="316"/>
+        <source>Select Project File…</source>
+        <translation>Selectează Fișier Proiect…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="347"/>
+        <source>Record</source>
+        <translation>Înregistrare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="414"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="419"/>
         <source>Console Log</source>
         <translation>Jurnal Consolă</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="409"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="432"/>
+        <source>Device</source>
+        <translation>Dispozitiv</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="533"/>
         <source>Multi-Device Project</source>
         <translation>Proiect Multi-dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="422"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="546"/>
         <source>This project streams data from %1 independent devices.</source>
         <translation>Acest proiect transmite date de la %1 dispozitive independente.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="456"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="580"/>
         <source>Open Project Editor</source>
         <translation>Deschide Editorul de Proiect</translation>
     </message>
@@ -28924,145 +29171,170 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>ShortcutGenerator</name>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="250"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="256"/>
         <source>Choose an Icon</source>
         <translation>Alege o Pictogramă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="25"/>
-        <source>New Deployment</source>
-        <translation>Implementare Nouă</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="61"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="67"/>
         <source>%1 B</source>
         <translation>%1 B</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="64"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="70"/>
         <source>%1 KB</source>
         <translation>%1 KB</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="66"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="72"/>
         <source>%1 MB</source>
         <translation>%1 MB</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="178"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="184"/>
         <source>Save Deployment Package</source>
         <translation>Salvează Pachetul de Implementare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="182"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="188"/>
         <source>Serial Studio Deployment Package (*.ssdeploy)</source>
         <translation>Pachet de Implementare Serial Studio (*.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="195"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="266"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="201"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="272"/>
         <source>Save Deployment</source>
         <translation>Salvează Implementarea</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="213"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="219"/>
         <source>Add Files</source>
         <translation>Adaugă Fișiere</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="216"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="222"/>
         <source>Images (*.png *.jpg *.jpeg *.bmp *.gif *.svg *.webp)</source>
         <translation>Imagini (*.png *.jpg *.jpeg *.bmp *.gif *.svg *.webp)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="217"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="223"/>
         <source>All files (*)</source>
         <translation>Toate fișierele (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="228"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="234"/>
         <source>Add Resource Files</source>
         <translation>Adaugă Fișiere Resurse</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="239"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="245"/>
         <source>Add Resource Folder</source>
         <translation>Adaugă Dosar Resurse</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="353"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="434"/>
         <source>General</source>
         <translation>General</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="359"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="442"/>
         <source>Taskbar</source>
         <translation>Bară de Activități</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="365"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="449"/>
         <source>Logging</source>
         <translation>Înregistrare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="371"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="457"/>
         <source>Contents</source>
         <translation>Conținut</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="430"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="500"/>
         <source>Output</source>
         <translation>Ieșire</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="445"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="510"/>
         <source>Format</source>
         <translation>Formatează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="454"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="519"/>
         <source>Deployment package (.ssdeploy)</source>
         <translation>Pachet de implementare (.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="455"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="520"/>
         <source>Shortcut to the project file</source>
         <translation>Scurtătură către fișierul proiectului</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="492"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="550"/>
+        <source>Choose another project</source>
+        <translation>Alege alt proiect</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="558"/>
         <source>Desktop Shortcut</source>
         <translation>Scurtătură Desktop</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="512"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="573"/>
         <source>Identity</source>
         <translation>Identitate</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="527"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="582"/>
         <source>Name</source>
         <translation>Nume</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="539"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="595"/>
         <source>Icon</source>
         <translation>Pictogramă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="575"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="631"/>
         <source>Click to choose an icon</source>
         <translation>Clic pentru a alege o pictogramă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="677"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="682"/>
+        <source>Full Screen</source>
+        <translation>Ecran Complet</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="723"/>
         <source>Opens straight to the live dashboard, with no toolbar, no setup pane, and no way to view or export the project. Serial Studio quits when the device disconnects.</source>
         <translation>Se deschide direct la tabloul de bord live, fără bară de instrumente, fără panou de configurare și fără posibilitatea de a vizualiza sau exporta proiectul. Serial Studio se închide când dispozitivul se deconectează.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="680"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="726"/>
         <source>Opens the project straight to the live dashboard, with no toolbar or setup pane. Serial Studio quits when the device disconnects.</source>
         <translation>Se deschide proiectul direct la tabloul de bord live, fără bară de instrumente sau panou de configurare. Serial Studio se închide când dispozitivul se deconectează.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="773"/>
+        <source>Auto-Hide</source>
+        <translation>Ascunde Automat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="951"/>
+        <source>CSV Spreadsheet</source>
+        <translation>Foaie de Calcul CSV</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="962"/>
+        <source>MDF4 Recording</source>
+        <translation>Înregistrare MDF4</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="973"/>
+        <source>Historian Database</source>
+        <translation>Bază de Date Istoric</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1050"/>
@@ -29075,260 +29347,240 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>%1 în total</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1093"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1204"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1092"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1202"/>
         <source>Remove</source>
         <translation>Elimină</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1114"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1113"/>
         <source>Add images a Canvas script loads at run time.</source>
         <translation>Adaugă imagini pe care un script Canvas le încarcă la runtime.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1118"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1230"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1117"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1228"/>
         <source>Add Files…</source>
         <translation>Adaugă Fișiere…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1135"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1134"/>
         <source>Helper Programs</source>
         <translation>Programe Auxiliare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1195"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1194"/>
         <source>%1 files, %2</source>
         <translation>%1 fișiere, %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1225"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1223"/>
         <source>Add the files and folders the programs need. They must be inside the project's folder.</source>
         <translation>Adaugă fișierele și dosarele de care au nevoie programele. Acestea trebuie să se afle în dosarul proiectului.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1238"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1236"/>
         <source>Add Folder…</source>
         <translation>Adaugă Dosar…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1251"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1249"/>
         <source>Missing Files</source>
         <translation>Fișiere Lipsă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1288"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1286"/>
         <source>Export is blocked until these files exist.</source>
         <translation>Exportul este blocat până când aceste fișiere există.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1296"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1294"/>
         <source>External Dependencies</source>
         <translation>Dependențe Externe</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1333"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1331"/>
         <source>The target machine must provide these.</source>
         <translation>Mașina țintă trebuie să furnizeze acestea.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1342"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1340"/>
         <source>Credentials and Private Keys</source>
         <translation>Acreditări și Chei Private</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1373"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1371"/>
         <source>Packages are encoded, not encrypted. Anyone with the file can recover the items you include.</source>
         <translation>Pachetele sunt codificate, nu criptate. Oricine are fișierul poate recupera elementele pe care le includeți.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1407"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1411"/>
         <source>Saved %1</source>
         <translation>Salvat %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1417"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1421"/>
         <source>Open Package</source>
         <translation>Deschide Pachet</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="534"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="590"/>
         <source>Deployment Name</source>
         <translation>Nume Implementare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="616"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="27"/>
+        <source>Deploy Operator App</source>
+        <translation>Implementează Aplicația Operator</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="661"/>
         <source>Theme</source>
         <translation>Temă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="624"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="670"/>
         <source>Same as Serial Studio</source>
         <translation>Aceeași ca Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="647"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="693"/>
         <source>Actions Panel</source>
         <translation>Panou de Acțiuni</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="659"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="889"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="705"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="902"/>
         <source>File Transmission</source>
         <translation>Transmisie Fișier</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="724"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="756"/>
         <source>Visibility</source>
         <translation>Vizibilitate</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="739"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="765"/>
         <source>Mode</source>
         <translation>Mod</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="746"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="772"/>
         <source>Always shown</source>
         <translation>Afișat Permanent</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="747"/>
-        <source>Auto-hide</source>
-        <translation>Ascundere Automată</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="748"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="774"/>
         <source>Hidden</source>
         <translation>Ascuns</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="756"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="782"/>
         <source>Search Bar</source>
         <translation>Bară de Căutare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="778"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="804"/>
         <source>Hiding the taskbar removes window minimize/maximize/close buttons and forces auto-layout, so the dashboard always fills the available area.</source>
         <translation>Ascunderea barei de sarcini elimină butoanele de minimizare/maximizare/închidere a ferestrei și forțează aranjarea automată, astfel încât tabloul de bord ocupă întotdeauna zona disponibilă.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="782"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="808"/>
         <source>The taskbar slides in when the user moves the cursor near the bottom edge.</source>
         <translation>Bara de sarcini apare când utilizatorul mută cursorul aproape de marginea de jos.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="784"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="810"/>
         <source>The taskbar is permanently visible at the bottom of the dashboard.</source>
         <translation>Bara de sarcini este vizibilă permanent în partea de jos a tabloului de bord.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="797"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="818"/>
         <source>Pinned Buttons</source>
         <translation>Butoane Fixate</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="814"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="827"/>
         <source>Console</source>
         <translation>Consolă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="829"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="842"/>
         <source>Notifications</source>
         <translation>Notificări</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="844"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="857"/>
         <source>Clock</source>
         <translation>Ceas</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="859"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="872"/>
         <source>Stopwatch</source>
         <translation>Cronometru</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="874"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="887"/>
         <source>Pause</source>
         <translation>Pauză</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="977"/>
-        <source>Historian</source>
-        <translation>Istoric</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1005"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1001"/>
         <source>Recordings are saved in the Serial Studio workspace folder</source>
         <translation>Înregistrările sunt salvate în folderul workspace Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="581"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="637"/>
         <source>Change Icon…</source>
         <translation>Schimbă Pictograma…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="462"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="527"/>
         <source>Project</source>
         <translation>Proiect</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="472"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="537"/>
         <source>Choose a project file to begin</source>
         <translation>Alege un fișier de proiect pentru a începe</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="601"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="652"/>
         <source>Behavior</source>
         <translation>Comportament</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="636"/>
-        <source>Fullscreen</source>
-        <translation>Ecran Complet</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="940"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="942"/>
         <source>Recorders</source>
         <translation>Înregistrări</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="955"/>
-        <source>CSV File</source>
-        <translation>Fișier CSV</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="966"/>
-        <source>MDF4 File</source>
-        <translation>Fișier MDF4</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="988"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="984"/>
         <source>Console Log</source>
         <translation>Jurnal Consolă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1167"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1166"/>
         <source>The project's Control Loop can start programs on the operator's computer, such as a simulator. Serial Studio asks the operator once before the first one starts. Resources are copied to the operator's disk while the package runs, and can be read there.</source>
         <translation>Bucla de control a proiectului poate porni programe pe calculatorul operatorului, cum ar fi un simulator. Serial Studio cere operatorului o singură dată înainte ca primul să pornească. Resursele sunt copiate pe discul operatorului în timp ce pachetul rulează și pot fi citite acolo.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1171"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1170"/>
         <source>Turn this on to let the project's Control Loop start programs on the operator's computer, such as a simulator.</source>
         <translation>Activează pentru a permite buclei de control a proiectului să pornească programe pe calculatorul operatorului, cum ar fi un simulator.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1429"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1433"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1429"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1433"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1434"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1440"/>
         <source>Save</source>
         <translation>Salvează</translation>
     </message>
@@ -29336,47 +29588,47 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>SourceFrameParserView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="242"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="241"/>
         <source>Undo</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="253"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="251"/>
         <source>Redo</source>
         <translation>Refă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="269"/>
         <source>Cut</source>
         <translation>Decupează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="282"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="278"/>
         <source>Copy</source>
         <translation>Copiază</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="292"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="287"/>
         <source>Paste</source>
         <translation>Lipește</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="222"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="223"/>
         <source>Reset</source>
         <translation>Resetează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="307"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="300"/>
         <source>Validate</source>
         <translation>Validează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="311"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="304"/>
         <source>Verify that the script compiles correctly</source>
         <translation>Verifică că scriptul se compilează corect</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="226"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="227"/>
         <source>Reset to the default parsing script</source>
         <translation>Resetează la scriptul de parsare implicit</translation>
     </message>
@@ -29386,57 +29638,57 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Deschide</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="237"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="236"/>
         <source>Import a script file for data parsing</source>
         <translation>Importă un fișier script pentru parsarea datelor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="148"/>
         <source>Select Template…</source>
         <translation>Selectează Șablon…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="122"/>
+        <source>Platform</source>
+        <translation>Platformă</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="246"/>
         <source>Undo the last code edit</source>
         <translation>Anulează ultima editare de cod</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="258"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="256"/>
         <source>Redo the previously undone edit</source>
         <translation>Refă editarea anulată anterior</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="276"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="273"/>
         <source>Cut selected code to clipboard</source>
         <translation>Decupează codul selectat în clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="286"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="282"/>
         <source>Copy selected code to clipboard</source>
         <translation>Copiază codul selectat în clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="296"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="291"/>
         <source>Paste code from clipboard</source>
         <translation>Lipește codul din clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="172"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="173"/>
         <source>Help</source>
         <translation>Ajutor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="121"/>
-        <source>Platform:</source>
-        <translation>Platformă:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="130"/>
         <source>Built-In</source>
         <translation>Încorporat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="164"/>
         <source>Test With Sample Data</source>
         <translation>Testează cu Date Exemplu</translation>
     </message>
@@ -29444,27 +29696,27 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>SourceView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="128"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="104"/>
         <source>Duplicate</source>
         <translation>Duplică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="107"/>
         <source>Create a copy of this device</source>
         <translation>Creează o copie a acestui dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="119"/>
         <source>Remove this device</source>
         <translation>Elimină acest dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="120"/>
         <source>The primary device cannot be removed</source>
         <translation>Dispozitivul primar nu poate fi eliminat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="142"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="114"/>
         <source>Delete</source>
         <translation>Șterge</translation>
     </message>
@@ -29558,6 +29810,21 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="829"/>
         <source>Hide</source>
         <translation>Ascunde</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="833"/>
+        <source>Delete "%1"?</source>
+        <translation>Șterge "%1"?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="834"/>
+        <source>The workspace and its widget layout are removed from the project.</source>
+        <translation>Spațiul de lucru și aspectul widget-urilor acestuia sunt eliminate din proiect.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="835"/>
+        <source>Delete Workspace</source>
+        <translation>Șterge Spațiul de Lucru</translation>
     </message>
 </context>
 <context>
@@ -29678,12 +29945,12 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>TableDelegate</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="157"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="171"/>
         <source>Parameter</source>
         <translation>Parametru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="178"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="192"/>
         <source>Value</source>
         <translation>Valoare</translation>
     </message>
@@ -29693,33 +29960,48 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>(Pictogramă Personalizată)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="621"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="569"/>
+        <source>Choose an icon</source>
+        <translation>Alege o pictogramă</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="622"/>
         <source>Choose Dataset Color</source>
         <translation>Alege Culoarea Setului de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="641"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="642"/>
         <source>Automatic</source>
         <translation>Automat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="804"/>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="810"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="672"/>
+        <source>Choose a color</source>
+        <translation>Alege o culoare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="687"/>
+        <source>Use the automatic color</source>
+        <translation>Utilizează culoarea automată</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="807"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="813"/>
         <source>Auto</source>
         <translation>Automat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1023"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1026"/>
         <source>No</source>
         <translation>Nu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1023"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1026"/>
         <source>Yes</source>
         <translation>Da</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1225"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1228"/>
         <source>No options match your search.</source>
         <translation>Nicio opțiune nu corespunde căutării.</translation>
     </message>
@@ -29740,6 +30022,11 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="40"/>
         <source>Add a sub-folder inside this folder</source>
         <translation>Adaugă un sub-folder în interiorul acestui folder</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="42"/>
+        <source>This folder is empty. Use the buttons above to add a table or sub-folder.</source>
+        <translation>Acest folder este gol. Utilizați butoanele de mai sus pentru a adăuga un tabel sau un subfolder.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="39"/>
@@ -29780,11 +30067,6 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="35"/>
         <source>Variables</source>
         <translation>Variabile</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="42"/>
-        <source>This folder is empty. Use the toolbar to add a table or sub-folder.</source>
-        <translation>Acest dosar este gol. Utilizează bara de instrumente pentru a adăuga un tabel sau un subdosar.</translation>
     </message>
 </context>
 <context>
@@ -29840,67 +30122,67 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Căutare… (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="965"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="737"/>
+        <source>Scroll left</source>
+        <translation>Derulare la stânga</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="823"/>
+        <source>Scroll right</source>
+        <translation>Derulare la dreapta</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="936"/>
+        <source>Arrange windows</source>
+        <translation>Aranjare ferestre</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="974"/>
         <source>Data is arriving faster than the scripts can process it, so some frames are being skipped. See the Problem Center for details.</source>
         <translation>Datele sosesc mai rapid decât pot fi procesate de scripturi, deci unele cadre sunt omise. Consultați Centrul de Probleme pentru detalii.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="989"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="998"/>
         <source>Unfreeze Dashboard</source>
         <translation>Deblochează Tabloul de Bord</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="990"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="999"/>
         <source>Freeze Dashboard</source>
         <translation>Blochează Tabloul de Bord</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1034"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1010"/>
+        <source>Edit this workspace</source>
+        <translation>Editare acest spațiu de lucru</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1046"/>
         <source>MQTT: Connected to %1</source>
         <translation>MQTT: Conectat la %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1035"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1047"/>
         <source>MQTT: Not connected</source>
         <translation>MQTT: Neconectat</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1061"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1073"/>
         <source>MQTT Publisher</source>
         <translation>Publisher MQTT</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1071"/>
-        <source>Status:</source>
-        <translation>Stare:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1079"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1091"/>
         <source>Connected</source>
         <translation>Conectat</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1080"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1092"/>
         <source>Disconnected</source>
         <translation>Deconectat</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1087"/>
-        <source>Broker:</source>
-        <translation>Broker:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1100"/>
-        <source>Mode:</source>
-        <translation>Mod:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1113"/>
-        <source>Messages sent:</source>
-        <translation>Mesaje trimise:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1129"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1141"/>
         <source>Open MQTT Settings</source>
         <translation>Deschide Setări MQTT</translation>
     </message>
@@ -29910,7 +30192,27 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Transmisie Fișier</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1193"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1083"/>
+        <source>Status</source>
+        <translation>Stare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1099"/>
+        <source>Broker</source>
+        <translation>Broker</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1112"/>
+        <source>Mode</source>
+        <translation>Mod</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1125"/>
+        <source>Messages sent</source>
+        <translation>Mesaje trimise</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1205"/>
         <source>Remove from Workspace</source>
         <translation>Elimină din Spațiul de Lucru</translation>
     </message>
@@ -29921,11 +30223,6 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="224"/>
         <source>Copy</source>
         <translation>Copiază</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="232"/>
-        <source>Select all</source>
-        <translation>Selectează Tot</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="238"/>
@@ -29954,42 +30251,37 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Setări consolă</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="673"/>
-        <source>Find in console</source>
-        <translation>Caută în consolă</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="710"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="714"/>
         <source>%1 of %2</source>
         <translation>%1 din %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="711"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="715"/>
         <source>No results</source>
         <translation>Niciun rezultat</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="725"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="729"/>
         <source>Match case</source>
         <translation>Potrivire majuscule</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="739"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="743"/>
         <source>Previous match</source>
         <translation>Potrivirea anterioară</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="749"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="753"/>
         <source>Next match</source>
         <translation>Potrivirea următoare</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="758"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="762"/>
         <source>Close search</source>
         <translation>Închide căutarea</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="826"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="830"/>
         <source>Send a file to the connected device</source>
         <translation>Trimite un fișier către dispozitivul conectat</translation>
     </message>
@@ -29997,6 +30289,11 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="305"/>
         <source>Search console output</source>
         <translation>Caută în ieșirea consolei</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="232"/>
+        <source>Select All</source>
+        <translation>Selectează Tot</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="287"/>
@@ -30090,7 +30387,7 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="442"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1001"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1006"/>
         <source>Hex</source>
         <translation>Hex</translation>
     </message>
@@ -30100,57 +30397,62 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Mod afișare Hex</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="544"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="499"/>
+        <source>Show Timestamps</source>
+        <translation>Afișează Marcaje Temporale</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="548"/>
         <source>Scrollback Lines</source>
         <translation>Linii Scrollback</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="575"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="579"/>
         <source>Cyclic Send Interval (ms)</source>
         <translation>Interval de Trimitere Ciclică (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="866"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="677"/>
+        <source>Find in console…</source>
+        <translation>Caută în consolă…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="870"/>
         <source>Command library (history, pins and actions)</source>
         <translation>Bibliotecă de comenzi (istoric, pini și acțiuni)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="892"/>
-        <source>Send Data to Device</source>
-        <translation>Trimite Date către Dispozitiv</translation>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="896"/>
+        <source>Send Data to Device…</source>
+        <translation>Trimite Date către Dispozitiv…</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1062"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1069"/>
         <source>Stop cyclic send</source>
         <translation>Oprește trimiterea ciclică</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1063"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1070"/>
         <source>Repeat the current command every %1 ms</source>
         <translation>Repetă comanda curentă la fiecare %1 ms</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1082"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1089"/>
         <source>Send data to the device</source>
         <translation>Trimite date către dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="495"/>
-        <source>Show Timestamp</source>
-        <translation>Afișează Marcaj Temporal</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="503"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="507"/>
         <source>Echo</source>
         <translation>Ecou</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="520"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="524"/>
         <source>Emulate VT-100</source>
         <translation>Emulează VT-100</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="533"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="537"/>
         <source>ANSI Colors</source>
         <translation>Culori ANSI</translation>
     </message>
@@ -30397,72 +30699,72 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>TransmitCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="45"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="47"/>
         <source>Transmit Function Editor</source>
         <translation>Editor Funcție de Transmisie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="161"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="163"/>
         <source>Select Template</source>
         <translation>Selectează Șablon</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="173"/>
-        <source>Import</source>
-        <translation>Importă</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="179"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="180"/>
         <source>Import a transmit function from a .js file</source>
         <translation>Importă o funcție de transmisie dintr-un fișier .js</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="186"/>
         <source>Validate</source>
         <translation>Validează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="191"/>
         <source>Verify that the script compiles and defines transmit(value)</source>
         <translation>Verifică că scriptul se compilează și definește transmit(value)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="228"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="229"/>
         <source>Produced Bytes</source>
         <translation>Octeți Produși</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="250"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="251"/>
         <source>Interact with the control to see its output</source>
         <translation>Interacționează cu controlul pentru a vedea ieșirea sa</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="279"/>
         <source>%1 bytes, from the last version that compiled</source>
         <translation>%1 octeți, din ultima versiune care s-a compilat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="279"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="280"/>
         <source>%1 bytes</source>
         <translation>%1 octeți</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="301"/>
-        <source>Save</source>
-        <translation>Salvează</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="310"/>
+        <source>Apply</source>
+        <translation>Aplică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="313"/>
         <source>Validate and store the transmit function</source>
         <translation>Validează și stochează funcția de transmisie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="301"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="316"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="175"/>
+        <source>Import…</source>
+        <translation>Importă…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="304"/>
         <source>Close without storing this edit</source>
         <translation>Închide fără a stoca această editare</translation>
     </message>
@@ -30475,133 +30777,133 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Setări Declanșare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="177"/>
         <source>Trigger</source>
         <translation>Declanșare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="127"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="131"/>
         <source>Mode</source>
         <translation>Mod</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Auto</source>
         <translation>Automat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Normal</source>
         <translation>Normal</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Single</source>
         <translation>Unic</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="175"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="166"/>
         <source>Auto free-runs when nothing crosses the level.</source>
         <translation>Auto rulează liber când nimic nu traversează nivelul.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="176"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="167"/>
         <source>Normal waits for a crossing.</source>
         <translation>Normal așteaptă o traversare.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="177"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="168"/>
         <source>Single captures one sweep, then stops.</source>
         <translation>Single capturează un baleiaj, apoi se oprește.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="260"/>
-        <source>Slope:</source>
-        <translation>Pantă:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="292"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="270"/>
         <source>Trigger on a downward crossing</source>
         <translation>Declanșare la o traversare descendentă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="338"/>
-        <source>Timebase:</source>
-        <translation>Bază de Timp:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="409"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="368"/>
         <source>Leave Timebase empty to use the plot's time range, or lower it to zoom in on a fast signal. Holdoff waits a moment after each trigger before another one can fire.</source>
         <translation>Lasă Baza de Timp goală pentru a folosi intervalul de timp al graficului, sau micșorează-o pentru a mări un semnal rapid. Holdoff așteaptă un moment după fiecare declanșare înainte ca alta să se poată activa.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="248"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="223"/>
         <source>Value to cross</source>
         <translation>Valoare de Traversat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="273"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="188"/>
+        <source>Source</source>
+        <translation>Sursă</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="209"/>
+        <source>Level</source>
+        <translation>Nivel</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="235"/>
+        <source>Slope</source>
+        <translation>Pantă</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="249"/>
         <source>Rising</source>
         <translation>Crescător</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="277"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="253"/>
         <source>Trigger on an upward crossing</source>
         <translation>Declanșare la o traversare ascendentă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="288"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="266"/>
         <source>Falling</source>
         <translation>Descrescător</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="311"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="285"/>
         <source>Timing</source>
         <translation>Temporizare</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="351"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="299"/>
+        <source>Timebase</source>
+        <translation>Bază de Timp</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="313"/>
         <source>Match time range</source>
         <translation>Potrivire Interval de Timp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="365"/>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="396"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="327"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="358"/>
         <source>ms</source>
         <translation>ms</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="371"/>
-        <source>Holdoff:</source>
-        <translation>Holdoff:</translation>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="332"/>
+        <source>Holdoff</source>
+        <translation>Întârziere</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="384"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="346"/>
         <source>0</source>
         <translation>0</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="425"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="383"/>
         <source>Capture Next</source>
         <translation>Capturează Următorul</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="427"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="385"/>
         <source>Arm for one more single-shot capture</source>
         <translation>Armează pentru încă o captură unică</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="235"/>
-        <source>Level:</source>
-        <translation>Nivel:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="214"/>
-        <source>Source:</source>
-        <translation>Sursă:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="440"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="400"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -30619,22 +30921,22 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Port Serial</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="155"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="154"/>
         <source>Baud Rate</source>
         <translation>Rată Baud</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="242"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="241"/>
         <source>Data Bits</source>
         <translation>Biți de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="262"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="261"/>
         <source>Parity</source>
         <translation>Paritate</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="284"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="283"/>
         <source>Stop Bits</source>
         <translation>Biți de Stop</translation>
     </message>
@@ -31156,7 +31458,7 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>USB</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="50"/>
         <source>USB Device</source>
         <translation>Dispozitiv USB</translation>
     </message>
@@ -31186,7 +31488,7 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Specificații USB (USB.org)</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="130"/>
         <source>IN Endpoint</source>
         <translation>Endpoint IN</translation>
     </message>
@@ -31307,7 +31609,7 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>OUT · gazdă → dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UsbControlComposer.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UsbControlComposer.qml" line="136"/>
         <source>Data</source>
         <translation>Date</translation>
     </message>
@@ -31335,24 +31637,9 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>UserTableView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="164"/>
-        <source>Insert Constant</source>
-        <translation>Inserează Constantă</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="165"/>
         <source>Insert constant</source>
         <translation>Inserează constantă</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="174"/>
-        <source>Import</source>
-        <translation>Importă</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="184"/>
-        <source>Export</source>
-        <translation>Exportă</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="154"/>
@@ -31365,87 +31652,102 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Adaugă variabilă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="162"/>
+        <source>Insert Constant…</source>
+        <translation>Inserează Constantă…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="170"/>
+        <source>Import…</source>
+        <translation>Importă…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="173"/>
         <source>Import variables from CSV</source>
         <translation>Importă variabile din CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="187"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="178"/>
+        <source>Export…</source>
+        <translation>Export…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="181"/>
         <source>Export variables to CSV</source>
         <translation>Exportă variabile în CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="199"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="191"/>
         <source>Rename</source>
         <translation>Redenumește</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="194"/>
         <source>Rename table</source>
         <translation>Redenumește tabel</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="209"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="199"/>
         <source>Delete</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="212"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="202"/>
         <source>Delete table</source>
         <translation>Șterge tabel</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="226"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="215"/>
         <source>Help</source>
         <translation>Ajutor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="231"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="219"/>
         <source>Open help documentation for variables</source>
         <translation>Deschide documentația de ajutor pentru variabile</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="260"/>
         <source>Variable Name</source>
         <translation>Nume Variabilă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="502"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="490"/>
         <source>Delete variable</source>
         <translation>Șterge variabila</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="520"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="508"/>
         <source>No variables.</source>
         <translation>Nicio variabilă.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="570"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="558"/>
         <source>Variable access code copied</source>
         <translation>Cod de acces variabilă copiat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="271"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="259"/>
         <source>Permissions</source>
         <translation>Permisiuni</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="273"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="261"/>
         <source>Default Value</source>
         <translation>Valoare Implicită</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="319"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="307"/>
         <source>Read-Only</source>
         <translation>Doar Citire</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="319"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="307"/>
         <source>Read/Write</source>
         <translation>Citire/scriere</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="469"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="457"/>
         <source>Copy access code %1 to clipboard</source>
         <translation>Copiază codul de acces %1 în clipboard</translation>
     </message>
@@ -31453,217 +31755,217 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>ValueLabelsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="39"/>
         <source>Value Labels</source>
         <translation>Etichete Valori</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>Off / On</source>
         <translation>Oprit / Pornit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>Off</source>
         <translation>Oprit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>On</source>
         <translation>Pornit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Closed / Open</source>
         <translation>Închis / Deschis</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Closed</source>
         <translation>Închis</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Open</source>
         <translation>Deschide</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Stopped / Running</source>
         <translation>Oprit / în Execuție</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Stopped</source>
         <translation>Oprit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Running</source>
         <translation>În Execuție</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>No / Yes</source>
         <translation>Nu / Da</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>No</source>
         <translation>Nu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>Yes</source>
         <translation>Da</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Low / Medium / High</source>
         <translation>Scăzut / Mediu / Ridicat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Low</source>
         <translation>Scăzut</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Medium</source>
         <translation>Mediu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>High</source>
         <translation>Ridicat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>OK / Warning / Fault</source>
         <translation>OK / Avertisment / Defecțiune</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>Warning</source>
         <translation>Avertisment</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>Fault</source>
         <translation>Defecțiune</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="151"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="153"/>
         <source>Show words instead of numbers. For example, when this dataset reports 1, the dashboard can show "Running" instead. Plots, alarms, and exports still use the number.</source>
         <translation>Afișează cuvinte în loc de numere. De exemplu, când acest set de date raportează 1, tabloul de bord poate afișa „În Execuție" în loc de număr. Graficele, alarmele și exporturile folosesc în continuare numărul.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="166"/>
         <source>Start From a Preset</source>
         <translation>Pornește de la o Presetare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="188"/>
         <source>Preset</source>
         <translation>Presetare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="202"/>
-        <source>Choose a preset…</source>
-        <translation>Alege o presetare…</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="204"/>
+        <source>Choose preset…</source>
+        <translation>Alege presetare…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="217"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="219"/>
         <source>Replaces the labels below.</source>
         <translation>Înlocuiește etichetele de mai jos.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="238"/>
         <source>Labels</source>
         <translation>Etichete</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="249"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="251"/>
         <source>Add Label</source>
         <translation>Adaugă Etichetă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="255"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="257"/>
         <source>Add a row for the next number.</source>
         <translation>Adaugă un rând pentru următorul număr.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="282"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="284"/>
         <source>Number</source>
         <translation>Număr</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="289"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="291"/>
         <source>Shown As</source>
         <translation>Afișat Ca</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="354"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="356"/>
         <source>For example, Running</source>
         <translation>De exemplu, Running</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="367"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="369"/>
         <source>Remove this label.</source>
         <translation>Elimină această etichetă.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="385"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="387"/>
         <source>No labels yet. Choose a preset or click Add Label.</source>
         <translation>Nicio etichetă încă. Alegeți o presetare sau faceți clic pe Adăugare Etichetă.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="398"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="400"/>
         <source>A number appears more than once. Only its first row is kept when you click Apply.</source>
         <translation>Un număr apare mai mult de o dată. Doar primul rând este păstrat când faceți clic pe Aplicare.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="400"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="402"/>
         <source>Numbers with decimals are rounded to the nearest whole number before they are matched.</source>
         <translation>Numerele cu zecimale sunt rotunjite la cel mai apropiat număr întreg înainte de a fi potrivite.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="413"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="415"/>
         <source>Other Numbers</source>
         <translation>Alte Numere</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="437"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="439"/>
         <source>Any number not listed</source>
         <translation>Orice număr care nu este listat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="447"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="449"/>
         <source>Leave empty to show the number</source>
         <translation>Lăsați gol pentru a afișa numărul</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="468"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="469"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="472"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="473"/>
         <source>Discard changes.</source>
         <translation>Renunță la modificări.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="480"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="482"/>
         <source>Apply</source>
         <translation>Aplică</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="484"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="486"/>
         <source>Save the labels to this dataset.</source>
         <translation>Salvează etichetele la acest set de date.</translation>
     </message>
@@ -31672,33 +31974,33 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
     <name>Waterfall</name>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="226"/>
-        <source>Show Colorbar</source>
-        <translation>Afișează Bara de Culori</translation>
+        <source>Show colorbar</source>
+        <translation>Afișează bară de culori</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="233"/>
-        <source>Show Axes &amp; Grid</source>
+        <source>Show axes &amp; grid</source>
         <translation>Afișează Axe și Grilă</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="246"/>
-        <source>Show Crosshair</source>
+        <source>Show crosshair</source>
         <translation>Afișează Cursor Încrucișat</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="253"/>
-        <source>Show Frequency Markers</source>
-        <translation>Afișează Marcatorii de Frecvență</translation>
+        <source>Show frequency markers</source>
+        <translation>Afișează Marcatori de Frecvență</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="271"/>
-        <source>Record Audio</source>
+        <source>Record audio</source>
         <translation>Înregistrează Audio</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="285"/>
-        <source>Open Recordings Folder</source>
-        <translation>Deschide Dosarul de Înregistrări</translation>
+        <source>Open recordings folder</source>
+        <translation>Deschide folder-ul de înregistrări</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="301"/>
@@ -31732,157 +32034,157 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>Welcome</name>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="458"/>
         <source>Demo data</source>
         <translation>Date demo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="458"/>
         <source>Not connected</source>
         <translation>Neconectat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="474"/>
-        <source>Motor Speed (rpm)</source>
-        <translation>Viteză motor (rpm)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="493"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="494"/>
         <source>Setpoint</source>
         <translation>Punct de Referință</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="505"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="506"/>
         <source>Measured</source>
         <translation>Măsurat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="626"/>
-        <source>rpm</source>
-        <translation>rpm</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="475"/>
+        <source>Motor Speed (RPM)</source>
+        <translation>Viteză Motor (RPM)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="628"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="627"/>
+        <source>RPM</source>
+        <translation>RPM</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="629"/>
         <source>Speed</source>
         <translation>Viteză</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="633"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
         <source>A</source>
         <translation>A</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="635"/>
         <source>Phase Current</source>
         <translation>Curent de Fază</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="686"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="687"/>
         <source>Checking your trial…</source>
         <translation>Se verifică perioada de probă…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="689"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="690"/>
         <source>Your trial has ended</source>
         <translation>Perioada de probă a expirat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="692"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="693"/>
         <source>Welcome to %1</source>
         <translation>Bun venit la %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="694"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
         <source>Last day of your trial</source>
         <translation>Ultima zi a versiunii de probă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="696"/>
         <source>%1 days left in your trial</source>
         <translation>%1 zile rămase în versiunea de probă</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="708"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="709"/>
         <source>One moment while %1 confirms this version's trial.</source>
         <translation>Un moment în timp ce %1 confirmă versiunea de probă a acestei versiuni.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="711"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="712"/>
         <source>%1 still opens, but it no longer connects to a device.</source>
         <translation>%1 se deschide în continuare, dar nu se mai conectează la un dispozitiv.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="714"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="715"/>
         <source>Every feature stays unlocked until the trial ends. A license keeps it that way.</source>
         <translation>Fiecare funcție rămâne deblochată până la sfârșitul versiunii de probă. O licență o menține în acest fel.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="717"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="718"/>
         <source>See what your device is sending, live. Try every feature free for %1 days.</source>
         <translation>Vezi ce trimite dispozitivul tău, în timp real. Încearcă fiecare funcție gratuit pentru %1 zile.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="731"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
         <source>Everything is unlocked</source>
         <translation>Totul este deblocat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="733"/>
         <source>Every driver, widget and export, with nothing held back.</source>
         <translation>Fiecare driver, widget și export, fără nimic reținut.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="736"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
         <source>No account, no card</source>
         <translation>Fără cont, fără card</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="738"/>
         <source>The trial starts on this computer with one click.</source>
         <translation>Perioada de evaluare începe pe acest computer cu un singur clic.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="741"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
         <source>Open source at the core</source>
         <translation>Cod deschis la bază</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="743"/>
         <source>The GPLv3 edition is always free to build from source.</source>
         <translation>Ediția GPLv3 este întotdeauna gratuită pentru a construi din sursă.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="783"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="784"/>
         <source>Day %1 of %2</source>
         <translation>Ziua %1 din %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="792"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="793"/>
         <source>Personal, non-commercial use</source>
         <translation>Utilizare personală, non-comercială</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="803"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="804"/>
         <source>When the trial ends</source>
         <translation>Când perioada de evaluare se încheie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="813"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="814"/>
         <source>Play back recorded files</source>
         <translation>Redare fișiere înregistrate</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="817"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="818"/>
         <source>Open and edit projects</source>
         <translation>Deschidere și editare proiecte</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="822"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
         <source>Connect to a device</source>
         <translation>Conectare la un dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="824"/>
         <source>Needs a license, or the GPLv3 edition built from source.</source>
         <translation>Necesită o licență, sau ediția GPLv3 construită din sursă.</translation>
     </message>
@@ -32275,42 +32577,42 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>WorkspaceDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="52"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="54"/>
         <source>Edit Workspace</source>
         <translation>Editare Spațiu de Lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="53"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="55"/>
         <source>New Workspace</source>
         <translation>Spațiu de Lucru Nou</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="177"/>
-        <source>Name:</source>
-        <translation>Nume:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="186"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="190"/>
         <source>My Workspace</source>
         <translation>Spațiul Meu de Lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="201"/>
-        <source>Select widgets to include:</source>
-        <translation>Selectează widget-urile de inclus:</translation>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="179"/>
+        <source>Name</source>
+        <translation>Nume</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="209"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="204"/>
+        <source>Select widgets to include</source>
+        <translation>Selectează widget-urile de inclus</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="215"/>
         <source>Filter widgets…</source>
         <translation>Filtrează widget-uri…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="319"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="329"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="326"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="340"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
@@ -32331,6 +32633,11 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="41"/>
         <source>Add a sub-folder inside this folder</source>
         <translation>Adaugă un subdosar în interiorul acestui dosar</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="42"/>
+        <source>This folder is empty. Use the buttons above to add a workspace or sub-folder.</source>
+        <translation>Acest dosar este gol. Utilizați butoanele de mai sus pentru a adăuga un spațiu de lucru sau un subdosar.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="36"/>
@@ -32372,11 +32679,6 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <source>Contents</source>
         <translation>Conținut</translation>
     </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="42"/>
-        <source>This folder is empty. Use the toolbar to add a workspace or sub-folder.</source>
-        <translation>Acest dosar este gol. Folosește bara de instrumente pentru a adăuga un spațiu de lucru sau un subdosar.</translation>
-    </message>
 </context>
 <context>
     <name>WorkspaceView</name>
@@ -32386,133 +32688,133 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Spațiu de Lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="125"/>
-        <source>Add Widget</source>
-        <translation>Adaugă Widget</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="126"/>
         <source>Add widget to workspace</source>
         <translation>Adaugă widget în spațiul de lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="136"/>
         <source>Move Up</source>
         <translation>Mută Sus</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="137"/>
         <source>Move workspace up</source>
         <translation>Mută spațiul de lucru în sus</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="146"/>
         <source>Move Down</source>
         <translation>Mută în Jos</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="147"/>
         <source>Move workspace down</source>
         <translation>Mută spațiul de lucru în jos</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="162"/>
-        <source>Change Icon</source>
-        <translation>Schimbă Pictograma</translation>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="125"/>
+        <source>Add Widget…</source>
+        <translation>Adaugă Widget…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="156"/>
+        <source>Change Icon…</source>
+        <translation>Schimbă Pictograma…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="157"/>
         <source>Change workspace icon</source>
         <translation>Schimbă pictograma spațiului de lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="179"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="171"/>
         <source>Rename</source>
         <translation>Redenumește</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="181"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="172"/>
         <source>Rename workspace</source>
         <translation>Redenumește spațiul de lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="180"/>
         <source>Delete</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="192"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="181"/>
         <source>Delete workspace</source>
         <translation>Șterge spațiul de lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="214"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="222"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="203"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="211"/>
         <source>Group</source>
         <translation>Grup</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="215"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="223"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="212"/>
         <source>Widget</source>
         <translation>Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="216"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="205"/>
         <source>Display Title</source>
         <translation>Afișare Titlu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="217"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="206"/>
         <source>Freeze Title</source>
         <translation>Îngheață Titlu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="218"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="224"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="207"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="213"/>
         <source>Type</source>
         <translation>Tip</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="268"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="384"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="257"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="373"/>
         <source>(unknown)</source>
         <translation>(necunoscut)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="286"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="275"/>
         <source>(group widget)</source>
         <translation>(widget de grup)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="346"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="335"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="337"/>
         <source>Title Bar</source>
         <translation>Bară de Titlu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="346"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="335"/>
         <source>Painted Title</source>
         <translation>Titlu Desenat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="347"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="336"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="337"/>
         <source>Hidden</source>
         <translation>Ascuns</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="347"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="336"/>
         <source>Title Bar + Painted</source>
         <translation>Bară de Titlu + Titlu Desenat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="414"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="403"/>
         <source>Remove widget from workspace</source>
         <translation>Elimină widget-ul din spațiul de lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="434"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="423"/>
         <source>No widgets in this workspace.</source>
         <translation>Niciun widget în acest spațiu de lucru.</translation>
     </message>
@@ -32525,102 +32827,102 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Spații de Lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="124"/>
         <source>Add Folder</source>
         <translation>Adaugă Dosar</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="125"/>
         <source>Add a top-level folder</source>
         <translation>Adaugă un dosar de nivel superior</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="157"/>
         <source>Customize</source>
         <translation>Personalizează</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="158"/>
         <source>Edit workspaces manually</source>
         <translation>Editează spațiile de lucru manual</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="136"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="133"/>
         <source>Add Workspace</source>
         <translation>Adaugă Spațiu de Lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="134"/>
         <source>Add workspace</source>
         <translation>Adaugă spațiu de lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="179"/>
-        <source>Cleanup</source>
-        <translation>Curățare</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="182"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="172"/>
         <source>Remove %1 widget reference(s) whose target group or dataset no longer exists</source>
         <translation>Elimină %1 referință(e) widget al cărei grup sau set de date țintă nu mai există</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="175"/>
         <source>No stale widget references in any workspace</source>
         <translation>Nicio referință widget învechită în niciun spațiu de lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="228"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="218"/>
         <source>Profiles</source>
         <translation>Profile</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="241"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="231"/>
         <source>A profile lists the folders an operator sees; a project with two or more asks which one to show when it opens.</source>
         <translation>Un profil listează folderele pe care le vede un operator; un proiect cu două sau mai multe profile întreabă care să fie afișat la deschidere.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="142"/>
         <source>Add Profile</source>
         <translation>Adaugă Profil</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="143"/>
         <source>Add a workspace profile</source>
         <translation>Adaugă un profil de spațiu de lucru</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="288"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="170"/>
+        <source>Clean Up</source>
+        <translation>Curăță</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="277"/>
         <source>Rename</source>
         <translation>Redenumește</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="297"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="284"/>
         <source>Delete</source>
         <translation>Șterge</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="299"/>
         <source>Title</source>
         <translation>Titlu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="314"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="300"/>
         <source>Contents</source>
         <translation>Conținut</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="409"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="395"/>
         <source>This project has no groups to show yet. Add a group with widgets to fill the workspaces.</source>
         <translation>Acest proiect nu are grupuri de afișat încă. Adaugă un grup cu widget-uri pentru a popula spațiile de lucru.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="407"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="393"/>
         <source>No workspaces. Add one with the toolbar above, or reset to the auto layout.</source>
         <translation>Niciun spațiu de lucru. Adaugă unul cu bara de instrumente de mai sus sau resetează la aspectul automat.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="415"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="401"/>
         <source>Reset to Auto Layout</source>
         <translation>Resetează la Aspect Automat</translation>
     </message>

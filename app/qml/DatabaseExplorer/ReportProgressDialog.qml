@@ -52,7 +52,7 @@ Widgets.SmartDialog {
     implicitWidth: 400
 
     Rectangle {
-      radius: 2
+      radius: 8
       border.width: 1
       Layout.fillWidth: true
       implicitHeight: _progressLayout.implicitHeight + 24

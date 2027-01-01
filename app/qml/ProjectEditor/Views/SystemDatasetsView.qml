@@ -294,7 +294,7 @@ Widgets.Pane {
               flat: true
               icon.width: 16
               icon.height: 16
-              ToolTip.delay: 400
+              ToolTip.delay: 700
               hoverEnabled: true
               ToolTip.visible: hovered
               icon.color: Cpp_ThemeManager.colors["text"]

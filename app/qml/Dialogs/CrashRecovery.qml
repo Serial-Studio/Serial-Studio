@@ -30,8 +30,8 @@ Widgets.SmartDialog {
 
   objectName: "crashRecovery"
 
+  preferredWidth: 480
   title: qsTr("Recovery Options")
-  preferredWidth: layout.implicitWidth
   preferredHeight: layout.implicitHeight
 
   //
@@ -42,129 +42,152 @@ Widgets.SmartDialog {
     Qt.quit()
   }
 
-  dialogContent: ColumnLayout {
-    id: layout
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: layout.implicitHeight
 
-    spacing: 12
-
-    //
-    // Header
-    //
-    Label {
-      Layout.fillWidth: true
-      Layout.maximumWidth: 460
-      wrapMode: Text.WordWrap
-      font: Cpp_Misc_CommonFonts.boldUiFont
-      color: Cpp_ThemeManager.colors["text"]
-      text: qsTr("Serial Studio has closed unexpectedly several times in a row.")
-    }
-
-    //
-    // Context block
-    //
-    Rectangle {
-      radius: 2
-      border.width: 1
-      Layout.fillWidth: true
-      color: Cpp_ThemeManager.colors["groupbox_background"]
-      border.color: Cpp_ThemeManager.colors["groupbox_border"]
-      Layout.preferredHeight: detailsLayout.implicitHeight + 16
-
-      ColumnLayout {
-        id: detailsLayout
-
-        spacing: 4
-        anchors.margins: 8
-        anchors.fill: parent
-
-        Label {
-          Layout.fillWidth: true
-          font: Cpp_Misc_CommonFonts.uiFont
-          color: Cpp_ThemeManager.colors["text"]
-          text: qsTr("Consecutive crashes: %1").arg(Cpp_Misc_CrashTracker.consecutiveCrashes)
-        }
-
-        Label {
-          Layout.fillWidth: true
-          visible: Cpp_Misc_CrashTracker.lastCheckpoint.length > 0
-          font: Cpp_Misc_CommonFonts.uiFont
-          color: Cpp_ThemeManager.colors["text"]
-          text: qsTr("Last reported stage: %1").arg(Cpp_Misc_CrashTracker.lastCheckpoint)
-        }
-
-        Label {
-          Layout.fillWidth: true
-          visible: Cpp_Misc_CrashTracker.lastCrashAt.length > 0
-          font: Cpp_Misc_CommonFonts.uiFont
-          color: Cpp_ThemeManager.colors["text"]
-          text: qsTr("Detected at: %1").arg(Cpp_Misc_CrashTracker.lastCrashAt)
-        }
-      }
-    }
-
-    //
-    // Action label
-    //
-    Label {
-      Layout.fillWidth: true
-      Layout.maximumWidth: 460
-      Layout.topMargin: 4
-      wrapMode: Text.WordWrap
-      font: Cpp_Misc_CommonFonts.uiFont
-      color: Cpp_ThemeManager.colors["text"]
-      text: qsTr("Pick a recovery action. Serial Studio will quit after applying it so the next launch starts clean.")
-    }
-
-    //
-    // Recovery options
-    //
     ColumnLayout {
-      spacing: 4
-      Layout.fillWidth: true
+      id: layout
 
-      Widgets.IconButton {
-        horizontalPadding: 8
+      spacing: 0
+      anchors.fill: parent
+
+      //
+      // Header
+      //
+      RowLayout {
+        spacing: 14
+        Layout.topMargin: 4
         Layout.fillWidth: true
-        icon.source: "qrc:/icons/buttons/refresh.svg"
-        text: qsTr("Reset Rendering Backend to Default")
-        onClicked: root.applyAndQuit(1)
+
+        Widgets.StatusMark {
+          size: 40
+          kind: "warn"
+          Layout.alignment: Qt.AlignTop
+        }
+
+        ColumnLayout {
+          spacing: 8
+          Layout.fillWidth: true
+
+          Label {
+            Layout.fillWidth: true
+            wrapMode: Label.WordWrap
+            text: qsTr("Serial Studio keeps crashing")
+            color: Cpp_ThemeManager.colors["text"]
+            font: Cpp_Misc_CommonFonts.customUiFont(1.7, true)
+          }
+
+          Label {
+            lineHeight: 1.15
+            Layout.fillWidth: true
+            wrapMode: Label.WordWrap
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+            font: Cpp_Misc_CommonFonts.customUiFont(1.08, false)
+            text: qsTr("It has closed unexpectedly %1 times in a row. Pick a fix; Serial Studio quits after applying it so the next launch starts clean.")
+                    .arg(Cpp_Misc_CrashTracker.consecutiveCrashes)
+          }
+        }
       }
 
-      Widgets.IconButton {
-        horizontalPadding: 8
-        Layout.fillWidth: true
-        icon.source: "qrc:/icons/buttons/refresh.svg"
-        text: qsTr("Skip Restoring the Last Opened Project")
-        onClicked: root.applyAndQuit(2)
+      //
+      // Recovery options
+      //
+      Widgets.ActionGroup {
+        Layout.topMargin: 22
+
+        Widgets.ActionRow {
+          objectName: "crashRecovery.resetBackend"
+
+          icon.source: "qrc:/icons/buttons/refresh.svg"
+          onClicked: root.applyAndQuit(1)
+          text: qsTr("Reset the Rendering Backend")
+          detail: qsTr("Go back to the default graphics backend.")
+        }
+
+        Widgets.ActionRow {
+          objectName: "crashRecovery.skipProject"
+
+          icon.source: "qrc:/icons/buttons/refresh.svg"
+          onClicked: root.applyAndQuit(2)
+          text: qsTr("Skip the Last Project")
+          detail: qsTr("Start without reopening the project that was loaded.")
+        }
+
+        Widgets.ActionRow {
+          objectName: "crashRecovery.resetPreferences"
+
+          last: true
+          danger: true
+          icon.source: "qrc:/icons/buttons/refresh.svg"
+          onClicked: root.applyAndQuit(3)
+          text: qsTr("Reset All Preferences")
+          detail: qsTr("Return every setting to its default. Your license stays activated.")
+        }
       }
 
-      Widgets.IconButton {
-        horizontalPadding: 8
+      //
+      // Context block
+      //
+      Rectangle {
+        radius: 8
+        border.width: 1
+        Layout.topMargin: 12
         Layout.fillWidth: true
-        text: qsTr("Reset all Preferences")
-        icon.source: "qrc:/icons/buttons/refresh.svg"
-        onClicked: root.applyAndQuit(3)
+        implicitHeight: detailsLayout.implicitHeight + 24
+        color: Cpp_ThemeManager.colors["groupbox_background"]
+        border.color: Cpp_ThemeManager.colors["groupbox_border"]
+        visible: Cpp_Misc_CrashTracker.lastCheckpoint.length > 0
+                 || Cpp_Misc_CrashTracker.lastCrashAt.length > 0
+
+        ColumnLayout {
+          id: detailsLayout
+
+          spacing: 4
+          anchors.margins: 12
+          anchors.fill: parent
+
+          Label {
+            Layout.fillWidth: true
+            elide: Label.ElideRight
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+            font: Cpp_Misc_CommonFonts.customMonoFont(0.9, false)
+            visible: Cpp_Misc_CrashTracker.lastCheckpoint.length > 0
+            text: qsTr("Last reported stage: %1").arg(Cpp_Misc_CrashTracker.lastCheckpoint)
+          }
+
+          Label {
+            Layout.fillWidth: true
+            elide: Label.ElideRight
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+            font: Cpp_Misc_CommonFonts.customMonoFont(0.9, false)
+            visible: Cpp_Misc_CrashTracker.lastCrashAt.length > 0
+            text: qsTr("Detected at: %1").arg(Cpp_Misc_CrashTracker.lastCrashAt)
+          }
+        }
       }
-    }
 
-    //
-    // Continue
-    //
-    RowLayout {
-      spacing: 4
-      Layout.topMargin: 8
-      Layout.fillWidth: true
+      //
+      // Continue
+      //
+      RowLayout {
+        Layout.topMargin: 16
+        Layout.fillWidth: true
 
-      Item { Layout.fillWidth: true }
+        Item {
+          Layout.fillWidth: true
+        }
 
-      Widgets.IconButton {
-        horizontalPadding: 8
-        text: qsTr("Continue Anyway")
-        icon.source: "qrc:/icons/buttons/apply.svg"
-        onClicked: {
-          Cpp_Misc_CrashTracker.acknowledge()
-          root.close()
-          app.continueBoot()
+        Widgets.SecondaryButton {
+          objectName: "crashRecovery.continue"
+
+          text: qsTr("Continue Anyway")
+          icon.source: "qrc:/icons/buttons/apply.svg"
+          onClicked: {
+            Cpp_Misc_CrashTracker.acknowledge()
+            root.close()
+            app.continueBoot()
+          }
         }
       }
     }

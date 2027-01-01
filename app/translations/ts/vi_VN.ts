@@ -581,7 +581,7 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
 <context>
     <name>About</name>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="48"/>
+        <location filename="../../qml/Dialogs/About.qml" line="50"/>
         <source>About</source>
         <translation>Giới Thiệu</translation>
     </message>
@@ -591,93 +591,100 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>bản dựng cục bộ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="108"/>
-        <source>Version %1 (%2)</source>
-        <translation>Phiên Bản %1 (%2)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="112"/>
+        <location filename="../../qml/Dialogs/About.qml" line="120"/>
         <source>Click to copy build identity</source>
         <translation>Nhấp để sao chép định danh bản dựng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="130"/>
+        <location filename="../../qml/Dialogs/About.qml" line="250"/>
+        <source>Measure how many frames per second this computer can process.</source>
+        <translation>Đo lường số khung hình trên giây mà máy tính này có thể xử lý.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="265"/>
+        <source>Provided as is, without warranty of any kind.</source>
+        <translation>Được cung cấp như là, không có bảo hành bất kỳ loại nào.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="266"/>
+        <source>Free software under the GNU General Public License, version 3 or later. Distributed without any warranty.</source>
+        <translation>Phần mềm miễn phí theo Giấy phép Công cộng GNU, phiên bản 3 hoặc mới hơn. Được phân phối mà không có bảo hành.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="276"/>
+        <location filename="../../qml/Dialogs/About.qml" line="278"/>
         <source>Copyright © %1 %2</source>
         <translation>Bản Quyền © %1 %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="136"/>
+        <location filename="../../qml/Dialogs/About.qml" line="277"/>
         <source>All Rights Reserved</source>
         <translation>Bảo Lưu Mọi Quyền</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="151"/>
-        <source>%1 is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.
-
-%1 is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</source>
-        <translation>%1 là phần mềm tự do: bạn có thể phân phối lại và/hoặc sửa đổi theo các điều khoản của Giấy Phép Công Cộng GNU do Tổ Chức Phần Mềm Tự Do công bố; phiên bản 3 của Giấy Phép, hoặc (tùy chọn của bạn) bất kỳ phiên bản nào sau đó.
-
-%1 được phân phối với hy vọng sẽ hữu ích, nhưng KHÔNG CÓ BẢO HÀNH NÀO; kể cả bảo hành ngụ ý về KHẢ NĂNG THƯƠNG MẠI hoặc PHÙ HỢP CHO MỤC ĐÍCH CỤ THỂ. Xem Giấy Phép Công Cộng GNU để biết thêm chi tiết.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="170"/>
-        <source>This configuration is licensed for commercial and proprietary use. It may be used in closed-source and commercial applications, subject to the terms of the commercial license.</source>
-        <translation>Cấu hình này được cấp phép cho mục đích thương mại và sở hữu độc quyền. Có thể sử dụng trong các ứng dụng mã nguồn đóng và thương mại, tuân theo các điều khoản của giấy phép thương mại.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="184"/>
-        <source>This configuration is for personal and evaluation purposes only. Commercial use is prohibited unless a valid commercial license is activated.</source>
-        <translation>Cấu hình này chỉ dành cho mục đích cá nhân và đánh giá. Nghiêm cấm sử dụng thương mại trừ khi đã kích hoạt giấy phép thương mại hợp lệ.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="198"/>
-        <source>This software is provided 'as is' without warranty of any kind, express or implied, including but not limited to the warranties of merchantability or fitness for a particular purpose. In no event shall the author be liable for any damages arising from the use of this software.</source>
-        <translation>Phần mềm này được cung cấp 'nguyên trạng' không có bảo hành dưới bất kỳ hình thức nào, rõ ràng hay ngụ ý, bao gồm nhưng không giới hạn ở các bảo hành về khả năng thương mại hoặc sự phù hợp cho mục đích cụ thể. Trong mọi trường hợp, tác giả sẽ không chịu trách nhiệm về bất kỳ thiệt hại nào phát sinh từ việc sử dụng phần mềm này.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="219"/>
+        <location filename="../../qml/Dialogs/About.qml" line="185"/>
         <source>Manage License</source>
         <translation>Quản Lý Giấy Phép</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="228"/>
+        <location filename="../../qml/Dialogs/About.qml" line="193"/>
         <source>Donate</source>
         <translation>Quyên Góp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="239"/>
+        <location filename="../../qml/Dialogs/About.qml" line="202"/>
         <source>Check for Updates</source>
         <translation>Kiểm Tra Cập Nhật</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="248"/>
+        <location filename="../../qml/Dialogs/About.qml" line="231"/>
         <source>License Agreement</source>
         <translation>Thỏa Thuận Giấy Phép</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="257"/>
+        <location filename="../../qml/Dialogs/About.qml" line="223"/>
         <source>Report Bug</source>
         <translation>Báo Cáo Lỗi</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="268"/>
+        <location filename="../../qml/Dialogs/About.qml" line="103"/>
+        <source>Version %1</source>
+        <translation>Phiên Bản %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="128"/>
+        <source>Copied</source>
+        <translation>Đã Sao Chép</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="166"/>
+        <source>GPLv3 edition</source>
+        <translation>Phiên Bản GPLv3</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="168"/>
+        <source>Licensed for commercial use</source>
+        <translation>Được Cấp Phép cho Sử Dụng Thương Mại</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="169"/>
+        <source>Personal and evaluation use only</source>
+        <translation>Chỉ Dành cho Sử Dụng Cá Nhân và Đánh Giá</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="239"/>
         <source>Acknowledgements</source>
         <translation>Lời Cảm Ơn</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="277"/>
+        <location filename="../../qml/Dialogs/About.qml" line="247"/>
         <source>Benchmark</source>
         <translation>Đánh Giá Hiệu Năng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="287"/>
+        <location filename="../../qml/Dialogs/About.qml" line="216"/>
         <source>Website</source>
         <translation>Trang Web</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="303"/>
-        <source>Close</source>
-        <translation>Đóng</translation>
     </message>
 </context>
 <context>
@@ -722,37 +729,37 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Cấu Hình Gia Tốc Kế</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="112"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="114"/>
         <source>Configure the accelerometer display range and input units.</source>
         <translation>Cấu hình phạm vi hiển thị và đơn vị đầu vào của gia tốc kế.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="126"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="122"/>
         <source>Display Range</source>
         <translation>Phạm Vi Hiển Thị</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="147"/>
-        <source>Max G:</source>
-        <translation>G Tối Đa:</translation>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="131"/>
+        <source>Max G</source>
+        <translation>G Tối Đa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="161"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="146"/>
         <source>Enter max G value</source>
         <translation>Nhập giá trị G tối đa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="181"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="160"/>
         <source>Input Configuration</source>
         <translation>Cấu Hình Đầu Vào</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="201"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="168"/>
         <source>Input already in G</source>
         <translation>Đầu vào đã ở dạng G</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="235"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="200"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -765,12 +772,12 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Ghi Nhận</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="77"/>
+        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="89"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="88"/>
+        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="77"/>
         <source>About Qt…</source>
         <translation>Giới Thiệu QT…</translation>
     </message>
@@ -778,32 +785,32 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
 <context>
     <name>ActionView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="130"/>
-        <source>Change Icon</source>
-        <translation>Đổi Biểu Tượng</translation>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="75"/>
+        <source>Change Icon…</source>
+        <translation>Đổi Biểu Tượng…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="77"/>
         <source>Change the icon used for this action</source>
         <translation>Đổi biểu tượng được sử dụng cho hành động này</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="87"/>
         <source>Duplicate</source>
         <translation>Nhân Bản</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="90"/>
         <source>Duplicate this action with all its settings</source>
         <translation>Nhân bản hành động này với tất cả cài đặt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="95"/>
         <source>Delete</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="98"/>
         <source>Delete this action from the project</source>
         <translation>Xóa hành động này khỏi dự án</translation>
     </message>
@@ -811,77 +818,77 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
 <context>
     <name>AddWidgetDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="47"/>
         <source>Add Widget</source>
         <translation>Thêm Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="203"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="130"/>
         <source>Available Widgets</source>
         <translation>Widget Khả Dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="212"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="139"/>
         <source>Click a row to add it to the workspace.</source>
         <translation>Nhấp vào một hàng để thêm vào không gian làm việc.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="220"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="147"/>
         <source>Search…</source>
         <translation>Tìm Kiếm…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="239"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="166"/>
         <source>Widget</source>
         <translation>Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="167"/>
         <source>Group</source>
         <translation>Nhóm</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="241"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="168"/>
         <source>Name</source>
         <translation>Tên</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="235"/>
         <source>(entire group)</source>
         <translation>(toàn bộ nhóm)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="343"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="270"/>
         <source>Already in workspace</source>
         <translation>Đã có trong không gian làm việc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="271"/>
         <source>Add to workspace</source>
         <translation>Thêm vào không gian làm việc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="374"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="301"/>
         <source>No widgets available.</source>
         <translation>Không có widget khả dụng.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="375"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="302"/>
         <source>No widgets match.</source>
         <translation>Không có widget phù hợp.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="392"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="320"/>
         <source>%1 widgets</source>
         <translation>%1 widget</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="393"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="321"/>
         <source>%1 of %2 widgets</source>
         <translation>%1 trong số %2 widget</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="397"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="325"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -889,374 +896,374 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
 <context>
     <name>AlarmBandsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="39"/>
         <source>Alarm Bands</source>
         <translation>Dải Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="74"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="76"/>
         <source>Info</source>
         <translation>Thông Tin</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="75"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="155"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="157"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="76"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="158"/>
         <source>Warning</source>
         <translation>Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="77"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="157"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="159"/>
         <source>Critical</source>
         <translation>Nghiêm Trọng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="86"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="88"/>
         <source>Tachometer</source>
         <translation>Máy Đo Tốc Độ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="88"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="90"/>
         <source>Idle</source>
         <translation>Không Hoạt Động</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="91"/>
         <source>Operating</source>
         <translation>Hoạt Động</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="92"/>
         <source>Caution</source>
         <translation>Thận Trọng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="93"/>
         <source>Redline</source>
         <translation>Vùng Đỏ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="95"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="97"/>
         <source>Speedometer</source>
         <translation>Đồng Hồ Tốc Độ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="97"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="99"/>
         <source>Cruise</source>
         <translation>Hành Trình</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="98"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="100"/>
         <source>Fast</source>
         <translation>Nhanh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="99"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="101"/>
         <source>Top Speed</source>
         <translation>Tốc Độ Tối Đa</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="103"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="105"/>
         <source>Engine Temperature</source>
         <translation>Nhiệt Độ Engine</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="105"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="107"/>
         <source>Cold</source>
         <translation>Lạnh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="106"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="115"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="108"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="117"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="149"/>
         <source>Normal</source>
         <translation>Bình Thường</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="107"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="109"/>
         <source>Warm</source>
         <translation>Ấm</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="108"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="110"/>
         <source>Overheat</source>
         <translation>Quá Nhiệt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="112"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="114"/>
         <source>Pressure</source>
         <translation>Áp Suất</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="116"/>
         <source>Vacuum</source>
         <translation>Chân Không</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="116"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="118"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="127"/>
         <source>High</source>
         <translation>Cao</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="117"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="119"/>
         <source>Burst</source>
         <translation>Vượt Ngưỡng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="121"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="123"/>
         <source>Battery Voltage</source>
         <translation>Điện Áp Pin</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="123"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="125"/>
         <source>Low</source>
         <translation>Thấp</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="124"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="126"/>
         <source>Nominal</source>
         <translation>Danh Định</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="131"/>
         <source>Fuel Level</source>
         <translation>Mức Nhiên Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="131"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="133"/>
         <source>Empty</source>
         <translation>Trống</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="134"/>
         <source>Reserve</source>
         <translation>Dự Trữ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="139"/>
         <source>Signal Strength</source>
         <translation>Cường Độ Tín Hiệu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="139"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="141"/>
         <source>No Signal</source>
         <translation>Không Có Tín Hiệu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="142"/>
         <source>Weak</source>
         <translation>Yếu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="143"/>
         <source>Good</source>
         <translation>Tốt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="147"/>
         <source>CPU / System Load</source>
         <translation>Tải CPU / Hệ Thống</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="150"/>
         <source>Busy</source>
         <translation>Bận</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="151"/>
         <source>Overload</source>
         <translation>Quá Tải</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="155"/>
         <source>OK / Warning / Critical</source>
         <translation>OK / Cảnh Báo / Nghiêm Trọng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="161"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="163"/>
         <source>Indicator (On / Off)</source>
         <translation>Chỉ Báo (Bật / Tắt)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="165"/>
         <source>On</source>
         <translation>Bật</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="169"/>
         <source>Fault Indicator</source>
         <translation>Chỉ Báo Lỗi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="169"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="171"/>
         <source>Fault</source>
         <translation>Lỗi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
         <source>Select Alarm Sound</source>
         <translation>Chọn Âm Thanh Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="289"/>
         <source>WAV audio (*.wav)</source>
         <translation>Âm thanh WAV (*.WAV)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="289"/>
         <source>All files (*)</source>
         <translation>Tất cả tệp (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="322"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="324"/>
         <source>Choose Band Color</source>
         <translation>Chọn Màu Dải</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="349"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="351"/>
         <source>Presets</source>
         <translation>Cài Đặt Sẵn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="372"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="374"/>
         <source>Preset</source>
         <translation>Cài Đặt Sẵn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="387"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="389"/>
         <source>Choose preset…</source>
         <translation>Chọn cài đặt sẵn…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="498"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="499"/>
         <source>Blink</source>
         <translation>Nhấp Nháy</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="505"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="506"/>
         <source>Sound</source>
         <translation>Âm Thanh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="626"/>
-        <source>Reset to severity default</source>
-        <translation>Đặt lại về mặc định mức độ nghiêm trọng</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="640"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="641"/>
         <source>Click to choose a color. Right-click to reset to severity default.</source>
         <translation>Nhấp để chọn màu. Nhấp chuột phải để đặt lại về mặc định mức độ nghiêm trọng.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="641"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="642"/>
         <source>Click to choose a custom color.</source>
         <translation>Nhấp để chọn màu tùy chỉnh.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="672"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="673"/>
         <source>Flash the LED while the value sits in this band.</source>
         <translation>Nhấp nháy LED khi giá trị nằm trong dải này.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="700"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="701"/>
         <source>Pick a WAV file to play for this band.</source>
         <translation>Chọn tệp WAV để phát cho dải này.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="716"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="717"/>
         <source>Use the priority's default sound.</source>
         <translation>Sử dụng âm thanh mặc định của mức ưu tiên.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="789"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="790"/>
         <source>No bands defined. Pick a preset above or add a band to get started.</source>
         <translation>Chưa định nghĩa dải nào. Chọn cài đặt sẵn ở trên hoặc thêm dải để bắt đầu.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="913"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="914"/>
         <source>Apply</source>
         <translation>Áp Dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="916"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="917"/>
         <source>Apply changes to the dataset.</source>
         <translation>Áp dụng các thay đổi vào tập dữ liệu.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="399"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="400"/>
         <source>Range</source>
         <translation>Phạm Vi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="427"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="428"/>
         <source>Bands</source>
         <translation>Các Dải</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="438"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="439"/>
         <source>Add Band</source>
         <translation>Thêm Dải</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="442"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="443"/>
         <source>Add a new band continuing from the last one.</source>
         <translation>Thêm một dải mới tiếp nối từ dải cuối cùng.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="473"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="474"/>
         <source>Min</source>
         <translation>Tối Thiểu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="479"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="480"/>
         <source>Max</source>
         <translation>Tối Đa</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="485"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="486"/>
         <source>Severity</source>
         <translation>Mức Độ Nghiêm Trọng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="491"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="492"/>
         <source>Color</source>
         <translation>Màu Sắc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="512"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="513"/>
         <source>Label</source>
         <translation>Nhãn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="726"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="627"/>
+        <source>Reset to Severity Default</source>
+        <translation>Đặt Lại Về Mặc Định Mức Độ Nghiêm Trọng</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="727"/>
         <source>(optional)</source>
         <translation>(tùy chọn)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="743"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="744"/>
         <source>Move up.</source>
         <translation>Di chuyển lên.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="762"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="763"/>
         <source>Move down.</source>
         <translation>Di chuyển xuống.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="775"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="776"/>
         <source>Remove this band.</source>
         <translation>Xóa dải này.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="806"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="807"/>
         <source>Preview</source>
         <translation>Xem Trước</translation>
     </message>
@@ -1333,8 +1340,8 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
     </message>
     <message>
         <location filename="../../qml/Commands/AppCommandBindings.qml" line="253"/>
-        <source>Select a device in Device Setup and complete its settings to connect.</source>
-        <translation>Chọn một thiết bị trong Thiết Lập Thiết Bị và hoàn thành các cài đặt của nó để kết nối.</translation>
+        <source>Select a device in Setup and complete its settings to connect.</source>
+        <translation>Chọn một thiết bị trong Cài Đặt và hoàn thành các cài đặt của nó để kết nối.</translation>
     </message>
     <message>
         <location filename="../../qml/Commands/AppCommandBindings.qml" line="255"/>
@@ -1569,67 +1576,67 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
 <context>
     <name>AssistantPanel</name>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="34"/>
-        <source>Assistant</source>
-        <translation>Trợ Lý</translation>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="36"/>
+        <source>AI Assistant</source>
+        <translation>Trợ Lý AI</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="145"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="147"/>
         <source>Context may be degraded</source>
         <translation>Ngữ cảnh có thể bị giảm chất lượng</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="161"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="163"/>
         <source>Start fresh chat</source>
         <translation>Bắt đầu trò chuyện mới</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="212"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="214"/>
         <source>Remember (%1)?</source>
         <translation>Ghi Nhớ (%1)?</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="217"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="219"/>
         <source>Remember</source>
         <translation>Ghi Nhớ</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="226"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="228"/>
         <source>Dismiss</source>
         <translation>Bỏ Qua</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="258"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="260"/>
         <source>Continuing from your previous chat. Its recent context was carried over.</source>
         <translation>Tiếp tục từ cuộc trò chuyện trước đó của bạn. Ngữ cảnh gần đây đã được chuyển tiếp.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="314"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="316"/>
         <source>PDF</source>
         <translation>PDF</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="315"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="317"/>
         <source>Image</source>
         <translation>Hình Ảnh</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="316"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="318"/>
         <source>Text</source>
         <translation>Văn Bản</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="317"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="319"/>
         <source>Folder</source>
         <translation>Thư Mục</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="318"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="320"/>
         <source>Unsupported</source>
         <translation>Không Hỗ Trợ</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="370"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="372"/>
         <source>Remove attachment</source>
         <translation>Xóa Tệp Đính Kèm</translation>
     </message>
@@ -1663,53 +1670,53 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
     </message>
     <message>
         <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="191"/>
-        <source>Auto-approve edits</source>
-        <translation>Tự động phê duyệt chỉnh sửa</translation>
+        <source>Auto-Approve Edits</source>
+        <translation>Tự Động Phê Duyệt Chỉnh Sửa</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="205"/>
+        <source>Allow Device Control</source>
+        <translation>Cho Phép Điều Khiển Thiết Bị</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="223"/>
+        <source>Context Health Check</source>
+        <translation>Kiểm Tra Tình Trạng Ngữ Cảnh</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="239"/>
+        <source>Assistant Memory</source>
+        <translation>Bộ Nhớ Trợ Lý</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="255"/>
+        <source>Carry Context Into New Chats</source>
+        <translation>Mang Ngữ Cảnh Vào Các Cuộc Trò Chuyện Mới</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="271"/>
+        <source>Preload Skills Automatically</source>
+        <translation>Tải Trước Kỹ Năng Tự Động</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="287"/>
+        <source>Verify Edits Automatically</source>
+        <translation>Xác Minh Chỉnh Sửa Tự Động</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="302"/>
+        <source>Manage Memory…</source>
+        <translation>Quản Lý Bộ Nhớ…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="307"/>
+        <source>Manage API Keys…</source>
+        <translation>Quản Lý Khóa API…</translation>
     </message>
     <message>
         <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="196"/>
         <source>Reversible project edits run without asking. A backup copy goes to your backups folder, and the project file on disk changes only when you save.</source>
         <translation>Các chỉnh sửa dự án có thể hoàn tác được chạy mà không cần hỏi. Một bản sao sao lưu được lưu vào thư mục sao lưu của bạn, và tệp dự án trên đĩa chỉ thay đổi khi bạn lưu.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="205"/>
-        <source>Allow device control</source>
-        <translation>Cho phép điều khiển thiết bị</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="223"/>
-        <source>Context health check</source>
-        <translation>Kiểm Tra Tình Trạng Ngữ Cảnh</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="239"/>
-        <source>Assistant memory</source>
-        <translation>Bộ Nhớ Trợ Lý</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="255"/>
-        <source>Carry context into new chats</source>
-        <translation>Chuyển Ngữ Cảnh Sang Cuộc Trò Chuyện Mới</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="271"/>
-        <source>Preload skills automatically</source>
-        <translation>Tự Động Tải Trước Kỹ Năng</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="287"/>
-        <source>Verify edits automatically</source>
-        <translation>Tự Động Xác Minh Chỉnh Sửa</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="302"/>
-        <source>Manage memory…</source>
-        <translation>Quản Lý Bộ Nhớ…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="307"/>
-        <source>Manage API keys…</source>
-        <translation>Quản Lý Khóa API…</translation>
     </message>
 </context>
 <context>
@@ -1746,8 +1753,8 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Định Dạng Mẫu</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="149"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="266"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="148"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="265"/>
         <source>Channels</source>
         <translation>Kênh</translation>
     </message>
@@ -1765,51 +1772,51 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Cấu Hình Phạm Vi Trục</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="206"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="208"/>
         <source>Configure the visible range for the plot axes. Values update in real-time as you type.</source>
         <translation>Cấu hình phạm vi hiển thị cho các trục biểu đồ. Giá trị cập nhật theo thời gian thực khi nhập.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="214"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="212"/>
         <source>X Axis</source>
         <translation>Trục X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="239"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="310"/>
-        <source>Minimum:</source>
-        <translation>Tối Thiểu:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="251"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="322"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="236"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="292"/>
         <source>Enter min value</source>
         <translation>Nhập giá trị tối thiểu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="260"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="331"/>
-        <source>Maximum:</source>
-        <translation>Tối Đa:</translation>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="223"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="279"/>
+        <source>Minimum</source>
+        <translation>Tối Thiểu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="272"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="343"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="245"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="301"/>
+        <source>Maximum</source>
+        <translation>Tối Đa</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="258"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="314"/>
         <source>Enter max value</source>
         <translation>Nhập giá trị tối đa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="287"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="269"/>
         <source>Y Axis</source>
         <translation>Trục Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="362"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="332"/>
         <source>Reset</source>
         <translation>Đặt Lại</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="372"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="344"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -1817,178 +1824,178 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
 <context>
     <name>BackupRecovery</name>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="33"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="36"/>
         <source>Recover Backup</source>
         <translation>Khôi Phục Bản Sao Lưu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="96"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="167"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="168"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="98"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="169"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="170"/>
         <source>Untitled</source>
         <translation>Chưa Đặt Tên</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="99"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="101"/>
         <source>Project Loaded</source>
         <translation>Dự Án Đã Tải</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="100"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="102"/>
         <source>Auto-save</source>
         <translation>Tự Động Lưu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="101"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="121"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="103"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="123"/>
         <source>Before Restore</source>
         <translation>Trước Khi Khôi Phục</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="102"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="108"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="104"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="110"/>
         <source>Before Delete Dataset</source>
         <translation>Trước Khi Xóa Dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="103"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="109"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="105"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="111"/>
         <source>Before Delete Group</source>
         <translation>Trước Khi Xóa Group</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="104"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="106"/>
         <source>Before New Project</source>
         <translation>Trước Khi Tạo Dự Án Mới</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="105"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="107"/>
         <source>Before Open Project</source>
         <translation>Trước Khi Mở Dự Án</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="106"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="108"/>
         <source>Before Load JSON</source>
         <translation>Trước Khi Tải JSON</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="107"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="109"/>
         <source>Before Apply Template</source>
         <translation>Trước Khi Áp Dụng Template</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="110"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="112"/>
         <source>Before Delete Action</source>
         <translation>Trước Khi Xóa Action</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="111"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="113"/>
         <source>Before Delete Output Widget</source>
         <translation>Trước Khi Xóa Widget Đầu Ra</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="112"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="114"/>
         <source>Before Move Dataset</source>
         <translation>Trước Khi Di Chuyển Dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="113"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="115"/>
         <source>Before Move Group</source>
         <translation>Trước Khi Di Chuyển Nhóm</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="114"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="116"/>
         <source>Before Delete Workspace</source>
         <translation>Trước Khi Xóa Không Gian Làm Việc</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="115"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="117"/>
         <source>Before Clear All Workspaces</source>
         <translation>Trước Khi Xóa Tất Cả Không Gian Làm Việc</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="116"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="118"/>
         <source>Before Remove Widget</source>
         <translation>Trước Khi Xóa Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="117"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="119"/>
         <source>Before Reorder Workspaces</source>
         <translation>Trước Khi Sắp Xếp Lại Không Gian Làm Việc</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="118"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="119"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="120"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="121"/>
         <source>Before Batch Operation</source>
         <translation>Trước Khi Thực Hiện Hàng Loạt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="120"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="122"/>
         <source>Before Add Tile</source>
         <translation>Trước Khi Thêm Ô</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="144"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="146"/>
         <source>%1 (and %2 more)</source>
         <translation>%1 (và %2 nữa)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="161"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="163"/>
         <source> The frame parser code also differs and will be replaced.</source>
         <translation>Mã bộ phân tích frame cũng khác và sẽ được thay thế.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="166"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="168"/>
         <source>Title changes from “%1” to “%2”. Group structure unchanged.</source>
         <translation>Tiêu đề thay đổi từ "%1" thành "%2". Cấu trúc nhóm không thay đổi.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="171"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="173"/>
         <source>Same groups and datasets, but the frame parser code differs — restoring will replace it.</source>
         <translation>Cùng nhóm và dataset, nhưng mã bộ phân tích frame khác — khôi phục sẽ thay thế nó.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="173"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="175"/>
         <source>Same groups and datasets as your current project. Restoring may still revert field-level edits.</source>
         <translation>Cùng nhóm và bộ dữ liệu với dự án hiện tại. Khôi phục vẫn có thể hoàn tác các chỉnh sửa cấp trường.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="180"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="182"/>
         <source>Restoring removes %1 and brings back %2.</source>
         <translation>Khôi phục sẽ xóa %1 và khôi phục lại %2.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="183"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="185"/>
         <source>Restoring removes %1.</source>
         <translation>Khôi phục sẽ xóa %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="185"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="187"/>
         <source>Restoring brings back %1.</source>
         <translation>Khôi phục sẽ khôi phục lại %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="211"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="216"/>
         <source>Pick a backup to restore. The current project is saved automatically first, so the restore is reversible.</source>
         <translation>Chọn bản sao lưu để khôi phục. Dự án hiện tại được lưu tự động trước, nên có thể hoàn tác khôi phục.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="294"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="301"/>
         <source>No backups for this project yet. Edit or save the project to start the rolling backup.</source>
         <translation>Chưa có bản sao lưu cho dự án này. Chỉnh sửa hoặc lưu dự án để bắt đầu sao lưu luân phiên.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="322"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="339"/>
         <source>Open Folder</source>
         <translation>Mở Thư Mục</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="330"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="351"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="336"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="362"/>
         <source>Restore</source>
         <translation>Khôi Phục</translation>
     </message>
@@ -2001,177 +2008,177 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Đánh Giá Hiệu Năng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="83"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="87"/>
         <source>%1 frames/s</source>
         <translation>%1 frame/s</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="87"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="91"/>
         <source>%1 s</source>
         <translation>%1 s</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="92"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="96"/>
         <source>n/a</source>
         <translation>n/a</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="94"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="98"/>
         <source>Pass</source>
         <translation>Đạt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="94"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="98"/>
         <source>Fail</source>
         <translation>Không Đạt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="124"/>
         <source>Hotpath Benchmark</source>
         <translation>Đánh Giá Hiệu Năng Hotpath</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="126"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="134"/>
         <source>Measures how fast this computer can extract, parse, and visualize frames through Serial Studio's data pipeline.</source>
         <translation>Đo tốc độ máy tính này có thể trích xuất, phân tích và hiển thị frame qua pipeline dữ liệu của Serial Studio.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="172"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="178"/>
         <source>The interface will freeze while running</source>
         <translation>Giao diện sẽ đóng băng trong khi chạy</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="239"/>
-        <source>Frames per phase:</source>
-        <translation>Số frame mỗi giai đoạn:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="256"/>
-        <source>Minimum duration:</source>
-        <translation>Thời lượng tối thiểu:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="288"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="304"/>
         <source>Stages</source>
         <translation>Giai Đoạn</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="296"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="314"/>
         <source>Parsers</source>
         <translation>Bộ Phân Tích</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="308"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="328"/>
         <source>Data export</source>
         <translation>Xuất dữ liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="319"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="341"/>
         <source>Dashboard</source>
         <translation>Bảng Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="334"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="356"/>
         <source>Data</source>
         <translation>Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="344"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="368"/>
         <source>Numeric only</source>
         <translation>Chỉ giá trị số</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="355"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="381"/>
         <source>Mixed (numeric + text)</source>
         <translation>Hỗn hợp (số + văn bản)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="375"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="402"/>
         <source>Select at least one stage and one data type to run a benchmark.</source>
         <translation>Chọn ít nhất một giai đoạn và một loại dữ liệu để chạy benchmark.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="213"/>
-        <source>Running %1...</source>
-        <translation>Đang Chạy %1...</translation>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="663"/>
+        <source>Running…</source>
+        <translation>Đang Chạy…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="183"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="189"/>
         <source>The window stops responding while the benchmark runs. Your project reloads automatically when it finishes.</source>
         <translation>Cửa sổ ngừng phản hồi trong khi điểm chuẩn chạy. Dự án của bạn tải lại tự động khi hoàn thành.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="214"/>
-        <source>Preparing...</source>
-        <translation>Đang Chuẩn Bị...</translation>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="219"/>
+        <source>Running %1…</source>
+        <translation>Đang Chạy %1…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="390"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="220"/>
+        <source>Preparing…</source>
+        <translation>Đang Chuẩn Bị…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="254"/>
+        <source>Frames per phase</source>
+        <translation>Frame Trên Mỗi Giai Đoạn</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="272"/>
+        <source>Minimum duration</source>
+        <translation>Thời Lượng Tối Thiểu</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="416"/>
         <source>Disconnect the active device before running a benchmark.</source>
         <translation>Ngắt kết nối thiết bị đang hoạt động trước khi chạy benchmark.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="391"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="417"/>
         <source>Close the open recording before running a benchmark.</source>
         <translation>Đóng bản ghi đang mở trước khi chạy benchmark.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="423"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="447"/>
         <source>Pipeline</source>
         <translation>Pipeline</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="435"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="459"/>
         <source>Throughput</source>
         <translation>Thông Lượng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="447"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="471"/>
         <source>Time</source>
         <translation>Thời Gian</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="459"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="483"/>
         <source>Result</source>
         <translation>Kết Quả</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="560"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="584"/>
         <source>Run a test to see results</source>
         <translation>Chạy thử nghiệm để xem kết quả</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="577"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="601"/>
         <source>Peak memory: %1</source>
         <translation>Bộ nhớ đỉnh: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="591"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="614"/>
         <source>A stage passes when it keeps up with the speed a fast device needs: about a million frames per second for the data pipeline and the built-in parsers, down to 64 thousand for JavaScript with mixed data. The export and dashboard rows are for information only.</source>
         <translation>Một giai đoạn vượt qua khi nó theo kịp tốc độ mà một thiết bị nhanh cần: khoảng một triệu frame mỗi giây cho đường ống dữ liệu và các trình phân tích cú pháp tích hợp, xuống còn 64 nghìn cho JavaScript với dữ liệu hỗn hợp. Các hàng xuất và bảng điều khiển chỉ dùng để tham khảo.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="606"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
         <source>Copy</source>
         <translation>Sao Chép</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="613"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="640"/>
         <source>Clear</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="622"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="651"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
-        <source>Running...</source>
-        <translation>Đang Chạy...</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="663"/>
         <source>Run Benchmark</source>
         <translation>Chạy Benchmark</translation>
     </message>
@@ -2399,37 +2406,42 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="116"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="94"/>
+        <source>Scan for devices</source>
+        <translation>Quét Các Thiết Bị</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="117"/>
         <source>Service</source>
         <translation>Dịch Vụ</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="154"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="155"/>
         <source>Characteristic</source>
         <translation>Đặc Tính</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="214"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="215"/>
         <source>Scanning…</source>
         <translation>Đang Quét…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="250"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="251"/>
         <source>No Bluetooth Adapter Detected</source>
         <translation>Không Phát Hiện Bộ Chuyển Đổi Bluetooth</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="261"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="262"/>
         <source>Connect a Bluetooth adapter or check your system settings</source>
         <translation>Kết nối bộ chuyển đổi Bluetooth hoặc kiểm tra cài đặt hệ thống</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="288"/>
-        <source>This OS is not Supported Yet.</source>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="289"/>
+        <source>This OS is not supported yet.</source>
         <translation>Hệ Điều Hành Này Chưa Được Hỗ Trợ.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="299"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="300"/>
         <source>Bluetooth LE is not supported on this operating system yet. Support will come in a future update.</source>
         <translation>Bluetooth LE chưa được hỗ trợ trên hệ điều hành này. Hỗ trợ sẽ được cung cấp trong bản cập nhật trong tương lai.</translation>
     </message>
@@ -2660,112 +2672,112 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
 <context>
     <name>ChannelSoundsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="40"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="42"/>
         <source>Notification Channel Sounds</source>
         <translation>Âm Thanh Kênh Thông Báo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
         <source>Select Sound File</source>
         <translation>Chọn Tệp Âm Thanh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="104"/>
         <source>WAV audio (*.wav)</source>
         <translation>Âm thanh WAV (*.WAV)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="104"/>
         <source>All files (*)</source>
         <translation>Tất cả tệp (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="235"/>
         <source>Channel</source>
         <translation>Kênh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="242"/>
         <source>Warning</source>
         <translation>Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="249"/>
         <source>Caution</source>
         <translation>Thận Trọng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="256"/>
         <source>Advisory</source>
         <translation>Advisory</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="330"/>
         <source>Remove this channel.</source>
         <translation>Xóa kênh này.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="204"/>
         <source>Add Channel</source>
         <translation>Thêm Kênh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="131"/>
         <source>From Preferences</source>
         <translation>Từ Tùy Chọn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="143"/>
         <source>Choose a WAV file.</source>
         <translation>Chọn tệp WAV.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="170"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="172"/>
         <source>Give a notification channel its own alert sounds. For example, notifications sent to the "Engine" channel can play a horn instead of the standard tone.</source>
         <translation>Cấp cho kênh thông báo của nó các âm thanh cảnh báo riêng. Ví dụ: các thông báo được gửi đến kênh "Engine" có thể phát âm thanh còi thay vì tông tiêu chuẩn.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="187"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="189"/>
         <source>Channels</source>
         <translation>Kênh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="206"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="208"/>
         <source>Add a row for another channel.</source>
         <translation>Thêm một hàng cho kênh khác.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="311"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="313"/>
         <source>For example, Engine</source>
         <translation>Ví dụ: Engine</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="346"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="348"/>
         <source>No channels yet. Click Add Channel to give one its own sounds.</source>
         <translation>Chưa có kênh nào. Nhấp Thêm Kênh để cấp cho kênh đó các âm thanh riêng.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="359"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="361"/>
         <source>A Critical notification plays the Warning sound, a Warning notification the Caution sound, and an Info notification the Advisory sound. A sound left empty uses the one from Preferences.</source>
         <translation>Thông báo Critical phát âm thanh Warning, thông báo Warning phát âm thanh Caution, và thông báo Info phát âm thanh Advisory. Âm thanh để trống sẽ sử dụng âm thanh từ Tùy Chọn.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="380"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="381"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="383"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="384"/>
         <source>Discard changes.</source>
         <translation>Hủy các thay đổi.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="392"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="394"/>
         <source>Apply</source>
         <translation>Áp Dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="396"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="398"/>
         <source>Save the channel sounds to this project.</source>
         <translation>Lưu các âm thanh kênh vào dự án này.</translation>
     </message>
@@ -2790,13 +2802,13 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="149"/>
-        <source>Rename...</source>
+        <source>Rename…</source>
         <translation>Đổi Tên…</translation>
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="160"/>
-        <source>Continue in new chat</source>
-        <translation>Tiếp tục trong trò chuyện mới</translation>
+        <source>Continue in New Chat</source>
+        <translation>Tiếp Tục Trong Cuộc Trò Chuyện Mới</translation>
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="167"/>
@@ -2804,17 +2816,32 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="206"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="169"/>
+        <source>Delete this chat?</source>
+        <translation>Xóa Cuộc Trò Chuyện Này?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="170"/>
+        <source>The conversation is removed for good.</source>
+        <translation>Cuộc trò chuyện bị xóa vĩnh viễn.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="171"/>
+        <source>Delete Chat</source>
+        <translation>Xóa Cuộc Trò Chuyện</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="215"/>
         <source>Rename chat</source>
         <translation>Đổi Tên Trò Chuyện</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="226"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="235"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="231"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="240"/>
         <source>Rename</source>
         <translation>Đổi Tên</translation>
     </message>
@@ -2865,7 +2892,7 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
 <context>
     <name>CodeEditorToolbar</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="60"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="61"/>
         <source>Reset</source>
         <translation>Đặt Lại</translation>
     </message>
@@ -2875,62 +2902,62 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Mở</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="79"/>
         <source>Undo</source>
         <translation>Hoàn Tác</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="84"/>
         <source>Undo the last code edit</source>
         <translation>Hoàn tác chỉnh sửa mã gần nhất</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="89"/>
         <source>Redo</source>
         <translation>Làm Lại</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="94"/>
         <source>Redo the previously undone edit</source>
         <translation>Làm lại thao tác vừa hoàn tác</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="107"/>
         <source>Cut</source>
         <translation>Cắt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="111"/>
         <source>Cut selected code to clipboard</source>
         <translation>Cắt mã đã chọn vào clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="120"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="116"/>
         <source>Copy</source>
         <translation>Sao Chép</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="124"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="120"/>
         <source>Copy selected code to clipboard</source>
         <translation>Sao chép mã đã chọn vào clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="125"/>
         <source>Paste</source>
         <translation>Dán</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="134"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="129"/>
         <source>Paste code from clipboard</source>
         <translation>Dán mã từ clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="143"/>
         <source>Help</source>
         <translation>Trợ Giúp</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="155"/>
         <source>Validate</source>
         <translation>Xác Thực</translation>
     </message>
@@ -3516,11 +3543,6 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>CAN Bus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="139"/>
-        <source>CSV File</source>
-        <translation>Tệp CSV</translation>
-    </message>
-    <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="140"/>
         <source>Canvas</source>
         <translation>Canvas</translation>
@@ -3666,19 +3688,14 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Echo Console</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="174"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="175"/>
         <source>Console Only Mode</source>
         <translation>Chế Độ Chỉ Console</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="175"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="176"/>
         <source>Console Timestamps</source>
         <translation>Dấu Thời Gian Console</translation>
-    </message>
-    <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="176"/>
-        <source>Console Transcript</source>
-        <translation>Bản Ghi Console</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="178"/>
@@ -3811,72 +3828,77 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Xuất các biến của bảng này sang CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
         <source>IEC 60870-5-104</source>
         <translation>IEC 60870-5-104</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
         <source>Import Variables</source>
         <translation>Nhập Biến</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
         <source>Import this table's variables from CSV</source>
         <translation>Nhập các biến của bảng này từ CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
         <source>InfluxDB Sink</source>
         <translation>Đích Influxdb</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
         <source>LED Panel</source>
         <translation>Bảng LED</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <source>MDF4 Recording</source>
+        <translation>Ghi MDF4</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
         <source>Mark named frequencies on this dataset's FFT plot and waterfall</source>
         <translation>Đánh Dấu Các Tần Số Được Đặt Tên Trên Biểu Đồ FFT và Thác Nước của Tập Dữ Liệu Này</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
         <source>Minimize Widget Window</source>
         <translation>Thu Nhỏ Cửa Sổ Widget</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
         <source>Mute Sounds</source>
         <translation>Tắt Tiếng</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
         <source>OPC UA</source>
         <translation>OPC UA</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
         <source>Open the frame parser for this device</source>
         <translation>Mở trình phân tích Frame cho thiết bị này</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
         <source>Open the historian documentation</source>
         <translation>Mở tài liệu historian</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
         <source>Set the value ranges that color this dataset's widget and raise alarms</source>
         <translation>Đặt Các Phạm Vi Giá Trị Để Tô Màu Widget của Tập Dữ Liệu Này và Kích Hoạt Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
         <source>Show words instead of numbers for this dataset's values</source>
         <translation>Hiển Thị Từ Thay Vì Số Cho Các Giá Trị của Tập Dữ Liệu Này</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="395"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="396"/>
         <source>Switch to Quick Plot mode (auto-detected line format)</source>
         <translation>Chuyển sang chế độ Vẽ Đồ Thị Nhanh (định dạng dòng tự động phát hiện)</translation>
     </message>
@@ -3894,6 +3916,11 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="131"/>
         <source>Bring All to Front</source>
         <translation>Đưa Tất Cả Lên Trước</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="139"/>
+        <source>CSV Spreadsheet</source>
+        <translation>Bảng Tính CSV</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="147"/>
@@ -3919,6 +3946,11 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="170"/>
         <source>Connection</source>
         <translation>Kết Nối</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="174"/>
+        <source>Console Log</source>
+        <translation>Nhật Ký Console</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="177"/>
@@ -4101,827 +4133,827 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Historian</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <source>Historian Database</source>
+        <translation>Cơ Sở Dữ Liệu Lịch Sử</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
         <source>Image</source>
         <translation>Hình Ảnh</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
         <source>Image View</source>
         <translation>Khung Xem Hình Ảnh</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
         <source>Import Protobuf Schema</source>
         <translation>Nhập Lược Đồ Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
         <source>Joystick Control</source>
         <translation>Điều Khiển Joystick</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
         <source>Joysticks</source>
         <translation>Tay Cầm Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
         <source>Knob</source>
         <translation>Núm Xoay</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
         <source>Lay another session over the selected one</source>
         <translation>Chồng một phiên khác lên phiên được chọn</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
         <source>Let joysticks move the output controls they are bound to</source>
         <translation>Cho phép các Joystick di chuyển các điều khiển đầu ra mà chúng được gắn kết</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
         <source>License Management</source>
         <translation>Quản Lý Giấy Phép</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
         <source>Lock</source>
         <translation>Khóa</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
         <source>Lock Project Editor</source>
         <translation>Khóa Trình Soạn Thảo Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
-        <source>MDF4 File</source>
-        <translation>Tệp MDF4</translation>
-    </message>
-    <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
         <source>MQTT Publisher</source>
         <translation>MQTT Publisher</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
         <source>Macros</source>
         <translation>Macro</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
         <source>Make every hidden group visible again</source>
         <translation>Hiển thị lại tất cả các nhóm đã ẩn</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
         <source>Manage your Serial Studio Pro license</source>
         <translation>Quản lý giấy phép Serial Studio Pro của bạn</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
         <source>Mark</source>
         <translation>Đánh Dấu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
         <source>Menu Bar</source>
         <translation>Thanh Menu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
         <source>Meter</source>
         <translation>Đồng Hồ Đo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
         <source>Minimize</source>
         <translation>Thu Nhỏ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
         <source>Modbus</source>
         <translation>Modbus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
         <source>Move Down</source>
         <translation>Di Chuyển Xuống</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
         <source>Move Up</source>
         <translation>Di Chuyển Lên</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
         <source>Move this item down among its siblings</source>
         <translation>Di chuyển mục này xuống trong các mục cùng cấp</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
         <source>Move this item out of every folder</source>
         <translation>Di chuyển mục này ra khỏi mọi thư mục</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
         <source>Move this item up among its siblings</source>
         <translation>Di chuyển mục này lên trong các mục cùng cấp</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
         <source>Move to Folder</source>
         <translation>Di Chuyển đến Thư Mục</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
         <source>Multi-Plot</source>
         <translation>Đồ Thị Đa Trục</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
         <source>Navigate Back</source>
         <translation>Điều Hướng Quay Lại</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
         <source>Navigate Forward</source>
         <translation>Điều Hướng Tiến</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
         <source>Network</source>
         <translation>Mạng</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
         <source>New</source>
         <translation>Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
         <source>New Folder</source>
         <translation>Thư Mục Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
         <source>New Project</source>
         <translation>Dự Án Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
         <source>New Sub-Folder</source>
         <translation>Thư Mục Con Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
         <source>Next Workspace</source>
         <translation>Không Gian Làm Việc Tiếp Theo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
         <source>Notifications</source>
         <translation>Thông Báo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
         <source>Open</source>
         <translation>Mở</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
         <source>Open CSV</source>
         <translation>Mở CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
         <source>Open MDF4</source>
         <translation>Mở MDF4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
         <source>Open Project</source>
         <translation>Mở Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
         <source>Open a session file</source>
         <translation>Mở tệp phiên</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
         <source>Open an existing JSON project</source>
         <translation>Mở dự án JSON hiện có</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
         <source>Open application settings and preferences</source>
         <translation>Mở cài đặt và tùy chọn ứng dụng</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
         <source>Open the Assistant</source>
         <translation>Mở Trợ Lý</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
         <source>Open the Project Editor documentation</source>
         <translation>Mở tài liệu Trình Chỉnh Sửa Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
         <source>Open the Project Editor to create or modify your JSON layout</source>
         <translation>Mở Trình Chỉnh Sửa Dự Án để tạo hoặc chỉnh sửa bố cục JSON của bạn</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
         <source>Open the canvas script for this group</source>
         <translation>Mở script canvas cho nhóm này</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
         <source>Open the project control loop</source>
         <translation>Mở vòng lặp điều khiển của dự án</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
         <source>Open the value transform for this dataset</source>
         <translation>Mở phép biến đổi giá trị cho tập dữ liệu này</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
         <source>Open the variables documentation</source>
         <translation>Mở tài liệu biến</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
         <source>Open this workspace to edit its widgets</source>
         <translation>Mở không gian làm việc này để chỉnh sửa các widget</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
         <source>Output</source>
         <translation>Đầu Ra</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
         <source>Output Panel</source>
         <translation>Bảng Điều Khiển Đầu Ra</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
         <source>Paste</source>
         <translation>Dán</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
         <source>Pause</source>
         <translation>Tạm Dừng</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
         <source>Place a mark in the session being recorded</source>
         <translation>Đặt một dấu trong phiên đang được ghi</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
         <source>Play a CSV file as if it were live sensor data</source>
         <translation>Phát tệp CSV như thể đó là dữ liệu cảm biến trực tiếp</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
         <source>Play an MDF4 file as if it were live sensor data (Pro)</source>
         <translation>Phát tệp MDF4 như thể đó là dữ liệu cảm biến trực tiếp (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
         <source>Play every alarm priority sound and walk the annunciator</source>
         <translation>Phát mọi âm thanh ưu tiên cảnh báo và duyệt bộ báo hiệu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
         <source>Plot</source>
         <translation>Biểu Đồ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
         <source>Preferences</source>
         <translation>Tùy Chọn</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
         <source>Previous Workspace</source>
         <translation>Không Gian Làm Việc Trước</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
         <source>Problem Center</source>
         <translation>Trung Tâm Vấn Đề</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
         <source>Process</source>
         <translation>Tiến Trình</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
         <source>Project</source>
         <translation>Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
         <source>Project Editor</source>
         <translation>Trình Soạn Thảo Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
         <source>Project File Mode</source>
         <translation>Chế Độ Tệp Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
         <source>Protobuf</source>
         <translation>Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
         <source>Quick Plot Mode</source>
         <translation>Chế Độ Biểu Đồ Nhanh</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
         <source>Quit</source>
         <translation>Thoát</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
         <source>Rebuild the automatic workspace layout</source>
         <translation>Xây dựng lại bố cục không gian làm việc tự động</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
         <source>Redo</source>
         <translation>Làm Lại</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
         <source>Redo the last undone project edit</source>
         <translation>Làm lại thao tác chỉnh sửa dự án vừa hoàn tác</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
         <source>Remote Dashboard</source>
         <translation>Bảng Điều Khiển từ Xa</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
         <source>Remove Transform</source>
         <translation>Xóa Biến Đổi</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
         <source>Remove every user workspace</source>
         <translation>Xóa mọi không gian làm việc của người dùng</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
         <source>Remove the value transform from this dataset</source>
         <translation>Xóa phép biến đổi giá trị từ tập dữ liệu này</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
         <source>Rename</source>
         <translation>Đổi Tên</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
         <source>Rename this item</source>
         <translation>Đổi tên mục này</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
         <source>Replay</source>
         <translation>Phát Lại</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
         <source>Replay selected session on the dashboard</source>
         <translation>Phát lại phiên đã chọn trên bảng điều khiển</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
         <source>Reset</source>
         <translation>Đặt Lại</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
         <source>Reset Alarms</source>
         <translation>Đặt Lại Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
         <source>Reset to Auto Layout</source>
         <translation>Đặt Lại về Bố Cục Tự Động</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
         <source>Restore</source>
         <translation>Khôi Phục</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
         <source>Restore Backup</source>
         <translation>Khôi Phục Bản Sao Lưu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
         <source>Restore Project</source>
         <translation>Khôi Phục Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
         <source>Restore a recent automatic snapshot of the current project</source>
         <translation>Khôi phục bản sao lưu tự động gần đây của dự án hiện tại</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
         <source>Restore the project file from this session file</source>
         <translation>Khôi phục tệp dự án từ tệp phiên này</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
         <source>Resume</source>
         <translation>Tiếp Tục</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
         <source>Review project, link, and script diagnostics</source>
         <translation>Xem lại chẩn đoán dự án, liên kết và script</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
         <source>Run API commands and script macros interactively</source>
         <translation>Chạy lệnh API và macro script tương tác</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
         <source>Save</source>
         <translation>Lưu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
         <source>Save As</source>
         <translation>Lưu dưới Dạng</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
         <source>Save Project</source>
         <translation>Lưu Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
         <source>Save Project As</source>
         <translation>Lưu Dự Án dưới Dạng</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
         <source>Save as Project</source>
         <translation>Lưu dưới Dạng Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
         <source>Search</source>
         <translation>Tìm Kiếm</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
         <source>Search and run any Serial Studio command</source>
         <translation>Tìm kiếm và chạy bất kỳ lệnh Serial Studio nào</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
         <source>Seed Aliases from Titles</source>
         <translation>Tạo Bí Danh từ Tiêu Đề</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
         <source>Select All</source>
         <translation>Chọn Tất Cả</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
         <source>Select Bluetooth Low Energy communication</source>
         <translation>Chọn kết nối Bluetooth Low Energy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
         <source>Select CAN Bus communication (Pro)</source>
         <translation>Chọn giao tiếp CAN Bus (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
         <source>Select EtherNet/IP communication (Pro)</source>
         <translation>Chọn giao tiếp EtherNet/IP (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
         <source>Select HID device communication (Pro)</source>
         <translation>Chọn giao tiếp thiết bị HID (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
         <source>Select IEC 60870-5-104 communication (Pro)</source>
         <translation>Chọn giao tiếp IEC 60870-5-104 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
         <source>Select MODBUS communication (Pro)</source>
         <translation>Chọn giao tiếp Modbus (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
         <source>Select OPC UA communication (Pro)</source>
         <translation>Chọn giao tiếp OPC UA (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
         <source>Select Serial port (UART) communication</source>
         <translation>Chọn giao tiếp cổng nối tiếp (UART)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
         <source>Select Siemens S7comm communication (Pro)</source>
         <translation>Chọn giao tiếp Siemens S7comm (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
         <source>Select TCP/UDP network communication</source>
         <translation>Chọn giao tiếp mạng TCP/UDP</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
         <source>Select audio input device (Pro)</source>
         <translation>Chọn thiết bị đầu vào âm thanh (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
         <source>Select process pipe communication (Pro)</source>
         <translation>Chọn giao tiếp qua ống tiến trình (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
         <source>Select raw USB communication (Pro)</source>
         <translation>Chọn giao tiếp USB thô (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
         <source>Set a password and lock the Project Editor</source>
         <translation>Đặt mật khẩu và khóa Trình Chỉnh Sửa Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
         <source>Set a password to prevent session deletions</source>
         <translation>Đặt mật khẩu để ngăn xóa phiên</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
         <source>Set up joysticks and bind them to output controls</source>
         <translation>Thiết lập các Joystick và gắn kết chúng với các điều khiển đầu ra</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
         <source>Show</source>
         <translation>Hiển Thị</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
         <source>Show All Hidden Groups</source>
         <translation>Hiển Thị Tất Cả Nhóm Ẩn</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
         <source>Show application info and license details</source>
         <translation>Hiển thị thông tin ứng dụng và chi tiết giấy phép</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
         <source>Show or hide the menu bar</source>
         <translation>Hiển Thị Hoặc Ẩn Thanh Menu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
         <source>Show the whole run of the selected session</source>
         <translation>Hiển thị toàn bộ quá trình của phiên được chọn</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
         <source>Show this dataset as a 2D plot</source>
         <translation>Hiển thị tập dữ liệu này dưới dạng biểu đồ 2D</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
         <source>Show this dataset as a bar or level</source>
         <translation>Hiển thị tập dữ liệu này dưới dạng thanh hoặc mức</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
         <source>Show this dataset as a compass</source>
         <translation>Hiển thị tập dữ liệu này dưới dạng la bàn</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
         <source>Show this dataset as a gauge</source>
         <translation>Hiển thị tập dữ liệu này dưới dạng đồng hồ đo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
         <source>Show this dataset as a waterfall plot</source>
         <translation>Hiển thị tập dữ liệu này dưới dạng biểu đồ thác nước</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
         <source>Show this dataset as an FFT plot</source>
         <translation>Hiển thị tập dữ liệu này dưới dạng biểu đồ FFT</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
         <source>Show this dataset as an analog meter</source>
         <translation>Hiển thị tập dữ liệu này dưới dạng đồng hồ đo analog</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
         <source>Show timestamps in the console</source>
         <translation>Hiển thị dấu thời gian trong bảng điều khiển</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
         <source>Siemens S7</source>
         <translation>Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="386"/>
         <source>Silence Alarms</source>
         <translation>Tắt Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="386"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="387"/>
         <source>Silence every alarm and event sound</source>
         <translation>Tắt mọi âm thanh cảnh báo và sự kiện</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="387"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="388"/>
         <source>Slider</source>
         <translation>Thanh Trượt</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="388"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="389"/>
         <source>Smooth or clean up this dataset's value with a built-in filter</source>
         <translation>Làm sạch hoặc cải thiện giá trị của dataset này bằng bộ lọc tích hợp</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="389"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="390"/>
         <source>Start Menu</source>
         <translation>Menu Khởi Động</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="390"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="391"/>
         <source>Stop Joystick Control</source>
         <translation>Dừng Điều Khiển Joystick</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="391"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="392"/>
         <source>Stop the alarm sound; points stay unacknowledged and a new alarm re-sounds</source>
         <translation>Dừng âm thanh cảnh báo; các điểm vẫn chưa xác nhận và cảnh báo mới sẽ phát lại</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="392"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="393"/>
         <source>Stopwatch</source>
         <translation>Đồng Hồ Bấm Giờ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="393"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="394"/>
         <source>Switch to Console Only mode (no parsing)</source>
         <translation>Chuyển sang chế độ Chỉ Bảng Điều Khiển (không phân tích)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="394"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="395"/>
         <source>Switch to Project File mode (parse via a project)</source>
         <translation>Chuyển sang chế độ Tệp Dự Án (phân tích qua dự án)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="396"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="397"/>
         <source>Table</source>
         <translation>Bảng</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="397"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="398"/>
         <source>Test Alarm Sounds</source>
         <translation>Kiểm Tra Âm Thanh Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="398"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="399"/>
         <source>Text Field</source>
         <translation>Trường Văn Bản</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="399"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="400"/>
         <source>Toggle</source>
         <translation>Công Tắc</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="400"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="401"/>
         <source>Toggle hexadecimal console display</source>
         <translation>Chuyển đổi hiển thị console thập lục phân</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="401"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="402"/>
         <source>Tools</source>
         <translation>Công Cụ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="402"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="403"/>
         <source>Top Level</source>
         <translation>Cấp Cao Nhất</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="403"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="404"/>
         <source>Turn the running Quick Plot session into a project you can edit</source>
         <translation>Chuyển phiên Quick Plot đang chạy thành một dự án mà bạn có thể chỉnh sửa</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="404"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="405"/>
         <source>UART</source>
         <translation>UART</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="405"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="406"/>
         <source>USB</source>
         <translation>USB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="406"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="407"/>
         <source>Undo</source>
         <translation>Hoàn Tác</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="407"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="408"/>
         <source>Undo the last project edit</source>
         <translation>Hoàn tác thao tác chỉnh sửa dự án cuối cùng</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="408"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="409"/>
         <source>Unlock</source>
         <translation>Mở Khóa</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="409"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="410"/>
         <source>Unmute Sounds</source>
         <translation>Bật Tiếng</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="410"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="411"/>
         <source>Variables Help</source>
         <translation>Trợ Giúp Biến</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="411"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="412"/>
         <source>View</source>
         <translation>Xem</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="412"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="413"/>
         <source>View detailed documentation and ask questions on DeepWiki</source>
         <translation>Xem tài liệu chi tiết và đặt câu hỏi trên DeepWiki</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="413"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="414"/>
         <source>Visualizations</source>
         <translation>Trực Quan Hóa</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="414"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="415"/>
         <source>Watch another Serial Studio instance's dashboard over the network</source>
         <translation>Theo dõi bảng điều khiển của một phiên bản Serial Studio khác qua mạng</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="415"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="416"/>
         <source>Waterfall</source>
         <translation>Thác Nước</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="416"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="417"/>
         <source>Web View</source>
         <translation>Khung Xem Web</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="417"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="418"/>
         <source>Window</source>
         <translation>Cửa Sổ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="418"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="419"/>
         <source>Zoom</source>
         <translation>Phóng To/thu Nhỏ</translation>
     </message>
@@ -4939,82 +4971,82 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Phiên</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="142"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="143"/>
         <source>Compare</source>
         <translation>So Sánh</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="153"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="154"/>
         <source>This session file holds no other completed session.</source>
         <translation>Tệp phiên này không chứa bất kỳ phiên hoàn thành nào khác.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="167"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="168"/>
         <source>Alignment</source>
         <translation>Căn Chỉnh</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="182"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="183"/>
         <source>Choose a session and click Compare to line the two up.</source>
         <translation>Chọn một phiên và nhấp So Sánh để căn chỉnh hai phiên với nhau.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="194"/>
         <source>Starts</source>
         <translation>Bắt Đầu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="197"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="198"/>
         <source>Both sessions begin at zero.</source>
         <translation>Cả hai phiên đều bắt đầu từ không.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="206"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="207"/>
         <source>Marks</source>
         <translation>Dấu Hiệu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="233"/>
         <source>Align Marks</source>
         <translation>Căn Chỉnh Dấu Hiệu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="241"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="242"/>
         <source>Offset (s)</source>
         <translation>Offset (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="252"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="253"/>
         <source>Apply</source>
         <translation>Áp Dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="200"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="201"/>
         <source>Align Starts</source>
         <translation>Căn Chỉnh Lúc Bắt Đầu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="102"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="103"/>
         <source>Lay another session of this file over the one you are exploring. Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
         <translation>Đặt một phiên khác của tệp này lên phiên mà bạn đang khám phá. Các tập dữ liệu được ghép nối theo danh tính, sau đó theo tên và đơn vị. Mỗi cặp được vẽ bằng một màu, phiên khác nhạt hơn.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="116"/>
         <source>Other Session</source>
         <translation>Phiên Khác</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="260"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="261"/>
         <source>Aligning by marks needs at least one mark in each session.</source>
         <translation>Căn chỉnh theo dấu cần ít nhất một dấu trong mỗi phiên.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="277"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="278"/>
         <source>Stop Comparing</source>
         <translation>Dừng So Sánh</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="287"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="289"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -5066,209 +5098,209 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
 <context>
     <name>ConnectionSequenceEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="36"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="38"/>
         <source>Connection Sequence</source>
         <translation>Chuỗi Kết Nối</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="67"/>
         <source>Send BREAK</source>
         <translation>Gửi BREAK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="68"/>
         <source>Wait</source>
         <translation>Chờ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="67"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="69"/>
         <source>Set Control Line</source>
         <translation>Đặt Dòng Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="68"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="70"/>
         <source>Send Data</source>
         <translation>Gửi Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="69"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="71"/>
         <source>Expect Reply</source>
         <translation>Chờ Phản Hồi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="70"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="72"/>
         <source>Clear Received Data</source>
         <translation>Xóa Dữ Liệu Nhận Được</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="71"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="73"/>
         <source>Set Baud Rate</source>
         <translation>Đặt Tốc Độ Baud</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="72"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="74"/>
         <source>Set Flow Control</source>
         <translation>Đặt Điều Khiển Luồng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="82"/>
         <source>No Line Ending</source>
         <translation>Không Kết Thúc Dòng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="83"/>
         <source>New Line</source>
         <translation>Dòng Mới</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="82"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="84"/>
         <source>Carriage Return</source>
         <translation>Xuống Dòng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="85"/>
         <source>CR + NL</source>
         <translation>CR + NL</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="290"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="292"/>
         <source>Some devices need a few steps before they start sending data, such as a reset, a wake-up command, or a reply to wait for. These steps run in order every time Serial Studio connects. If one fails, the connection stops and the console says which step failed.</source>
         <translation>Một số thiết bị cần một vài bước trước khi bắt đầu gửi dữ liệu, chẳng hạn như đặt lại, lệnh đánh thức hoặc chờ phản hồi. Các bước này chạy theo thứ tự mỗi khi Serial Studio kết nối. Nếu một bước thất bại, kết nối dừng lại và bảng điều khiển sẽ cho biết bước nào thất bại.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="309"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="311"/>
         <source>Steps</source>
         <translation>Các Bước</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="322"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="324"/>
         <source>Add Step</source>
         <translation>Thêm Bước</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="328"/>
         <source>Append a step at the end of the sequence.</source>
         <translation>Thêm một bước vào cuối chuỗi.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="438"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="440"/>
         <source>Move up.</source>
         <translation>Di chuyển lên.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="458"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="460"/>
         <source>Move down.</source>
         <translation>Di chuyển xuống.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="476"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="478"/>
         <source>Remove this step.</source>
         <translation>Xóa bước này.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="506"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="638"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="790"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="508"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="640"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="792"/>
         <source>ms</source>
         <translation>ms</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="538"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="540"/>
         <source>High</source>
         <translation>Cao</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="538"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="540"/>
         <source>Low</source>
         <translation>Thấp</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="561"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="563"/>
         <source>e.g. 15 15</source>
         <translation>ví dụ 15 15</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="561"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="563"/>
         <source>e.g. AT<byte value="xd"/></source>
         <translation>ví dụ AT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="568"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="570"/>
         <source>Hex</source>
         <translation>Hex</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="614"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="616"/>
         <source>Reply in hex, for example 06</source>
         <translation>Trả lời dưới dạng hex, ví dụ 06</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="615"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="617"/>
         <source>The bytes the device should send back, in hex. Write ?? for a byte that can be anything. To accept more than one reply, separate them with a vertical bar, for example 06 | 15.</source>
         <translation>Các byte mà thiết bị sẽ gửi lại, dưới dạng hex. Viết ?? cho byte bất kỳ. Để chấp nhận nhiều hơn một trả lời, hãy phân tách chúng bằng dấu gạch ngang, ví dụ 06 | 15.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="623"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="625"/>
         <source>wait up to</source>
         <translation>chờ tối đa</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="648"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="650"/>
         <source>Continue If No Reply</source>
         <translation>Tiếp Tục Nếu Không Có Trả Lời</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="649"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="651"/>
         <source>If no matching reply arrives in time, note it in the console and go on to the next step instead of stopping the connection.</source>
         <translation>Nếu không có trả lời phù hợp đến trong thời gian quy định, ghi chú trong bảng điều khiển và chuyển sang bước tiếp theo thay vì dừng kết nối.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="666"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="668"/>
         <source>Throws away anything the device has sent so far.</source>
         <translation>Loại bỏ mọi thứ thiết bị đã gửi cho đến nay.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="693"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="695"/>
         <source>baud until disconnected</source>
         <translation>tốc độ baud cho đến khi ngắt kết nối</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="732"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="734"/>
         <source>No steps. Serial Studio starts reading data as soon as the port opens.</source>
         <translation>Không có bước nào. Serial Studio bắt đầu đọc dữ liệu ngay khi cổng mở.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="748"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="750"/>
         <source>Step %1: %2</source>
         <translation>Bước %1: %2</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="762"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="764"/>
         <source>Time Limit</source>
         <translation>Giới Hạn Thời Gian</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="765"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="767"/>
         <source>All steps must finish within this time, or the connection stops.</source>
         <translation>Tất cả các bước phải hoàn thành trong khoảng thời gian này, nếu không kết nối sẽ dừng lại.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="802"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="803"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="804"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="805"/>
         <source>Discard changes.</source>
         <translation>Hủy các thay đổi.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="815"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="817"/>
         <source>Apply</source>
         <translation>Áp Dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="819"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="821"/>
         <source>Apply the sequence; it runs on the next connection.</source>
         <translation>Áp dụng chuỗi; nó chạy khi kết nối tiếp theo.</translation>
     </message>
@@ -6031,8 +6063,8 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="433"/>
-        <source>Quiet time:</source>
-        <translation>Thời gian im lặng:</translation>
+        <source>Quiet time</source>
+        <translation>Thời Gian Yên Tĩnh</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="449"/>
@@ -6084,13 +6116,13 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="140"/>
-        <source>Response timeout:</source>
-        <translation>Hết thời gian chờ phản hồi:</translation>
+        <source>Response timeout</source>
+        <translation>Hết Thời Gian Chờ Phản Hồi</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="160"/>
-        <source>Quiet time:</source>
-        <translation>Thời gian im lặng:</translation>
+        <source>Quiet time</source>
+        <translation>Thời Gian Yên Tĩnh</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="178"/>
@@ -6182,8 +6214,8 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="135"/>
-        <source>Each rule colours a word wherever it appears in the console. Only the display changes: copied text and the console log stay as received. Where two rules overlap, the one higher in the list wins.</source>
-        <translation>Mỗi quy tắc tô màu một từ ở bất kỳ nơi nào nó xuất hiện trong bảng điều khiển. Chỉ hiển thị thay đổi: văn bản được sao chép và nhật ký bảng điều khiển vẫn như đã nhận. Khi hai quy tắc trùng nhau, quy tắc ở vị trí cao hơn trong danh sách sẽ thắng.</translation>
+        <source>Each rule colors a word wherever it appears in the console. Only the display changes: copied text and the console log stay as received. Where two rules overlap, the one higher in the list wins.</source>
+        <translation>Mỗi quy tắc tô màu một từ ở bất kỳ nơi nào nó xuất hiện trong bảng điều khiển. Chỉ hiển thị thay đổi: văn bản được sao chép và nhật ký bảng điều khiển vẫn giữ nguyên như nhận được. Khi hai quy tắc trùng nhau, quy tắc ở vị trí cao hơn trong danh sách sẽ thắng.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="151"/>
@@ -6237,8 +6269,8 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="367"/>
-        <source>No rules yet. Add one and type the word to colour.</source>
-        <translation>Chưa có quy tắc nào. Thêm một quy tắc và nhập từ để tô màu.</translation>
+        <source>No rules yet. Add one and type the word to color.</source>
+        <translation>Chưa có quy tắc nào. Thêm một quy tắc và nhập từ cần tô màu.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="378"/>
@@ -6336,8 +6368,8 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="267"/>
-        <source>Pin name</source>
-        <translation>Tên ghim</translation>
+        <source>Pin name…</source>
+        <translation>Tên chân kết nối…</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="291"/>
@@ -6378,240 +6410,240 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
 <context>
     <name>ConstantsLibraryDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="44"/>
         <source>Insert Constant</source>
         <translation>Chèn Hằng Số</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="130"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="132"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="134"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="67"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="68"/>
         <source>Fundamental</source>
         <translation>Cơ Bản</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="63"/>
         <source>Speed of light in vacuum</source>
         <translation>Tốc độ ánh sáng trong chân không</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="64"/>
         <source>Planck constant</source>
         <translation>Hằng số Planck</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="65"/>
         <source>Elementary charge</source>
         <translation>Điện tích nguyên tố</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="133"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="66"/>
         <source>Avogadro constant</source>
         <translation>Hằng số Avogadro</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="134"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="67"/>
         <source>Boltzmann constant</source>
         <translation>Hằng số Boltzmann</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="68"/>
         <source>Stefan-Boltzmann constant</source>
         <translation>Hằng số Stefan-Boltzmann</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="137"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="70"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="71"/>
         <source>Mechanics</source>
         <translation>Cơ Học</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="70"/>
         <source>Standard gravity</source>
         <translation>Gia tốc trọng trường chuẩn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="71"/>
         <source>Gravitational constant</source>
         <translation>Hằng số hấp dẫn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="140"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="73"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="74"/>
         <source>Pressure</source>
         <translation>Áp Suất</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="73"/>
         <source>Standard atmosphere</source>
         <translation>Áp suất khí quyển chuẩn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="74"/>
         <source>Sea-level barometric pressure</source>
         <translation>Áp suất khí quyển mực nước biển</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="143"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="144"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="76"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="78"/>
         <source>Temperature</source>
         <translation>Nhiệt Độ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="76"/>
         <source>Absolute zero (Celsius)</source>
         <translation>Độ không tuyệt đối (Celsius)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="144"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="77"/>
         <source>Water freezing point</source>
         <translation>Điểm đóng băng của nước</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="78"/>
         <source>Water boiling point (1 atm)</source>
         <translation>Điểm sôi của nước (1 atm)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="147"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="148"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="149"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="150"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="151"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="152"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="82"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="84"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="86"/>
         <source>Gases &amp; Fluids</source>
         <translation>Khí &amp; Chất Lỏng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="80"/>
         <source>Universal gas constant</source>
         <translation>Hằng số khí lý tưởng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="81"/>
         <source>Specific gas constant (dry air)</source>
         <translation>Hằng số khí riêng (không khí khô)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="82"/>
         <source>Specific gas constant (water vapor)</source>
         <translation>Hằng số khí riêng (hơi nước)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="83"/>
         <source>Air density (sea level, 15°C)</source>
         <translation>Khối lượng riêng không khí (mực nước biển, 15°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="151"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="84"/>
         <source>Water density (4°C)</source>
         <translation>Khối lượng riêng nước (4°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="85"/>
         <source>Speed of sound in air (20°C)</source>
         <translation>Tốc độ âm thanh trong không khí (20°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="86"/>
         <source>Heat capacity ratio (dry air)</source>
         <translation>Tỷ số nhiệt dung (không khí khô)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="155"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="88"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="89"/>
         <source>Electromagnetism</source>
         <translation>Điện Từ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="155"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="88"/>
         <source>Vacuum permittivity</source>
         <translation>Hằng số điện môi chân không</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="89"/>
         <source>Vacuum permeability</source>
         <translation>Độ từ th투chân không</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="158"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="159"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="92"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="93"/>
         <source>Math</source>
         <translation>Toán Học</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="158"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="91"/>
         <source>Pi</source>
         <translation>Pi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="92"/>
         <source>Euler's number</source>
         <translation>Số Euler</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="93"/>
         <source>Golden ratio</source>
         <translation>Tỷ lệ vàng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="195"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="122"/>
         <source>Physics Constants</source>
         <translation>Hằng Số Vật Lý</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
         <source>SI-unit preset values. Click a row to insert it into %1.</source>
         <translation>Giá trị đơn vị SI định sẵn. Nhấp vào một hàng để chèn vào %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="214"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
         <source>Search…</source>
         <translation>Tìm Kiếm…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
         <source>Symbol</source>
         <translation>Ký Hiệu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="161"/>
         <source>Name</source>
         <translation>Tên</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="235"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="162"/>
         <source>Value</source>
         <translation>Giá Trị</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="163"/>
         <source>Category</source>
         <translation>Danh Mục</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="272"/>
         <source>No constants match.</source>
         <translation>Không có hằng số nào khớp.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="366"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="294"/>
         <source>%1 constants</source>
         <translation>%1 hằng số</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="367"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="295"/>
         <source>%1 of %2 constants</source>
         <translation>%1 trong số %2 hằng số</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="371"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="299"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -6647,52 +6679,62 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
 <context>
     <name>CrashRecovery</name>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="33"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="34"/>
         <source>Recovery Options</source>
         <translation>Tùy Chọn Khôi Phục</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="59"/>
-        <source>Serial Studio has closed unexpectedly several times in a row.</source>
-        <translation>Serial Studio đã đóng bất ngờ nhiều lần liên tiếp.</translation>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="76"/>
+        <source>Serial Studio keeps crashing</source>
+        <translation>Serial Studio liên tục bị sự cố</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="84"/>
-        <source>Consecutive crashes: %1</source>
-        <translation>Số lần sự cố liên tiếp: %1</translation>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="87"/>
+        <source>It has closed unexpectedly %1 times in a row. Pick a fix; Serial Studio quits after applying it so the next launch starts clean.</source>
+        <translation>Nó đã đóng bất ngờ %1 lần liên tiếp. Chọn một cách khắc phục; Serial Studio sẽ thoát sau khi áp dụng để lần khởi động tiếp theo bắt đầu sạch sẽ.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="92"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="104"/>
+        <source>Reset the Rendering Backend</source>
+        <translation>Đặt Lại Backend Kết Xuất</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="105"/>
+        <source>Go back to the default graphics backend.</source>
+        <translation>Quay lại backend đồ họa mặc định.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="113"/>
+        <source>Skip the Last Project</source>
+        <translation>Bỏ Qua Dự Án Cuối Cùng</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="114"/>
+        <source>Start without reopening the project that was loaded.</source>
+        <translation>Khởi động mà không mở lại dự án đã được tải.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="124"/>
+        <source>Reset All Preferences</source>
+        <translation>Đặt Lại Tất Cả Tùy Chọn</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="125"/>
+        <source>Return every setting to its default. Your license stays activated.</source>
+        <translation>Trả mọi cài đặt về mặc định. Giấy phép của bạn vẫn được kích hoạt.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="156"/>
         <source>Last reported stage: %1</source>
         <translation>Giai đoạn báo cáo cuối cùng: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="100"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="165"/>
         <source>Detected at: %1</source>
         <translation>Phát hiện tại: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="115"/>
-        <source>Pick a recovery action. Serial Studio will quit after applying it so the next launch starts clean.</source>
-        <translation>Chọn một hành động khôi phục. Serial Studio sẽ thoát sau khi áp dụng để lần khởi động tiếp theo bắt đầu sạch.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="129"/>
-        <source>Reset Rendering Backend to Default</source>
-        <translation>Đặt Lại Backend Kết Xuất Về Mặc Định</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="137"/>
-        <source>Skip Restoring the Last Opened Project</source>
-        <translation>Bỏ Qua Khôi Phục Dự Án Đã Mở Gần Nhất</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="144"/>
-        <source>Reset all Preferences</source>
-        <translation>Đặt Lại Tất Cả Tùy Chọn</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="162"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="184"/>
         <source>Continue Anyway</source>
         <translation>Tiếp Tục Dù Sao</translation>
     </message>
@@ -6713,67 +6755,67 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Xem Trước Tệp DBC</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="71"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="62"/>
         <source>DBC File: %1</source>
         <translation>Tệp DBC: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="79"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="70"/>
         <source>Review the CAN messages and signals to import into a new Serial Studio project.</source>
         <translation>Xem lại các thông điệp CAN và tín hiệu để nhập vào dự án Serial Studio mới.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="87"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="78"/>
         <source>Messages</source>
         <translation>Thông Điệp</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="121"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="112"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="122"/>
         <source>Message Name</source>
         <translation>Tên Thông Điệp</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="128"/>
         <source>CAN ID</source>
         <translation>ID CAN</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="144"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="135"/>
         <source>Signals</source>
         <translation>Tín Hiệu</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="225"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="216"/>
         <source>No messages found in DBC file.</source>
         <translation>Không tìm thấy thông điệp nào trong tệp DBC.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="243"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="235"/>
         <source>Total: %1 messages, %2 signals</source>
         <translation>Tổng: %1 tin nhắn, %2 tín hiệu</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="252"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="244"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="264"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="256"/>
         <source>Add to Project</source>
         <translation>Thêm vào Dự Án</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="269"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="261"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>Thêm nguồn, nhóm, bảng và không gian làm việc đã tạo vào dự án đang mở, thay vì tạo tệp mới</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="282"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="274"/>
         <source>Create Project</source>
         <translation>Tạo Dự Án</translation>
     </message>
@@ -6986,8 +7028,8 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
     <name>DataModel::ControlScriptEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/ControlScriptEditor.cpp" line="157"/>
-        <source>Select Javascript file to import</source>
-        <translation>Chọn tệp Javascript để nhập</translation>
+        <source>Select JavaScript file to import</source>
+        <translation>Chọn tệp JavaScript để nhập</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/ControlScriptEditor.cpp" line="212"/>
@@ -7288,6 +7330,75 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Định Dạng Lựa Chọn	ctrl+i</translation>
     </message>
     <message>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="765"/>
+        <source>#
+# An arithmetic expression evaluated once per sample. No function,
+# no statements: the value of the expression is the new reading.
+# Lines starting with # are comments.
+#
+# Inputs:
+#    v     this sample's raw value
+#    t     seconds since the frame stream started
+#    dt    seconds since the previous sample
+#    n     sample index, starting at 0
+#    pi, e, nan, inf
+#
+# Other datasets of the same source by Script Alias, or by
+# dataset id in braces, plus history up to 256 samples back:
+#    v * shunt_current            by alias
+#    v * {12}                     by dataset id
+#    v - sample(shunt_current, 1) one sample ago
+#
+# Variables are readable (never writable):
+#    v * table(calibration, scale)
+#
+# Operators: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
+# Functions: abs floor ceil round sqrt cbrt exp log log10 log2
+#            sin cos tan asin acos atan sinh cosh tanh deg rad
+#            min max pow atan2 hypot clamp lerp
+#
+# Examples:
+#    v * 0.01 + 273.15            scale and offset
+#    clamp(v, 0, 100)             limit to a range
+#    v &gt; 50 ? 50 : v              conditional
+#
+v
+</source>
+        <translation>#
+# Một biểu thức số học được đánh giá một lần cho mỗi mẫu. Không có hàm,
+# không có câu lệnh: giá trị của biểu thức là bản đọc mới.
+# Các dòng bắt đầu bằng # là nhận xét.
+#
+# Đầu vào:
+#    v     giá trị thô của mẫu này
+#    t     giây kể từ khi luồng frame bắt đầu
+#    dt    giây kể từ mẫu trước đó
+#    n     chỉ số mẫu, bắt đầu từ 0
+#    pi, e, nan, inf
+#
+# Các tập dữ liệu khác của cùng một nguồn theo Script Alias, hoặc theo
+# id tập dữ liệu trong dấu ngoặc nhọn, cộng với lịch sử lên tới 256 mẫu trước:
+#    v * shunt_current            theo alias
+#    v * {12}                     theo id tập dữ liệu
+#    v - sample(shunt_current, 1) một mẫu trước đó
+#
+# Các biến có thể đọc được (không bao giờ có thể ghi):
+#    v * table(calibration, scale)
+#
+# Toán tử: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
+# Hàm: abs floor ceil round sqrt cbrt exp log log10 log2
+#      sin cos tan asin acos atan sinh cosh tanh deg rad
+#      min max pow atan2 hypot clamp lerp
+#
+# Ví dụ:
+#    v * 0.01 + 273.15            tỷ lệ và độ lệch
+#    clamp(v, 0, 100)             giới hạn trong một phạm vi
+#    v &gt; 50 ? 50 : v              điều kiện
+#
+v
+</translation>
+    </message>
+    <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="799"/>
         <source>--
 -- Define a transform(value) function that receives the live
@@ -7444,75 +7555,6 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="670"/>
         <source>Open JavaScript Library</source>
         <translation>Mở Thư Viện Javascript</translation>
-    </message>
-    <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="765"/>
-        <source>#
-# An arithmetic expression evaluated once per sample. No function,
-# no statements: the value of the expression is the new reading.
-# Lines starting with # are comments.
-#
-# Inputs:
-#    v     this sample's raw value
-#    t     seconds since the frame stream started
-#    dt    seconds since the previous sample
-#    n     sample index, starting at 0
-#    pi, e, nan, inf
-#
-# Other datasets of the same source by Script Alias, or by
-# dataset id in braces, plus history up to 256 samples back:
-#    v * shunt_current            by alias
-#    v * {12}                     by dataset id
-#    v - sample(shunt_current, 1) one sample ago
-#
-# Data-table registers are readable (never writable):
-#    v * table(calibration, scale)
-#
-# Operators: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
-# Functions: abs floor ceil round sqrt cbrt exp log log10 log2
-#            sin cos tan asin acos atan sinh cosh tanh deg rad
-#            min max pow atan2 hypot clamp lerp
-#
-# Examples:
-#    v * 0.01 + 273.15            scale and offset
-#    clamp(v, 0, 100)             limit to a range
-#    v &gt; 50 ? 50 : v              conditional
-#
-v
-</source>
-        <translation>#
-# Biểu thức số học được tính toán một lần cho mỗi mẫu. Không có hàm,
-# không có câu lệnh: giá trị của biểu thức là giá trị đọc mới.
-# Các dòng bắt đầu bằng # là chú thích.
-#
-# Đầu vào:
-#    v     giá trị thô của mẫu này
-#    t     giây kể từ khi luồng frame bắt đầu
-#    dt    giây kể từ mẫu trước đó
-#    n     chỉ số mẫu, bắt đầu từ 0
-#    pi, e, nan, inf
-#
-# Các dataset khác của cùng nguồn theo Script Alias, hoặc theo
-# id dataset trong dấu ngoặc nhọn, cộng với lịch sử lên đến 256 mẫu trước:
-#    v * shunt_current            theo alias
-#    v * {12}                     theo id dataset
-#    v - sample(shunt_current, 1) một mẫu trước đó
-#
-# Các thanh ghi bảng dữ liệu có thể đọc (không bao giờ ghi):
-#    v * table(calibration, scale)
-#
-# Toán tử: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! và a ? b : c
-# Hàm: abs floor ceil round sqrt cbrt exp log log10 log2
-#      sin cos tan asin acos atan sinh cosh tanh deg rad
-#      min max pow atan2 hypot clamp lerp
-#
-# Ví dụ:
-#    v * 0.01 + 273.15            tỷ lệ và độ lệch
-#    clamp(v, 0, 100)             giới hạn trong khoảng
-#    v &gt; 50 ? 50 : v              điều kiện
-#
-v
-</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="976"/>
@@ -7705,8 +7747,8 @@ Mọi thay đổi chưa lưu sẽ bị mất. Tiếp tục?</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/JsCodeEditor.cpp" line="270"/>
-        <source>Select Javascript file to import</source>
-        <translation>Chọn tệp Javascript để nhập</translation>
+        <source>Select JavaScript file to import</source>
+        <translation>Chọn tệp JavaScript để nhập</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/JsCodeEditor.cpp" line="297"/>
@@ -7895,8 +7937,8 @@ Mọi thay đổi chưa lưu sẽ bị mất. Tiếp tục?</translation>
     <name>DataModel::OutputCodeEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/OutputCodeEditor.cpp" line="234"/>
-        <source>Select Javascript file to import</source>
-        <translation>Chọn tệp Javascript để nhập</translation>
+        <source>Select JavaScript file to import</source>
+        <translation>Chọn tệp JavaScript để nhập</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/OutputCodeEditor.cpp" line="416"/>
@@ -7950,8 +7992,8 @@ Mọi thay đổi chưa lưu sẽ bị mất. Tiếp tục?</translation>
     <name>DataModel::PainterCodeEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/PainterCodeEditor.cpp" line="217"/>
-        <source>Select Javascript file to import</source>
-        <translation>Chọn tệp Javascript để nhập</translation>
+        <source>Select JavaScript file to import</source>
+        <translation>Chọn tệp JavaScript để nhập</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/PainterCodeEditor.cpp" line="297"/>
@@ -9009,27 +9051,27 @@ Thêm %4 dataset sử dụng giá trị mặc định của mẫu?</translation>
         <translation>Thay Đổi Âm Thanh Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1082"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1084"/>
         <source>Edit Control Loop</source>
         <translation>Chỉnh Sửa Vòng Lặp Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1223"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1225"/>
         <source>Toggle Joystick Control on Connect</source>
         <translation>Bật Điều Khiển Joystick khi Kết Nối</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1239"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1241"/>
         <source>Toggle Compact Session Storage</source>
         <translation>Bật/tắt Lưu Trữ Phiên Gọn Nhẹ</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1255"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1257"/>
         <source>Toggle 32-Bit Session Samples</source>
         <translation>Bật/tắt Mẫu Phiên 32-Bit</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1288"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1290"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -9048,82 +9090,82 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
         <translation>Thay Đổi Đích Influxdb</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1066"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1068"/>
         <source>Change Project Title</source>
         <translation>Thay Đổi Tiêu Đề Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1101"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1103"/>
         <source>Edit Shared Library</source>
         <translation>Chỉnh Sửa Thư Viện Dùng Chung</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1118"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1120"/>
         <source>Edit JavaScript Library</source>
         <translation>Chỉnh Sửa Thư Viện Javascript</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1134"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1136"/>
         <source>Change Point Count</source>
         <translation>Thay Đổi Số Lượng Điểm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1152"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1154"/>
         <source>Change Plot Time Range</source>
         <translation>Thay Đổi Phạm Vi Thời Gian Biểu Đồ</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1174"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1176"/>
         <source>Toggle Freeze</source>
         <translation>Bật/tắt Đóng Băng</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1189"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1191"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>Bật/tắt Biến Đổi theo Thay Đổi</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1206"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1208"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>Bật/tắt Thực Thi Lua Nhanh</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1289"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>Bật Thực Thi Lua Nhanh?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1294"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1296"/>
         <source>Fast Lua Execution</source>
         <translation>Thực Thi Lua Nhanh</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1323"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1325"/>
         <source>Change Frame Start Sequence</source>
         <translation>Thay Đổi Chuỗi Bắt Đầu Khung</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1342"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1344"/>
         <source>Change Frame End Sequence</source>
         <translation>Thay Đổi Chuỗi Kết Thúc Khung</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1361"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1363"/>
         <source>Change Checksum</source>
         <translation>Thay Đổi Checksum</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1380"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1382"/>
         <source>Change Frame Detection</source>
         <translation>Thay Đổi Phát Hiện Khung</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1399"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1401"/>
         <source>Change Decoder</source>
         <translation>Thay Đổi Bộ Giải Mã</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1418"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1420"/>
         <source>Toggle Hex Delimiters</source>
         <translation>Bật/tắt Dấu Phân Cách Hex</translation>
     </message>
@@ -9133,12 +9175,12 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
         <translation>Tệp Dự Án Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="888"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="890"/>
         <source>Untitled Project</source>
         <translation>Dự Án Chưa Đặt Tên</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="909"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="911"/>
         <source>Device A</source>
         <translation>Thiết Bị A</translation>
     </message>
@@ -9439,43 +9481,43 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
     <name>DataTablesView</name>
     <message>
         <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="35"/>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="201"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="196"/>
         <source>Variables</source>
         <translation>Biến</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="164"/>
         <source>Add Folder</source>
         <translation>Thêm Thư Mục</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="165"/>
         <source>Add a top-level folder</source>
         <translation>Thêm thư mục cấp cao nhất</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="175"/>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="172"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="173"/>
         <source>Add Variables Table</source>
         <translation>Thêm Bảng Biến</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="294"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="289"/>
         <source>No Variables tables.</source>
         <translation>Không có bảng Biến.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="182"/>
         <source>Help</source>
         <translation>Trợ Giúp</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="191"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="186"/>
         <source>Open help documentation for variables</source>
         <translation>Mở tài liệu trợ giúp về biến</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="200"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="195"/>
         <source>Title</source>
         <translation>Tiêu Đề</translation>
     </message>
@@ -9534,67 +9576,67 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
 <context>
     <name>DatasetFilterEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="40"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="42"/>
         <source>Filter: %1</source>
         <translation>Bộ Lọc: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="41"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="43"/>
         <source>Filter</source>
         <translation>Bộ Lọc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="98"/>
         <source>A filter cleans up this dataset's value after its transform runs, so the dashboard, the alarms and the exports all see the filtered value. Pick one on the left and set it up on the right. Frequencies are in hertz: Serial Studio measures how fast the value arrives and tunes the filter to match.</source>
         <translation>Bộ lọc làm sạch giá trị của dataset này sau khi transform chạy, vì vậy dashboard, cảnh báo và xuất khẩu đều thấy giá trị đã lọc. Chọn một bên trái và thiết lập nó bên phải. Tần số tính bằng hertz: Serial Studio đo tốc độ giá trị đến và điều chỉnh bộ lọc để phù hợp.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="116"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="118"/>
         <source>Filters</source>
         <translation>Bộ Lọc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="144"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="146"/>
         <source>No Filter</source>
         <translation>Không Có Bộ Lọc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="195"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="197"/>
         <source>Setup</source>
         <translation>Thiết Lập</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="283"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="285"/>
         <source>This dataset has no filter, so its value passes through unchanged. Pick a filter to see how it works and how to tune it.</source>
         <translation>Dataset này không có bộ lọc, vì vậy giá trị của nó đi qua không thay đổi. Chọn một bộ lọc để xem cách nó hoạt động và cách điều chỉnh nó.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="287"/>
         <source>Dataset filters are not part of this build of Serial Studio.</source>
         <translation>Bộ lọc dataset không phải là một phần của bản dựng Serial Studio này.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="327"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="329"/>
         <source>Discard changes.</source>
         <translation>Hủy các thay đổi.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="338"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="340"/>
         <source>Apply</source>
         <translation>Áp Dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="346"/>
         <source>Filter this dataset with these settings.</source>
         <translation>Lọc tập dữ liệu này với các cài đặt này.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="347"/>
         <source>Remove the filter from this dataset.</source>
         <translation>Xóa bộ lọc khỏi tập dữ liệu này.</translation>
     </message>
@@ -10084,157 +10126,152 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
         <translation>Đây là tập dữ liệu được tính toán: phép biến đổi của nó tính toán giá trị, vì vậy nó không đọc vị trí trong frame. Tập dữ liệu trở thành được tính toán khi phép biến đổi của nó không sử dụng giá trị đến.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="145"/>
-        <source>Plots</source>
-        <translation>Biểu Đồ</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="159"/>
         <source>Plot</source>
         <translation>Biểu Đồ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="161"/>
         <source>Show or hide a plot of this value over time.</source>
         <translation>Hiển thị hoặc ẩn biểu đồ giá trị này theo thời gian.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="170"/>
         <source>Show or hide a plot of the signal's frequencies.</source>
         <translation>Hiển thị hoặc ẩn biểu đồ tần số của tín hiệu.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="179"/>
         <source>Show or hide a scrolling picture of the frequencies over time. Uses the FFT settings.</source>
         <translation>Hiển thị hoặc ẩn hình ảnh cuộn của tần số theo thời gian. Sử dụng cài đặt FFT.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="200"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="188"/>
         <source>Show or hide a bar for this value.</source>
         <translation>Hiển thị hoặc ẩn thanh cho giá trị này.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="213"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="198"/>
         <source>Show or hide a round gauge for this value.</source>
         <translation>Hiển thị hoặc ẩn đồng hồ đo tròn cho giá trị này.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="225"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="208"/>
         <source>Show or hide a compass for a direction value.</source>
         <translation>Hiển thị hoặc ẩn la bàn cho giá trị hướng.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="237"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="218"/>
         <source>Show or hide a half-circle meter for this value.</source>
         <translation>Hiển thị hoặc ẩn đồng hồ đo nửa vòng cho giá trị này.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="265"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="242"/>
         <source>Color ranges of the value, such as normal, warning and critical, and choose which ones raise alarms. Available for Bar, Gauge, Meter, LED, and Bar Panel datasets.</source>
         <translation>Dải giá trị có màu, chẳng hạn như bình thường, cảnh báo và nguy hiểm, và chọn những dải nào kích hoạt báo động. Có sẵn cho các tập dữ liệu Bar, Gauge, Meter, LED và Bar Panel.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="247"/>
+        <source>Frequency Markers</source>
+        <translation>Điểm Đánh Dấu Tần Số</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="252"/>
         <source>Mark named frequencies or ranges on the FFT plot and waterfall, with optional warning and alarm levels.</source>
         <translation>Ghim các tần số hoặc dải tần được gắn nhãn trên biểu đồ FFT và thác nước, với mức cảnh báo và báo động tùy chọn.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="256"/>
         <source>Labels</source>
         <translation>Nhãn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="290"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="261"/>
         <source>Show words instead of numbers, such as Running for 1. Plots and alarms keep the number.</source>
         <translation>Hiển thị từ thay vì số, chẳng hạn như Running cho 1. Biểu đồ và báo động giữ nguyên số.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="301"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="270"/>
         <source>Calibrate, filter, or convert the value with a short formula or script.</source>
         <translation>Hiệu chuẩn, lọc hoặc chuyển đổi giá trị bằng công thức hoặc tập lệnh ngắn.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="274"/>
         <source>Filter</source>
         <translation>Bộ Lọc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="314"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="281"/>
         <source>Smooth the value or remove noise with a built-in filter, such as a low-pass, a median or a Kalman filter. Runs after the transform.</source>
         <translation>Làm mịn giá trị hoặc loại bỏ nhiễu bằng bộ lọc tích hợp, chẳng hạn như bộ lọc thông thấp, trung vị hoặc bộ lọc Kalman. Chạy sau phép biến đổi.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="334"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="136"/>
         <source>Make a copy of this dataset with the same settings.</source>
         <translation>Tạo bản sao của dataset này với cùng cài đặt.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="342"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="143"/>
         <source>Remove this dataset from the group.</source>
         <translation>Xóa dataset này khỏi nhóm.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="162"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="150"/>
+        <source>Show on the Dashboard As</source>
+        <translation>Hiển thị trên Bảng Điều Khiển Dưới Dạng</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="168"/>
         <source>FFT Plot</source>
         <translation>Biểu Đồ FFT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="173"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="177"/>
         <source>Waterfall</source>
         <translation>Thác Nước</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="191"/>
-        <source>Widgets</source>
-        <translation>Widget</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="186"/>
         <source>Bar</source>
         <translation>Thanh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="208"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="196"/>
         <source>Gauge</source>
         <translation>Đồng Hồ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="221"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="206"/>
         <source>Compass</source>
         <translation>La Bàn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="232"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="216"/>
         <source>Meter</source>
         <translation>Đồng Hồ Đo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="273"/>
-        <source>Freq. Markers</source>
-        <translation>Điểm Đánh Dấu Tần Số</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="231"/>
         <source>Behavior</source>
         <translation>Hành Vi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="260"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="237"/>
         <source>Alarm Bands</source>
         <translation>Dải Báo Động</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="297"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="266"/>
         <source>Transform</source>
         <translation>Biến Đổi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="329"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="132"/>
         <source>Duplicate</source>
         <translation>Nhân Bản</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="339"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="141"/>
         <source>Delete</source>
         <translation>Xóa</translation>
     </message>
@@ -10303,23 +10340,23 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="146"/>
-        <source>Type:</source>
-        <translation>Loại:</translation>
+        <source>Type</source>
+        <translation>Loại</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="159"/>
-        <source>Author:</source>
-        <translation>Tác Giả:</translation>
+        <source>Author</source>
+        <translation>Tác Giả</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="171"/>
-        <source>Version:</source>
-        <translation>Phiên Bản:</translation>
+        <source>Version</source>
+        <translation>Phiên Bản</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="183"/>
-        <source>License:</source>
-        <translation>Giấy Phép:</translation>
+        <source>License</source>
+        <translation>Giấy Phép</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="244"/>
@@ -10456,37 +10493,58 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
 <context>
     <name>Donate</name>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="37"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="38"/>
         <source>Support Serial Studio</source>
         <translation>Hỗ Trợ Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="92"/>
-        <source>Support the development of %1!</source>
-        <translation>Hỗ trợ phát triển %1!</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="124"/>
+        <source>Keep Serial Studio moving</source>
+        <translation>Giữ Serial Studio hoạt động</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="103"/>
-        <source>Serial Studio is free and open-source software supported by volunteers. Consider donating or getting a Pro license to support its development.</source>
-        <translation>Serial Studio là phần mềm miễn phí và mã nguồn mở được hỗ trợ bởi các tình nguyện viên. Hãy cân nhắc quyên góp hoặc mua giấy phép Pro để hỗ trợ phát triển của nó.</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="136"/>
+        <source>Serial Studio is free and open source. These are the ways to help it along.</source>
+        <translation>Serial Studio miễn phí và mã nguồn mở. Đây là những cách để giúp nó phát triển.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="116"/>
-        <source>You can also support this project by sharing it, reporting bugs and proposing new features!</source>
-        <translation>Bạn cũng có thể hỗ trợ dự án này bằng cách chia sẻ, báo cáo lỗi và đề xuất tính năng mới!</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="145"/>
+        <source>Funds development and unlocks every feature.</source>
+        <translation>Tài trợ phát triển và mở khóa mọi tính năng.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="130"/>
-        <source>Close</source>
-        <translation>Đóng</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="150"/>
+        <source>Any amount, through PayPal.</source>
+        <translation>Bất kỳ số tiền nào, thông qua PayPal.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="141"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="154"/>
+        <source>Spread the word</source>
+        <translation>Chia sẻ thông tin</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="155"/>
+        <source>Share the project, report bugs and propose features.</source>
+        <translation>Chia sẻ dự án, báo cáo lỗi và đề xuất tính năng.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="185"/>
+        <source>Donate with PayPal</source>
+        <translation>Tài trợ với PayPal</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="196"/>
+        <source>Not Now</source>
+        <translation>Không Phải Bây Giờ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="149"/>
         <source>Donate</source>
         <translation>Quyên Góp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="156"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="144"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="166"/>
         <source>Get Serial Studio Pro</source>
         <translation>Mua Serial Studio Pro</translation>
     </message>
@@ -10786,7 +10844,7 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
         <translation>...và %1 giá trị đã thay đổi khác.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="315"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="316"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -12393,99 +12451,95 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
         <translation>Thẻ Ethernet/IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="68"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="57"/>
         <source>Name tags exactly as the controller does, for example MotorSpeed or Program:MainProgram.Counter. Leave the element index empty for a scalar tag.</source>
         <translation>Đặt tên thẻ chính xác như bộ điều khiển, ví dụ MotorSpeed hoặc Program:MainProgram.Counter. Để trống chỉ mục phần tử cho thẻ vô hướng.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="65"/>
         <source>Add New Tag</source>
         <translation>Thêm Tag Mới</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="100"/>
-        <source>Name:</source>
-        <translation>Tên:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="109"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="98"/>
         <source>Channel name</source>
         <translation>Tên kênh</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="113"/>
-        <source>Tag:</source>
-        <translation>Tag:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="123"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="112"/>
         <source>Controller tag name</source>
         <translation>Tên tag của bộ điều khiển</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="128"/>
-        <source>Type:</source>
-        <translation>Loại:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="151"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="140"/>
         <source>Element</source>
         <translation>Phần Tử</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="158"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="147"/>
         <source>Add Tag</source>
         <translation>Thêm Tag</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="171"/>
         <source>Configured Tags</source>
         <translation>Các Tag Đã Cấu Hình</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="216"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="205"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="223"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="102"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="212"/>
         <source>Tag</source>
         <translation>Thẻ</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="231"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="88"/>
+        <source>Name</source>
+        <translation>Tên</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="116"/>
+        <source>Type</source>
+        <translation>Loại</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="220"/>
         <source>Action</source>
         <translation>Hành Động</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="280"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="269"/>
         <source>Remove</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="293"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="282"/>
         <source>No tags configured.
 Add controller tags above to poll them.</source>
         <translation>Chưa cấu hình thẻ nào.
 Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="311"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="301"/>
         <source>Total tags: %1</source>
         <translation>Tổng số thẻ: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="317"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="307"/>
         <source>Generate Project</source>
         <translation>Tạo Dự Án</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="325"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="315"/>
         <source>Clear All</source>
         <translation>Xóa Tất Cả</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="333"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="323"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -12493,7 +12547,7 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
 <context>
     <name>EthernetIp</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="49"/>
         <source>Gateway</source>
         <translation>Gateway</translation>
     </message>
@@ -12503,7 +12557,7 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <translation>Địa Chỉ IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="77"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="76"/>
         <source>CIP Path</source>
         <translation>Đường Dẫn CIP</translation>
     </message>
@@ -12513,7 +12567,7 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <translation>1,0</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="103"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="102"/>
         <source>Controller</source>
         <translation>Bộ Điều Khiển</translation>
     </message>
@@ -12562,101 +12616,101 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
     <name>ExamplesBrowser</name>
     <message>
         <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="35"/>
-        <source>Examples Browser</source>
-        <translation>Trình Duyệt Ví Dụ</translation>
+        <source>Examples</source>
+        <translation>Ví Dụ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="92"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="94"/>
         <source>Search in Examples…</source>
         <translation>Tìm Kiếm trong Ví Dụ…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="121"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="125"/>
         <source>Back</source>
         <translation>Quay Lại</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="153"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="156"/>
         <source>Pro</source>
         <translation>Pro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="174"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="178"/>
         <source>Download &amp;&amp; Open</source>
         <translation>Tải Xuống &amp;&amp; Mở</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="189"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="194"/>
         <source>View on GitHub</source>
         <translation>Xem trên GitHub</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="246"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="251"/>
         <source>Fetching examples…</source>
         <translation>Đang tải ví dụ…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="569"/>
-        <source>Loading...</source>
-        <translation>Đang Tải...</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="572"/>
+        <source>Loading…</source>
+        <translation>Đang Tải…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="570"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="756"/>
+        <source>Category</source>
+        <translation>Danh Mục</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="769"/>
+        <source>Difficulty</source>
+        <translation>Mức Độ Khó</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="787"/>
+        <source>Project</source>
+        <translation>Dự Án</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="573"/>
         <source>No README available.</source>
         <translation>Không có README.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="610"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="613"/>
         <source>Copied to Clipboard</source>
         <translation>Đã Sao Chép vào Clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="673"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="676"/>
         <source>No screenshot available</source>
         <translation>Không có ảnh chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="705"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="704"/>
         <source>Details</source>
         <translation>Chi Tiết</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="734"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="733"/>
         <source>Info</source>
         <translation>Thông Tin</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="757"/>
-        <source>Category:</source>
-        <translation>Danh Mục:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="770"/>
-        <source>Difficulty:</source>
-        <translation>Độ Khó:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="788"/>
-        <source>Project:</source>
-        <translation>Dự Án:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="830"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="829"/>
         <source>No Results Found</source>
         <translation>Không Tìm Thấy Kết Quả</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="841"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="840"/>
         <source>Check the spelling or try a different search term.</source>
         <translation>Kiểm tra chính tả hoặc thử từ khóa tìm kiếm khác.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="856"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="855"/>
         <source>%1 examples</source>
         <translation>%1 ví dụ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="865"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="866"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -12669,47 +12723,47 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <translation>Cho Phép Tiện Ích Mở Rộng Widget?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="165"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="158"/>
         <source>Identifier</source>
         <translation>Mã Định Danh</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="166"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="159"/>
         <source>Author</source>
         <translation>Tác Giả</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="167"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="160"/>
         <source>Version</source>
         <translation>Phiên Bản</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="168"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="161"/>
         <source>License</source>
         <translation>Giấy Phép</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="169"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="162"/>
         <source>Installed in</source>
         <translation>Đã Cài Đặt Trong</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="213"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="203"/>
         <source>This widget runs inside Serial Studio with the same privileges as the application itself. It can read and change files on this computer, use the network, and do anything Serial Studio can do. Serial Studio does not restrict what it does, and cannot undo what it does.</source>
         <translation>Widget này chạy bên trong Serial Studio với các đặc quyền tương tự như chính ứng dụng. Nó có thể đọc và thay đổi tệp trên máy tính này, sử dụng mạng và thực hiện bất kỳ điều gì Serial Studio có thể làm. Serial Studio không hạn chế những gì nó làm và không thể hoàn tác những gì nó đã làm.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="225"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="214"/>
         <source>Allow it only if you trust its author. Your answer is remembered for this version of the package; a later update asks again.</source>
         <translation>Chỉ cho phép nếu bạn tin tưởng tác giả của nó. Câu trả lời của bạn được ghi nhớ cho phiên bản này của gói; bản cập nhật sau sẽ hỏi lại.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="243"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="234"/>
         <source>Don't Allow</source>
         <translation>Không cho Phép</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="251"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="244"/>
         <source>Allow</source>
         <translation>Cho Phép</translation>
     </message>
@@ -12718,91 +12772,106 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
     <name>ExtensionManager</name>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager.qml" line="34"/>
-        <source>Extension Manager</source>
-        <translation>Trình Quản Lý Tiện Ích Mở Rộng</translation>
+        <source>Extensions</source>
+        <translation>Tiện Ích Mở Rộng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="80"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="82"/>
         <source>Search extensions…</source>
         <translation>Tìm kiếm tiện ích mở rộng…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="121"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="128"/>
         <source>Refresh</source>
         <translation>Làm Mới</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="135"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="143"/>
         <source>Repos</source>
         <translation>Kho</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="165"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="173"/>
         <source>Repository Settings</source>
         <translation>Cài Đặt Kho Lưu Trữ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="177"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="187"/>
         <source>Back</source>
         <translation>Quay Lại</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="218"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="228"/>
         <source>Install</source>
         <translation>Cài Đặt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="235"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="246"/>
         <source>Uninstall</source>
         <translation>Gỡ Cài Đặt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="262"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="250"/>
+        <source>Uninstall this extension?</source>
+        <translation>Gỡ cài đặt tiện ích này?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="251"/>
+        <source>Its files are removed from this computer.</source>
+        <translation>Các tệp của nó sẽ bị xóa khỏi máy tính này.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="252"/>
+        <source>Uninstall Extension</source>
+        <translation>Gỡ Cài Đặt Tiện Ích</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="280"/>
         <source>Run</source>
         <translation>Chạy</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="286"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="305"/>
         <source>Stop</source>
         <translation>Dừng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="320"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="339"/>
         <source>Reset</source>
         <translation>Đặt Lại</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="370"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="389"/>
         <source>Fetching extensions…</source>
         <translation>Đang tải tiện ích…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="426"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="445"/>
         <source>No Results Found</source>
         <translation>Không Tìm Thấy Kết Quả</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="437"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="456"/>
         <source>Check the spelling or try a different search term.</source>
         <translation>Kiểm tra chính tả hoặc thử từ khóa tìm kiếm khác.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="461"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="480"/>
         <source>No Extensions Available</source>
         <translation>Không Có Tiện Ích Mở Rộng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="472"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="491"/>
         <source>Add a repository URL or local path in the Repos settings, then refresh.</source>
         <translation>Thêm URL kho lưu trữ hoặc đường dẫn cục bộ trong cài đặt Repos, sau đó làm mới.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="487"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="506"/>
         <source>%1 extensions</source>
         <translation>%1 tiện ích mở rộng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="496"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="517"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -12885,38 +12954,48 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="195"/>
-        <source>Show Area Under Plot</source>
-        <translation>Hiển Thị Vùng dưới Đồ Thị</translation>
+        <source>Show area under plot</source>
+        <translation>Hiển Thị Diện Tích Dưới Đường Cong</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="213"/>
-        <source>Show X Axis Label</source>
+        <source>Show X axis label</source>
         <translation>Hiển Thị Nhãn Trục X</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="225"/>
-        <source>Show Y Axis Label</source>
+        <source>Show Y axis label</source>
         <translation>Hiển Thị Nhãn Trục Y</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="242"/>
-        <source>Show Crosshair</source>
-        <translation>Hiển Thị Tâm Ngắm</translation>
+        <source>Show crosshair</source>
+        <translation>Hiển Thị Con Trỏ Chéo</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="250"/>
-        <source>Show Frequency Markers</source>
+        <source>Show frequency markers</source>
         <translation>Hiển Thị Điểm Đánh Dấu Tần Số</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="279"/>
+        <source>Reset view</source>
+        <translation>Đặt Lại Chế Độ Xem</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="285"/>
+        <source>Axis range settings</source>
+        <translation>Cấu Hình Phạm Vi Trục</translation>
+    </message>
+    <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="302"/>
-        <source>Record Audio</source>
+        <source>Record audio</source>
         <translation>Ghi Âm Thanh</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="316"/>
-        <source>Open Recordings Folder</source>
-        <translation>Mở Thư Mục Ghi Âm</translation>
+        <source>Open recordings folder</source>
+        <translation>Mở Thư Mục Bản Ghi</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="332"/>
@@ -12942,16 +13021,6 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="770"/>
         <source>Not available on a Remote Dashboard. This widget needs every raw sample, and a Remote Dashboard receives only the displayed values.</source>
         <translation>Không khả dụng trên Dashboard từ xa. Widget này cần mọi mẫu thô, và Dashboard từ xa chỉ nhận các giá trị được hiển thị.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="279"/>
-        <source>Reset View</source>
-        <translation>Đặt Lại Chế Độ Xem</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="285"/>
-        <source>Axis Range Settings</source>
-        <translation>Cài Đặt Phạm Vi Trục</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="361"/>
@@ -13083,8 +13152,8 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="482"/>
-        <source>Sample frame:</source>
-        <translation>Frame Mẫu:</translation>
+        <source>Sample frame</source>
+        <translation>Frame Mẫu</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="494"/>
@@ -13108,93 +13177,93 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <translation>Truyền Tệp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="103"/>
-        <source>Transfer Protocol:</source>
-        <translation>Giao Thức Truyền:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="136"/>
-        <source>File Selection:</source>
-        <translation>Chọn Tệp:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="153"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="149"/>
         <source>Select File…</source>
         <translation>Chọn Tệp…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="171"/>
-        <source>Transmission Interval:</source>
-        <translation>Khoảng Cách Truyền:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="197"/>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="273"/>
-        <source>msecs</source>
-        <translation>ms</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="207"/>
-        <source>Block Size:</source>
-        <translation>Kích Thước Khối:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="235"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="230"/>
         <source>bytes</source>
         <translation>byte</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="245"/>
-        <source>Timeout:</source>
-        <translation>Thời Gian Chờ:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="283"/>
-        <source>Max Retries:</source>
-        <translation>Số Lần Thử Lại Tối Đa:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="341"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="387"/>
         <source>Progress: %1%</source>
         <translation>Tiến Độ: %1%</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="374"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="407"/>
         <source>%1 / %2 bytes</source>
         <translation>%1 / %2 byte</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="382"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="413"/>
         <source>Errors: %1</source>
         <translation>Lỗi: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="420"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="460"/>
         <source>Pause Transmission</source>
         <translation>Tạm Dừng Truyền</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="421"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="461"/>
         <source>Resume Transmission</source>
         <translation>Tiếp Tục Truyền</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="424"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="464"/>
         <source>Stop Transmission</source>
         <translation>Dừng Truyền</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="425"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="465"/>
         <source>Begin Transmission</source>
         <translation>Bắt Đầu Truyền</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="462"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="327"/>
         <source>Activity Log</source>
         <translation>Nhật Ký Hoạt Động</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="466"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="101"/>
+        <source>Transfer Protocol</source>
+        <translation>Giao Thức Truyền</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="129"/>
+        <source>File Selection</source>
+        <translation>Lựa Chọn Tệp</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="162"/>
+        <source>Transmission Interval</source>
+        <translation>Khoảng Thời Gian Truyền</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="190"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="270"/>
+        <source>ms</source>
+        <translation>ms</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="200"/>
+        <source>Block Size</source>
+        <translation>Kích Thước Khối</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="240"/>
+        <source>Timeout</source>
+        <translation>Thời Gian Chờ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="280"/>
+        <source>Max Retries</source>
+        <translation>Số Lần Thử Lại Tối Đa</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="335"/>
         <source>Clear</source>
         <translation>Xóa</translation>
     </message>
@@ -13210,7 +13279,7 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
 <context>
     <name>FrameParserTest</name>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="41"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="39"/>
         <source>Test Frame Parser</source>
         <translation>Kiểm Tra Trình Phân Tích Frame</translation>
     </message>
@@ -13221,7 +13290,7 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/FrameParserTest.qml" line="115"/>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="237"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="234"/>
         <source>Decoder</source>
         <translation>Bộ Giải Mã</translation>
     </message>
@@ -13253,99 +13322,99 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <translation>không có trong frame này</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="192"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="194"/>
         <source>Pipeline Configuration</source>
         <translation>Cấu Hình Pipeline</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="214"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="209"/>
         <source>Detection</source>
         <translation>Phát Hiện</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="260"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="259"/>
         <source>Start</source>
         <translation>Bắt Đầu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="281"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="282"/>
         <source>End</source>
         <translation>Kết Thúc</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="302"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="305"/>
         <source>Checksum</source>
         <translation>Checksum</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="327"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="334"/>
         <source>Hex Delimiters</source>
         <translation>Dấu Phân Cách Hex</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="344"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="351"/>
         <source>Frame Data Input</source>
         <translation>Đầu Vào Dữ Liệu Frame</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="371"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="373"/>
         <source>Enter hex bytes (e.g. 01 A2 FF)</source>
         <translation>Nhập byte hex (ví dụ: 01 A2 FF)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="372"/>
-        <source>Enter raw stream bytes here...</source>
-        <translation>Nhập byte luồng thô tại đây...</translation>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="374"/>
+        <source>Enter raw stream bytes here…</source>
+        <translation>Nhập các byte luồng thô tại đây…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="391"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="395"/>
         <source>Hex</source>
         <translation>Hex</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="417"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="421"/>
         <source>The sample does not contain the configured frame delimiters, so no frame will be extracted. Type them into the sample (e.g. 
  for a newline) or adjust the detection mode.</source>
         <translation>Mẫu không chứa dấu phân cách frame đã cấu hình nên không thể trích xuất frame. Nhập chúng vào mẫu (ví dụ: 
  cho xuống dòng) hoặc điều chỉnh chế độ phát hiện.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="437"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="441"/>
         <source>Pipeline Results</source>
         <translation>Kết Quả Pipeline</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="510"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="509"/>
         <source>Stage</source>
         <translation>Chuẩn Bị</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="517"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="516"/>
         <source>Value</source>
         <translation>Giá Trị</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="561"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="560"/>
         <source>Extraction did not produce a complete frame. Check the start / end delimiters and the detection mode.</source>
         <translation>Quá trình trích xuất không tạo ra frame hoàn chỉnh. Kiểm tra dấu phân cách bắt đầu / kết thúc và chế độ phát hiện.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="563"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="562"/>
         <source>Enter sample data above and press Evaluate to preview the parsed output</source>
         <translation>Nhập dữ liệu mẫu ở trên và nhấn Đánh Giá để xem trước kết quả phân tích</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="645"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="649"/>
         <source>Clear</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="656"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="662"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="663"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="672"/>
         <source>Evaluate</source>
         <translation>Đánh Giá</translation>
     </message>
@@ -13353,231 +13422,231 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
 <context>
     <name>FrequencyMarkersEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="39"/>
         <source>Frequency Markers</source>
         <translation>Điểm Đánh Dấu Tần Số</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="73"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="75"/>
         <source>Mains Hum (50 Hz + harmonics)</source>
         <translation>Tiếng Ồn Lưới Điện (50 Hz + hài)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="75"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="85"/>
         <source>Mains</source>
         <translation>Lưới Điện</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="76"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="84"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="86"/>
         <source>Mains 2x</source>
         <translation>Lưới Điện 2x</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="77"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="87"/>
         <source>Mains 3x</source>
         <translation>Điện Lưới 3x</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="83"/>
         <source>Mains Hum (60 Hz + harmonics)</source>
         <translation>Nhiễu Điện Lưới (60 Hz + Hài)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="91"/>
         <source>Octave Bands (31.5 Hz - 16 kHz)</source>
         <translation>Dải Octave (31.5 Hz - 16 kHz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="93"/>
         <source>31.5 Hz</source>
         <translation>31.5 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="92"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="94"/>
         <source>63 Hz</source>
         <translation>63 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="93"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="95"/>
         <source>125 Hz</source>
         <translation>125 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="94"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="96"/>
         <source>250 Hz</source>
         <translation>250 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="95"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="97"/>
         <source>500 Hz</source>
         <translation>500 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="98"/>
         <source>1 kHz</source>
         <translation>1 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="97"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="99"/>
         <source>2 kHz</source>
         <translation>2 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="98"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="100"/>
         <source>4 kHz</source>
         <translation>4 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="99"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="101"/>
         <source>8 kHz</source>
         <translation>8 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="102"/>
         <source>16 kHz</source>
         <translation>16 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="248"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="250"/>
         <source>Choose Marker Color</source>
         <translation>Chọn Màu Điểm Đánh Dấu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="275"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="277"/>
         <source>Presets</source>
         <translation>Cài Đặt Sẵn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="298"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="300"/>
         <source>Preset</source>
         <translation>Cài Đặt Sẵn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="315"/>
         <source>Choose preset…</source>
         <translation>Chọn cài đặt sẵn…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="325"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="326"/>
         <source>Frequency range</source>
         <translation>Phạm vi tần số</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="332"/>
         <source>0 - %1 Hz</source>
         <translation>0 - %1 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="354"/>
         <source>Markers</source>
         <translation>Điểm Đánh Dấu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="364"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="365"/>
         <source>Add Marker</source>
         <translation>Thêm Điểm Đánh Dấu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="368"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="369"/>
         <source>Add a new point marker; set an end frequency to turn it into a band.</source>
         <translation>Thêm một điểm đánh dấu mới; đặt tần số kết thúc để chuyển thành dải tần.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="399"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="400"/>
         <source>Start (Hz)</source>
         <translation>Bắt Đầu (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="405"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="406"/>
         <source>End (Hz)</source>
         <translation>Kết Thúc (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="411"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="412"/>
         <source>Warn (dB)</source>
         <translation>Cảnh Báo (dB)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="417"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="418"/>
         <source>Alarm (dB)</source>
         <translation>Báo Động (dB)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="423"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="424"/>
         <source>Color</source>
         <translation>Màu Sắc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="430"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="431"/>
         <source>Label</source>
         <translation>Nhãn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="502"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="503"/>
         <source>(point)</source>
         <translation>(điểm)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="519"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="533"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="520"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="534"/>
         <source>(off)</source>
         <translation>(tắt)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="567"/>
-        <source>Reset to automatic color</source>
-        <translation>Đặt lại về màu tự động</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="568"/>
+        <source>Reset to Automatic Color</source>
+        <translation>Đặt Lại Màu Tự Động</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="581"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="582"/>
         <source>Click to choose a color. Right-click to reset to automatic.</source>
         <translation>Nhấp để chọn màu. Nhấp chuột phải để đặt lại về tự động.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="582"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="583"/>
         <source>Click to choose a custom color.</source>
         <translation>Nhấp để chọn màu tùy chỉnh.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="603"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="604"/>
         <source>(optional)</source>
         <translation>(tùy chọn)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="620"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="621"/>
         <source>Move up.</source>
         <translation>Di chuyển lên.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="639"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="640"/>
         <source>Move down.</source>
         <translation>Di chuyển xuống.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="652"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="653"/>
         <source>Remove this marker.</source>
         <translation>Xóa điểm đánh dấu này.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="666"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="667"/>
         <source>No markers defined. Pick a preset above or add a marker to get started.</source>
         <translation>Chưa có điểm đánh dấu nào. Chọn một mẫu có sẵn ở trên hoặc thêm điểm đánh dấu để bắt đầu.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="683"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="684"/>
         <source>Preview</source>
         <translation>Xem Trước</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="759"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="760"/>
         <source>0 Hz</source>
         <translation>0 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="765"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="766"/>
         <source>%1 Hz</source>
         <translation>%1 Hz</translation>
     </message>
@@ -13592,12 +13661,12 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <translation>Hủy các thay đổi.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="798"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="799"/>
         <source>Apply</source>
         <translation>Áp Dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="801"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="802"/>
         <source>Apply changes to the dataset.</source>
         <translation>Áp dụng các thay đổi vào tập dữ liệu.</translation>
     </message>
@@ -13658,39 +13727,39 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
 <context>
     <name>GPS</name>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="183"/>
-        <source>Auto Center</source>
-        <translation>Tự Động Căn Giữa</translation>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="111"/>
+        <source>Base Map: %1</source>
+        <translation>Bản Đồ Nền: %1</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="131"/>
-        <source>Plot Trajectory</source>
+        <source>Plot trajectory</source>
         <translation>Vẽ Quỹ Đạo</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="192"/>
-        <source>Zoom In</source>
-        <translation>Phóng To</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="201"/>
-        <source>Zoom Out</source>
-        <translation>Thu Nhỏ</translation>
-    </message>
-    <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="147"/>
-        <source>Show Weather</source>
+        <source>Show weather</source>
         <translation>Hiển Thị Thời Tiết</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="163"/>
-        <source>NASA Weather Overlay</source>
+        <source>NASA weather overlay</source>
         <translation>Lớp Phủ Thời Tiết NASA</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="111"/>
-        <source>Base Map: %1</source>
-        <translation>Bản Đồ Nền: %1</translation>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="183"/>
+        <source>Auto center</source>
+        <translation>Tự Động Căn Giữa</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="192"/>
+        <source>Zoom in</source>
+        <translation>Phóng To</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="201"/>
+        <source>Zoom out</source>
+        <translation>Thu Nhỏ</translation>
     </message>
 </context>
 <context>
@@ -13734,6 +13803,11 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <translation>Thêm thư mục con bên trong thư mục này</translation>
     </message>
     <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="41"/>
+        <source>This folder is empty. Use the buttons above to add a group or sub-folder.</source>
+        <translation>Thư mục này trống. Sử dụng các nút ở trên để thêm một nhóm hoặc thư mục con.</translation>
+    </message>
+    <message>
         <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="35"/>
         <source>Add Group</source>
         <translation>Thêm Nhóm</translation>
@@ -13773,96 +13847,81 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <source>Contents</source>
         <translation>Nội Dung</translation>
     </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="41"/>
-        <source>This folder is empty. Use the toolbar to add a group or sub-folder.</source>
-        <translation>Thư mục này trống. Sử dụng thanh công cụ để thêm nhóm hoặc thư mục con.</translation>
-    </message>
 </context>
 <context>
     <name>GroupView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="157"/>
-        <source>Datasets</source>
-        <translation>Tập Dữ Liệu</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="180"/>
         <source>Dataset</source>
         <translation>Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="182"/>
         <source>Add a generic dataset to the current group</source>
         <translation>Thêm tập dữ liệu chung vào nhóm hiện tại</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="174"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="190"/>
         <source>Plot</source>
         <translation>Biểu Đồ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="178"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="192"/>
         <source>Add a 2D plot to visualize numeric data</source>
         <translation>Thêm biểu đồ 2D để trực quan hóa dữ liệu số</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="200"/>
         <source>FFT Plot</source>
         <translation>Biểu Đồ FFT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="191"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="202"/>
         <source>Add an FFT plot for frequency domain visualization</source>
         <translation>Thêm biểu đồ FFT để trực quan hóa miền tần số</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="197"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="210"/>
         <source>Waterfall</source>
         <translation>Thác Nước</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="212"/>
         <source>Add a waterfall (spectrogram) plot — uses the FFT settings</source>
         <translation>Thêm biểu đồ thác nước (spectrogram) — sử dụng cài đặt FFT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="218"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="230"/>
         <source>Gauge</source>
         <translation>Đồng Hồ Đo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="223"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="232"/>
         <source>Add a gauge widget for analog-style visualization</source>
         <translation>Thêm widget đồng hồ đo để trực quan hóa kiểu tương tự</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="230"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="240"/>
         <source>Compass</source>
         <translation>La Bàn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="242"/>
         <source>Add a compass to display directional or angular data</source>
         <translation>Thêm la bàn để hiển thị dữ liệu hướng hoặc góc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="250"/>
         <source>Meter</source>
         <translation>Đồng Hồ Đo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="244"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="252"/>
         <source>Add an analog meter (half-arc) widget</source>
         <translation>Thêm widget đồng hồ đo analog (nửa vòng cung)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="258"/>
-        <source>Controls</source>
-        <translation>Điều Khiển</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="144"/>
         <source>Edit the JavaScript that draws this canvas widget</source>
         <translation>Chỉnh sửa mã JavaScript vẽ widget canvas này</translation>
     </message>
@@ -13872,87 +13931,97 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <translation>Widget này chưa hiển thị gì. %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="207"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="167"/>
+        <source>Add a Dataset</source>
+        <translation>Thêm Tập Dữ Liệu</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="220"/>
         <source>Bar</source>
         <translation>Thanh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="210"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="222"/>
         <source>Add a bar for scaled values</source>
         <translation>Thêm chỉ báo thanh cho giá trị tỷ lệ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="264"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="263"/>
+        <source>Add a Control</source>
+        <translation>Thêm Điều Khiển</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="276"/>
         <source>Button</source>
         <translation>Nút</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="268"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="278"/>
         <source>Add a button that sends a command on click</source>
         <translation>Thêm nút gửi lệnh khi nhấp</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="274"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="285"/>
         <source>Slider</source>
         <translation>Thanh Trượt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="287"/>
         <source>Add a slider for sending scaled numeric values</source>
         <translation>Thêm thanh trượt để gửi giá trị số theo tỷ lệ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="284"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="294"/>
         <source>Toggle</source>
         <translation>Công Tắc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="288"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="296"/>
         <source>Add a toggle switch for on/off commands</source>
         <translation>Thêm công tắc bật/tắt cho lệnh on/off</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="295"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="303"/>
         <source>Text Field</source>
         <translation>Trường Văn Bản</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="298"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="305"/>
         <source>Add a text field for typing and sending commands</source>
         <translation>Thêm trường văn bản để nhập và gửi lệnh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="312"/>
         <source>Knob</source>
         <translation>Núm Xoay</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="314"/>
         <source>Add a rotary knob for setpoint control</source>
         <translation>Thêm núm xoay để điều khiển điểm đặt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="327"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="140"/>
         <source>Edit Code</source>
         <translation>Chỉnh Sửa Mã</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="148"/>
         <source>Duplicate</source>
         <translation>Nhân Bản</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="151"/>
         <source>Duplicate the current group and its contents</source>
         <translation>Nhân bản nhóm hiện tại và nội dung của nó</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="156"/>
         <source>Delete</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="358"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="159"/>
         <source>Delete the current group and all contained datasets</source>
         <translation>Xóa nhóm hiện tại và tất cả dataset chứa trong đó</translation>
     </message>
@@ -13965,39 +14034,39 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <translation>Widget Bảng Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="124"/>
         <source>Add Folder</source>
         <translation>Thêm Thư Mục</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="125"/>
         <source>Add a top-level folder</source>
         <translation>Thêm thư mục cấp cao nhất</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="132"/>
         <source>Add Group</source>
         <translation>Thêm Nhóm</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="133"/>
         <source>Add a group from a template</source>
         <translation>Thêm nhóm từ mẫu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="148"/>
         <source>Title</source>
         <translation>Tiêu Đề</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="149"/>
         <source>Contents</source>
         <translation>Nội Dung</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="243"/>
-        <source>No groups yet. Use the toolbar to add a group or a folder.</source>
-        <translation>Chưa có nhóm nào. Sử dụng thanh công cụ để thêm nhóm hoặc thư mục.</translation>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="239"/>
+        <source>No groups yet. Use the buttons above to add a group or a folder.</source>
+        <translation>Chưa có nhóm nào. Sử dụng các nút ở trên để thêm một nhóm hoặc thư mục.</translation>
     </message>
 </context>
 <context>
@@ -14021,7 +14090,7 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
 <context>
     <name>HID</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/HID.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/HID.qml" line="50"/>
         <source>HID Device</source>
         <translation>Thiết Bị HID</translation>
     </message>
@@ -14085,37 +14154,37 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <translation>Đang tải trang trợ giúp…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="189"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="192"/>
         <source>Search…</source>
         <translation>Tìm Kiếm…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="307"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="309"/>
         <source>Loading…</source>
         <translation>Đang Tải…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="351"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="353"/>
         <source>Select a page from the sidebar</source>
         <translation>Chọn một trang từ thanh bên</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="381"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="383"/>
         <source>Copied to Clipboard</source>
         <translation>Đã sao chép vào bộ nhớ tạm</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="413"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="417"/>
         <source>View Online</source>
         <translation>Xem trực Tuyến</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="425"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="429"/>
         <source>%1 pages</source>
         <translation>%1 trang</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="434"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="440"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -17911,22 +17980,22 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
 <context>
     <name>IconPicker</name>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="43"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="45"/>
         <source>Select Icon</source>
         <translation>Chọn Biểu Tượng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="120"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="125"/>
         <source>Search Online…</source>
         <translation>Tìm Kiếm Trực Tuyến…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="133"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="150"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="145"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="140"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
@@ -17934,7 +18003,7 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
 <context>
     <name>Iec104</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="50"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="49"/>
         <source>Host</source>
         <translation>Máy Chủ</translation>
     </message>
@@ -17944,7 +18013,7 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
         <translation>Địa Chỉ IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="75"/>
         <source>Port</source>
         <translation>Cổng</translation>
     </message>
@@ -18072,29 +18141,29 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
         <translation>Hổ Phách</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="244"/>
-        <source>Export Images</source>
-        <translation>Xuất Hình Ảnh</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="254"/>
-        <source>Open Export Folder</source>
-        <translation>Mở Thư Mục Xuất</translation>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="194"/>
+        <source>Show crosshair</source>
+        <translation>Hiển Thị Dấu Chéo</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="212"/>
-        <source>Zoom In</source>
+        <source>Zoom in</source>
         <translation>Phóng To</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="225"/>
-        <source>Zoom Out</source>
+        <source>Zoom out</source>
         <translation>Thu Nhỏ</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="194"/>
-        <source>Show Crosshair</source>
-        <translation>Hiển Thị Tâm Ngắm</translation>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="244"/>
+        <source>Export images</source>
+        <translation>Xuất Hình Ảnh</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="254"/>
+        <source>Open export folder</source>
+        <translation>Mở Thư Mục Xuất</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="566"/>
@@ -18136,17 +18205,17 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
         <translation>Đích Influxdb</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="87"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="73"/>
         <source>Writing to InfluxDB</source>
         <translation>Đang ghi vào InfluxDB</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="76"/>
         <source>Not writing</source>
         <translation>Không ghi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="81"/>
         <source>%1 written, %2 dropped, %3 errors</source>
         <translation>%1 đã ghi, %2 bị bỏ, %3 lỗi</translation>
     </message>
@@ -18154,132 +18223,132 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
 <context>
     <name>JoystickDeviceView</name>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Up</source>
         <translation>Lên</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Right</source>
         <translation>Phải</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Down</source>
         <translation>Xuống</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Left</source>
         <translation>Trái</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="49"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="50"/>
         <source>Centered</source>
         <translation>Căn Giữa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="54"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="55"/>
         <source>%1°</source>
         <translation>%1°</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="239"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="242"/>
         <source>%1 · Vendor %2 · Product %3</source>
         <translation>%1 · Nhà Sản Xuất %2 · Sản Phẩm %3</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="257"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="260"/>
         <source>Number</source>
         <translation>Số</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="266"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="269"/>
         <source>Joystick %1</source>
         <translation>Joystick %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="274"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="277"/>
         <source>Layout</source>
         <translation>Bố Cục</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="286"/>
         <source>Standard gamepad</source>
         <translation>Tay Cầm Tiêu Chuẩn</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="286"/>
         <source>This joystick only</source>
         <translation>Chỉ Joystick Này</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="293"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="296"/>
         <source>Sticks and buttons are known by name, so a control bound here works with any standard gamepad on any computer.</source>
         <translation>Các Thanh Điều Khiển và Nút được biết đến theo tên, vì vậy một điều khiển được liên kết ở đây hoạt động với bất kỳ tay cầm tiêu chuẩn nào trên bất kỳ máy tính nào.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="295"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="298"/>
         <source>This joystick has no standard layout, so its inputs are numbered. A control bound here works with this joystick on this computer.</source>
         <translation>Joystick này không có bố cục tiêu chuẩn, do đó các đầu vào của nó được đánh số. Một điều khiển được liên kết tại đây hoạt động với joystick này trên máy tính này.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="302"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="305"/>
         <source>Test Rumble</source>
         <translation>Kiểm Tra Rung</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="307"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="310"/>
         <source>Shakes this joystick for a moment. Nothing happens on a joystick that has no rumble motor.</source>
         <translation>Làm cho joystick này rung một lát. Không có gì xảy ra trên joystick không có motor rung.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="337"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="340"/>
         <source>Left Trigger</source>
         <translation>Trích Kích Trái</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="344"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="347"/>
         <source>Right Trigger</source>
         <translation>Trích Kích Phải</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="360"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="363"/>
         <source>Left Stick</source>
         <translation>Cần Trái</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="361"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="364"/>
         <source>Left Stick X</source>
         <translation>Cần Trái X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="362"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="365"/>
         <source>Left Stick Y</source>
         <translation>Cần Trái Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="368"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="371"/>
         <source>Right Stick</source>
         <translation>Cần Phải</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="369"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="372"/>
         <source>Right Stick X</source>
         <translation>Cần Phải X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="370"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="373"/>
         <source>Right Stick Y</source>
         <translation>Cần Phải Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="390"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="393"/>
         <source>Axis %1</source>
         <translation>Trục %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="406"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="409"/>
         <source>Hat %1</source>
         <translation>Mũi %1</translation>
     </message>
@@ -18343,57 +18412,57 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
         <translation>Đầu vào joystick không khả dụng trên máy tính này.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="283"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="287"/>
         <source>Turn off to ignore this joystick completely.</source>
         <translation>Tắt để bỏ qua joystick này hoàn toàn.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="323"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="325"/>
         <source>Live Input</source>
         <translation>Đầu Vào Trực Tiếp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="357"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="359"/>
         <source>Controls</source>
         <translation>Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="380"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="382"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>Dự án này chưa có thanh trượt, núm xoay, nút bấm hoặc công tắc. Trước tiên hãy thêm bảng điều khiển đầu ra trong Trình chỉnh sửa Dự án.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="436"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="438"/>
         <source>Move a stick or press a button…</source>
         <translation>Di chuyển một cần hoặc nhấn một nút…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="470"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="472"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="470"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="472"/>
         <source>Learn</source>
         <translation>Học</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="473"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="475"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>Liên kết điều khiển này với cần tiếp theo bạn di chuyển hoặc nút bạn nhấn.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="503"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="505"/>
         <source>Remove this control's joystick binding.</source>
         <translation>Xóa liên kết joystick của điều khiển này.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="517"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="519"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>Vùng chết, đảo chiều, chế độ tốc độ và Giữ được đặt trên trang của mỗi điều khiển trong Trình chỉnh sửa Dự án.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="538"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="539"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -18501,52 +18570,67 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
         <translation>Xóa khóa đã lưu cho %1</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="279"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="262"/>
+        <source>Remove the stored key?</source>
+        <translation>Xóa khóa đã lưu?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="263"/>
+        <source>The assistant cannot use this provider until you enter a key again.</source>
+        <translation>Trợ lý không thể sử dụng nhà cung cấp này cho đến khi bạn nhập khóa lại.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="264"/>
+        <source>Remove API Key</source>
+        <translation>Xóa Khóa API</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="284"/>
         <source>http://localhost:11434/v1</source>
         <translation>http://localhost:11434/v1</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="283"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="288"/>
         <source>Install Ollama</source>
         <translation>Cài Đặt Ollama</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="284"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="289"/>
         <source>Open the Ollama download page</source>
         <translation>Mở trang tải xuống Ollama</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="295"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="300"/>
         <source>Apply</source>
         <translation>Áp Dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="310"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="315"/>
         <source>Re-query the model list</source>
         <translation>Truy vấn lại danh sách mô hình</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="331"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="336"/>
         <source>Context window</source>
         <translation>Cửa sổ ngữ cảnh</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="340"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="345"/>
         <source>Tokens the model accepts, e.g. 8192</source>
         <translation>Số token mà mô hình chấp nhận, ví dụ: 8192</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="388"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="393"/>
         <source>No API keys configured yet. Add a key to get started.</source>
         <translation>Chưa cấu hình khóa API nào. Thêm khóa để bắt đầu.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="391"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="396"/>
         <source>One provider is ready.</source>
         <translation>Một nhà cung cấp đã sẵn sàng.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="393"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="398"/>
         <source>%1 providers are ready.</source>
         <translation>%1 nhà cung cấp đã sẵn sàng.</translation>
     </message>
@@ -18602,153 +18686,181 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
 <context>
     <name>LicenseManagement</name>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="39"/>
-        <source>Licensing</source>
-        <translation>Cấp Phép</translation>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="38"/>
+        <source>License Management</source>
+        <translation>Quản Lý Giấy Phép</translation>
+    </message>
+</context>
+<context>
+    <name>LicensePanel</name>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="80"/>
+        <source>Copied</source>
+        <translation>Đã Sao Chép</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="86"/>
-        <source>Please wait…</source>
-        <translation>Vui lòng đợi…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="126"/>
-        <source>Activate Serial Studio Pro</source>
-        <translation>Kích Hoạt Serial Studio Pro</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="133"/>
-        <source>Paste your license key below to unlock Pro features like MQTT, 3D plotting, and more.</source>
-        <translation>Dán khóa cấp phép của bạn bên dưới để mở khóa các tính năng Pro như MQTT, biểu đồ 3D và nhiều hơn nữa.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="140"/>
-        <source>Yearly is the best value; Monthly and Lifetime plans are also available.</source>
-        <translation>Gói Hàng năm có giá trị tốt nhất; các gói Hàng tháng và Trọn đời cũng có sẵn.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="152"/>
-        <source>Paste your license key here…</source>
-        <translation>Dán khóa cấp phép của bạn vào đây…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="179"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="348"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="397"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="80"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="180"/>
         <source>Copy</source>
         <translation>Sao Chép</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="185"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="118"/>
+        <source>Activate Serial Studio Pro</source>
+        <translation>Kích Hoạt Serial Studio Pro</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="131"/>
+        <source>Paste the license key from your purchase email.</source>
+        <translation>Dán khóa cấp phép từ email mua hàng của bạn.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="151"/>
+        <source>Paste your license key here…</source>
+        <translation>Dán khóa cấp phép của bạn vào đây…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="186"/>
         <source>Paste</source>
         <translation>Dán</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="191"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="354"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="403"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="192"/>
         <source>Select All</source>
         <translation>Chọn Tất Cả</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="244"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="441"/>
-        <source>Product</source>
-        <translation>Sản Phẩm</translation>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="202"/>
+        <source>Hide the license key</source>
+        <translation>Ẩn khóa giấy phép</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="251"/>
-        <source>Serial Studio %1</source>
-        <translation>Serial Studio %1</translation>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="202"/>
+        <source>Show the license key</source>
+        <translation>Hiển Thị Khóa Giấy Phép</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="262"/>
-        <source>Licensee</source>
-        <translation>Người Được Cấp Phép</translation>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="227"/>
+        <source>Please wait…</source>
+        <translation>Vui lòng chờ…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="281"/>
-        <source>Licensee E-Mail</source>
-        <translation>E-mail Người Được Cấp Phép</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="298"/>
-        <source>Device Usage</source>
-        <translation>Sử Dụng Thiết Bị</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
-        <source>Unlimited devices</source>
-        <translation>Thiết Bị Không Giới Hạn</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
-        <source>Up to %1 devices</source>
-        <translation>Tối Đa %1 Thiết Bị</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="311"/>
-        <source>%1 devices in use (Unlimited plan)</source>
-        <translation>%1 thiết bị đang sử dụng (Gói không giới hạn)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="312"/>
-        <source>%1 of %2 devices used</source>
-        <translation>Đã sử dụng %1 trong số %2 thiết bị</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="323"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="458"/>
-        <source>Device ID</source>
-        <translation>ID Thiết Bị</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="370"/>
-        <source>License Key</source>
-        <translation>Khóa Cấp Phép</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="448"/>
-        <source>Serial Studio %1 (Offline)</source>
-        <translation>Serial Studio %1 (Ngoại Tuyến)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="475"/>
-        <source>Expires</source>
-        <translation>Hết Hạn</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="482"/>
-        <source>%1 (%2 days left)</source>
-        <translation>%1 (còn %2 ngày)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="495"/>
-        <source>Your offline license expires soon. Request a new certificate to stay activated.</source>
-        <translation>Giấy phép ngoại tuyến của bạn sắp hết hạn. Yêu cầu chứng chỉ mới để duy trì kích hoạt.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="512"/>
-        <source>Customer Portal</source>
-        <translation>Cổng Khách Hàng</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="523"/>
-        <source>Buy License</source>
-        <translation>Mua Giấy Phép</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="530"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="227"/>
         <source>Activate</source>
         <translation>Kích Hoạt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="541"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="243"/>
         <source>Activate Offline…</source>
         <translation>Kích Hoạt Ngoại Tuyến…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="550"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="252"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="497"/>
+        <source>See Plans</source>
+        <translation>Xem Các Gói</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="263"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="489"/>
+        <source>Customer Portal</source>
+        <translation>Cổng Thông Tin Khách Hàng</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="291"/>
+        <source>Serial Studio Pro is active</source>
+        <translation>Serial Studio Pro đang hoạt động</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="304"/>
+        <source>Your offline license expires soon. Request a new certificate to stay activated.</source>
+        <translation>Cấp phép ngoại tuyến của bạn sắp hết hạn. Yêu cầu chứng chỉ mới để tiếp tục kích hoạt.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="307"/>
+        <source>Offline license, valid for %1 more days.</source>
+        <translation>Cấp phép ngoại tuyến, có hiệu lực trong %1 ngày nữa.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="311"/>
+        <source>Licensed to %1.</source>
+        <translation>Được cấp phép cho %1.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="313"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="341"/>
+        <source>Serial Studio %1</source>
+        <translation>Serial Studio %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="340"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="445"/>
+        <source>Product</source>
+        <translation>Sản Phẩm</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="345"/>
+        <source>Licensee</source>
+        <translation>Người Được Cấp Phép</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="351"/>
+        <source>Licensee E-Mail</source>
+        <translation>Email Người Được Cấp Phép</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="360"/>
+        <source>Device Usage</source>
+        <translation>Sử Dụng Thiết Bị</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="398"/>
+        <source>Unlimited devices</source>
+        <translation>Thiết bị không giới hạn</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="398"/>
+        <source>Up to %1 devices</source>
+        <translation>Tối đa %1 thiết bị</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="400"/>
+        <source>%1 devices in use (Unlimited plan)</source>
+        <translation>%1 thiết bị đang sử dụng (Gói không giới hạn)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="401"/>
+        <source>%1 of %2 devices used</source>
+        <translation>Đã sử dụng %1 trong %2 thiết bị</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="409"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="452"/>
+        <source>Device ID</source>
+        <translation>ID Thiết Bị</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="416"/>
+        <source>License Key</source>
+        <translation>Khóa Cấp Phép</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="446"/>
+        <source>Serial Studio %1 (Offline)</source>
+        <translation>Serial Studio %1 (Ngoại Tuyến)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="457"/>
+        <source>Expires</source>
+        <translation>Hết Hạn</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="458"/>
+        <source>%1 (%2 days left)</source>
+        <translation>%1 (%2 ngày còn lại)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="475"/>
         <source>Deactivate</source>
         <translation>Hủy Kích Hoạt</translation>
     </message>
@@ -19088,11 +19200,6 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
         <translation>Ngắt kết nối khỏi thiết bị?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/MDF4/Player.cpp" line="305"/>
-        <source>You must disconnect from the current device before opening a MDF4 file.</source>
-        <translation>Bạn phải ngắt kết nối khỏi thiết bị hiện tại trước khi mở tệp MDF4.</translation>
-    </message>
-    <message>
         <location filename="../../../core/Storage/MDF4/Player.cpp" line="527"/>
         <source>MDF4 data may be incomplete</source>
         <translation>Dữ liệu MDF4 có thể không đầy đủ</translation>
@@ -19108,6 +19215,11 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
         <translation>Không có dữ liệu trong tệp</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/MDF4/Player.cpp" line="305"/>
+        <source>You must disconnect from the current device before opening an MDF4 file.</source>
+        <translation>Bạn phải ngắt kết nối khỏi thiết bị hiện tại trước khi mở tệp MDF4.</translation>
+    </message>
+    <message>
         <location filename="../../../core/Storage/MDF4/Player.cpp" line="497"/>
         <source>The MDF4 file contains no measurement data.</source>
         <translation>Tệp MDF4 không chứa dữ liệu đo lường.</translation>
@@ -19116,7 +19228,7 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
 <context>
     <name>MQTT</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="103"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="102"/>
         <source>Hostname</source>
         <translation>Tên Máy Chủ</translation>
     </message>
@@ -19126,7 +19238,7 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
         <translation>vd. broker.hivemq.com</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="120"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="119"/>
         <source>Port</source>
         <translation>Cổng</translation>
     </message>
@@ -19141,7 +19253,7 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
         <translation>ví dụ: sensors/#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="161"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="160"/>
         <source>Client ID</source>
         <translation>ID Client</translation>
     </message>
@@ -19151,17 +19263,17 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
         <translation>Tạo Lại</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="192"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="191"/>
         <source>Username</source>
         <translation>Tên Đăng Nhập</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="209"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="208"/>
         <source>Password</source>
         <translation>Mật Khẩu</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="227"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="225"/>
         <source>Version</source>
         <translation>Phiên Bản</translation>
     </message>
@@ -19181,7 +19293,7 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
         <translation>Sparkplug</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="331"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="330"/>
         <source>Group ID</source>
         <translation>ID Nhóm</translation>
     </message>
@@ -19206,22 +19318,22 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
         <translation>Sử Dụng SSL/TLS</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="401"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="400"/>
         <source>SSL Protocol</source>
         <translation>Giao Thức SSL</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="433"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="432"/>
         <source>Peer Verify</source>
         <translation>Xác Minh Ngang Hàng</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="467"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="466"/>
         <source>Verify Depth</source>
         <translation>Độ Sâu Xác Minh</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="490"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="489"/>
         <source>CA Certificates</source>
         <translation>Chứng Chỉ CA</translation>
     </message>
@@ -19247,7 +19359,7 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
         <translation>Duyệt…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="542"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="541"/>
         <source>Private Key</source>
         <translation>Khóa Riêng</translation>
     </message>
@@ -19257,7 +19369,7 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
         <translation>Mặc định là tệp chứng chỉ</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="577"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="576"/>
         <source>Key Passphrase</source>
         <translation>Cụm Mật Khẩu Khóa</translation>
     </message>
@@ -19687,112 +19799,112 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
         <translation>[macro] đã tải %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="325"/>
-        <source>Search commands...</source>
-        <translation>Tìm kiếm lệnh...</translation>
+        <location filename="../../qml/Dialogs/Macros.qml" line="327"/>
+        <source>Search commands…</source>
+        <translation>Tìm Kiếm Lệnh…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="460"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="462"/>
         <source>Parameters</source>
         <translation>Tham Số</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="461"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="463"/>
         <source>No parameters</source>
         <translation>Không có tham số</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="522"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="525"/>
         <source>Terminal</source>
         <translation>Terminal</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="528"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="533"/>
         <source>Script</source>
         <translation>Script</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="619"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="626"/>
         <source>Type a command below to get started</source>
         <translation>Nhập lệnh bên dưới để bắt đầu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="644"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="651"/>
         <source>Copy</source>
         <translation>Sao Chép</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="650"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="657"/>
         <source>Select All</source>
         <translation>Chọn Tất Cả</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="656"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="663"/>
         <source>Clear</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="697"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="706"/>
         <source>command.name { "parameter": value }</source>
         <translation>command.name { "parameter": value }</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="847"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="860"/>
         <source>Run command</source>
         <translation>Chạy lệnh</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="857"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="872"/>
         <source>Clear output</source>
         <translation>Xóa đầu ra</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="890"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="905"/>
         <source>[macro] verify: no syntax errors</source>
         <translation>[macro] xác minh: không có lỗi cú pháp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="892"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="907"/>
         <source>[macro] verify failed: %1</source>
         <translation>[macro] xác minh thất bại: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="931"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="948"/>
         <source>JavaScript</source>
         <translation>Javascript</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="931"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="948"/>
         <source>Lua</source>
         <translation>Lua</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="946"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="965"/>
         <source>Load macro</source>
         <translation>Tải macro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="955"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="976"/>
         <source>Save macro</source>
         <translation>Lưu macro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="961"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="984"/>
         <source>Verify macro</source>
         <translation>Xác Minh Macro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="969"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="994"/>
         <source>Run macro</source>
         <translation>Chạy Macro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="978"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="1005"/>
         <source>Stop macro</source>
         <translation>Dừng Macro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="983"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="1012"/>
         <source>Clear editor</source>
         <translation>Xóa Trình Soạn Thảo</translation>
     </message>
@@ -19971,67 +20083,67 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
 <context>
     <name>MarksFromDataDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="21"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="23"/>
         <source>Marks from Data</source>
         <translation>Đánh Dấu từ Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="77"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="79"/>
         <source>This session cannot be marked right now.</source>
         <translation>Phiên này không thể đánh dấu ngay bây giờ.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="97"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="99"/>
         <source>%1 marks added.</source>
         <translation>%1 đánh dấu đã được thêm.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="136"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="138"/>
         <source>Find the moments a dataset changed and add a mark at each one. Marks made this way can be renamed or deleted like any other.</source>
         <translation>Tìm những thời điểm một tập dữ liệu thay đổi và thêm một dấu tại mỗi thời điểm. Các dấu được tạo theo cách này có thể được đổi tên hoặc xóa như bất kỳ dấu nào khác.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="148"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="150"/>
         <source>Mark When</source>
         <translation>Đánh Dấu Khi</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="181"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="183"/>
         <source>Changes to</source>
         <translation>Thay Đổi Của</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="195"/>
         <source>Any value</source>
         <translation>Bất Kỳ Giá Trị</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="199"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
         <source>Every change of the dataset gets a mark.</source>
         <translation>Mỗi thay đổi của tập dữ liệu sẽ được đánh dấu.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="203"/>
         <source>A mark is added each time the dataset becomes this number.</source>
         <translation>Một dấu được thêm mỗi khi tập dữ liệu trở thành số này.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="204"/>
         <source>A mark is added each time the dataset becomes this text.</source>
         <translation>Một dấu được thêm mỗi khi tập dữ liệu trở thành văn bản này.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="168"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="170"/>
         <source>Dataset</source>
         <translation>Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="249"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="251"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="257"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="261"/>
         <source>Add Marks</source>
         <translation>Thêm Đánh Dấu</translation>
     </message>
@@ -20165,22 +20277,37 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
         <translation>tham chiếu</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="76"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="75"/>
         <source>Something the assistant should remember…</source>
         <translation>Điều gì đó trợ lý nên nhớ…</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="80"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="79"/>
         <source>Remember</source>
         <translation>Ghi Nhớ</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="149"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="148"/>
         <source>Forget this fact</source>
         <translation>Quên thông tin này</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="165"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="152"/>
+        <source>Forget this fact?</source>
+        <translation>Quên thông tin này?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="153"/>
+        <source>The assistant no longer remembers it.</source>
+        <translation>Trợ lý không còn nhớ nó.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="154"/>
+        <source>Forget Fact</source>
+        <translation>Quên Thông Tin Này</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="169"/>
         <source>Nothing remembered yet. Add a fact above, or approve one when the assistant proposes it in chat.</source>
         <translation>Chưa có gì được ghi nhớ. Thêm thông tin ở trên hoặc chấp nhận khi trợ lý đề xuất trong cuộc trò chuyện.</translation>
     </message>
@@ -20259,28 +20386,28 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="362"/>
-        <source>Remember this…</source>
-        <translation>Ghi Nhớ Điều Này…</translation>
+        <source>Remember This</source>
+        <translation>Ghi Nhớ Điều Này</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="365"/>
-        <source>As a preference about me</source>
-        <translation>Là sở thích về tôi</translation>
+        <source>As a Preference About Me</source>
+        <translation>Như Một Tùy Chọn Về Tôi</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="369"/>
-        <source>As a correction / lesson</source>
-        <translation>Là sửa lỗi / bài học</translation>
+        <source>As a Correction / Lesson</source>
+        <translation>Như Một Sự Sửa Chữa / Bài Học</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="373"/>
-        <source>As a fact about this project</source>
-        <translation>Như một sự thật về dự án này</translation>
+        <source>As a Fact About This Project</source>
+        <translation>Như Một Thông Tin Về Dự Án Này</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="377"/>
-        <source>As a reference</source>
-        <translation>Như một tài liệu tham khảo</translation>
+        <source>As a Reference</source>
+        <translation>Tham Chiếu</translation>
     </message>
 </context>
 <context>
@@ -20395,6 +20522,24 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
         <location filename="../../qml/AI/MessageWebView.qml" line="86"/>
         <source>+%1 more</source>
         <translation>+%1 nữa</translation>
+    </message>
+</context>
+<context>
+    <name>MiniWindow</name>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="479"/>
+        <source>Window menu</source>
+        <translation>Menu Cửa Sổ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="534"/>
+        <source>Minimize</source>
+        <translation>Thu Nhỏ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="590"/>
+        <source>Close</source>
+        <translation>Đóng</translation>
     </message>
 </context>
 <context>
@@ -20977,7 +21122,7 @@ Bạn có muốn mở trang tải xuống không?</translation>
     <name>Misc::Utilities</name>
     <message>
         <location filename="../../../core/Ui/Misc/Utilities.cpp" line="276"/>
-        <source>Ok</source>
+        <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
@@ -21077,37 +21222,37 @@ Bạn có muốn mở trang tải xuống không?</translation>
 <context>
     <name>Modbus</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="50"/>
         <source>Protocol</source>
         <translation>Giao Thức</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="72"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="71"/>
         <source>Serial Port</source>
         <translation>Cổng Nối Tiếp</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="95"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="94"/>
         <source>Baud Rate</source>
         <translation>Tốc Độ Baud</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="181"/>
         <source>Parity</source>
         <translation>Chẵn Lẻ</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="206"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="205"/>
         <source>Data Bits</source>
         <translation>Bit Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="229"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="228"/>
         <source>Stop Bits</source>
         <translation>Bit Dừng</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="251"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="250"/>
         <source>Host</source>
         <translation>Máy Chủ</translation>
     </message>
@@ -21117,7 +21262,7 @@ Bạn có muốn mở trang tải xuống không?</translation>
         <translation>Địa Chỉ IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="279"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="278"/>
         <source>Port</source>
         <translation>Cổng</translation>
     </message>
@@ -21175,114 +21320,114 @@ Bạn có muốn mở trang tải xuống không?</translation>
         <translation>Nhóm Thanh Ghi Modbus</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="66"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="55"/>
         <source>Configure multiple register groups to poll different register types in sequence.</source>
         <translation>Cấu hình nhiều nhóm thanh ghi để truy vấn các loại thanh ghi khác nhau theo trình tự.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="74"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="63"/>
         <source>Add New Group</source>
         <translation>Thêm Nhóm Mới</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="98"/>
-        <source>Register Type:</source>
-        <translation>Loại Thanh Ghi:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="112"/>
-        <source>Start Address:</source>
-        <translation>Địa Chỉ Bắt Đầu:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="121"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="110"/>
         <source>0-65535</source>
         <translation>0-65535</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="127"/>
-        <source>Register Count:</source>
-        <translation>Số Lượng Thanh Ghi:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="136"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="125"/>
         <source>1-125</source>
         <translation>1-125</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="142"/>
-        <source>Slave Address:</source>
-        <translation>Địa Chỉ Slave:</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="87"/>
+        <source>Register Type</source>
+        <translation>Loại Thanh Ghi</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="155"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="101"/>
+        <source>Start Address</source>
+        <translation>Địa Chỉ Bắt Đầu</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="116"/>
+        <source>Register Count</source>
+        <translation>Số Lượng Thanh Ghi</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="131"/>
+        <source>Slave Address</source>
+        <translation>Địa Chỉ Slave</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="144"/>
         <source>Leave empty to use the device address</source>
         <translation>Để trống để sử dụng địa chỉ thiết bị</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="162"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="151"/>
         <source>Add Group</source>
         <translation>Thêm Nhóm</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="187"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="176"/>
         <source>Configured Groups</source>
         <translation>Các Nhóm Đã Cấu Hình</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="221"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="210"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="228"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="217"/>
         <source>Type</source>
         <translation>Loại</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="236"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="225"/>
         <source>Start</source>
         <translation>Bắt Đầu</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="243"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="232"/>
         <source>Count</source>
         <translation>Số Lượng</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="250"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="239"/>
         <source>Action</source>
         <translation>Hành Động</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="327"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="316"/>
         <source>Remove</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="339"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="328"/>
         <source>No groups configured.
 Add groups above to poll multiple register types.</source>
         <translation>Chưa cấu hình nhóm.
 Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="357"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="347"/>
         <source>Total groups: %1</source>
         <translation>Tổng số nhóm: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="363"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="353"/>
         <source>Generate Project</source>
         <translation>Tạo Dự Án</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="371"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="361"/>
         <source>Clear All</source>
         <translation>Xóa Tất Cả</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="379"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="369"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -21295,77 +21440,77 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Xem Trước Sơ Đồ Thanh Ghi Modbus</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="57"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="48"/>
         <source>File: %1</source>
         <translation>Tệp: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="65"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="56"/>
         <source>Review the registers to import into a new Serial Studio project.</source>
         <translation>Xem lại các thanh ghi để nhập vào dự án Serial Studio mới.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="73"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="64"/>
         <source>Registers</source>
         <translation>Thanh Ghi</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="107"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="98"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="114"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="105"/>
         <source>Name</source>
         <translation>Tên</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="123"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="114"/>
         <source>Address</source>
         <translation>Địa Chỉ</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="129"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="120"/>
         <source>Type</source>
         <translation>Loại</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="128"/>
         <source>Data Type</source>
         <translation>Kiểu Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="144"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="135"/>
         <source>Units</source>
         <translation>Đơn Vị</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="245"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="236"/>
         <source>No registers found in file.</source>
         <translation>Không tìm thấy thanh ghi nào trong tệp.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="263"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="255"/>
         <source>Total: %1 registers in %2 groups</source>
         <translation>Tổng: %1 thanh ghi trong %2 nhóm</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="271"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="263"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="284"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="276"/>
         <source>Add to Project</source>
         <translation>Thêm vào Dự Án</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="289"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="281"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>Thêm nguồn, nhóm, bảng và không gian làm việc đã tạo vào dự án đang mở, thay vì tạo tệp mới</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="302"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="294"/>
         <source>Create Project</source>
         <translation>Tạo Dự Án</translation>
     </message>
@@ -21378,74 +21523,79 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Nhà Xuất Bản MQTT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="113"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="117"/>
         <source>Connected to broker</source>
         <translation>Đã kết nối với broker</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="118"/>
         <source>Not connected</source>
         <translation>Chưa kết nối</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="84"/>
         <source>Test Connection</source>
         <translation>Kiểm Tra Kết Nối</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="89"/>
         <source>Probe the broker with the current settings</source>
         <translation>Thăm dò broker với cài đặt hiện tại</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="50"/>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="101"/>
         <source>Enable publishing first</source>
         <translation>Bật xuất bản trước</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="94"/>
         <source>Edit Script</source>
         <translation>Chỉnh Sửa Script</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="100"/>
         <source>Edit the publisher script (Lua or JavaScript)</source>
         <translation>Chỉnh sửa script nhà xuất bản (Lua hoặc JavaScript)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="158"/>
-        <source>Load CA Certs</source>
-        <translation>Tải Chứng Chỉ CA</translation>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="123"/>
+        <source>TLS Files</source>
+        <translation>Tệp TLS</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="130"/>
         <source>Add PEM certificates from a folder</source>
         <translation>Thêm chứng chỉ PEM từ một thư mục</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="51"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="49"/>
         <source>Enable SSL/TLS first</source>
         <translation>Bật SSL/TLS trước</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="128"/>
+        <source>Load CA Certs…</source>
+        <translation>Tải Chứng Chỉ CA…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="135"/>
         <source>Client Certificate</source>
         <translation>Chứng Chỉ Client</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="168"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="138"/>
         <source>Select the PEM client certificate for mutual TLS</source>
         <translation>Chọn chứng chỉ client PEM cho TLS hai chiều</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="176"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="143"/>
         <source>Private Key</source>
         <translation>Khóa Riêng Tư</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="146"/>
         <source>Select the PEM private key for mutual TLS</source>
         <translation>Chọn khóa riêng tư PEM cho TLS hai chiều</translation>
     </message>
@@ -21459,23 +21609,43 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="410"/>
-        <source>Show X Axis Label</source>
-        <translation>Hiển Thị Nhãn trục X</translation>
+        <source>Show X axis label</source>
+        <translation>Hiển Thị Nhãn Trục X</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="421"/>
-        <source>Show Y Axis Label</source>
-        <translation>Hiển Thị Nhãn trục Y</translation>
+        <source>Show Y axis label</source>
+        <translation>Hiển Thị Nhãn Trục Y</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="432"/>
-        <source>Show Crosshair</source>
-        <translation>Hiển Thị Tâm Ngắm</translation>
+        <source>Show crosshair</source>
+        <translation>Hiển Thị Con Trỏ Chéo</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="442"/>
         <source>Lanes: one band per channel, each with its own Y range</source>
         <translation>Làn đường: một dải trên mỗi kênh, mỗi kênh có phạm vi Y riêng</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="460"/>
+        <source>Sweep / trigger mode</source>
+        <translation>Chế Độ Quét / Kích Hoạt</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="471"/>
+        <source>Trigger settings</source>
+        <translation>Cài Đặt Kích Hoạt</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="496"/>
+        <source>Reset view</source>
+        <translation>Đặt Lại Chế Độ Xem</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="502"/>
+        <source>Axis range settings</source>
+        <translation>Cài Đặt Phạm Vi Trục</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="515"/>
@@ -21487,26 +21657,6 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <source>Resume</source>
         <translation>Tiếp Tục</translation>
     </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="460"/>
-        <source>Sweep / Trigger Mode</source>
-        <translation>Chế Độ Quét / Kích Hoạt</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="471"/>
-        <source>Trigger Settings</source>
-        <translation>Cài Đặt Kích Hoạt</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="496"/>
-        <source>Reset View</source>
-        <translation>Đặt Lại Chế Độ Xem</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="502"/>
-        <source>Axis Range Settings</source>
-        <translation>Cài Đặt Phạm Vi trục</translation>
-    </message>
 </context>
 <context>
     <name>MultiSelectionView</name>
@@ -21516,122 +21666,117 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Đã chọn %1 mục</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="105"/>
-        <source>Plots</source>
-        <translation>Biểu Đồ</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="143"/>
         <source>Plot</source>
         <translation>Biểu Đồ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="146"/>
         <source>Toggle 2D plot for every selected dataset</source>
         <translation>Bật/tắt biểu đồ 2D cho mọi tập dữ liệu đã chọn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="126"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="152"/>
         <source>FFT Plot</source>
         <translation>Biểu Đồ FFT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="155"/>
         <source>Toggle FFT plot for every selected dataset</source>
         <translation>Bật/tắt biểu đồ FFT cho mọi tập dữ liệu đã chọn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="161"/>
         <source>Waterfall</source>
         <translation>Thác Nước</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="163"/>
         <source>Toggle waterfall for every selected dataset</source>
         <translation>Bật/tắt thác nước cho mọi tập dữ liệu đã chọn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="160"/>
-        <source>Widgets</source>
-        <translation>Widget</translation>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="133"/>
+        <source>Show on the Dashboard As</source>
+        <translation>Hiển Thị trên Bảng Điều Khiển dưới Dạng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="170"/>
         <source>Bar</source>
         <translation>Thanh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="169"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="173"/>
         <source>Set bar/level for every selected dataset</source>
         <translation>Đặt thanh/mức cho mọi tập dữ liệu đã chọn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="180"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="179"/>
         <source>Gauge</source>
         <translation>Đồng Hồ Đo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="183"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="181"/>
         <source>Set gauge for every selected dataset</source>
         <translation>Đặt đồng hồ đo cho mọi tập dữ liệu đã chọn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="188"/>
         <source>Compass</source>
         <translation>La Bàn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="198"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="190"/>
         <source>Set compass for every selected dataset</source>
         <translation>Đặt la bàn cho mọi tập dữ liệu đã chọn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="210"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="197"/>
         <source>Meter</source>
         <translation>Đồng Hồ Đo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="213"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="199"/>
         <source>Set meter for every selected dataset</source>
         <translation>Đặt đồng hồ đo cho mọi tập dữ liệu đã chọn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="230"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="209"/>
         <source>Behavior</source>
         <translation>Hành Vi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="218"/>
         <source>Alarm Bands</source>
         <translation>Dải Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="223"/>
         <source>Define colored value ranges and apply them to the selected Bar, Gauge, Meter, LED, and Bar Panel datasets.</source>
         <translation>Định nghĩa các dải giá trị có màu và áp dụng chúng cho các tập dữ liệu Bar, Gauge, Meter, LED và Bar Panel đã chọn.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="259"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="103"/>
         <source>Duplicate</source>
         <translation>Nhân Bản</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="261"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="106"/>
         <source>Duplicate every selected dataset</source>
         <translation>Nhân bản mọi tập dữ liệu đã chọn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="269"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="113"/>
         <source>Delete</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="116"/>
         <source>Delete every selected dataset</source>
         <translation>Xóa mọi tập dữ liệu đã chọn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="312"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="126"/>
         <source>Editing %1 items. Shared fields apply to all; per-item fields are locked.</source>
         <translation>Đang chỉnh sửa %1 mục. Các trường dùng chung áp dụng cho tất cả; các trường riêng lẻ bị khóa.</translation>
     </message>
@@ -22064,12 +22209,12 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
 <context>
     <name>Network</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="107"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="106"/>
         <source>Socket Type</source>
         <translation>Loại Socket</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="129"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="128"/>
         <source>Local Port</source>
         <translation>Cổng Cục Bộ</translation>
     </message>
@@ -22079,13 +22224,13 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Nhập 0 để tự động chọn cổng</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="167"/>
         <source>Remote Address</source>
         <translation>Địa Chỉ từ Xa</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="200"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="239"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="199"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="238"/>
         <source>Remote Port</source>
         <translation>Cổng từ Xa</translation>
     </message>
@@ -22095,18 +22240,18 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Multicast</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="302"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="357"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="301"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="355"/>
         <source>URL</source>
         <translation>URL</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="335"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="334"/>
         <source>Send Format</source>
         <translation>Định Dạng Gửi</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="389"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="387"/>
         <source>Method</source>
         <translation>Phương Thức</translation>
     </message>
@@ -22141,7 +22286,7 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Một cặp %1 mỗi dòng</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="516"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="515"/>
         <source>Ignore TLS Errors</source>
         <translation>Bỏ Qua Lỗi TLS</translation>
     </message>
@@ -22185,82 +22330,92 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
 <context>
     <name>OfflineActivation</name>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="39"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="40"/>
         <source>Activate Offline</source>
         <translation>Kích Hoạt Ngoại Tuyến</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="57"/>
-        <source>Activate Serial Studio Pro on a machine with no internet access. No account or connection is needed on this computer.</source>
-        <translation>Kích hoạt Serial Studio Pro trên máy không có kết nối internet. Không cần tài khoản hoặc kết nối trên máy tính này.</translation>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="134"/>
+        <source>Activate without internet</source>
+        <translation>Kích Hoạt mà không cần Internet</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="88"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="147"/>
+        <source>Three steps. This computer never needs a connection or an account.</source>
+        <translation>Ba bước. Máy tính này không bao giờ cần kết nối hoặc tài khoản.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="155"/>
         <source>Save your device file</source>
         <translation>Lưu tệp thiết bị của bạn</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="97"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="156"/>
         <source>Save this computer's device file. It identifies this machine and contains no personal information.</source>
         <translation>Lưu tệp thiết bị của máy tính này. Tệp này xác định máy này và không chứa thông tin cá nhân.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="104"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="163"/>
         <source>Save Device File…</source>
         <translation>Lưu Tệp Thiết Bị…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="138"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="176"/>
         <source>Get your license file</source>
         <translation>Lấy tệp giấy phép của bạn</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="147"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="177"/>
         <source>On another computer with internet access, go to the address below, upload the device file, and enter your email and license key.</source>
         <translation>Trên máy tính khác có kết nối internet, truy cập địa chỉ bên dưới, tải lên tệp thiết bị, và nhập email cùng khóa giấy phép của bạn.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="159"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="191"/>
+        <source>Copy</source>
+        <translation>Sao Chép</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="199"/>
         <source>Open in Browser</source>
         <translation>Mở trong Trình Duyệt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="195"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="211"/>
         <source>Import your license</source>
         <translation>Nhập giấy phép của bạn</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="204"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="212"/>
         <source>Copy the license file to this computer and import it. Pro features unlock immediately.</source>
         <translation>Sao chép tệp giấy phép vào máy tính này và nhập vào. Các tính năng Pro sẽ được mở khóa ngay lập tức.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="211"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="220"/>
         <source>Import License File…</source>
         <translation>Nhập Tệp Giấy Phép…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="226"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
         <source>Save Device File</source>
         <translation>Lưu Tệp Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="228"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="240"/>
         <source>Serial Studio device file (*.ssmachine)</source>
         <translation>Tệp thiết bị Serial Studio (*.ssmachine)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="237"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="249"/>
         <source>Import License File</source>
         <translation>Nhập Tệp Giấy Phép</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="250"/>
         <source>Serial Studio license (*.sslic)</source>
         <translation>Giấy phép Serial Studio (*.sslic)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="250"/>
         <source>All files (*)</source>
         <translation>Tất cả tệp (*)</translation>
     </message>
@@ -22301,37 +22456,37 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
 <context>
     <name>OnlineIconPicker</name>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="43"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="45"/>
         <source>Search Online Icons</source>
         <translation>Tìm Biểu Tượng Trực Tuyến</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="83"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="85"/>
         <source>Download failed: %1</source>
         <translation>Tải xuống thất bại: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="113"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="121"/>
         <source>Search icons (e.g. temperature, arrow, play)…</source>
         <translation>Tìm biểu tượng (ví dụ: nhiệt độ, mũi tên, phát)…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="126"/>
-        <source>Search…</source>
-        <translation>Tìm Kiếm…</translation>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="132"/>
+        <source>Search</source>
+        <translation>Tìm Kiếm</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="164"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="168"/>
         <source>Search for icons above to get started</source>
         <translation>Tìm kiếm biểu tượng ở trên để bắt đầu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="282"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="297"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="292"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="287"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
@@ -22339,7 +22494,7 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
 <context>
     <name>OpcUa</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="53"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="52"/>
         <source>Endpoint</source>
         <translation>Điểm Cuối</translation>
     </message>
@@ -22359,7 +22514,7 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>10-60000</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="117"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="116"/>
         <source>Security</source>
         <translation>Bảo Mật</translation>
     </message>
@@ -22369,12 +22524,12 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Điểm cuối này không cung cấp token nhận dạng người dùng mà chế độ xác thực đã chọn có thể trình bày</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="169"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="168"/>
         <source>Policy</source>
         <translation>Chính Sách</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="187"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="186"/>
         <source>Mode</source>
         <translation>Chế Độ</translation>
     </message>
@@ -22389,7 +22544,7 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Chính sách này đã bị OPC Foundation ngừng sử dụng (SHA-1 / RSA-1.5). Chỉ sử dụng cho các bộ điều khiển không hỗ trợ gì tốt hơn.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="281"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="280"/>
         <source>Certificate</source>
         <translation>Chứng Chỉ</translation>
     </message>
@@ -22405,7 +22560,7 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Duyệt…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="310"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="309"/>
         <source>Private Key</source>
         <translation>Khóa Riêng Tư</translation>
     </message>
@@ -22430,7 +22585,7 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Vẫn gửi mật khẩu trên kênh không mã hóa này</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="371"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="370"/>
         <source>Identity</source>
         <translation>Danh Tính</translation>
     </message>
@@ -22492,12 +22647,12 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Xác Thực</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="242"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="241"/>
         <source>Username</source>
         <translation>Tên Đăng Nhập</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="261"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="260"/>
         <source>Password</source>
         <translation>Mật Khẩu</translation>
     </message>
@@ -22525,47 +22680,47 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
 <context>
     <name>OpcUaTagBrowser</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="47"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="42"/>
         <source>OPC UA Tag Browser</source>
         <translation>Trình Duyệt Thẻ OPC UA</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="163"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="83"/>
         <source>Expand folders to browse the server. Tick the variables to subscribe to; ticking a folder selects every readable variable beneath it.</source>
         <translation>Mở rộng các thư mục để duyệt máy chủ. Đánh dấu các biến để đăng ký; đánh dấu một thư mục sẽ chọn mọi biến có thể đọc bên trong nó.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="102"/>
         <source>More than 512 channels selected; very wide frames slow the dashboard.</source>
         <translation>Đã chọn hơn 512 kênh; các khung rất rộng làm chậm bảng điều khiển.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="190"/>
-        <source>Reading the address space...</source>
-        <translation>Đang đọc không gian địa chỉ...</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="110"/>
+        <source>Reading the address space…</source>
+        <translation>Đang Đọc Không Gian Địa Chỉ…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="200"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="120"/>
         <source>Filter by name…</source>
         <translation>Lọc theo tên…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="417"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="338"/>
         <source>%1 tag(s), %2 channel(s) selected</source>
         <translation>Đã chọn %1 thẻ, %2 kênh</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="426"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="347"/>
         <source>Select All Readable</source>
         <translation>Chọn Tất Cả Có Thể Đọc</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="435"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="356"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="444"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="365"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
@@ -22578,49 +22733,62 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Máy Chủ OPC UA Không Tin Cậy</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="85"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="104"/>
         <source>Check the fingerprint against the one the server operator gave you before accepting. Accepting records the decision for this installation; it does not reconnect, so press Connect again afterwards.</source>
         <translation>Kiểm tra dấu vân tay với dấu vân tay mà người vận hành máy chủ đã cung cấp trước khi chấp nhận. Việc chấp nhận sẽ ghi lại quyết định cho lần cài đặt này; nó không tự động kết nối lại, vì vậy hãy nhấn Kết Nối lại sau đó.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="109"/>
-        <source>Subject:</source>
-        <translation>Chủ Thể:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="122"/>
+        <source>Subject</source>
+        <translation>Chủ Đề</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="120"/>
-        <source>Issuer:</source>
-        <translation>Nhà Phát Hành:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="133"/>
+        <source>Issuer</source>
+        <translation>Nhà Phát Hành</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="131"/>
-        <source>Application URI:</source>
-        <translation>URI Ứng Dụng:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="144"/>
+        <source>Application URI</source>
+        <translation>URI Ứng Dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="142"/>
-        <source>Fingerprint:</source>
-        <translation>Dấu Vân Tay:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="155"/>
+        <source>Fingerprint</source>
+        <translation>Dấu Vân Tay</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="153"/>
-        <source>Valid From:</source>
-        <translation>Có Hiệu Lực Từ:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="166"/>
+        <source>Valid From</source>
+        <translation>Có Hiệu Lực Từ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="163"/>
-        <source>Valid Until:</source>
-        <translation>Có Hiệu Lực Đến:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="176"/>
+        <source>Valid Until</source>
+        <translation>Có Hiệu Lực Đến</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="189"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="201"/>
         <source>Reject</source>
         <translation>Từ Chối</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="194"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="209"/>
         <source>Trust This Server</source>
         <translation>Tin Cậy Máy Chủ Này</translation>
+    </message>
+</context>
+<context>
+    <name>OptionTile</name>
+    <message>
+        <location filename="../../qml/Widgets/OptionTile.qml" line="33"/>
+        <source>Shown</source>
+        <translation>Hiển Thị</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/OptionTile.qml" line="34"/>
+        <source>Hidden</source>
+        <translation>Đã Ẩn</translation>
     </message>
 </context>
 <context>
@@ -22636,82 +22804,87 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Bạn có thể cấu hình widget đầu ra, nhưng chúng chỉ xuất hiện trên bảng điều khiển với giấy phép Pro.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="119"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="124"/>
+        <source>Control Type</source>
+        <translation>Loại Điều Khiển</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="134"/>
         <source>Button</source>
         <translation>Nút</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="123"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="136"/>
         <source>Send a command on click</source>
         <translation>Gửi lệnh khi nhấp</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="128"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="144"/>
         <source>Slider</source>
         <translation>Thanh Trượt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="146"/>
         <source>Send scaled numeric values</source>
         <translation>Gửi giá trị số đã chia tỷ lệ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="154"/>
         <source>Toggle</source>
         <translation>Công Tắc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="156"/>
         <source>Send on/off commands</source>
         <translation>Gửi lệnh bật/tắt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="146"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="164"/>
         <source>Text Field</source>
         <translation>Trường Văn Bản</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="166"/>
         <source>Type and send arbitrary commands</source>
         <translation>Nhập và gửi lệnh tùy ý</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="174"/>
         <source>Knob</source>
         <translation>Núm Xoay</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="176"/>
         <source>Rotary input for setpoints</source>
         <translation>Đầu vào xoay cho điểm đặt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="176"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="101"/>
         <source>Edit Code</source>
         <translation>Chỉnh Sửa Mã</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="180"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="104"/>
         <source>Edit the JavaScript that turns this control into bytes</source>
         <translation>Chỉnh sửa JavaScript chuyển đổi điều khiển này thành byte</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="189"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="108"/>
         <source>Duplicate</source>
         <translation>Nhân Bản</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="192"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="111"/>
         <source>Duplicate this output widget</source>
         <translation>Nhân bản widget đầu ra này</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="116"/>
         <source>Delete</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="119"/>
         <source>Delete this output widget</source>
         <translation>Xóa widget đầu ra này</translation>
     </message>
@@ -22727,62 +22900,62 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
 <context>
     <name>PainterCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="80"/>
         <source>paint(ctx, w, h)</source>
         <translation>paint(ctx, w, h)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="88"/>
-        <source>Import</source>
-        <translation>Nhập</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="101"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="103"/>
         <source>Template</source>
         <translation>Mẫu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="112"/>
         <source>Format</source>
         <translation>Định Dạng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="35"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="37"/>
         <source>Canvas Widget Code Editor</source>
         <translation>Trình Soạn Mã Widget Canvas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="93"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="91"/>
+        <source>Import…</source>
+        <translation>Nhập…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="95"/>
         <source>Import canvas code from a .js file</source>
         <translation>Nhập mã canvas từ tệp .js</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="104"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="106"/>
         <source>Select a built-in canvas template</source>
         <translation>Chọn mẫu canvas tích hợp sẵn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="115"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="117"/>
         <source>Reformat the canvas code</source>
         <translation>Định dạng lại mã canvas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="121"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="123"/>
         <source>Test</source>
         <translation>Kiểm Tra</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="126"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="128"/>
         <source>Open a live preview with simulated dataset values</source>
         <translation>Mở bản xem trước trực tiếp với giá trị tập dữ liệu mô phỏng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="131"/>
         <source>Preview</source>
         <translation>Xem Trước</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="184"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="186"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -22790,43 +22963,43 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
 <context>
     <name>PainterTestDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="33"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="35"/>
         <source>Canvas Live Preview</source>
         <translation>Xem Trước Trực Tiếp Canvas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="36"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="41"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="38"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="43"/>
         <source>Preview</source>
         <translation>Xem Trước</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="118"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="120"/>
         <source>Simulated datasets</source>
         <translation>Tập dữ liệu mô phỏng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="187"/>
         <source>Runtime OK</source>
         <translation>Runtime OK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="186"/>
-        <source>Awaiting first frame...</source>
-        <translation>Đang chờ frame đầu tiên...</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="188"/>
+        <source>Awaiting first frame…</source>
+        <translation>Chờ khung đầu tiên…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="199"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="201"/>
         <source>Console</source>
         <translation>Console</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="241"/>
-        <source>Clear console</source>
-        <translation>Xóa console</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="243"/>
+        <source>Clear Console</source>
+        <translation>Xóa Console</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="250"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="253"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -22918,12 +23091,32 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
 <context>
     <name>PlayerDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="185"/>
         <source>Previous mark</source>
         <translation>Đánh dấu trước</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="226"/>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="194"/>
+        <source>Previous frame</source>
+        <translation>Khung Trước</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="206"/>
+        <source>Pause</source>
+        <translation>Tạm Dừng</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="206"/>
+        <source>Play</source>
+        <translation>Phát</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="221"/>
+        <source>Next frame</source>
+        <translation>Frame Tiếp Theo</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="234"/>
         <source>Next mark</source>
         <translation>Đánh dấu tiếp theo</translation>
     </message>
@@ -22937,23 +23130,33 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="388"/>
-        <source>Show Area Under Plot</source>
-        <translation>Hiển Thị Vùng dưới Đồ Thị</translation>
+        <source>Show area under plot</source>
+        <translation>Hiển Thị Diện Tích Dưới Đường Cong</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="407"/>
-        <source>Show X Axis Label</source>
+        <source>Show X axis label</source>
         <translation>Hiển Thị Nhãn Trục X</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="418"/>
-        <source>Show Y Axis Label</source>
+        <source>Show Y axis label</source>
         <translation>Hiển Thị Nhãn Trục Y</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="429"/>
-        <source>Show Crosshair</source>
-        <translation>Hiển Thị Tâm Ngắm</translation>
+        <source>Show crosshair</source>
+        <translation>Hiển Thị Dấu Chéo</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="445"/>
+        <source>Sweep / trigger mode</source>
+        <translation>Chế Độ Quét / Kích Hoạt</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="457"/>
+        <source>Trigger settings</source>
+        <translation>Cài Đặt Kích Hoạt</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="485"/>
@@ -22966,6 +23169,16 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Giữ nhiều lượt quét trước đó hơn</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="530"/>
+        <source>Reset view</source>
+        <translation>Đặt Lại Chế Độ Xem</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="536"/>
+        <source>Axis range settings</source>
+        <translation>Cài Đặt Phạm Vi Trục</translation>
+    </message>
+    <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="549"/>
         <source>Pause</source>
         <translation>Tạm Dừng</translation>
@@ -22974,26 +23187,6 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="549"/>
         <source>Resume</source>
         <translation>Tiếp Tục</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="445"/>
-        <source>Sweep / Trigger Mode</source>
-        <translation>Chế Độ Quét / Kích Hoạt</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="457"/>
-        <source>Trigger Settings</source>
-        <translation>Cài Đặt Kích Hoạt</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="530"/>
-        <source>Reset View</source>
-        <translation>Đặt Lại Chế Độ Xem</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="536"/>
-        <source>Axis Range Settings</source>
-        <translation>Cài Đặt Phạm Vi Trục</translation>
     </message>
 </context>
 <context>
@@ -23005,48 +23198,48 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="211"/>
-        <source>Orbit Navigation</source>
+        <source>Orbit navigation</source>
         <translation>Điều Hướng Quỹ Đạo</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="221"/>
-        <source>Pan Navigation</source>
-        <translation>Điều Hướng Toàn Cảnh</translation>
+        <source>Pan navigation</source>
+        <translation>Điều hướng Pan</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="231"/>
-        <source>Orthogonal View</source>
-        <translation>Chế Độ Xem Trực Giao</translation>
+        <source>Orthogonal view</source>
+        <translation>Chế độ Trực giao</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="237"/>
-        <source>Top View</source>
-        <translation>Chế Độ Xem Trên</translation>
+        <source>Top view</source>
+        <translation>Chế độ Trên cùng</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="243"/>
-        <source>Left View</source>
-        <translation>Chế Độ Xem Trái</translation>
+        <source>Left view</source>
+        <translation>Chế độ Trái</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="249"/>
-        <source>Front View</source>
-        <translation>Chế Độ Xem Trước</translation>
+        <source>Front view</source>
+        <translation>Chế độ Trước</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="261"/>
-        <source>Auto Center</source>
-        <translation>Tự Động Căn Giữa</translation>
+        <source>Auto center</source>
+        <translation>Tự động Căn giữa</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="289"/>
+        <source>Invert eye positions</source>
+        <translation>Đảo ngược vị trí Mắt</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="277"/>
         <source>Anaglyph 3D</source>
         <translation>3D Anaglyph</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="289"/>
-        <source>Invert Eye Positions</source>
-        <translation>Đảo Vị Trí Mắt</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="348"/>
@@ -23125,23 +23318,23 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
 <context>
     <name>PlotMarkerPopup</name>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="52"/>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="61"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="56"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="65"/>
         <source>M%1</source>
         <translation>M%1</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="69"/>
-        <source>Marker name:</source>
-        <translation>Tên điểm đánh dấu:</translation>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="73"/>
+        <source>Marker name</source>
+        <translation>Tên Điểm Đánh Dấu</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="81"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="85"/>
         <source>Add</source>
         <translation>Thêm</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="86"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="90"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
@@ -23150,8 +23343,8 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
     <name>PlotRulerMenu</name>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="49"/>
-        <source>Add marker here...</source>
-        <translation>Thêm điểm đánh dấu tại đây...</translation>
+        <source>Add Marker Here…</source>
+        <translation>Thêm Điểm Đánh Dấu tại Đây…</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="56"/>
@@ -23160,13 +23353,23 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="62"/>
-        <source>Clear all markers</source>
-        <translation>Xóa tất cả điểm đánh dấu</translation>
+        <source>Clear All Markers</source>
+        <translation>Xóa Tất Cả Điểm Đánh Dấu</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="71"/>
-        <source>Set time zero here</source>
-        <translation>Đặt điểm thời gian gốc tại đây</translation>
+        <source>Set Time Zero Here</source>
+        <translation>Đặt Điểm Gốc Thời Gian tại Đây</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
+        <source>Reset Time Zero</source>
+        <translation>Đặt Lại Điểm Gốc Thời Gian</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="85"/>
+        <source>Hover Marker</source>
+        <translation>Điểm Đánh Dấu Di Chuột</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="71"/>
@@ -23175,18 +23378,8 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
-        <source>Reset time zero</source>
-        <translation>Đặt lại thời gian gốc</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
         <source>Reset zero</source>
         <translation>Đặt lại điểm gốc</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="85"/>
-        <source>Hover marker</source>
-        <translation>Điểm đánh dấu di chuột</translation>
     </message>
 </context>
 <context>
@@ -23225,30 +23418,30 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Bản dựng này bao gồm bộ tính năng miễn phí, vì vậy các phần này được hiển thị bằng các widget dự phòng đơn giản hơn. Bản dựng Serial Studio chính thức chạy chúng như được thiết kế.</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="118"/>
-        <source>Needs Pro: %1</source>
-        <translation>Cần Pro: %1</translation>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="148"/>
+        <source>See Plans</source>
+        <translation>Xem Các Gói</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="130"/>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="163"/>
+        <source>Enter License Key</source>
+        <translation>Nhập Khóa Cấp Phép</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="172"/>
         <source>Visit Website</source>
         <translation>Truy Cập Trang Web</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="138"/>
-        <source>Buy License</source>
-        <translation>Mua Giấy Phép</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="151"/>
-        <source>Activate</source>
-        <translation>Kích Hoạt</translation>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="184"/>
+        <source>Hide this notice</source>
+        <translation>Ẩn Thông Báo Này</translation>
     </message>
 </context>
 <context>
     <name>ProblemCenter</name>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="42"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="41"/>
         <source>Problem Center</source>
         <translation>Trung Tâm Vấn Đề</translation>
     </message>
@@ -23268,62 +23461,62 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Thông Tin</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="192"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="194"/>
         <source>%1 errors, %2 warnings, %3 notices</source>
         <translation>%1 lỗi, %2 cảnh báo, %3 thông báo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="208"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="212"/>
         <source>All Severities</source>
         <translation>Tất Cả Mức Độ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="229"/>
-        <source>Running Diagnostics</source>
-        <translation>Đang Chạy Chẩn Đoán</translation>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="234"/>
+        <source>Running Diagnostics…</source>
+        <translation>Đang Chạy Chẩn Đoán…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="230"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="235"/>
         <source>Run Diagnostics</source>
         <translation>Chạy Chẩn Đoán</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="236"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="242"/>
         <source>Refresh</source>
         <translation>Làm Mới</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="243"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="250"/>
         <source>Clear</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="366"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="372"/>
         <source>Go To</source>
         <translation>Đi Tới</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="404"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="410"/>
         <source>No problems match the current filter</source>
         <translation>Không có vấn đề nào khớp với bộ lọc hiện tại</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="405"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="411"/>
         <source>No problems detected</source>
         <translation>Không phát hiện vấn đề</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="414"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="420"/>
         <source>Project, link and script checks run automatically.</source>
         <translation>Kiểm tra dự án, liên kết và script chạy tự động.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="430"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="437"/>
         <source>Last checked at %1</source>
         <translation>Kiểm tra lần cuối lúc %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="439"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="447"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -23331,7 +23524,7 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
 <context>
     <name>Process</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="69"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="68"/>
         <source>Mode</source>
         <translation>Chế Độ</translation>
     </message>
@@ -23346,7 +23539,7 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Named Pipe</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="104"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="103"/>
         <source>Executable</source>
         <translation>Tệp Thực Thi</translation>
     </message>
@@ -23359,11 +23552,11 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="139"/>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="221"/>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="273"/>
-        <source>Browse</source>
-        <translation>Duyệt</translation>
+        <source>Browse…</source>
+        <translation>Duyệt…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="152"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="151"/>
         <source>Arguments</source>
         <translation>Tham Số</translation>
     </message>
@@ -23373,7 +23566,7 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>--arg1 giá_trị1 --arg2 giá_trị2</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="186"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="185"/>
         <source>Working Dir</source>
         <translation>Thư Mục Làm Việc</translation>
     </message>
@@ -23383,7 +23576,7 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>(tùy chọn) /thư/mục/làm/việc</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="236"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="235"/>
         <source>Pipe Path</source>
         <translation>Đường Dẫn Pipe</translation>
     </message>
@@ -23411,64 +23604,64 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Chọn Tiến Trình Đang Chạy</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="109"/>
         <source>Select a running process to derive a named-pipe path suggestion.</source>
         <translation>Chọn một tiến trình đang chạy để tạo gợi ý đường dẫn named-pipe.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="115"/>
         <source>Filter Processes</source>
         <translation>Lọc Tiến Trình</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="153"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
         <source>Type to filter by name…</source>
         <translation>Nhập để lọc theo tên…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="159"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
         <source>Refresh</source>
         <translation>Làm Mới</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="167"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="145"/>
         <source>Running Processes</source>
         <translation>Các Tiến Trình Đang Chạy</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="205"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="183"/>
         <source>Process</source>
         <translation>Tiến Trình</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="212"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="190"/>
         <source>PID</source>
         <translation>PID</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="307"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="285"/>
         <source>No processes match the filter.</source>
         <translation>Không có tiến trình nào khớp với bộ lọc.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="308"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="286"/>
         <source>No running processes found.
 Click Refresh to update the list.</source>
         <translation>Không tìm thấy tiến trình đang chạy.
 Nhấn Làm Mới để cập nhật danh sách.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="324"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="303"/>
         <source>%1 process(es)</source>
         <translation>%1 tiến trình</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="330"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="309"/>
         <source>Select</source>
         <translation>Chọn</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="338"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="317"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -23479,6 +23672,11 @@ Nhấn Làm Mới để cập nhật danh sách.</translation>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="52"/>
         <source>modified</source>
         <translation>đã chỉnh sửa</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="106"/>
+        <source>The Project Editor works on project files. To go back, choose another Operation Mode in Setup.</source>
+        <translation>Trình Chỉnh Sửa Dự Án hoạt động trên các tệp dự án. Để quay lại, chọn Chế Độ Hoạt Động khác trong Cài Đặt.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="581"/>
@@ -23499,11 +23697,6 @@ Nhấn Làm Mới để cập nhật danh sách.</translation>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="105"/>
         <source>Switched to Project File mode</source>
         <translation>Chuyển sang chế độ Tệp Dự Án</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="106"/>
-        <source>The Project Editor works on project files. To go back, choose another Operation Mode in Device Setup.</source>
-        <translation>Trình Chỉnh Sửa Dự Án hoạt động trên các tệp dự án. Để quay lại, chọn Chế Độ Hoạt Động khác trong Thiết Lập Thiết Bị.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="584"/>
@@ -23758,7 +23951,7 @@ Nhấn Làm Mới để cập nhật danh sách.</translation>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectBulkOps.cpp" line="313"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="513"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="540"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="848"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="860"/>
         <source>This action cannot be undone.</source>
         <translation>Hành động này không thể hoàn tác.</translation>
     </message>
@@ -24038,22 +24231,22 @@ Tải lại tệp?</translation>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="118"/>
-        <source>This action cannot be undone. Do you wish to proceed?</source>
-        <translation>Hành động này không thể hoàn tác. Bạn có muốn tiếp tục không?</translation>
+        <source>It is removed from the project. You can undo this afterwards.</source>
+        <translation>Nó đã bị xóa khỏi dự án. Bạn có thể hoàn tác điều này sau.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="259"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="260"/>
         <source>Delete Output Widget</source>
         <translation>Xóa Widget Đầu Ra</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="296"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="297"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="370"/>
         <source>Duplicate Output Widget</source>
         <translation>Nhân Bản Widget Đầu Ra</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="398"/>
         <source>Move Output Widget</source>
         <translation>Di Chuyển Widget Đầu Ra</translation>
     </message>
@@ -24079,183 +24272,183 @@ Tải lại tệp?</translation>
         <translation>Mẫu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="165"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="166"/>
         <source>Edit Group</source>
         <translation>Chỉnh Sửa Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="212"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="213"/>
         <source>Remove Transform</source>
         <translation>Xóa Biến Đổi</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="228"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="229"/>
         <source>Edit Dataset</source>
         <translation>Chỉnh Sửa Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="271"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="272"/>
         <source>Edit Action</source>
         <translation>Chỉnh Sửa Hành Động</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="292"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="293"/>
         <source>Seed Dataset Aliases</source>
         <translation>Tạo Bí Danh Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="329"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="330"/>
         <source>Toggle Group</source>
         <translation>Bật/tắt Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="352"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="353"/>
         <source>Toggle Dataset</source>
         <translation>Bật/tắt Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="381"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="382"/>
         <source>Do you want to delete group "%1"?</source>
         <translation>Bạn có muốn xóa nhóm "%1" không?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="388"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="389"/>
         <source>Delete Group</source>
         <translation>Xóa Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="415"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="416"/>
         <source>Do you want to delete action "%1"?</source>
         <translation>Bạn có muốn xóa hành động "%1" không?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="423"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="424"/>
         <source>Delete Action</source>
         <translation>Xóa Hành Động</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="442"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="443"/>
         <source>Do you want to delete dataset "%1"?</source>
         <translation>Bạn có muốn xóa dataset "%1" không?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="456"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="457"/>
         <source>Delete Dataset</source>
         <translation>Xóa Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="513"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1212"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="514"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1213"/>
         <source>Duplicate Group</source>
         <translation>Nhân Bản Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="551"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1330"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1331"/>
         <source>Duplicate Action</source>
         <translation>Nhân Bản Hành Động</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="580"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1273"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="581"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1274"/>
         <source>Duplicate Dataset</source>
         <translation>Nhân Bản Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="633"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="879"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="634"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="880"/>
         <source>Add Group</source>
         <translation>Thêm Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="658"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="659"/>
         <source>Group</source>
         <translation>Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="667"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="668"/>
         <source>Add Dataset</source>
         <translation>Thêm Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="679"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="680"/>
         <source>New Dataset</source>
         <translation>Dataset Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="682"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="683"/>
         <source>New Plot</source>
         <translation>Biểu Đồ Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="686"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="687"/>
         <source>New FFT Plot</source>
         <translation>Biểu Đồ FFT Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="690"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="691"/>
         <source>New Bar</source>
         <translation>Thanh Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="694"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="695"/>
         <source>New Gauge</source>
         <translation>Đồng Hồ Đo Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="698"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="699"/>
         <source>New Compass</source>
         <translation>La Bàn Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="704"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="705"/>
         <source>New Meter</source>
         <translation>Đồng Hồ Đo Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="708"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="709"/>
         <source>New Waterfall</source>
         <translation>Thác Nước Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="734"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="735"/>
         <source>Edit Canvas Datasets</source>
         <translation>Chỉnh Sửa Dataset Canvas</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="755"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="756"/>
         <source>Channel %1</source>
         <translation>Kênh %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="778"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="779"/>
         <source>Change Dataset Option</source>
         <translation>Thay Đổi Tùy Chọn Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="828"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="851"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="829"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="852"/>
         <source>Add Action</source>
         <translation>Thêm Hành Động</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="832"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="857"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="833"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="858"/>
         <source>New Action</source>
         <translation>Hành Động Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="912"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="913"/>
         <source>Change Group Widget</source>
         <translation>Thay Đổi Widget Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="961"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
         <source>Are you sure you want to change the group-level widget?</source>
         <translation>Xác nhận thay đổi widget cấp nhóm?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="963"/>
         <source>Existing datasets for this group are deleted</source>
         <translation>Các tập dữ liệu hiện có của nhóm này sẽ bị xóa</translation>
     </message>
@@ -24307,23 +24500,23 @@ Tải lại tệp?</translation>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1038"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1039"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="696"/>
         <source>Move Group</source>
         <translation>Di Chuyển Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1095"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1096"/>
         <source>Move Dataset</source>
         <translation>Di Chuyển Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1137"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1138"/>
         <source>Move Action</source>
         <translation>Di Chuyển Action</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1357"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1358"/>
         <source>Rename Group</source>
         <translation>Đổi Tên Nhóm</translation>
     </message>
@@ -24371,9 +24564,9 @@ Tải lại tệp?</translation>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="422"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="451"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="475"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="826"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="296"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="811"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="838"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="89"/>
         <source>Name:</source>
         <translation>Tên:</translation>
@@ -24404,12 +24597,12 @@ Tải lại tệp?</translation>
         <translation>Hiển thị các không gian làm việc của:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1379"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1380"/>
         <source>Rename Dataset</source>
         <translation>Đổi Tên Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1398"/>
         <source>Rename Action</source>
         <translation>Đổi Tên Hành Động</translation>
     </message>
@@ -24469,7 +24662,7 @@ Tải lại tệp?</translation>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="518"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="539"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="847"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="859"/>
         <source>Delete "%1"?</source>
         <translation>Xóa "%1"?</translation>
     </message>
@@ -24521,114 +24714,114 @@ Tải lại tệp?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="129"/>
-        <source>Groups using this device will move to the first device. This action cannot be undone.</source>
-        <translation>Các nhóm sử dụng thiết bị này sẽ chuyển về thiết bị đầu tiên. Hành động này không thể hoàn tác.</translation>
+        <source>Groups using this device will move to the first device. You can undo this afterwards.</source>
+        <translation>Các Nhóm sử dụng thiết bị này sẽ chuyển sang thiết bị đầu tiên. Bạn có thể hoàn tác điều này sau.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="138"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="139"/>
         <source>Delete Device</source>
         <translation>Xóa Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="176"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="177"/>
         <source>Duplicate Device</source>
         <translation>Nhân Bản Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="218"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="337"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="370"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="219"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="338"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="371"/>
         <source>Edit Device</source>
         <translation>Chỉnh Sửa Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="250"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="294"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="251"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <source>Rename Device</source>
         <translation>Đổi Tên Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="266"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="386"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="267"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="387"/>
         <source>Change Bus Type</source>
         <translation>Thay Đổi Loại Bus</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="422"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="482"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="620"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="423"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="483"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="621"/>
         <source>Edit Frame Parser</source>
         <translation>Chỉnh Sửa Bộ Phân Tích Frame</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="434"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="496"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="435"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="497"/>
         <source>Change Parser Language</source>
         <translation>Thay Đổi Ngôn Ngữ Parser</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="450"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="523"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="575"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="451"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="524"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="576"/>
         <source>Change Parser Template</source>
         <translation>Thay Đổi Template Parser</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="462"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="547"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="463"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="548"/>
         <source>Change Parser Parameters</source>
         <translation>Thay Đổi Tham Số Parser</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="591"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="592"/>
         <source>Change Stream Lane</source>
         <translation>Thay Đổi Làn Luồng</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="813"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>Workspace</source>
         <translation>Không Gian Làm Việc</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="810"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>New Workspace</source>
         <translation>Không Gian Làm Việc Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="837"/>
         <source>Rename Workspace</source>
         <translation>Đổi Tên Không Gian Làm Việc</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="850"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="862"/>
         <source>Delete Workspace</source>
         <translation>Xóa Không Gian Làm Việc</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="912"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="924"/>
         <source>Overview</source>
         <translation>Tổng Quan</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="921"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="933"/>
         <source>All Data</source>
         <translation>Tất Cả Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1195"/>
-        <source>Discard workspace customisations?</source>
-        <translation>Hủy bỏ tùy chỉnh không gian làm việc?</translation>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1207"/>
+        <source>Discard workspace customizations?</source>
+        <translation>Loại bỏ tùy chỉnh không gian làm việc?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1196"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1208"/>
         <source>Switching off Customize discards your edits and rebuilds the workspace list from the project's groups.</source>
         <translation>Tắt Tùy chỉnh sẽ hủy các chỉnh sửa của bạn và xây dựng lại danh sách không gian làm việc từ các nhóm của dự án.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1199"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1211"/>
         <source>Customize Workspaces</source>
         <translation>Tùy Chỉnh Không Gian Làm Việc</translation>
     </message>
@@ -24833,7 +25026,7 @@ Tải lại tệp?</translation>
         <translation>Tìm Kiếm…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Sections/ProjectStructure.qml" line="400"/>
+        <location filename="../../qml/ProjectEditor/Sections/ProjectStructure.qml" line="402"/>
         <source>Move Here</source>
         <translation>Di Chuyển đến Đây</translation>
     </message>
@@ -24844,11 +25037,6 @@ Tải lại tệp?</translation>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="34"/>
         <source>Project Summary</source>
         <translation>Tóm Tắt Dự Án</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="97"/>
-        <source>Project Title:</source>
-        <translation>Tiêu Đề Dự Án:</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="108"/>
@@ -24866,192 +25054,197 @@ Tải lại tệp?</translation>
         <translation>Cài Đặt Dự Án</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="156"/>
-        <source>Time Range:</source>
-        <translation>Phạm Vi Thời Gian:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="204"/>
-        <source>Point Count:</source>
-        <translation>Số Lượng Điểm:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="223"/>
-        <source>Change-Driven Transforms:</source>
-        <translation>Biến Đổi theo Thay Đổi:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="242"/>
-        <source>Fast Lua Execution:</source>
-        <translation>Thực Thi Lua Nhanh:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="341"/>
-        <source>Alarm Sequence:</source>
-        <translation>Chuỗi Cảnh Báo:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="352"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
         <source>App preference</source>
         <translation>Tùy chọn ứng dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="455"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="459"/>
         <source>Device</source>
         <translation>Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="456"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="460"/>
         <source>Devices</source>
         <translation>Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="371"/>
-        <source>Channel Sounds:</source>
-        <translation>Âm Thanh Kênh:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="377"/>
-        <source>Edit...</source>
-        <translation>Chỉnh Sửa…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="237"/>
         <source>Runs a dataset's transform only when one of its inputs changes. Speeds up large projects that use Variables. Off by default.</source>
         <translation>Chạy phép biến đổi của một tập dữ liệu chỉ khi một trong các đầu vào của nó thay đổi. Tăng tốc độ các dự án lớn sử dụng Biến. Tắt theo mặc định.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="258"/>
         <source>Runs Lua scripts faster. A script stuck in an endless loop can no longer be stopped, which can freeze Serial Studio. Off by default.</source>
         <translation>Chạy các tập lệnh Lua nhanh hơn. Một tập lệnh bị kẹt trong vòng lặp vô tận không còn có thể dừng được, điều này có thể làm đông cứng Serial Studio. Tắt theo mặc định.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="272"/>
-        <source>Joystick Control on Connect:</source>
-        <translation>Điều Khiển Joystick khi Kết Nối:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="284"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="288"/>
         <source>Turns Joystick Control on each time this project connects, so you do not have to. The first time, and whenever a different joystick is plugged in, you turn it on once yourself. Off by default.</source>
         <translation>Bật Điều Khiển Joystick mỗi khi dự án này kết nối, để bạn không phải làm. Lần đầu tiên và bất cứ khi nào một joystick khác được cắm vào, bạn bật nó một lần. Tắt theo mặc định.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="298"/>
-        <source>Compact Session Storage:</source>
-        <translation>Lưu Trữ Phiên Gọn Nhẹ:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="309"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="313"/>
         <source>Stores a value that repeats once per block of samples in the Historian. Much smaller recordings for projects with many slow datasets. Applies to the next session. Off by default.</source>
         <translation>Lưu trữ một giá trị lặp lại một lần cho mỗi khối mẫu trong Nhà sử dụng. Ghi âm nhỏ hơn nhiều cho các dự án có nhiều tập dữ liệu chậm. Áp dụng cho phiên tiếp theo. Tắt theo mặc định.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="319"/>
-        <source>32-Bit Session Samples:</source>
-        <translation>Mẫu Phiên Làm Việc 32-Bit</translation>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="97"/>
+        <source>Project Title</source>
+        <translation>Tiêu Đề Dự Án</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="330"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="160"/>
+        <source>Time Range</source>
+        <translation>Phạm Vi Thời Gian</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="208"/>
+        <source>Point Count</source>
+        <translation>Số Lượng Điểm</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="227"/>
+        <source>Change-Driven Transforms</source>
+        <translation>Biến Đổi theo Thay Đổi</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="245"/>
+        <source>Fast Lua Execution</source>
+        <translation>Thực Thi Lua Nhanh</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="276"/>
+        <source>Joystick Control on Connect</source>
+        <translation>Điều Khiển Joystick khi Kết Nối</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="302"/>
+        <source>Compact Session Storage</source>
+        <translation>Lưu Trữ Phiên Gọn Nhẹ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="323"/>
+        <source>32-Bit Session Samples</source>
+        <translation>Mẫu Phiên 32-Bit</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="334"/>
         <source>Stores audio and other dense samples as 32-bit numbers in the Historian, halving their size. Keeps about seven significant digits. Applies to the next session. Off by default.</source>
         <translation>Lưu trữ âm thanh và các mẫu dày đặc khác dưới dạng số 32-bit trong Historian, giảm kích thước của chúng. Giữ lại khoảng bảy chữ số có nghĩa. Áp dụng cho phiên làm việc tiếp theo. Tắt theo mặc định.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="345"/>
+        <source>Alarm Sequence</source>
+        <translation>Chuỗi Báo Động</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
         <source>Automatic reset, no lock-in (A-4)</source>
         <translation>Đặt lại tự động, không khóa (A-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="354"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
         <source>Automatic reset, lock-in until acknowledged (A)</source>
         <translation>Đặt lại tự động, khóa cho đến khi xác nhận (A)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="355"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="359"/>
         <source>Manual reset, no lock-in (M-4)</source>
         <translation>Đặt lại thủ công, không khóa (M-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="360"/>
         <source>Manual reset, lock-in until acknowledged (M)</source>
         <translation>Đặt lại thủ công, khóa cho đến khi xác nhận (M)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="361"/>
         <source>Ringback, no lock-in (R-4)</source>
         <translation>Tín hiệu gọi lại, không khóa (R-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="362"/>
         <source>Ringback, lock-in until acknowledged (R)</source>
         <translation>Tín hiệu gọi lại, khóa cho đến khi xác nhận (R)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="364"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="368"/>
         <source>What an alarm does after it clears. Automatic reset ends it by itself, manual reset waits for someone to reset it, and ringback sounds a short tone when it clears. Lock-in keeps it showing until it is acknowledged.</source>
         <translation>Điều mà cảnh báo thực hiện sau khi nó xóa. Đặt lại tự động kết thúc nó, đặt lại thủ công chờ ai đó đặt lại nó, và tín hiệu gọi lại phát ra một nốt ngắn khi nó xóa. Khóa giữ nó hiển thị cho đến khi nó được xác nhận.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="461"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="375"/>
+        <source>Channel Sounds</source>
+        <translation>Âm Thanh Kênh</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="381"/>
+        <source>Edit…</source>
+        <translation>Chỉnh Sửa…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="465"/>
         <source>Group</source>
         <translation>Nhóm</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="462"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="466"/>
         <source>Groups</source>
         <translation>Nhóm</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="467"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="471"/>
         <source>Dataset</source>
         <translation>Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="468"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="472"/>
         <source>Datasets</source>
         <translation>Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="473"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="477"/>
         <source>Action</source>
         <translation>Hành Động</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="474"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="478"/>
         <source>Actions</source>
         <translation>Hành Động</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="562"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="566"/>
         <source>Drag a block from the palette onto the diagram, or right-click to add one. Click a block to edit it; double-click opens its page.</source>
         <translation>Kéo một khối từ bảng lệnh vào sơ đồ, hoặc nhấp chuột phải để thêm một khối. Nhấp vào khối để chỉnh sửa; nhấp đôi để mở trang của nó.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="589"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
         <source>Palette</source>
         <translation>Bảng Lệnh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="590"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
         <source>Show or hide the block palette</source>
         <translation>Hiển thị hoặc ẩn bảng lệnh khối</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="591"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="595"/>
         <source>Links</source>
         <translation>Liên Kết</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="592"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="596"/>
         <source>Show or hide table and computed dataset links</source>
         <translation>Hiển thị hoặc ẩn các liên kết bảng và dataset tính toán</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="597"/>
         <source>Inspector</source>
         <translation>Trình Kiểm Tra</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="598"/>
         <source>Show or hide the settings of the selected block</source>
         <translation>Hiển thị hoặc ẩn cài đặt của khối đã chọn</translation>
     </message>
@@ -25059,72 +25252,72 @@ Tải lại tệp?</translation>
 <context>
     <name>ProtoPreviewDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="43"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="41"/>
         <source>Protocol Buffers File Preview</source>
         <translation>Xem Trước Tệp Protocol Buffers</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="146"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="65"/>
         <source>Proto File: %1</source>
         <translation>Tệp Proto: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="73"/>
         <source>Browse the messages below, then create the project. Each message becomes a dashboard group: a message of similar numeric channels gets a Multi-Plot, and any other message gets a Data Grid.</source>
         <translation>Duyệt các tin nhắn bên dưới, sau đó tạo dự án. Mỗi tin nhắn trở thành một nhóm bảng điều khiển: một tin nhắn có các kênh số tương tự nhận được Multi-Plot, và bất kỳ tin nhắn nào khác nhận được Data Grid.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="83"/>
         <source>Show fields for</source>
         <translation>Hiển thị trường cho</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="109"/>
         <source>Fields</source>
         <translation>Trường</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="224"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="143"/>
         <source>Tag</source>
         <translation>Thẻ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="153"/>
         <source>Field Name</source>
         <translation>Tên Trường</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="239"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="158"/>
         <source>Type</source>
         <translation>Loại</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="245"/>
         <source>No fields in the selected message.</source>
         <translation>Không có trường nào trong tin nhắn đã chọn.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="264"/>
         <source>Total: %1 messages, %2 fields</source>
         <translation>Tổng: %1 tin nhắn, %2 trường</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="351"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="271"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="361"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="281"/>
         <source>Add to Project</source>
         <translation>Thêm vào Dự Án</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="366"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="286"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>Thêm mã nguồn, nhóm, bảng và không gian làm việc đã tạo vào dự án đang mở, thay vì tạo tệp mới</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="377"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="297"/>
         <source>Create Project</source>
         <translation>Tạo Dự Án</translation>
     </message>
@@ -25213,8 +25406,8 @@ Tải lại tệp?</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="162"/>
-        <source>Tip: pick a device in Device Setup, then press Connect. %1 opens commands.</source>
-        <translation>Mẹo: chọn một thiết bị trong Thiết Lập Thiết Bị, sau đó nhấn Kết Nối. %1 mở các lệnh.</translation>
+        <source>Tip: pick a device in Setup, then press Connect. %1 opens commands.</source>
+        <translation>Mẹo: chọn một thiết bị trong Thiết Lập, sau đó nhấn Kết Nối. %1 mở các lệnh.</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="175"/>
@@ -25292,7 +25485,7 @@ Tải lại tệp?</translation>
     </message>
     <message>
         <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1066"/>
-        <source>Unsuported platform or operating system</source>
+        <source>Unsupported platform or operating system</source>
         <translation>Nền tảng hoặc hệ điều hành không được hỗ trợ</translation>
     </message>
     <message>
@@ -26198,57 +26391,57 @@ Không còn cần tham số phân tách nữa.</translation>
         <translation>Đã kết nối với %1 - trực tiếp, %2 tập dữ liệu ở %3 Hz.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="134"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="147"/>
         <source>Watch another Serial Studio instance's dashboard over the network. The view is read-only: nothing you do here reaches the remote device.</source>
         <translation>Theo dõi bảng điều khiển của một phiên bản Serial Studio khác qua mạng. Chế độ xem chỉ đọc: mọi thao tác tại đây không ảnh hưởng đến thiết bị từ xa.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="148"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="164"/>
         <source>Recent</source>
         <translation>Gần Đây</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="171"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="189"/>
         <source>Host</source>
         <translation>Máy Chủ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="181"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
         <source>Host name or IP address</source>
         <translation>Tên máy chủ hoặc địa chỉ IP</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="185"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="205"/>
         <source>Port</source>
         <translation>Cổng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="228"/>
         <source>Token</source>
         <translation>Token</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="212"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="241"/>
         <source>Required only for connections from another machine</source>
         <translation>Chỉ yêu cầu cho kết nối từ máy khác</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="264"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="293"/>
         <source>The link is not encrypted. The token authorizes the connection but does not protect what travels over it, so use this on a trusted network or through a tunnel.</source>
         <translation>Liên kết không được mã hóa. Token cho phép kết nối nhưng không bảo vệ dữ liệu truyền qua, vì vậy chỉ sử dụng trên mạng đáng tin cậy hoặc qua đường hầm.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="282"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="313"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="291"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="321"/>
         <source>Detach</source>
         <translation>Tách</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="301"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="331"/>
         <source>Attach</source>
         <translation>Gắn</translation>
     </message>
@@ -26256,288 +26449,288 @@ Không còn cần tham số phân tách nữa.</translation>
 <context>
     <name>ReportOptionsDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="30"/>
         <source>Generate PDF Report</source>
         <translation>Tạo Báo Cáo PDF</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="30"/>
         <source>Generate Report</source>
         <translation>Tạo Báo Cáo</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="82"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
         <source>Solid</source>
         <translation>Liền Nét</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="83"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="85"/>
         <source>Dashed</source>
         <translation>Gạch Đứt</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="86"/>
         <source>Dotted</source>
         <translation>Chấm</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="106"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
         <source>A4 (210 × 297 mm)</source>
         <translation>A4 (210 × 297 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="107"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
         <source>A3 (297 × 420 mm)</source>
         <translation>A3 (297 × 420 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
         <source>A2 (420 × 594 mm)</source>
         <translation>A2 (420 × 594 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
         <source>A1 (594 × 841 mm)</source>
         <translation>A1 (594 × 841 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
         <source>A0 (841 × 1189 mm)</source>
         <translation>A0 (841 × 1189 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
         <source>A5 (148 × 210 mm)</source>
         <translation>A5 (148 × 210 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
         <source>A6 (105 × 148 mm)</source>
         <translation>A6 (105 × 148 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
         <source>B4 (250 × 353 mm)</source>
         <translation>B4 (250 × 353 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
         <source>B5 (176 × 250 mm)</source>
         <translation>B5 (176 × 250 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
         <source>Letter (8.5 × 11 in)</source>
         <translation>Letter (8.5 × 11 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
         <source>Legal (8.5 × 14 in)</source>
         <translation>Legal (8.5 × 14 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
         <source>Executive (7.25 × 10.5 in)</source>
         <translation>Executive (7.25 × 10.5 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="120"/>
         <source>Tabloid (11 × 17 in)</source>
         <translation>Tabloid (11 × 17 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="121"/>
         <source>Ledger (17 × 11 in)</source>
         <translation>Ledger (17 × 11 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="133"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
         <source>%1 — Session Report</source>
         <translation>%1 — Báo Cáo Phiên</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="324"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="137"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="326"/>
         <source>Session Report</source>
         <translation>Báo Cáo Phiên</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="234"/>
         <source>Branding</source>
         <translation>Thương Hiệu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="238"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="240"/>
         <source>Page</source>
         <translation>Trang</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="244"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="246"/>
         <source>Sections</source>
         <translation>Các Phần</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="250"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="252"/>
         <source>Datasets</source>
         <translation>Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="292"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="294"/>
         <source>Identity</source>
         <translation>Danh Tính</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="306"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="308"/>
         <source>Company</source>
         <translation>Công Ty</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="313"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="315"/>
         <source>e.g. Acme Test Systems</source>
         <translation>ví dụ: Hệ Thống Kiểm Tra Acme</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="317"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="319"/>
         <source>Document title</source>
         <translation>Tiêu đề tài liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="328"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="330"/>
         <source>Author</source>
         <translation>Tác Giả</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="335"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="337"/>
         <source>Prepared by (optional)</source>
         <translation>Người chuẩn bị (tùy chọn)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="344"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="346"/>
         <source>Logo</source>
         <translation>Logo</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="357"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="359"/>
         <source>File</source>
         <translation>Tệp</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="368"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
         <source>PNG, JPG or SVG (optional)</source>
         <translation>PNG, JPG hoặc SVG (tùy chọn)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="372"/>
         <source>Browse…</source>
         <translation>Duyệt…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="373"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="375"/>
         <source>Clear</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="408"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="410"/>
         <source>Paper</source>
         <translation>Giấy</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="420"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="422"/>
         <source>Page size</source>
         <translation>Kích thước trang</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="436"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="438"/>
         <source>Plot appearance</source>
         <translation>Giao diện biểu đồ</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="450"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="452"/>
         <source>Line width</source>
         <translation>Độ rộng đường</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="482"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="484"/>
         <source>Line style</source>
         <translation>Kiểu đường</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="517"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="519"/>
         <source>Include</source>
         <translation>Bao Gồm</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="532"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="534"/>
         <source>Cover page (logo, document title, test subtitle)</source>
         <translation>Trang bìa (logo, tiêu đề tài liệu, phụ đề kiểm tra)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="537"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="539"/>
         <source>Test information (project, timestamps, classification and notes)</source>
         <translation>Thông tin kiểm tra (dự án, dấu thời gian, phân loại và ghi chú)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="542"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="544"/>
         <source>Measurement summary (min, max, mean, std. deviation per parameter)</source>
         <translation>Tóm tắt đo lường (min, max, trung bình, độ lệch chuẩn cho mỗi tham số)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="547"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="549"/>
         <source>Parameter trends (time-series chart per numeric parameter)</source>
         <translation>Xu hướng tham số (biểu đồ chuỗi thời gian cho mỗi tham số số)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="552"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="554"/>
         <source>Annotate min, max, and mean values on plots</source>
         <translation>Chú thích giá trị min, max và trung bình trên biểu đồ</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="583"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="585"/>
         <source>Include datasets</source>
         <translation>Bao gồm tập dữ liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="597"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="599"/>
         <source>Expand All</source>
         <translation>Mở Rộng Tất Cả</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="606"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="608"/>
         <source>Collapse All</source>
         <translation>Thu Gọn Tất Cả</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="618"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="620"/>
         <source>Search datasets</source>
         <translation>Tìm kiếm tập dữ liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="746"/>
-        <source>Loading datasets...</source>
-        <translation>Đang tải tập dữ liệu...</translation>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="748"/>
+        <source>Loading datasets…</source>
+        <translation>Đang tải các tập dữ liệu…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="747"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="749"/>
         <source>No datasets match your search.</source>
         <translation>Không có tập dữ liệu nào khớp với tìm kiếm của bạn.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="767"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="770"/>
         <source>Select at least one dataset to include.</source>
         <translation>Chọn ít nhất một tập dữ liệu để bao gồm.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="776"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="778"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="787"/>
         <source>Export PDF</source>
         <translation>Xuất PDF</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="787"/>
         <source>Export HTML</source>
         <translation>Xuất HTML</translation>
     </message>
@@ -26583,17 +26776,37 @@ Không còn cần tham số phân tách nữa.</translation>
         <translation>CỤC BỘ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="172"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="142"/>
+        <source>Remove this repository</source>
+        <translation>Xóa kho lưu trữ này</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="144"/>
+        <source>Remove this repository?</source>
+        <translation>Xóa kho lưu trữ này?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="145"/>
+        <source>Its extensions no longer appear in the list.</source>
+        <translation>Các tiện ích mở rộng của nó không còn xuất hiện trong danh sách.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="146"/>
+        <source>Remove Repository</source>
+        <translation>Xóa Kho Lưu Trữ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="179"/>
         <source>URL or local path…</source>
         <translation>URL hoặc đường dẫn cục bộ…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="180"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="186"/>
         <source>Add</source>
         <translation>Thêm</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="203"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="208"/>
         <source>Browse…</source>
         <translation>Duyệt…</translation>
     </message>
@@ -26601,12 +26814,12 @@ Không còn cần tham số phân tách nữa.</translation>
 <context>
     <name>RuntimeReconfigure</name>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="40"/>
         <source>Connection Lost</source>
         <translation>Mất Kết Nối</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="42"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
         <source>Device Unavailable</source>
         <translation>Thiết Bị Không Khả Dụng</translation>
     </message>
@@ -26621,48 +26834,48 @@ Không còn cần tham số phân tách nữa.</translation>
         <translation>Serial Studio không thể kết nối đến thiết bị.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="106"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="105"/>
         <source>Check the cable, power, and that no other application has taken over the device. You can try reconnecting, switch to a different device, or quit.</source>
         <translation>Kiểm tra cáp, nguồn điện và đảm bảo không có ứng dụng nào khác đang chiếm dụng thiết bị. Có thể thử kết nối lại, chuyển sang thiết bị khác hoặc thoát.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="109"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="108"/>
         <source>Make sure it's plugged in, powered on, and not already in use by another app. You can try again, pick a different device, or quit.</source>
         <translation>Đảm bảo thiết bị đã được cắm, bật nguồn và không bị ứng dụng khác sử dụng. Có thể thử lại, chọn thiết bị khác hoặc thoát.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="121"/>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="190"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="123"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="207"/>
         <source>Quit</source>
         <translation>Thoát</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="131"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="135"/>
         <source>Pick Different Device</source>
         <translation>Chọn Thiết Bị Khác</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="147"/>
         <source>Reconnect</source>
         <translation>Kết Nối Lại</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="147"/>
         <source>Try Again</source>
         <translation>Thử Lại</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="158"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="165"/>
         <source>Pick the correct device, then press Connect.</source>
         <translation>Chọn thiết bị đúng, sau đó nhấn Kết Nối.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="167"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="176"/>
         <source>Connection: %1</source>
         <translation>Kết Nối: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="200"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="220"/>
         <source>Connect</source>
         <translation>Kết Nối</translation>
     </message>
@@ -26670,7 +26883,7 @@ Không còn cần tham số phân tách nữa.</translation>
 <context>
     <name>S7</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="50"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="49"/>
         <source>Host</source>
         <translation>Máy Chủ</translation>
     </message>
@@ -26680,7 +26893,7 @@ Không còn cần tham số phân tách nữa.</translation>
         <translation>Địa Chỉ IP</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="75"/>
         <source>Rack</source>
         <translation>Rack</translation>
     </message>
@@ -26690,7 +26903,7 @@ Không còn cần tham số phân tách nữa.</translation>
         <translation>0-7</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="100"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="99"/>
         <source>Slot</source>
         <translation>Slot</translation>
     </message>
@@ -26738,89 +26951,89 @@ Không còn cần tham số phân tách nữa.</translation>
         <translation>Biến Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="66"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="55"/>
         <source>Address absolute memory directly: DB5.DBD20:REAL, DB1.DBX0.3, MW10:INT, IB0, QW4.</source>
         <translation>Truy cập bộ nhớ tuyệt đối trực tiếp: DB5.DBD20:REAL, DB1.DBX0.3, MW10:INT, IB0, QW4.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="74"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="63"/>
         <source>Add New Variable</source>
         <translation>Thêm Biến Mới</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="98"/>
-        <source>Name:</source>
-        <translation>Tên:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="108"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="97"/>
         <source>Channel name</source>
         <translation>Tên kênh</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="113"/>
-        <source>Address:</source>
-        <translation>Địa Chỉ:</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="86"/>
+        <source>Name</source>
+        <translation>Tên</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="127"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="102"/>
+        <source>Address</source>
+        <translation>Địa Chỉ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="116"/>
         <source>DB5.DBD20:REAL</source>
         <translation>DB5.DBD20:REAL</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="133"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="122"/>
         <source>Add Variable</source>
         <translation>Thêm Biến</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="157"/>
         <source>Configured Variables</source>
         <translation>Các Biến Đã Cấu Hình</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="202"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="191"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="210"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="199"/>
         <source>Variable</source>
         <translation>Biến</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="217"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="206"/>
         <source>Action</source>
         <translation>Hành Động</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="266"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="255"/>
         <source>Remove</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="280"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="269"/>
         <source>No variables configured.
 Add absolute addresses above to poll the controller.</source>
         <translation>Chưa cấu hình biến.
 Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiển.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="298"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="288"/>
         <source>Total variables: %1</source>
         <translation>Tổng số biến: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="304"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="294"/>
         <source>Generate Project</source>
         <translation>Tạo Dự Án</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="312"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="302"/>
         <source>Clear All</source>
         <translation>Xóa Tất Cả</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="321"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="311"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -26941,167 +27154,182 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>%1 mẫu trong %2 s, %3 tập dữ liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="283"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="324"/>
         <source>Select a session to view details.</source>
         <translation>Chọn một phiên để xem chi tiết.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="370"/>
-        <source>Project:</source>
-        <translation>Dự Án:</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="421"/>
+        <source>%1  ·  Session %2</source>
+        <translation>%1  ·  Phiên %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="383"/>
-        <source>Started:</source>
-        <translation>Bắt Đầu:</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="445"/>
+        <source>Data lost while recording: %1.</source>
+        <translation>Dữ liệu bị mất trong quá trình ghi: %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="396"/>
-        <source>Ended:</source>
-        <translation>Kết Thúc:</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="483"/>
+        <source>Started</source>
+        <translation>Bắt Đầu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="402"/>
-        <source>(in progress)</source>
-        <translation>(đang tiến hành)</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="488"/>
+        <source>Ended</source>
+        <translation>Kết Thúc</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="438"/>
-        <source>Data lost:</source>
-        <translation>Dữ Liệu Bị Mất:</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="489"/>
+        <source>In progress</source>
+        <translation>Đang Tiến Hành</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="502"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="493"/>
+        <source>Size</source>
+        <translation>Kích Thước</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="548"/>
         <source>Marks</source>
         <translation>Dấu Hiệu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="510"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="553"/>
         <source>Marks from Data…</source>
         <translation>Dấu Hiệu từ Dữ Liệu…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="523"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="566"/>
         <source>No marks. Use the Mark command while a session is being recorded.</source>
         <translation>Không có dấu hiệu. Sử dụng lệnh Đánh Dấu trong khi đang ghi một phiên.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="612"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="656"/>
         <source>Name</source>
         <translation>Tên</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="624"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="668"/>
         <source>Note</source>
         <translation>Ghi Chú</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="633"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="679"/>
         <source>Replay from this mark</source>
         <translation>Phát Lại từ dấu hiệu này</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="641"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="689"/>
         <source>Rename or annotate</source>
         <translation>Đổi Tên hoặc Chú Thích</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="656"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="706"/>
         <source>Delete this mark</source>
         <translation>Xóa Dấu Này</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="665"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="710"/>
+        <source>Delete this mark?</source>
+        <translation>Xóa dấu này?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="711"/>
+        <source>The mark is removed from the session.</source>
+        <translation>Dấu được xóa khỏi phiên làm việc.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="712"/>
+        <source>Delete Mark</source>
+        <translation>Xóa Dấu</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="722"/>
         <source>Save</source>
         <translation>Lưu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="675"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="734"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="777"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="791"/>
+        <source>Remove this tag</source>
+        <translation>Xóa thẻ này</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="836"/>
         <source>Project Comparison</source>
         <translation>So Sánh Dự Án</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="817"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="874"/>
         <source>Shows how the project open in the editor would decode this recording, and where its values differ from the recorded ones. Nothing is saved to the recording.</source>
         <translation>Hiển thị cách dự án mở trong trình chỉnh sửa sẽ giải mã bản ghi này, và nơi các giá trị của nó khác với các giá trị được ghi lại. Không có gì được lưu vào bản ghi.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="409"/>
-        <source>Size:</source>
-        <translation>Kích Thước:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="423"/>
-        <source>Stream data:</source>
-        <translation>Dữ liệu luồng:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="458"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="514"/>
         <source>Notes</source>
         <translation>Ghi Chú</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="473"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="526"/>
         <source>Add session notes…</source>
         <translation>Thêm ghi chú phiên…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="474"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="527"/>
         <source>Notes are read-only for completed sessions.</source>
         <translation>Ghi chú ở chế độ chỉ đọc đối với các phiên đã hoàn thành.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="688"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="747"/>
         <source>Tags</source>
         <translation>Thẻ</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="752"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="811"/>
         <source>New tag…</source>
         <translation>Thẻ mới…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="759"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="818"/>
         <source>Add</source>
         <translation>Thêm</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="839"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="896"/>
         <source>Candidate: %1 (%2)</source>
         <translation>Ứng Viên: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="840"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="897"/>
         <source>untitled</source>
         <translation>chưa đặt tên</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="851"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="908"/>
         <source>Archived-configuration reproduction status: %1</source>
         <translation>Trạng thái tái tạo cấu hình đã lưu trữ: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="905"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="962"/>
         <source>%1: only in the current project</source>
         <translation>%1: chỉ có trong dự án hiện tại</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="908"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="965"/>
         <source>%1: only in the recorded project</source>
         <translation>%1: chỉ có trong dự án đã ghi</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="910"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="967"/>
         <source>%1: %2 of %3 values changed, %4 missing, %5 extra</source>
         <translation>%1: %2 trong số %3 giá trị đã thay đổi, %4 thiếu, %5 thêm</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="926"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="983"/>
         <source>…and %1 more datasets are affected.</source>
         <translation>…và %1 tập dữ liệu khác bị ảnh hưởng.</translation>
     </message>
@@ -27109,117 +27337,112 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>SessionExplorer</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="39"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
         <source>Session Explorer</source>
         <translation>Trình Khám Phá Phiên</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="41"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="44"/>
         <source>Session %1 and Session %2</source>
         <translation>Phiên %1 và Phiên %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="45"/>
         <source>Session %1</source>
         <translation>Phiên %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="243"/>
-        <source>Run Started %1</source>
-        <translation>Phiên Làm Việc Bắt Đầu %1</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="261"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="577"/>
         <source>Whole Run</source>
         <translation>Toàn Bộ Lần Chạy</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="270"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
         <source>Cursors</source>
         <translation>Con Trỏ</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="277"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
         <source>Zoom to Cursors</source>
         <translation>Phóng To Đến Con Trỏ</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="606"/>
         <source>Compare With…</source>
         <translation>So Sánh Với…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="296"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="612"/>
         <source>Difference</source>
         <translation>Chênh Lệch</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="317"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="633"/>
         <source>Scroll to zoom, Shift+scroll to pan</source>
         <translation>Cuộn để phóng to, Shift+cuộn để di chuyển</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="334"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="256"/>
         <source>Other session shifted by %1 s. Drag here to move it.</source>
         <translation>Phiên làm việc khác dịch chuyển %1 s. Kéo tại đây để di chuyển.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="368"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
         <source>Time from start (s)</source>
         <translation>Thời Gian từ Bắt Đầu (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="519"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="441"/>
         <source>Choose a dataset in the list to draw it.</source>
         <translation>Chọn một tập dữ liệu trong danh sách để vẽ nó.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="581"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="503"/>
         <source>Between cursors: %1 s</source>
         <translation>Giữa các con trỏ: %1 s</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="583"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="505"/>
         <source>Click the plot to place a cursor</source>
         <translation>Nhấp vào biểu đồ để đặt con trỏ</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="508"/>
         <source>At A</source>
         <translation>Tại A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="587"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="509"/>
         <source>At B</source>
         <translation>Tại B</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="588"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="510"/>
         <source>B - A</source>
         <translation>B - A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="589"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="511"/>
         <source>Minimum</source>
         <translation>Tối Thiểu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="590"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="512"/>
         <source>Maximum</source>
         <translation>Tối Đa</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="591"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="513"/>
         <source>Mean</source>
         <translation>Trung Bình</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="592"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="514"/>
         <source>Samples</source>
         <translation>Mẫu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="515"/>
         <source>Mean - other</source>
         <translation>Trung Bình - phiên khác</translation>
     </message>
@@ -27227,24 +27450,24 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>SessionExplorerTraces</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="75"/>
-        <source>Check a dataset to draw it, up to 16 at once. Click a drawn dataset's name to put its scale on the value axis.</source>
-        <translation>Chọn một tập dữ liệu để vẽ nó, tối đa 16 cùng một lúc. Nhấp vào tên của một tập dữ liệu được vẽ để đặt tỷ lệ của nó trên trục giá trị.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="116"/>
         <source>Ungrouped</source>
         <translation>Không Được Nhóm</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="162"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="169"/>
         <source>Own axis</source>
         <translation>Trục riêng</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="177"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="185"/>
         <source>%1 of %2 shown</source>
         <translation>Hiển Thị %1 trong %2</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="187"/>
+        <source>%1  ·  started %2</source>
+        <translation>%1  ·  bắt đầu %2</translation>
     </message>
 </context>
 <context>
@@ -27275,32 +27498,22 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>%1 GB</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="93"/>
-        <source>Search</source>
-        <translation>Tìm Kiếm</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="226"/>
+        <source>%1 sessions  ·  %2</source>
+        <translation>%1 phiên  ·  %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="113"/>
-        <source>Date</source>
-        <translation>Ngày</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="114"/>
-        <source>Size</source>
-        <translation>Kích Thước</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="115"/>
-        <source>Tags</source>
-        <translation>Thẻ</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="218"/>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="210"/>
         <source>No sessions found.</source>
         <translation>Không tìm thấy phiên nào.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="219"/>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="102"/>
+        <source>Search…</source>
+        <translation>Tìm Kiếm…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="211"/>
         <source>No session file open.</source>
         <translation>Chưa mở tệp phiên nào.</translation>
     </message>
@@ -28031,140 +28244,155 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>Tùy Chọn</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="67"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="146"/>
         <source>General</source>
         <translation>Chung</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="154"/>
         <source>Startup</source>
         <translation>Khởi Động</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="99"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="178"/>
         <source>Taskbar</source>
         <translation>Thanh Tác Vụ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="107"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="186"/>
         <source>Console</source>
         <translation>Console</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="123"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="201"/>
         <source>Sounds</source>
         <translation>Âm Thanh</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="132"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="210"/>
         <source>Notifications</source>
         <translation>Thông Báo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="91"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="169"/>
         <source>Layout</source>
         <translation>Bố Cục</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="194"/>
         <source>Export</source>
         <translation>Xuất</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="83"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="162"/>
         <source>Plotting</source>
         <translation>Vẽ Đồ Thị</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="208"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="220"/>
+        <source>Licensing</source>
+        <translation>Cấp Phép</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="327"/>
         <source>Reset</source>
         <translation>Đặt Lại</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="271"/>
-        <source>Close</source>
-        <translation>Đóng</translation>
+        <location filename="../../qml/Dialogs/Settings.qml" line="332"/>
+        <source>Reset all preferences?</source>
+        <translation>Đặt lại tất cả tùy chọn?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="281"/>
-        <source>Apply</source>
-        <translation>Áp Dụng</translation>
+        <location filename="../../qml/Dialogs/Settings.qml" line="333"/>
+        <source>Every setting returns to its default. Your license is not affected.</source>
+        <translation>Mọi cài đặt sẽ trở về mặc định. Giấy phép của bạn không bị ảnh hưởng.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="334"/>
+        <source>Reset Preferences</source>
+        <translation>Đặt Lại Tùy Chọn</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="394"/>
+        <source>Close</source>
+        <translation>Đóng</translation>
     </message>
 </context>
 <context>
     <name>SettingsConsolePage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="50"/>
         <source>Display</source>
         <translation>Hiển Thị</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="61"/>
         <source>Display Mode</source>
         <translation>Chế Độ Hiển Thị</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="97"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="85"/>
         <source>Font Family</source>
         <translation>Họ Phông Chữ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="121"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="109"/>
         <source>Font Size</source>
         <translation>Cỡ Phông Chữ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="147"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="135"/>
         <source>Scrollback Lines</source>
         <translation>Số Dòng Cuộn Lại</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="174"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="162"/>
         <source>Show Timestamps</source>
         <translation>Hiển Thị Dấu Thời Gian</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="204"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="194"/>
         <source>Data Transmission</source>
         <translation>Truyền Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="219"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="204"/>
         <source>Line Ending</source>
         <translation>Kết Thúc Dòng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="243"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="228"/>
         <source>Input Mode</source>
         <translation>Chế Độ Đầu Vào</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="267"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="252"/>
         <source>Text Encoding</source>
         <translation>Mã Hóa Văn Bản</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="291"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="276"/>
         <source>Checksum</source>
         <translation>Checksum</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="315"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="300"/>
         <source>Echo Sent Data</source>
         <translation>Phản Hồi Dữ Liệu Đã Gửi</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="345"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="332"/>
         <source>Escape Codes</source>
         <translation>Mã Escape</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="360"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="342"/>
         <source>VT100 Emulation</source>
         <translation>Mô Phỏng VT100</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="388"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="370"/>
         <source>ANSI Colors</source>
         <translation>Màu ANSI</translation>
     </message>
@@ -28172,27 +28400,27 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>SettingsExportPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="57"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="45"/>
         <source>CSV Export</source>
         <translation>Xuất CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="72"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="55"/>
         <source>Row Interval (ms)</source>
         <translation>Khoảng Cách Hàng (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="136"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="117"/>
         <source>Set to 0 to write a row for every frame received. Any other value writes one row with every channel at that interval, which keeps files small for fast or multi-device projects.</source>
         <translation>Đặt thành 0 để ghi một hàng cho mỗi frame nhận được. Bất kỳ giá trị nào khác ghi một hàng với mỗi kênh ở khoảng thời gian đó, điều này giữ các tệp nhỏ cho các dự án nhanh hoặc đa thiết bị.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="149"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="129"/>
         <source>Video Export</source>
         <translation>Xuất Video</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="167"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="138"/>
         <source>Save Videos by Default</source>
         <translation>Lưu Video Theo Mặc Định</translation>
     </message>
@@ -28200,92 +28428,102 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>SettingsGeneralPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="51"/>
         <source>Appearance</source>
         <translation>Giao Diện</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="61"/>
         <source>Language</source>
         <translation>Ngôn Ngữ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="91"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="79"/>
         <source>Theme</source>
         <translation>Giao Diện</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="119"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="110"/>
         <source>Get Themes…</source>
         <translation>Tải Chủ Đề…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="126"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="118"/>
         <source>Icon Pack</source>
         <translation>Bộ Biểu Tượng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="149"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="142"/>
         <source>Widget Toolbar Icons</source>
         <translation>Biểu Tượng Thanh Công Cụ Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="178"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="170"/>
         <source>Window</source>
         <translation>Cửa Sổ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="197"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="183"/>
         <source>Custom Window Decorations</source>
         <translation>Trang Trí Cửa Sổ Tùy Chỉnh</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="222"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="206"/>
         <source>Window decoration changes apply after restarting %1.</source>
         <translation>Thay đổi trang trí cửa sổ có hiệu lực sau khi khởi động lại %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="231"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="215"/>
         <source>Files</source>
         <translation>Tệp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="247"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="225"/>
         <source>Workspace Folder</source>
         <translation>Thư Mục Workspace</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="282"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="246"/>
+        <source>Choose the workspace folder</source>
+        <translation>Chọn thư mục không gian làm việc</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="264"/>
         <source>API &amp; Plugins</source>
         <translation>API &amp; Plugin</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="298"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="275"/>
         <source>Enable API Server</source>
         <translation>Bật Máy Chủ API</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="325"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="303"/>
         <source>API Server Port</source>
         <translation>Cổng Máy Chủ API</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="352"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="336"/>
         <source>Allow External API Connections</source>
         <translation>Cho Phép Kết Nối API từ Bên Ngoài</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="379"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="364"/>
         <source>API Access Token</source>
         <translation>Mã Truy Cập API</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="413"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="384"/>
+        <source>Generate a new token</source>
+        <translation>Tạo mã thông báo mới</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="402"/>
         <source>Export Protobuf File</source>
         <translation>Xuất Tệp Protobuf</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="417"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="406"/>
         <source>Export…</source>
         <translation>Xuất…</translation>
     </message>
@@ -28293,77 +28531,77 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>SettingsLayoutPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="51"/>
         <source>Dashboard Font</source>
         <translation>Phông Chữ Bảng Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="61"/>
         <source>Font Family</source>
         <translation>Họ Phông Chữ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="97"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="85"/>
         <source>Font Size</source>
         <translation>Cỡ Phông Chữ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Small</source>
         <translation>Nhỏ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Normal</source>
         <translation>Bình Thường</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Large</source>
         <translation>Lớn</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Extra Large</source>
         <translation>Rất Lớn</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Custom</source>
         <translation>Tùy Chỉnh</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="172"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="162"/>
         <source>Layout</source>
         <translation>Bố Cục</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="187"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="173"/>
         <source>Layout Margin</source>
         <translation>Lề Bố Cục</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="214"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="200"/>
         <source>Layout Spacing</source>
         <translation>Khoảng Cách Bố Cục</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="241"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="227"/>
         <source>Show Actions Panel</source>
         <translation>Hiển Thị Bảng Hành Động</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="259"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="245"/>
         <source>Auto-Hide Toolbar</source>
         <translation>Tự Động Ẩn Thanh Công Cụ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="285"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="271"/>
         <source>Show Menu Bar</source>
         <translation>Hiển Thị Thanh Menu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="311"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="297"/>
         <source>Show Alignment Guides</source>
         <translation>Hiển Thị Đường Dẫn Căn Chỉnh</translation>
     </message>
@@ -28371,32 +28609,32 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>SettingsNotificationsPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="60"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="44"/>
         <source>Delivery</source>
         <translation>Phân Phối</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="54"/>
         <source>System Notifications</source>
         <translation>Thông Báo Hệ Thống</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="98"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="75"/>
         <source>Show Warning/Critical events as OS desktop notifications when Serial Studio is not the foreground window.</source>
         <translation>Hiển thị sự kiện Cảnh báo/Nghiêm trọng dưới dạng thông báo desktop của hệ điều hành khi Serial Studio không phải là cửa sổ đang hoạt động.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="108"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="83"/>
         <source>Application Logs</source>
         <translation>Nhật Ký Ứng Dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="123"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="93"/>
         <source>Route Warnings to Notifications</source>
         <translation>Chuyển Cảnh Báo sang Thông Báo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="146"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="114"/>
         <source>Off by default, because Serial Studio logs many minor warnings that would bury real alarms. Critical messages are always sent to notifications.</source>
         <translation>Tắt theo mặc định, vì Serial Studio ghi lại nhiều cảnh báo nhỏ sẽ che phủ các cảnh báo thực. Các tin nhắn quan trọng luôn được gửi đến thông báo.</translation>
     </message>
@@ -28404,37 +28642,37 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>SettingsPlottingPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="43"/>
         <source>Data Plotting</source>
         <translation>Vẽ Đồ Thị Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="52"/>
         <source>Time Range</source>
         <translation>Phạm Vi Thời Gian</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="127"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="106"/>
         <source>Point Count</source>
         <translation>Số Lượng Điểm</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="154"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="133"/>
         <source>UI Refresh Rate (Hz)</source>
         <translation>Tốc Độ Làm Mới Giao Diện (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="185"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="162"/>
         <source>Quick Plot</source>
         <translation>Biểu Đồ Nhanh</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="200"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="171"/>
         <source>Ask Devices for Their Dashboard</source>
         <translation>Yêu cầu Thiết bị Cung cấp Bảng điều khiển của Họ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="223"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="192"/>
         <source>On connect in Quick Plot, sends one request line so a device that uses the Serial Studio library answers with its dashboard declaration.</source>
         <translation>Khi kết nối trong Quick Plot, gửi một dòng yêu cầu để thiết bị sử dụng thư viện Serial Studio trả lời bằng khai báo dashboard của nó.</translation>
     </message>
@@ -28547,92 +28785,92 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>Sử dụng âm thanh tích hợp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="235"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="204"/>
         <source>Output</source>
         <translation>Đầu Ra</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="239"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="214"/>
         <source>Enable Sounds</source>
         <translation>Bật Âm Thanh</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="273"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="234"/>
         <source>Volume</source>
         <translation>Âm Lượng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="288"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="253"/>
         <source>Output Device</source>
         <translation>Thiết Bị Đầu Ra</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="306"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="275"/>
         <source>The selected device is not available; sounds play on the system default.</source>
         <translation>Thiết bị đã chọn không khả dụng; âm thanh phát trên thiết bị mặc định của hệ thống.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="309"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="284"/>
         <source>Alarms</source>
         <translation>Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="313"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="296"/>
         <source>Sequence (ISA-18.1)</source>
         <translation>Chuỗi (ISA-18.1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="319"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="302"/>
         <source>A-4 - Automatic reset, no lock-in</source>
         <translation>A-4 - Đặt lại tự động, không khóa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="320"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="303"/>
         <source>A - Automatic reset, lock-in until acknowledged</source>
         <translation>A - Đặt lại tự động, khóa cho đến khi xác nhận</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="321"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="304"/>
         <source>M-4 - Manual reset, no lock-in</source>
         <translation>M-4 - Đặt lại thủ công, không khóa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="322"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="305"/>
         <source>M - Manual reset, lock-in until acknowledged</source>
         <translation>M - Đặt lại thủ công, khóa cho đến khi xác nhận</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="323"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="306"/>
         <source>R-4 - Ringback, no lock-in</source>
         <translation>R-4 - Tín hiệu gọi lại, không khóa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="324"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="307"/>
         <source>R - Ringback, lock-in until acknowledged</source>
         <translation>R - Tín hiệu gọi lại, khóa cho đến khi xác nhận</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="338"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="321"/>
         <source>Warning Repeat (ms)</source>
         <translation>Lặp Lại Cảnh Báo (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="353"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="336"/>
         <source>Caution Repeat (ms)</source>
         <translation>Lặp Lại Thận Trọng (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="367"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="356"/>
         <source>Events</source>
         <translation>Sự Kiện</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="399"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="396"/>
         <source>Test</source>
         <translation>Kiểm Tra</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="409"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="405"/>
         <source>Reset to Bundled Sounds</source>
         <translation>Đặt Lại về Âm Thanh Gốc</translation>
     </message>
@@ -28640,82 +28878,82 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>SettingsStartupPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="62"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="54"/>
         <source>Graphics</source>
         <translation>Đồ Họa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="80"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="64"/>
         <source>Rendering Backend</source>
         <translation>Backend Kết Xuất</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="100"/>
         <source>Display Scaling</source>
         <translation>Tỷ Lệ Hiển Thị</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="150"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="135"/>
         <source>Custom Scale (%)</source>
         <translation>Tỷ Lệ Tùy Chỉnh (%)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="184"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="170"/>
         <source>HDR Output</source>
         <translation>Đầu Ra HDR</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="218"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="205"/>
         <source>System</source>
         <translation>Hệ Thống</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="233"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="215"/>
         <source>SIMD Instruction Set</source>
         <translation>Bộ Lệnh SIMD</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="265"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="248"/>
         <source>Reduce Motion</source>
         <translation>Giảm Chuyển Động</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="291"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="274"/>
         <source>Apply Performance Hints</source>
         <translation>Áp Dụng Gợi Ý Hiệu Năng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="316"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="299"/>
         <source>Keep Display Awake</source>
         <translation>Giữ Màn Hình Luôn Bật</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="347"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="328"/>
         <source>Runs Serial Studio at a higher priority and keeps the system from slowing it down to save power. Takes effect the next time Serial Studio starts.</source>
         <translation>Chạy Serial Studio với mức độ ưu tiên cao hơn và ngăn hệ thống làm chậm nó để tiết kiệm năng lượng. Có hiệu lực lần tiếp theo Serial Studio khởi động.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="357"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="340"/>
         <source>Updates &amp; News</source>
         <translation>Cập Nhật &amp; Tin Tức</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="373"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="351"/>
         <source>Automatically Check for Updates</source>
         <translation>Tự Động Kiểm Tra Cập Nhật</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="398"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="376"/>
         <source>Check for Extension Updates</source>
         <translation>Kiểm Tra Cập Nhật Extension</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="424"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="402"/>
         <source>Install Extension Updates Automatically</source>
         <translation>Tự Động Cài Đặt Bản Cập Nhật Tiện Ích Mở Rộng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="456"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="432"/>
         <source>Installed extensions and themes are checked when Serial Studio starts, together with application updates. Serial Studio asks before installing them unless automatic installation is enabled.</source>
         <translation>Các tiện ích mở rộng và giao diện đã cài đặt được kiểm tra khi Serial Studio khởi động, cùng với các bản cập nhật ứng dụng. Serial Studio sẽ hỏi trước khi cài đặt chúng trừ khi đã bật tính năng tự động cài đặt.</translation>
     </message>
@@ -28723,77 +28961,77 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>SettingsTaskbarPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="54"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="45"/>
         <source>Behavior</source>
         <translation>Hành Vi</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="55"/>
         <source>Always Show Taskbar Buttons</source>
         <translation>Luôn Hiển Thị Các Nút Thanh Tác Vụ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="101"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="81"/>
         <source>Show Search Field</source>
         <translation>Hiển Thị Trường Tìm Kiếm</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="127"/>
-        <source>Auto-hide Taskbar</source>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="107"/>
+        <source>Auto-Hide Taskbar</source>
         <translation>Tự Động Ẩn Thanh Tác Vụ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="156"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="136"/>
         <source>Hide Delay (ms)</source>
         <translation>Độ Trễ Ẩn (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="191"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="171"/>
         <source>Pinned Buttons</source>
         <translation>Nút Ghim</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="209"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="182"/>
         <source>Drag a pinned button on the taskbar to reorder it.</source>
         <translation>Kéo một nút đã ghim trên thanh tác vụ để sắp xếp lại.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="230"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="203"/>
         <source>Settings</source>
         <translation>Cài Đặt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="231"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="204"/>
         <source>Console</source>
         <translation>Console</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="232"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="205"/>
         <source>Notifications</source>
         <translation>Thông Báo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="233"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="206"/>
         <source>Clock</source>
         <translation>Đồng Hồ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="234"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="207"/>
         <source>Stopwatch</source>
         <translation>Đồng Hồ Bấm Giờ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="235"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="208"/>
         <source>Pause / Resume</source>
         <translation>Tạm Dừng / Tiếp Tục</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="236"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="209"/>
         <source>File Transmission</source>
         <translation>Truyền Tệp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="237"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="210"/>
         <source>AI Assistant</source>
         <translation>Trợ Lý AI</translation>
     </message>
@@ -28801,112 +29039,121 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>Setup</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="34"/>
-        <source>Device Setup</source>
-        <translation>Thiết Lập Thiết Bị</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="94"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="198"/>
         <source>Operation Mode</source>
         <translation>Chế Độ Hoạt Động</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="108"/>
-        <source>Console Only (No Parsing)</source>
-        <translation>Chỉ Console (Không Phân Tích)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="110"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="272"/>
         <source>Shows incoming data as text or hex. Nothing is parsed or plotted.</source>
         <translation>Hiển thị dữ liệu đến dưới dạng văn bản hoặc hex. Không có gì được phân tích cú pháp hoặc vẽ biểu đồ.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="122"/>
-        <source>Quick Plot (Auto-Detected Format)</source>
-        <translation>Biểu Đồ Nhanh (Định Dạng Tự Động Phát Hiện)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="125"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="282"/>
         <source>Plots every line the device sends. Values separated by commas, tabs, or spaces, name and value pairs, units, and one-line JSON are detected automatically.</source>
         <translation>Vẽ biểu đồ cho mỗi dòng thiết bị gửi. Các giá trị được phân tách bằng dấu phẩy, tab hoặc khoảng trắng, các cặp tên và giá trị, đơn vị và JSON một dòng được phát hiện tự động.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="145"/>
-        <source>Parse via Project File</source>
-        <translation>Phân Tích qua Tệp Dự Án</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="148"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="294"/>
         <source>Builds the dashboard from a project made in the Project Editor.</source>
         <translation>Xây dựng bảng điều khiển từ một dự án được tạo trong Trình Chỉnh Sửa Dự Án.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="167"/>
-        <source>Change Project File (%1)</source>
-        <translation>Thay Đổi Tệp Dự Án (%1)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="168"/>
-        <source>Select Project File</source>
-        <translation>Chọn Tệp Dự Án</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="179"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="326"/>
         <source>Use Device Dashboard</source>
         <translation>Sử Dụng Dashboard Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="188"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="335"/>
         <source>Keep Project</source>
         <translation>Giữ Dự Án</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="206"/>
-        <source>Data Export</source>
-        <translation>Xuất Dữ Liệu</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="232"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="354"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="362"/>
         <source>CSV Spreadsheet</source>
         <translation>Bảng Tính CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="254"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="375"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="380"/>
         <source>Historian Database</source>
         <translation>Cơ Sở Dữ Liệu Lịch Sử</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="340"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="464"/>
         <source>Connection: %1</source>
         <translation>Kết Nối: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="435"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="559"/>
         <source>Each device has its own connection settings. Configure them in the Project Editor under Devices.</source>
         <translation>Mỗi thiết bị có cài đặt kết nối riêng. Cấu hình chúng trong Trình Chỉnh Sửa Dự Án ở tab Thiết Bị.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="275"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="396"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="402"/>
         <source>MDF4 Recording</source>
         <translation>Ghi MDF4</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="293"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="34"/>
+        <source>Setup</source>
+        <translation>Thiết Lập</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="268"/>
+        <source>Console</source>
+        <translation>Console</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="278"/>
+        <source>Quick Plot</source>
+        <translation>Biểu Đồ Nhanh</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="290"/>
+        <source>Project</source>
+        <translation>Dự Án</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="311"/>
+        <source>Change Project File</source>
+        <translation>Thay Đổi Tệp Dự Án</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="316"/>
+        <source>Select Project File…</source>
+        <translation>Chọn Tệp Dự Án…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="347"/>
+        <source>Record</source>
+        <translation>Ghi</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="414"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="419"/>
         <source>Console Log</source>
         <translation>Nhật Ký Console</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="409"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="432"/>
+        <source>Device</source>
+        <translation>Thiết Bị</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="533"/>
         <source>Multi-Device Project</source>
         <translation>Dự Án Đa Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="422"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="546"/>
         <source>This project streams data from %1 independent devices.</source>
         <translation>Dự án này truyền dữ liệu từ %1 thiết bị độc lập.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="456"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="580"/>
         <source>Open Project Editor</source>
         <translation>Mở Trình Chỉnh Sửa Dự Án</translation>
     </message>
@@ -28914,299 +29161,304 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>ShortcutGenerator</name>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="25"/>
-        <source>New Deployment</source>
-        <translation>Triển Khai Mới</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="250"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="256"/>
         <source>Choose an Icon</source>
         <translation>Chọn Biểu Tượng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="195"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="266"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="201"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="272"/>
         <source>Save Deployment</source>
         <translation>Lưu Triển Khai</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="353"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="434"/>
         <source>General</source>
         <translation>Chung</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="359"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="442"/>
         <source>Taskbar</source>
         <translation>Thanh Tác Vụ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="365"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="449"/>
         <source>Logging</source>
         <translation>Ghi Nhật Ký</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="512"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="573"/>
         <source>Identity</source>
         <translation>Định Danh</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="575"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="631"/>
         <source>Click to choose an icon</source>
         <translation>Nhấp để chọn biểu tượng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="534"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="590"/>
         <source>Deployment Name</source>
         <translation>Tên Triển Khai</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="581"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="637"/>
         <source>Change Icon…</source>
         <translation>Đổi Biểu Tượng…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="462"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="527"/>
         <source>Project</source>
         <translation>Dự Án</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="61"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="27"/>
+        <source>Deploy Operator App</source>
+        <translation>Triển Khai Ứng Dụng Điều Hành</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="67"/>
         <source>%1 B</source>
         <translation>%1 B</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="64"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="70"/>
         <source>%1 KB</source>
         <translation>%1 KB</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="66"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="72"/>
         <source>%1 MB</source>
         <translation>%1 MB</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="178"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="184"/>
         <source>Save Deployment Package</source>
         <translation>Lưu Gói Triển Khai</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="182"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="188"/>
         <source>Serial Studio Deployment Package (*.ssdeploy)</source>
         <translation>Gói Triển Khai Serial Studio (*.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="213"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="219"/>
         <source>Add Files</source>
         <translation>Thêm Tệp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="216"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="222"/>
         <source>Images (*.png *.jpg *.jpeg *.bmp *.gif *.svg *.webp)</source>
         <translation>Hình Ảnh (*.png *.jpg *.jpeg *.bmp *.gif *.svg *.webp)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="217"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="223"/>
         <source>All files (*)</source>
         <translation>Tất cả tệp (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="228"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="234"/>
         <source>Add Resource Files</source>
         <translation>Thêm Tệp Tài Nguyên</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="239"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="245"/>
         <source>Add Resource Folder</source>
         <translation>Thêm Thư Mục Tài Nguyên</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="371"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="457"/>
         <source>Contents</source>
         <translation>Nội Dung</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="430"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="500"/>
         <source>Output</source>
         <translation>Đầu Ra</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="445"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="510"/>
         <source>Format</source>
         <translation>Định Dạng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="454"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="519"/>
         <source>Deployment package (.ssdeploy)</source>
         <translation>Gói triển khai (.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="455"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="520"/>
         <source>Shortcut to the project file</source>
         <translation>Phím tắt đến tệp dự án</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="472"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="537"/>
         <source>Choose a project file to begin</source>
         <translation>Chọn tệp dự án để bắt đầu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="492"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="550"/>
+        <source>Choose another project</source>
+        <translation>Chọn dự án khác</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="558"/>
         <source>Desktop Shortcut</source>
         <translation>Phím Tắt Máy Tính</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="527"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="582"/>
         <source>Name</source>
         <translation>Tên</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="539"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="595"/>
         <source>Icon</source>
         <translation>Biểu Tượng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="601"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="652"/>
         <source>Behavior</source>
         <translation>Hành Vi</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="616"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="661"/>
         <source>Theme</source>
         <translation>Giao Diện</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="624"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="670"/>
         <source>Same as Serial Studio</source>
         <translation>Giống Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="636"/>
-        <source>Fullscreen</source>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="682"/>
+        <source>Full Screen</source>
         <translation>Toàn Màn Hình</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="647"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="773"/>
+        <source>Auto-Hide</source>
+        <translation>Tự Động Ẩn</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="951"/>
+        <source>CSV Spreadsheet</source>
+        <translation>Bảng Tính CSV</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="962"/>
+        <source>MDF4 Recording</source>
+        <translation>Ghi MDF4</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="973"/>
+        <source>Historian Database</source>
+        <translation>Cơ Sở Dữ Liệu Lịch Sử</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="693"/>
         <source>Actions Panel</source>
         <translation>Bảng Hành Động</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="659"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="889"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="705"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="902"/>
         <source>File Transmission</source>
         <translation>Truyền Tệp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="677"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="723"/>
         <source>Opens straight to the live dashboard, with no toolbar, no setup pane, and no way to view or export the project. Serial Studio quits when the device disconnects.</source>
         <translation>Mở trực tiếp đến bảng điều khiển trực tiếp, không có thanh công cụ, không có ngăn thiết lập và không có cách để xem hoặc xuất dự án. Serial Studio thoát khi thiết bị ngắt kết nối.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="680"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="726"/>
         <source>Opens the project straight to the live dashboard, with no toolbar or setup pane. Serial Studio quits when the device disconnects.</source>
         <translation>Mở dự án trực tiếp đến bảng điều khiển trực tiếp, không có thanh công cụ hoặc ngăn thiết lập. Serial Studio thoát khi thiết bị ngắt kết nối.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="724"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="756"/>
         <source>Visibility</source>
         <translation>Hiển Thị</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="739"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="765"/>
         <source>Mode</source>
         <translation>Chế Độ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="746"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="772"/>
         <source>Always shown</source>
         <translation>Luôn Hiển Thị</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="747"/>
-        <source>Auto-hide</source>
-        <translation>Tự Động Ẩn</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="748"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="774"/>
         <source>Hidden</source>
         <translation>Đã Ẩn</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="756"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="782"/>
         <source>Search Bar</source>
         <translation>Thanh Tìm Kiếm</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="778"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="804"/>
         <source>Hiding the taskbar removes window minimize/maximize/close buttons and forces auto-layout, so the dashboard always fills the available area.</source>
         <translation>Ẩn thanh tác vụ sẽ loại bỏ các nút thu nhỏ/phóng to/đóng cửa sổ và buộc bố cục tự động, do đó dashboard luôn lấp đầy vùng khả dụng.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="782"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="808"/>
         <source>The taskbar slides in when the user moves the cursor near the bottom edge.</source>
         <translation>Thanh tác vụ trượt vào khi người dùng di chuyển con trỏ gần cạnh dưới.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="784"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="810"/>
         <source>The taskbar is permanently visible at the bottom of the dashboard.</source>
         <translation>Thanh tác vụ hiển thị cố định ở cuối dashboard.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="797"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="818"/>
         <source>Pinned Buttons</source>
         <translation>Nút Ghim</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="814"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="827"/>
         <source>Console</source>
         <translation>Console</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="829"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="842"/>
         <source>Notifications</source>
         <translation>Thông Báo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="844"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="857"/>
         <source>Clock</source>
         <translation>Đồng Hồ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="859"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="872"/>
         <source>Stopwatch</source>
         <translation>Đồng Hồ Bấm Giờ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="874"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="887"/>
         <source>Pause</source>
         <translation>Tạm Dừng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="940"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="942"/>
         <source>Recorders</source>
         <translation>Bộ Ghi</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="955"/>
-        <source>CSV File</source>
-        <translation>Tệp CSV</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="966"/>
-        <source>MDF4 File</source>
-        <translation>Tệp MDF4</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="977"/>
-        <source>Historian</source>
-        <translation>Lịch Sử</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="988"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="984"/>
         <source>Console Log</source>
         <translation>Nhật Ký Console</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1005"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1001"/>
         <source>Recordings are saved in the Serial Studio workspace folder</source>
         <translation>Bản ghi được lưu trong thư mục làm việc của Serial Studio</translation>
     </message>
@@ -29221,104 +29473,104 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>%1 tổng cộng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1093"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1204"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1092"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1202"/>
         <source>Remove</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1114"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1113"/>
         <source>Add images a Canvas script loads at run time.</source>
         <translation>Thêm hình ảnh mà tập lệnh Canvas tải khi chạy.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1118"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1230"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1117"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1228"/>
         <source>Add Files…</source>
         <translation>Thêm Tệp…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1135"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1134"/>
         <source>Helper Programs</source>
         <translation>Chương Trình Trợ Giúp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1167"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1166"/>
         <source>The project's Control Loop can start programs on the operator's computer, such as a simulator. Serial Studio asks the operator once before the first one starts. Resources are copied to the operator's disk while the package runs, and can be read there.</source>
         <translation>Vòng lặp điều khiển của dự án có thể khởi chạy các chương trình trên máy tính của người điều hành, chẳng hạn như một trình mô phỏng. Serial Studio yêu cầu người điều hành một lần trước khi chương trình đầu tiên khởi chạy. Các tài nguyên được sao chép vào đĩa của người điều hành trong khi gói chạy và có thể được đọc ở đó.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1171"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1170"/>
         <source>Turn this on to let the project's Control Loop start programs on the operator's computer, such as a simulator.</source>
         <translation>Bật tùy chọn này để cho phép vòng lặp điều khiển của dự án khởi chạy các chương trình trên máy tính của người điều hành, chẳng hạn như một trình mô phỏng.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1195"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1194"/>
         <source>%1 files, %2</source>
         <translation>%1 tệp, %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1225"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1223"/>
         <source>Add the files and folders the programs need. They must be inside the project's folder.</source>
         <translation>Thêm các tệp và thư mục mà các chương trình cần. Chúng phải nằm trong thư mục của dự án.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1238"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1236"/>
         <source>Add Folder…</source>
         <translation>Thêm Thư Mục…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1251"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1249"/>
         <source>Missing Files</source>
         <translation>Tệp Bị Thiếu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1288"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1286"/>
         <source>Export is blocked until these files exist.</source>
         <translation>Xuất bị chặn cho đến khi các tệp này tồn tại.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1296"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1294"/>
         <source>External Dependencies</source>
         <translation>Các Phụ Thuộc Bên Ngoài</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1333"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1331"/>
         <source>The target machine must provide these.</source>
         <translation>Máy đích phải cung cấp những thứ này.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1342"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1340"/>
         <source>Credentials and Private Keys</source>
         <translation>Thông Tin Xác Thực và Khóa Riêng Tư</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1373"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1371"/>
         <source>Packages are encoded, not encrypted. Anyone with the file can recover the items you include.</source>
         <translation>Các gói được mã hóa, không được mã hóa. Bất kỳ ai có tệp đều có thể khôi phục các mục bạn đưa vào.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1407"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1411"/>
         <source>Saved %1</source>
         <translation>Đã Lưu %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1417"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1421"/>
         <source>Open Package</source>
         <translation>Mở Gói</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1429"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1433"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1429"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1433"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1434"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1440"/>
         <source>Save</source>
         <translation>Lưu</translation>
     </message>
@@ -29326,49 +29578,54 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>SourceFrameParserView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="242"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="241"/>
         <source>Undo</source>
         <translation>Hoàn Tác</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="253"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="251"/>
         <source>Redo</source>
         <translation>Làm Lại</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="269"/>
         <source>Cut</source>
         <translation>Cắt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="282"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="278"/>
         <source>Copy</source>
         <translation>Sao Chép</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="292"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="287"/>
         <source>Paste</source>
         <translation>Dán</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="222"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="223"/>
         <source>Reset</source>
         <translation>Đặt Lại</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="307"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="300"/>
         <source>Validate</source>
         <translation>Xác Thực</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="311"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="304"/>
         <source>Verify that the script compiles correctly</source>
         <translation>Xác minh rằng script biên dịch chính xác</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="226"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="227"/>
         <source>Reset to the default parsing script</source>
         <translation>Đặt lại về script phân tích mặc định</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="122"/>
+        <source>Platform</source>
+        <translation>Nền Tảng</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="232"/>
@@ -29376,57 +29633,52 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>Mở</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="237"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="236"/>
         <source>Import a script file for data parsing</source>
         <translation>Nhập file script để phân tích dữ liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="246"/>
         <source>Undo the last code edit</source>
         <translation>Hoàn tác chỉnh sửa mã gần nhất</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="258"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="256"/>
         <source>Redo the previously undone edit</source>
         <translation>Làm lại thao tác vừa hoàn tác</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="276"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="273"/>
         <source>Cut selected code to clipboard</source>
         <translation>Cắt mã đã chọn vào clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="286"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="282"/>
         <source>Copy selected code to clipboard</source>
         <translation>Sao chép mã đã chọn vào clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="296"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="291"/>
         <source>Paste code from clipboard</source>
         <translation>Dán mã từ clipboard</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="172"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="173"/>
         <source>Help</source>
         <translation>Trợ Giúp</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="121"/>
-        <source>Platform:</source>
-        <translation>Nền Tảng:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="130"/>
         <source>Built-In</source>
         <translation>Built-in</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="148"/>
         <source>Select Template…</source>
         <translation>Chọn Template…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="164"/>
         <source>Test With Sample Data</source>
         <translation>Kiểm Tra với Dữ Liệu Mẫu</translation>
     </message>
@@ -29434,27 +29686,27 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>SourceView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="128"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="104"/>
         <source>Duplicate</source>
         <translation>Nhân Bản</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="107"/>
         <source>Create a copy of this device</source>
         <translation>Tạo một bản sao của thiết bị này</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="119"/>
         <source>Remove this device</source>
         <translation>Xóa thiết bị này</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="120"/>
         <source>The primary device cannot be removed</source>
         <translation>Thiết bị chính không thể xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="142"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="114"/>
         <source>Delete</source>
         <translation>Xóa</translation>
     </message>
@@ -29548,6 +29800,21 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="829"/>
         <source>Hide</source>
         <translation>Ẩn</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="833"/>
+        <source>Delete "%1"?</source>
+        <translation>Xóa "%1"?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="834"/>
+        <source>The workspace and its widget layout are removed from the project.</source>
+        <translation>Không gian làm việc và bố cục widget của nó sẽ bị xóa khỏi dự án.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="835"/>
+        <source>Delete Workspace</source>
+        <translation>Xóa Không Gian Làm Việc</translation>
     </message>
 </context>
 <context>
@@ -29668,12 +29935,12 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>TableDelegate</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="157"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="171"/>
         <source>Parameter</source>
         <translation>Tham Số</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="178"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="192"/>
         <source>Value</source>
         <translation>Giá Trị</translation>
     </message>
@@ -29683,33 +29950,48 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>(Biểu Tượng Tùy Chỉnh)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="621"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="569"/>
+        <source>Choose an icon</source>
+        <translation>Chọn biểu tượng</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="622"/>
         <source>Choose Dataset Color</source>
         <translation>Chọn Màu Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="641"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="642"/>
         <source>Automatic</source>
         <translation>Tự Động</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="804"/>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="810"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="672"/>
+        <source>Choose a color</source>
+        <translation>Chọn màu</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="687"/>
+        <source>Use the automatic color</source>
+        <translation>Sử dụng màu tự động</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="807"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="813"/>
         <source>Auto</source>
         <translation>Tự Động</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1023"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1026"/>
         <source>No</source>
         <translation>Không</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1023"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1026"/>
         <source>Yes</source>
         <translation>Có</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1225"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1228"/>
         <source>No options match your search.</source>
         <translation>Không có tùy chọn nào khớp với tìm kiếm của bạn.</translation>
     </message>
@@ -29730,6 +30012,11 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="40"/>
         <source>Add a sub-folder inside this folder</source>
         <translation>Thêm thư mục con bên trong thư mục này</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="42"/>
+        <source>This folder is empty. Use the buttons above to add a table or sub-folder.</source>
+        <translation>Thư mục này trống. Sử dụng các nút ở trên để thêm bảng hoặc thư mục con.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="39"/>
@@ -29770,11 +30057,6 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="35"/>
         <source>Variables</source>
         <translation>Biến</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="42"/>
-        <source>This folder is empty. Use the toolbar to add a table or sub-folder.</source>
-        <translation>Thư mục này trống. Sử dụng thanh công cụ để thêm bảng hoặc thư mục con.</translation>
     </message>
 </context>
 <context>
@@ -29835,72 +30117,92 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>Tìm Kiếm… (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="965"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="737"/>
+        <source>Scroll left</source>
+        <translation>Cuộn sang trái</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="823"/>
+        <source>Scroll right</source>
+        <translation>Cuộn sang phải</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="936"/>
+        <source>Arrange windows</source>
+        <translation>Sắp xếp cửa sổ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="974"/>
         <source>Data is arriving faster than the scripts can process it, so some frames are being skipped. See the Problem Center for details.</source>
         <translation>Dữ liệu đến nhanh hơn khả năng xử lý của các script, vì vậy một số khung dữ liệu đang bị bỏ qua. Xem Trung Tâm Vấn Đề để biết chi tiết.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="989"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="998"/>
         <source>Unfreeze Dashboard</source>
         <translation>Bỏ Đóng Băng Bảng Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="990"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="999"/>
         <source>Freeze Dashboard</source>
         <translation>Đóng Băng Bảng Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1034"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1010"/>
+        <source>Edit this workspace</source>
+        <translation>Chỉnh sửa không gian làm việc này</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1046"/>
         <source>MQTT: Connected to %1</source>
         <translation>MQTT: Đã kết nối tới %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1035"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1047"/>
         <source>MQTT: Not connected</source>
         <translation>MQTT: Chưa kết nối</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1061"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1073"/>
         <source>MQTT Publisher</source>
         <translation>MQTT Publisher</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1071"/>
-        <source>Status:</source>
-        <translation>Trạng Thái:</translation>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1083"/>
+        <source>Status</source>
+        <translation>Trạng Thái</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1079"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1099"/>
+        <source>Broker</source>
+        <translation>Broker</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1112"/>
+        <source>Mode</source>
+        <translation>Chế Độ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1125"/>
+        <source>Messages sent</source>
+        <translation>Thông điệp đã gửi</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1091"/>
         <source>Connected</source>
         <translation>Đã Kết Nối</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1080"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1092"/>
         <source>Disconnected</source>
         <translation>Đã Ngắt Kết Nối</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1087"/>
-        <source>Broker:</source>
-        <translation>Broker:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1100"/>
-        <source>Mode:</source>
-        <translation>Chế Độ:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1113"/>
-        <source>Messages sent:</source>
-        <translation>Tin nhắn đã gửi:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1129"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1141"/>
         <source>Open MQTT Settings</source>
         <translation>Mở Cài Đặt MQTT</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1193"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1205"/>
         <source>Remove from Workspace</source>
         <translation>Xóa khỏi không gian làm việc</translation>
     </message>
@@ -29911,11 +30213,6 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="224"/>
         <source>Copy</source>
         <translation>Sao Chép</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="232"/>
-        <source>Select all</source>
-        <translation>Chọn tất cả</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="238"/>
@@ -29944,42 +30241,37 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>Cài đặt console</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="673"/>
-        <source>Find in console</source>
-        <translation>Tìm trong console</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="710"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="714"/>
         <source>%1 of %2</source>
         <translation>%1 / %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="711"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="715"/>
         <source>No results</source>
         <translation>Không có kết quả</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="725"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="729"/>
         <source>Match case</source>
         <translation>Phân biệt chữ hoa/thường</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="739"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="743"/>
         <source>Previous match</source>
         <translation>Kết quả trước</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="749"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="753"/>
         <source>Next match</source>
         <translation>Kết quả tiếp theo</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="758"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="762"/>
         <source>Close search</source>
         <translation>Đóng tìm kiếm</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="826"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="830"/>
         <source>Send a file to the connected device</source>
         <translation>Gửi tệp đến thiết bị đã kết nối</translation>
     </message>
@@ -29987,6 +30279,11 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="305"/>
         <source>Search console output</source>
         <translation>Tìm kiếm đầu ra console</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="232"/>
+        <source>Select All</source>
+        <translation>Chọn Tất Cả</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="287"/>
@@ -30080,7 +30377,7 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="442"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1001"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1006"/>
         <source>Hex</source>
         <translation>Hex</translation>
     </message>
@@ -30090,57 +30387,62 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>Chế Độ Hiển Thị Hex</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="544"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="499"/>
+        <source>Show Timestamps</source>
+        <translation>Hiển Thị Dấu Thời Gian</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="548"/>
         <source>Scrollback Lines</source>
         <translation>Số Dòng Cuộn Lại</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="575"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="579"/>
         <source>Cyclic Send Interval (ms)</source>
         <translation>Khoảng thời gian gửi tuần hoàn (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="866"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="677"/>
+        <source>Find in console…</source>
+        <translation>Tìm trong console…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="870"/>
         <source>Command library (history, pins and actions)</source>
         <translation>Thư viện lệnh (lịch sử, chân và hành động)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="892"/>
-        <source>Send Data to Device</source>
-        <translation>Gửi Dữ Liệu đến Thiết Bị</translation>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="896"/>
+        <source>Send Data to Device…</source>
+        <translation>Gửi Dữ Liệu đến Thiết Bị…</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1062"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1069"/>
         <source>Stop cyclic send</source>
         <translation>Dừng gửi tuần hoàn</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1063"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1070"/>
         <source>Repeat the current command every %1 ms</source>
         <translation>Lặp lại lệnh hiện tại mỗi %1 ms</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1082"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1089"/>
         <source>Send data to the device</source>
         <translation>Gửi dữ liệu đến thiết bị</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="495"/>
-        <source>Show Timestamp</source>
-        <translation>Hiển Thị Dấu Thời Gian</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="503"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="507"/>
         <source>Echo</source>
         <translation>Echo</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="520"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="524"/>
         <source>Emulate VT-100</source>
         <translation>Mô Phỏng VT-100</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="533"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="537"/>
         <source>ANSI Colors</source>
         <translation>Màu ANSI</translation>
     </message>
@@ -30387,72 +30689,72 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>TransmitCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="45"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="47"/>
         <source>Transmit Function Editor</source>
         <translation>Trình Chỉnh Sửa Hàm Truyền</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="161"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="163"/>
         <source>Select Template</source>
         <translation>Chọn Template</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="173"/>
-        <source>Import</source>
-        <translation>Nhập</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="179"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="180"/>
         <source>Import a transmit function from a .js file</source>
         <translation>Nhập hàm truyền từ tệp .js</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="186"/>
         <source>Validate</source>
         <translation>Xác Thực</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="191"/>
         <source>Verify that the script compiles and defines transmit(value)</source>
         <translation>Xác minh script biên dịch và định nghĩa transmit(value)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="228"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="229"/>
         <source>Produced Bytes</source>
         <translation>Byte Được Tạo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="250"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="251"/>
         <source>Interact with the control to see its output</source>
         <translation>Tương tác với điều khiển để xem đầu ra</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="279"/>
         <source>%1 bytes, from the last version that compiled</source>
         <translation>%1 byte, từ phiên bản biên dịch cuối cùng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="279"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="280"/>
         <source>%1 bytes</source>
         <translation>%1 byte</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="301"/>
-        <source>Save</source>
-        <translation>Lưu</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="310"/>
+        <source>Apply</source>
+        <translation>Áp Dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="313"/>
         <source>Validate and store the transmit function</source>
         <translation>Xác thực và lưu hàm truyền</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="301"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="316"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="175"/>
+        <source>Import…</source>
+        <translation>Nhập…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="304"/>
         <source>Close without storing this edit</source>
         <translation>Đóng mà không lưu chỉnh sửa này</translation>
     </message>
@@ -30465,133 +30767,133 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>Cài Đặt Kích Hoạt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="177"/>
         <source>Trigger</source>
         <translation>Tín Hiệu Kích Hoạt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="127"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="131"/>
         <source>Mode</source>
         <translation>Chế Độ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Auto</source>
         <translation>Tự Động</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Normal</source>
         <translation>Bình Thường</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Single</source>
         <translation>Đơn</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="175"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="166"/>
         <source>Auto free-runs when nothing crosses the level.</source>
         <translation>Auto chạy tự do khi không có gì vượt qua mức.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="176"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="167"/>
         <source>Normal waits for a crossing.</source>
         <translation>Normal chờ đợi một lần vượt qua.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="177"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="168"/>
         <source>Single captures one sweep, then stops.</source>
         <translation>Single chụp một lần quét, sau đó dừng lại.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="260"/>
-        <source>Slope:</source>
-        <translation>Độ Dốc:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="292"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="270"/>
         <source>Trigger on a downward crossing</source>
         <translation>Kích hoạt khi vượt qua xuống</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="338"/>
-        <source>Timebase:</source>
-        <translation>Cơ Sở Thời Gian:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="409"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="368"/>
         <source>Leave Timebase empty to use the plot's time range, or lower it to zoom in on a fast signal. Holdoff waits a moment after each trigger before another one can fire.</source>
         <translation>Để trống Cơ Sở Thời Gian để sử dụng phạm vi thời gian của biểu đồ, hoặc giảm xuống để phóng to tín hiệu nhanh. Holdoff chờ một khoảnh khắc sau mỗi tín hiệu kích hoạt trước khi tín hiệu khác có thể kích hoạt.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="248"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="223"/>
         <source>Value to cross</source>
         <translation>Giá trị cần vượt qua</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="273"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="188"/>
+        <source>Source</source>
+        <translation>Nguồn</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="209"/>
+        <source>Level</source>
+        <translation>Mức</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="235"/>
+        <source>Slope</source>
+        <translation>Độ Dốc</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="249"/>
         <source>Rising</source>
         <translation>Lên</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="277"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="253"/>
         <source>Trigger on an upward crossing</source>
         <translation>Kích hoạt khi vượt qua lên</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="288"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="266"/>
         <source>Falling</source>
         <translation>Xuống</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="311"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="285"/>
         <source>Timing</source>
         <translation>Thời Gian</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="351"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="299"/>
+        <source>Timebase</source>
+        <translation>Cơ Sở Thời Gian</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="313"/>
         <source>Match time range</source>
         <translation>Khớp phạm vi thời gian</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="365"/>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="396"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="327"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="358"/>
         <source>ms</source>
         <translation>ms</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="371"/>
-        <source>Holdoff:</source>
-        <translation>Holdoff:</translation>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="332"/>
+        <source>Holdoff</source>
+        <translation>Thời Gian Giữ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="384"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="346"/>
         <source>0</source>
         <translation>0</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="425"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="383"/>
         <source>Capture Next</source>
         <translation>Chụp Tiếp Theo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="427"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="385"/>
         <source>Arm for one more single-shot capture</source>
         <translation>Kích hoạt cho một lần chụp đơn tiếp theo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="235"/>
-        <source>Level:</source>
-        <translation>Mức:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="214"/>
-        <source>Source:</source>
-        <translation>Nguồn:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="440"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="400"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -30609,22 +30911,22 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>Cổng Nối Tiếp</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="155"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="154"/>
         <source>Baud Rate</source>
         <translation>Tốc Độ Baud</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="242"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="241"/>
         <source>Data Bits</source>
         <translation>Bit Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="262"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="261"/>
         <source>Parity</source>
         <translation>Chẵn Lẻ</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="284"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="283"/>
         <source>Stop Bits</source>
         <translation>Bit Dừng</translation>
     </message>
@@ -31146,7 +31448,7 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>USB</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="50"/>
         <source>USB Device</source>
         <translation>Thiết Bị USB</translation>
     </message>
@@ -31176,7 +31478,7 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>Thông số kỹ thuật USB (USB.org)</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="130"/>
         <source>IN Endpoint</source>
         <translation>Điểm Cuối IN</translation>
     </message>
@@ -31297,7 +31599,7 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>OUT · máy chủ → thiết bị</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UsbControlComposer.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UsbControlComposer.qml" line="136"/>
         <source>Data</source>
         <translation>Dữ Liệu</translation>
     </message>
@@ -31325,24 +31627,9 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>UserTableView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="164"/>
-        <source>Insert Constant</source>
-        <translation>Chèn Hằng Số</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="165"/>
         <source>Insert constant</source>
         <translation>Chèn hằng số</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="174"/>
-        <source>Import</source>
-        <translation>Nhập</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="184"/>
-        <source>Export</source>
-        <translation>Xuất</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="154"/>
@@ -31355,87 +31642,102 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>Thêm biến</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="162"/>
+        <source>Insert Constant…</source>
+        <translation>Chèn Hằng Số…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="170"/>
+        <source>Import…</source>
+        <translation>Nhập…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="173"/>
         <source>Import variables from CSV</source>
         <translation>Nhập biến từ CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="187"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="178"/>
+        <source>Export…</source>
+        <translation>Xuất…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="181"/>
         <source>Export variables to CSV</source>
         <translation>Xuất biến ra CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="199"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="191"/>
         <source>Rename</source>
         <translation>Đổi Tên</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="194"/>
         <source>Rename table</source>
         <translation>Đổi tên bảng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="209"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="199"/>
         <source>Delete</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="212"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="202"/>
         <source>Delete table</source>
         <translation>Xóa bảng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="226"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="215"/>
         <source>Help</source>
         <translation>Trợ Giúp</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="231"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="219"/>
         <source>Open help documentation for variables</source>
         <translation>Mở tài liệu trợ giúp về biến</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="260"/>
         <source>Variable Name</source>
         <translation>Tên Biến</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="502"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="490"/>
         <source>Delete variable</source>
         <translation>Xóa biến</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="520"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="508"/>
         <source>No variables.</source>
         <translation>Không có biến.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="570"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="558"/>
         <source>Variable access code copied</source>
         <translation>Đã sao chép mã truy cập biến</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="271"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="259"/>
         <source>Permissions</source>
         <translation>Quyền</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="273"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="261"/>
         <source>Default Value</source>
         <translation>Giá Trị Mặc Định</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="319"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="307"/>
         <source>Read-Only</source>
         <translation>Chỉ Đọc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="319"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="307"/>
         <source>Read/Write</source>
         <translation>Đọc/ghi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="469"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="457"/>
         <source>Copy access code %1 to clipboard</source>
         <translation>Sao chép mã truy cập %1 vào clipboard</translation>
     </message>
@@ -31443,217 +31745,217 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>ValueLabelsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="39"/>
         <source>Value Labels</source>
         <translation>Nhãn Giá Trị</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>Off / On</source>
         <translation>Tắt / Bật</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>Off</source>
         <translation>Tắt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>On</source>
         <translation>Bật</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Closed / Open</source>
         <translation>Đóng / Mở</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Closed</source>
         <translation>Đóng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Open</source>
         <translation>Mở</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Stopped / Running</source>
         <translation>Dừng / Chạy</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Stopped</source>
         <translation>Dừng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Running</source>
         <translation>Đang Chạy</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>No / Yes</source>
         <translation>Không / Có</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>No</source>
         <translation>Không</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>Yes</source>
         <translation>Có</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Low / Medium / High</source>
         <translation>Thấp / Trung Bình / Cao</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Low</source>
         <translation>Thấp</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Medium</source>
         <translation>Trung Bình</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>High</source>
         <translation>Cao</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>OK / Warning / Fault</source>
         <translation>OK / Cảnh Báo / Lỗi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>Warning</source>
         <translation>Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>Fault</source>
         <translation>Lỗi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="151"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="153"/>
         <source>Show words instead of numbers. For example, when this dataset reports 1, the dashboard can show "Running" instead. Plots, alarms, and exports still use the number.</source>
         <translation>Hiển thị từ thay vì số. Ví dụ: khi dataset này báo cáo 1, dashboard có thể hiển thị "Đang chạy" thay vì số. Các biểu đồ, cảnh báo và xuất dữ liệu vẫn sử dụng số.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="166"/>
         <source>Start From a Preset</source>
         <translation>Bắt đầu từ Cài đặt Sẵn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="188"/>
         <source>Preset</source>
         <translation>Cài Đặt Sẵn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="202"/>
-        <source>Choose a preset…</source>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="204"/>
+        <source>Choose preset…</source>
         <translation>Chọn cài đặt sẵn…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="217"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="219"/>
         <source>Replaces the labels below.</source>
         <translation>Thay thế các nhãn bên dưới.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="238"/>
         <source>Labels</source>
         <translation>Nhãn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="249"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="251"/>
         <source>Add Label</source>
         <translation>Thêm Nhãn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="255"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="257"/>
         <source>Add a row for the next number.</source>
         <translation>Thêm một hàng cho số tiếp theo.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="282"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="284"/>
         <source>Number</source>
         <translation>Số</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="289"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="291"/>
         <source>Shown As</source>
         <translation>Hiển Thị dưới Dạng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="354"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="356"/>
         <source>For example, Running</source>
         <translation>Ví dụ: Đang Chạy</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="367"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="369"/>
         <source>Remove this label.</source>
         <translation>Xóa nhãn này.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="385"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="387"/>
         <source>No labels yet. Choose a preset or click Add Label.</source>
         <translation>Chưa có nhãn nào. Chọn một cài đặt sẵn hoặc nhấp Thêm Nhãn.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="398"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="400"/>
         <source>A number appears more than once. Only its first row is kept when you click Apply.</source>
         <translation>Một số xuất hiện nhiều hơn một lần. Chỉ hàng đầu tiên của nó được giữ lại khi bạn nhấp Áp Dụng.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="400"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="402"/>
         <source>Numbers with decimals are rounded to the nearest whole number before they are matched.</source>
         <translation>Các số có chữ số thập phân được làm tròn đến số nguyên gần nhất trước khi được so khớp.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="413"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="415"/>
         <source>Other Numbers</source>
         <translation>Các Số Khác</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="437"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="439"/>
         <source>Any number not listed</source>
         <translation>Bất kỳ số nào không được liệt kê</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="447"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="449"/>
         <source>Leave empty to show the number</source>
         <translation>Để trống để hiển thị số</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="468"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="469"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="472"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="473"/>
         <source>Discard changes.</source>
         <translation>Hủy các thay đổi.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="480"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="482"/>
         <source>Apply</source>
         <translation>Áp Dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="484"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="486"/>
         <source>Save the labels to this dataset.</source>
         <translation>Lưu nhãn vào tập dữ liệu này.</translation>
     </message>
@@ -31662,32 +31964,32 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
     <name>Waterfall</name>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="226"/>
-        <source>Show Colorbar</source>
+        <source>Show colorbar</source>
         <translation>Hiển Thị Thanh Màu</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="233"/>
-        <source>Show Axes &amp; Grid</source>
-        <translation>Hiển Thị Trục &amp; Lưới</translation>
+        <source>Show axes &amp; grid</source>
+        <translation>Hiển Thị Lưới &amp; Trục</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="246"/>
-        <source>Show Crosshair</source>
-        <translation>Hiển Thị Tâm Ngắm</translation>
+        <source>Show crosshair</source>
+        <translation>Hiển Thị Con Trỏ Chéo</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="253"/>
-        <source>Show Frequency Markers</source>
-        <translation>Hiển Thị Dấu Tần Số</translation>
+        <source>Show frequency markers</source>
+        <translation>Hiển Thị Điểm Đánh Dấu Tần Số</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="271"/>
-        <source>Record Audio</source>
+        <source>Record audio</source>
         <translation>Ghi Âm Thanh</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="285"/>
-        <source>Open Recordings Folder</source>
+        <source>Open recordings folder</source>
         <translation>Mở Thư Mục Ghi Âm</translation>
     </message>
     <message>
@@ -31722,157 +32024,157 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>Welcome</name>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="458"/>
         <source>Demo data</source>
         <translation>Dữ Liệu Demo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="458"/>
         <source>Not connected</source>
         <translation>Chưa kết nối</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="474"/>
-        <source>Motor Speed (rpm)</source>
-        <translation>Tốc Độ Động Cơ (rpm)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="493"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="494"/>
         <source>Setpoint</source>
         <translation>Điểm Đặt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="505"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="506"/>
         <source>Measured</source>
         <translation>Đo Được</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="626"/>
-        <source>rpm</source>
-        <translation>rpm</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="475"/>
+        <source>Motor Speed (RPM)</source>
+        <translation>Tốc Độ Động Cơ (RPM)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="628"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="627"/>
+        <source>RPM</source>
+        <translation>RPM</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="629"/>
         <source>Speed</source>
         <translation>Tốc Độ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="633"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
         <source>A</source>
         <translation>A</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="635"/>
         <source>Phase Current</source>
         <translation>Dòng Điện Pha</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="686"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="687"/>
         <source>Checking your trial…</source>
         <translation>Đang kiểm tra bản dùng thử của bạn…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="689"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="690"/>
         <source>Your trial has ended</source>
         <translation>Bản dùng thử của bạn đã hết hạn</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="692"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="693"/>
         <source>Welcome to %1</source>
         <translation>Chào mừng đến %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="694"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
         <source>Last day of your trial</source>
         <translation>Ngày cuối cùng của dùng thử</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="696"/>
         <source>%1 days left in your trial</source>
         <translation>Còn %1 ngày trong dùng thử</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="708"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="709"/>
         <source>One moment while %1 confirms this version's trial.</source>
         <translation>Chờ một lát trong khi %1 xác nhận phiên bản dùng thử này.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="711"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="712"/>
         <source>%1 still opens, but it no longer connects to a device.</source>
         <translation>%1 vẫn mở được, nhưng không còn kết nối với thiết bị.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="714"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="715"/>
         <source>Every feature stays unlocked until the trial ends. A license keeps it that way.</source>
         <translation>Mọi tính năng vẫn được mở khóa cho đến khi dùng thử kết thúc. Giấy phép sẽ giữ nó như vậy.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="717"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="718"/>
         <source>See what your device is sending, live. Try every feature free for %1 days.</source>
         <translation>Xem thiết bị của bạn đang gửi gì, trực tiếp. Dùng thử mọi tính năng miễn phí trong %1 ngày.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="731"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
         <source>Everything is unlocked</source>
         <translation>Mọi tính năng được mở khóa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="733"/>
         <source>Every driver, widget and export, with nothing held back.</source>
         <translation>Mọi trình điều khiển, widget và xuất, không có gì bị giữ lại.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="736"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
         <source>No account, no card</source>
         <translation>Không cần tài khoản, không cần thẻ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="738"/>
         <source>The trial starts on this computer with one click.</source>
         <translation>Bản dùng thử bắt đầu trên máy tính này chỉ với một cú nhấp chuột.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="741"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
         <source>Open source at the core</source>
         <translation>Mã nguồn mở ở cốt lõi</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="743"/>
         <source>The GPLv3 edition is always free to build from source.</source>
         <translation>Phiên bản GPLv3 luôn miễn phí để xây dựng từ mã nguồn.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="783"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="784"/>
         <source>Day %1 of %2</source>
         <translation>Ngày %1 của %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="792"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="793"/>
         <source>Personal, non-commercial use</source>
         <translation>Sử dụng cá nhân, không thương mại</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="803"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="804"/>
         <source>When the trial ends</source>
         <translation>Khi bản dùng thử kết thúc</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="813"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="814"/>
         <source>Play back recorded files</source>
         <translation>Phát lại các tệp được ghi lại</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="817"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="818"/>
         <source>Open and edit projects</source>
         <translation>Mở và chỉnh sửa dự án</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="822"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
         <source>Connect to a device</source>
         <translation>Kết Nối với Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="824"/>
         <source>Needs a license, or the GPLv3 edition built from source.</source>
         <translation>Cần giấy phép hoặc phiên bản GPLv3 được xây dựng từ mã nguồn.</translation>
     </message>
@@ -32265,42 +32567,42 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>WorkspaceDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="52"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="54"/>
         <source>Edit Workspace</source>
         <translation>Chỉnh Sửa Không Gian Làm Việc</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="53"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="55"/>
         <source>New Workspace</source>
         <translation>Không Gian Làm Việc Mới</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="177"/>
-        <source>Name:</source>
-        <translation>Tên:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="186"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="190"/>
         <source>My Workspace</source>
         <translation>Không Gian Làm Việc của Tôi</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="201"/>
-        <source>Select widgets to include:</source>
-        <translation>Chọn widget để bao gồm:</translation>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="179"/>
+        <source>Name</source>
+        <translation>Tên</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="209"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="204"/>
+        <source>Select widgets to include</source>
+        <translation>Chọn Widget Để Bao Gồm</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="215"/>
         <source>Filter widgets…</source>
         <translation>Lọc widget…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="319"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="329"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="326"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="340"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
@@ -32321,6 +32623,11 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="41"/>
         <source>Add a sub-folder inside this folder</source>
         <translation>Thêm thư mục con bên trong thư mục này</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="42"/>
+        <source>This folder is empty. Use the buttons above to add a workspace or sub-folder.</source>
+        <translation>Thư mục này trống. Sử dụng các nút ở trên để thêm không gian làm việc hoặc thư mục con.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="36"/>
@@ -32362,11 +32669,6 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <source>Contents</source>
         <translation>Nội Dung</translation>
     </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="42"/>
-        <source>This folder is empty. Use the toolbar to add a workspace or sub-folder.</source>
-        <translation>Thư mục này trống. Sử dụng thanh công cụ để thêm không gian làm việc hoặc thư mục con.</translation>
-    </message>
 </context>
 <context>
     <name>WorkspaceView</name>
@@ -32376,133 +32678,133 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>Không Gian Làm Việc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="125"/>
-        <source>Add Widget</source>
-        <translation>Thêm Widget</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="126"/>
         <source>Add widget to workspace</source>
         <translation>Thêm widget vào không gian làm việc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="136"/>
         <source>Move Up</source>
         <translation>Di Chuyển Lên</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="137"/>
         <source>Move workspace up</source>
         <translation>Di chuyển không gian làm việc lên</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="146"/>
         <source>Move Down</source>
         <translation>Di Chuyển Xuống</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="147"/>
         <source>Move workspace down</source>
         <translation>Di chuyển không gian làm việc xuống</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="162"/>
-        <source>Change Icon</source>
-        <translation>Đổi Biểu Tượng</translation>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="125"/>
+        <source>Add Widget…</source>
+        <translation>Thêm Widget…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="156"/>
+        <source>Change Icon…</source>
+        <translation>Đổi Biểu Tượng…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="157"/>
         <source>Change workspace icon</source>
         <translation>Đổi biểu tượng không gian làm việc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="179"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="171"/>
         <source>Rename</source>
         <translation>Đổi Tên</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="181"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="172"/>
         <source>Rename workspace</source>
         <translation>Đổi tên không gian làm việc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="180"/>
         <source>Delete</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="192"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="181"/>
         <source>Delete workspace</source>
         <translation>Xóa không gian làm việc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="214"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="222"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="203"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="211"/>
         <source>Group</source>
         <translation>Nhóm</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="215"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="223"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="212"/>
         <source>Widget</source>
         <translation>Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="216"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="205"/>
         <source>Display Title</source>
         <translation>Hiển Thị Tiêu Đề</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="217"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="206"/>
         <source>Freeze Title</source>
         <translation>Cố Định Tiêu Đề</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="218"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="224"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="207"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="213"/>
         <source>Type</source>
         <translation>Loại</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="268"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="384"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="257"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="373"/>
         <source>(unknown)</source>
         <translation>(không xác định)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="286"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="275"/>
         <source>(group widget)</source>
         <translation>(widget nhóm)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="346"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="335"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="337"/>
         <source>Title Bar</source>
         <translation>Thanh Tiêu Đề</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="346"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="335"/>
         <source>Painted Title</source>
         <translation>Tiêu Đề Vẽ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="347"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="336"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="337"/>
         <source>Hidden</source>
         <translation>Đã Ẩn</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="347"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="336"/>
         <source>Title Bar + Painted</source>
         <translation>Thanh Tiêu Đề + Tiêu Đề Được Vẽ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="414"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="403"/>
         <source>Remove widget from workspace</source>
         <translation>Xóa widget khỏi không gian làm việc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="434"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="423"/>
         <source>No widgets in this workspace.</source>
         <translation>Không có widget nào trong không gian làm việc này.</translation>
     </message>
@@ -32515,102 +32817,102 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
         <translation>Không Gian Làm Việc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="124"/>
         <source>Add Folder</source>
         <translation>Thêm Thư Mục</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="125"/>
         <source>Add a top-level folder</source>
         <translation>Thêm thư mục cấp cao nhất</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="157"/>
         <source>Customize</source>
         <translation>Tùy Chỉnh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="158"/>
         <source>Edit workspaces manually</source>
         <translation>Chỉnh sửa không gian làm việc thủ công</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="136"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="133"/>
         <source>Add Workspace</source>
         <translation>Thêm Không Gian Làm Việc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="134"/>
         <source>Add workspace</source>
         <translation>Thêm không gian làm việc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="179"/>
-        <source>Cleanup</source>
-        <translation>Dọn Dẹp</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="182"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="172"/>
         <source>Remove %1 widget reference(s) whose target group or dataset no longer exists</source>
         <translation>Xóa %1 tham chiếu widget có nhóm hoặc tập dữ liệu đích không còn tồn tại</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="175"/>
         <source>No stale widget references in any workspace</source>
         <translation>Không có tham chiếu widget lỗi thời trong bất kỳ không gian làm việc nào</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="228"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="218"/>
         <source>Profiles</source>
         <translation>Hồ Sơ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="241"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="231"/>
         <source>A profile lists the folders an operator sees; a project with two or more asks which one to show when it opens.</source>
         <translation>Hồ sơ liệt kê các thư mục mà người vận hành nhìn thấy; dự án có từ hai hồ sơ trở lên sẽ hỏi hiển thị hồ sơ nào khi mở.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="142"/>
         <source>Add Profile</source>
         <translation>Thêm Hồ Sơ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="143"/>
         <source>Add a workspace profile</source>
         <translation>Thêm hồ sơ không gian làm việc</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="288"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="170"/>
+        <source>Clean Up</source>
+        <translation>Dọn Dẹp</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="277"/>
         <source>Rename</source>
         <translation>Đổi Tên</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="297"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="284"/>
         <source>Delete</source>
         <translation>Xóa</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="299"/>
         <source>Title</source>
         <translation>Tiêu Đề</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="314"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="300"/>
         <source>Contents</source>
         <translation>Nội Dung</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="409"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="395"/>
         <source>This project has no groups to show yet. Add a group with widgets to fill the workspaces.</source>
         <translation>Dự án này chưa có nhóm nào để hiển thị. Thêm một nhóm có widget để điền vào không gian làm việc.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="407"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="393"/>
         <source>No workspaces. Add one with the toolbar above, or reset to the auto layout.</source>
         <translation>Không có không gian làm việc. Thêm một không gian bằng thanh công cụ ở trên hoặc đặt lại về bố cục tự động.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="415"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="401"/>
         <source>Reset to Auto Layout</source>
         <translation>Đặt Lại về Bố Cục Tự Động</translation>
     </message>

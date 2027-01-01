@@ -359,22 +359,22 @@ Item {
           MenuSeparator {}
 
           Menu {
-            title: qsTr("Remember this…")
+            title: qsTr("Remember This")
 
             MenuItem {
-              text: qsTr("As a preference about me")
+              text: qsTr("As a Preference About Me")
               onTriggered: Cpp_AI_Assistant.addMemory("user", root.text)
             }
             MenuItem {
-              text: qsTr("As a correction / lesson")
+              text: qsTr("As a Correction / Lesson")
               onTriggered: Cpp_AI_Assistant.addMemory("feedback", root.text)
             }
             MenuItem {
-              text: qsTr("As a fact about this project")
+              text: qsTr("As a Fact About This Project")
               onTriggered: Cpp_AI_Assistant.addMemory("project", root.text)
             }
             MenuItem {
-              text: qsTr("As a reference")
+              text: qsTr("As a Reference")
               onTriggered: Cpp_AI_Assistant.addMemory("reference", root.text)
             }
           }

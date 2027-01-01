@@ -115,10 +115,11 @@ template<typename T>
 
   const auto ret = Core::Prompt::showMessageBox(
     text,
-    ProjectModel::tr("This action cannot be undone. Do you wish to proceed?"),
-    Core::Prompt::Question,
+    ProjectModel::tr("It is removed from the project. You can undo this afterwards."),
+    Core::Prompt::Warning,
     APP_NAME,
-    Core::Prompt::Yes | Core::Prompt::No);
+    Core::Prompt::Yes | Core::Prompt::Cancel,
+    Core::Prompt::Cancel);
 
   return ret == Core::Prompt::Yes;
 }

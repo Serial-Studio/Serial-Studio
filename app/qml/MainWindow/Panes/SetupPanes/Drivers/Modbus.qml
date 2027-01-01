@@ -47,8 +47,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Protocol")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Protocol") + ":"
     } Widgets.Combo {
       objectName: "setup.modbus.protocolIndex"
 
@@ -68,8 +68,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Serial Port")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Serial Port") + ":"
       visible: Cpp_IO_Modbus.protocolIndex === 0
     } Widgets.Combo {
       objectName: "setup.modbus.serialPortIndex"
@@ -91,8 +91,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Baud Rate")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Baud Rate") + ":"
       visible: Cpp_IO_Modbus.protocolIndex === 0
     } ComboBox {
       id: _baudRateCombo
@@ -178,8 +178,8 @@ Item {
     // Parity (only for Modbus RTU)
     //
     Label {
+      text: qsTr("Parity")
       enabled: app.ioEnabled
-      text: qsTr("Parity") + ":"
       opacity: enabled ? 1 : 0.5
       visible: Cpp_IO_Modbus.protocolIndex === 0
     } Widgets.Combo {
@@ -202,8 +202,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Data Bits")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Data Bits") + ":"
       visible: Cpp_IO_Modbus.protocolIndex === 0
     } Widgets.Combo {
       objectName: "setup.modbus.dataBitsIndex"
@@ -225,8 +225,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Stop Bits")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Stop Bits") + ":"
       visible: Cpp_IO_Modbus.protocolIndex === 0
     } Widgets.Combo {
       objectName: "setup.modbus.stopBitsIndex"
@@ -247,8 +247,8 @@ Item {
     // TCP Host (only for Modbus TCP)
     //
     Label {
+      text: qsTr("Host")
       enabled: app.ioEnabled
-      text: qsTr("Host") + ":"
       opacity: enabled ? 1 : 0.5
       visible: Cpp_IO_Modbus.protocolIndex === 1
     } Widgets.LineField {
@@ -275,8 +275,8 @@ Item {
     // TCP Port (only for Modbus TCP)
     //
     Label {
+      text: qsTr("Port")
       enabled: app.ioEnabled
-      text: qsTr("Port") + ":"
       opacity: enabled ? 1 : 0.5
       visible: Cpp_IO_Modbus.protocolIndex === 1
     } Widgets.LineField {
@@ -317,7 +317,7 @@ Item {
     // Slave Address
     //
     Label {
-      text: qsTr("Slave Address") + ":"
+      text: qsTr("Slave Address")
     } Widgets.LineField {
       objectName: "setup.modbus.slaveAddress"
 
@@ -342,7 +342,7 @@ Item {
     // Poll Interval
     //
     Label {
-      text: qsTr("Poll Interval (ms)") + ":"
+      text: qsTr("Poll Interval (ms)")
     } Widgets.LineField {
       objectName: "setup.modbus.pollInterval"
 

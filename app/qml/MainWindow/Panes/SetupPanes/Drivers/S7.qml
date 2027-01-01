@@ -46,8 +46,8 @@ Item {
     // Controller address
     //
     Label {
+      text: qsTr("Host")
       enabled: app.ioEnabled
-      text: qsTr("Host") + ":"
       opacity: enabled ? 1 : 0.5
     } Widgets.LineField {
       objectName: "setup.s7.host"
@@ -72,8 +72,8 @@ Item {
     // Rack
     //
     Label {
+      text: qsTr("Rack")
       enabled: app.ioEnabled
-      text: qsTr("Rack") + ":"
       opacity: enabled ? 1 : 0.5
     } Widgets.LineField {
       objectName: "setup.s7.rack"
@@ -96,8 +96,8 @@ Item {
     // Slot (S7-1200/1500 use slot 1, S7-300/400 use slot 2)
     //
     Label {
+      text: qsTr("Slot")
       enabled: app.ioEnabled
-      text: qsTr("Slot") + ":"
       opacity: enabled ? 1 : 0.5
     } Widgets.LineField {
       objectName: "setup.s7.slot"
@@ -120,7 +120,7 @@ Item {
     // Poll interval
     //
     Label {
-      text: qsTr("Poll Interval (ms)") + ":"
+      text: qsTr("Poll Interval (ms)")
     } Widgets.LineField {
       objectName: "setup.s7.pollInterval"
 

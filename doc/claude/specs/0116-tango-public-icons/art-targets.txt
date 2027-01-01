@@ -184,9 +184,11 @@ commands/32/macro
 commands/32/menu-bar
 commands/32/mf4
 commands/32/mf4-log
+commands/32/notifications
 commands/32/open-project
 commands/32/pause
 commands/32/pictures-folder
+commands/32/plotting
 commands/32/project-setup
 commands/32/quit
 commands/32/remote-attach
@@ -198,6 +200,8 @@ commands/32/settings
 commands/32/sound-folder
 commands/32/sound-mute
 commands/32/sound-unmute
+commands/32/startup
+commands/32/taskbar
 commands/32/tools
 commands/32/window-close
 commands/32/window-minimize

@@ -29,160 +29,133 @@ Item {
 
   Layout.fillWidth: true
   Layout.fillHeight: true
-  implicitHeight: exportLayout.implicitHeight + 16
+  implicitHeight: exportLayout.implicitHeight
 
-  Rectangle {
-    radius: 2
-    border.width: 1
-    anchors.fill: parent
-    border.color: Cpp_ThemeManager.colors["groupbox_border"]
-    color: Cpp_ThemeManager.colors["groupbox_background"]
-  }
-
-  GridLayout {
+  ColumnLayout {
     id: exportLayout
 
-    columns: 2
-    rowSpacing: 4
-    columnSpacing: 8
-    anchors.margins: 8
+    spacing: 12
     anchors.fill: parent
 
-    Item {
-      implicitHeight: 2
-      Layout.columnSpan: 2
-    } Label {
-      Layout.columnSpan: 2
-      Layout.topMargin: 2
-      text: qsTr("CSV Export")
-      font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
-      color: Cpp_ThemeManager.colors["pane_section_label"]
-      Component.onCompleted: font.capitalization = Font.AllUppercase
-    } Rectangle {
-      implicitHeight: 1
-      Layout.columnSpan: 2
+    //
+    // CSV export
+    //
+    GroupBox {
       Layout.fillWidth: true
-      color: Cpp_ThemeManager.colors["groupbox_border"]
-    } Item {
-      implicitHeight: 2
-      Layout.columnSpan: 2
-    }
+      title: qsTr("CSV Export")
 
-    Label {
-      text: qsTr("Row Interval (ms)")
-      color: Cpp_ThemeManager.colors["text"]
-    } ComboBox {
-      id: _csvIntervalCombo
+      GridLayout {
+        columns: 2
+        rowSpacing: 8
+        columnSpacing: 12
+        anchors.fill: parent
 
-      objectName: "settings.export.exportInterval"
+        Label {
+          Layout.fillWidth: true
+          text: qsTr("Row Interval (ms)")
+          color: Cpp_ThemeManager.colors["text"]
+        } ComboBox {
+          id: _csvIntervalCombo
 
-      editable: true
-      Layout.fillWidth: true
+          objectName: "settings.export.exportInterval"
 
-      property bool initializing: true
+          editable: true
+          Layout.preferredWidth: 200
 
-      validator: IntValidator { bottom: 0 }
+          property bool initializing: true
 
-      model: ["0", "10", "100", "1000"]
+          validator: IntValidator { bottom: 0 }
 
-      function syncFromBackend() {
-        const current = String(Cpp_CSV_Export.exportInterval)
-        const idx = model.indexOf(current)
-        if (idx !== -1)
-          _csvIntervalCombo.currentIndex = idx
-        else {
-          _csvIntervalCombo.currentIndex = -1
-          _csvIntervalCombo.editText = current
+          model: ["0", "10", "100", "1000"]
+
+          function syncFromBackend() {
+            const current = String(Cpp_CSV_Export.exportInterval)
+            const idx = model.indexOf(current)
+            if (idx !== -1)
+              _csvIntervalCombo.currentIndex = idx
+            else {
+              _csvIntervalCombo.currentIndex = -1
+              _csvIntervalCombo.editText = current
+            }
+          }
+
+          function commit(text) {
+            if (initializing)
+              return
+
+            const value = parseInt(text)
+            if (!isNaN(value) && value >= 0
+                && Cpp_CSV_Export.exportInterval !== value)
+              Cpp_CSV_Export.exportInterval = value
+          }
+
+          Component.onCompleted: {
+            Qt.callLater(() => {
+              syncFromBackend()
+              initializing = false
+            })
+          }
+
+          Connections {
+            target: Cpp_CSV_Export
+            function onIntervalChanged() {
+              if (!_csvIntervalCombo.initializing)
+                _csvIntervalCombo.syncFromBackend()
+            }
+          }
+
+          onAccepted: commit(editText)
+          onActivated: (index) => commit(model[index])
+        }
+
+        Label {
+          Layout.columnSpan: 2
+          Layout.fillWidth: true
+          wrapMode: Text.WordWrap
+          color: Cpp_ThemeManager.colors["placeholder_text"]
+          font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
+          text: qsTr("Set to 0 to write a row for every frame received. Any other value writes one "
+                     + "row with every channel at that interval, which keeps files small for fast or "
+                     + "multi-device projects.")
         }
       }
-
-      function commit(text) {
-        if (initializing)
-          return
-
-        const value = parseInt(text)
-        if (!isNaN(value) && value >= 0
-            && Cpp_CSV_Export.exportInterval !== value)
-          Cpp_CSV_Export.exportInterval = value
-      }
-
-      Component.onCompleted: {
-        Qt.callLater(() => {
-          syncFromBackend()
-          initializing = false
-        })
-      }
-
-      Connections {
-        target: Cpp_CSV_Export
-        function onIntervalChanged() {
-          if (!_csvIntervalCombo.initializing)
-            _csvIntervalCombo.syncFromBackend()
-        }
-      }
-
-      onAccepted: commit(editText)
-      onActivated: (index) => commit(model[index])
     }
 
-    Label {
-      Layout.columnSpan: 2
+    //
+    // Video export
+    //
+    GroupBox {
       Layout.fillWidth: true
-      Layout.topMargin: -2
-      opacity: 0.7
-      wrapMode: Text.WordWrap
-      color: Cpp_ThemeManager.colors["text"]
-      font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
-      text: qsTr("Set to 0 to write a row for every frame received. Any other value writes one "
-                 + "row with every channel at that interval, which keeps files small for fast or "
-                 + "multi-device projects.")
+      title: qsTr("Video Export")
+      visible: Cpp_CommercialBuild
+
+      RowLayout {
+        spacing: 12
+        anchors.fill: parent
+
+        Label {
+          Layout.fillWidth: true
+          text: qsTr("Save Videos by Default")
+          color: Cpp_ThemeManager.colors["text"]
+        } Widgets.Toggle {
+          id: _saveImages
+
+          objectName: "settings.export.exportEnabled"
+
+          Layout.rightMargin: -8
+          Layout.alignment: Qt.AlignRight
+          palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+          checked: Cpp_CommercialBuild && Cpp_Image_Export.exportEnabled
+          onCheckedChanged: {
+            if (Cpp_CommercialBuild && checked !== Cpp_Image_Export.exportEnabled)
+              Cpp_Image_Export.exportEnabled = checked
+          }
+        }
+      }
     }
 
     Item {
-      implicitHeight: 2
-      Layout.columnSpan: 2
-      visible: Cpp_CommercialBuild
-    } Label {
-      Layout.columnSpan: 2
-      Layout.topMargin: 6
-      visible: Cpp_CommercialBuild
-      text: qsTr("Video Export")
-      font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
-      color: Cpp_ThemeManager.colors["pane_section_label"]
-      Component.onCompleted: font.capitalization = Font.AllUppercase
-    } Rectangle {
-      implicitHeight: 1
-      Layout.columnSpan: 2
-      Layout.fillWidth: true
-      visible: Cpp_CommercialBuild
-      color: Cpp_ThemeManager.colors["groupbox_border"]
-    } Item {
-      implicitHeight: 2
-      Layout.columnSpan: 2
-      visible: Cpp_CommercialBuild
+      Layout.fillHeight: true
     }
-
-    Label {
-      visible: Cpp_CommercialBuild
-      text: qsTr("Save Videos by Default")
-      color: Cpp_ThemeManager.colors["text"]
-    } Widgets.Toggle {
-      id: _saveImages
-
-      objectName: "settings.export.exportEnabled"
-
-      Layout.rightMargin: -8
-      visible: Cpp_CommercialBuild
-      Layout.alignment: Qt.AlignRight
-      palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-      checked: Cpp_CommercialBuild && Cpp_Image_Export.exportEnabled
-      onCheckedChanged: {
-        if (Cpp_CommercialBuild && checked !== Cpp_Image_Export.exportEnabled)
-          Cpp_Image_Export.exportEnabled = checked
-      }
-    }
-
-    Item { Layout.fillHeight: true }
-    Item { Layout.fillHeight: true }
   }
 }

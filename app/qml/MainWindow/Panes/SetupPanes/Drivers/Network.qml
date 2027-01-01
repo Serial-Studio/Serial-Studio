@@ -103,8 +103,8 @@ Item {
       //
       Label {
         enabled: app.ioEnabled
+        text: qsTr("Socket Type")
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Socket Type") + ":"
       } Widgets.Combo {
         objectName: "setup.network.socketTypeIndex"
 
@@ -125,8 +125,8 @@ Item {
       Label {
         visible: root.isUdp
         enabled: app.ioEnabled
+        text: qsTr("Local Port")
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Local Port") + ":"
       } Widgets.LineField {
         id: _udpLocalPort
 
@@ -164,8 +164,8 @@ Item {
       Label {
         enabled: app.ioEnabled
         opacity: enabled ? 1 : 0.5
+        text: qsTr("Remote Address")
         visible: root.isTcp || root.isUdp
-        text: qsTr("Remote Address") + ":"
       } Widgets.LineField {
         id: _address
 
@@ -196,8 +196,8 @@ Item {
       Label {
         visible: root.isTcp
         enabled: app.ioEnabled
+        text: qsTr("Remote Port")
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Remote Port") + ":"
       } Widgets.LineField {
         id: _tcpPort
 
@@ -235,8 +235,8 @@ Item {
       //
       Label {
         enabled: app.ioEnabled
+        text: qsTr("Remote Port")
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Remote Port") + ":"
         visible: root.isUdp && !_udpMulticast.checked
       } Widgets.LineField {
         id: _udpRemotePort
@@ -274,7 +274,7 @@ Item {
       //
       Label {
         visible: root.isUdp
-        text: qsTr("Multicast") + ":"
+        text: qsTr("Multicast")
         opacity: _udpMulticast.enabled ? 1 : 0.5
       } CheckBox {
         id: _udpMulticast
@@ -298,8 +298,8 @@ Item {
       // WebSocket URL
       //
       Label {
+        text: qsTr("URL")
         enabled: app.ioEnabled
-        text: qsTr("URL") + ":"
         visible: root.isWebSocket
         opacity: enabled ? 1 : 0.5
       } Widgets.LineField {
@@ -331,8 +331,8 @@ Item {
       Label {
         enabled: app.ioEnabled
         visible: root.isWebSocket
+        text: qsTr("Send Format")
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Send Format") + ":"
       } Widgets.Combo {
         objectName: "setup.network.webSocketFormatIndex"
 
@@ -352,9 +352,9 @@ Item {
       // HTTP URL
       //
       Label {
+        text: qsTr("URL")
         visible: root.isHttp
         enabled: app.ioEnabled
-        text: qsTr("URL") + ":"
         opacity: enabled ? 1 : 0.5
       } Widgets.LineField {
         id: _httpUrl
@@ -384,9 +384,9 @@ Item {
       //
       Label {
         visible: root.isHttp
+        text: qsTr("Method")
         enabled: app.ioEnabled
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Method") + ":"
       } Widgets.Combo {
         objectName: "setup.network.httpMethodIndex"
 
@@ -409,7 +409,7 @@ Item {
         visible: root.isHttp
         enabled: app.ioEnabled
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Poll Interval") + ":"
+        text: qsTr("Poll Interval")
       } Widgets.LineField {
         id: _httpInterval
 
@@ -444,7 +444,7 @@ Item {
         visible: root.isHttp
         enabled: app.ioEnabled
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Request Body") + ":"
+        text: qsTr("Request Body")
       } Widgets.LineField {
         id: _httpBody
 
@@ -474,7 +474,7 @@ Item {
         enabled: app.ioEnabled
         opacity: enabled ? 1 : 0.5
         Layout.alignment: Qt.AlignTop
-        text: qsTr("Request Headers") + ":"
+        text: qsTr("Request Headers")
       } Rectangle {
         Layout.fillWidth: true
         visible: root.isHttp
@@ -512,8 +512,8 @@ Item {
       //
       Label {
         visible: root.isUrlTransport
+        text: qsTr("Ignore TLS Errors")
         opacity: _ignoreTls.enabled ? 1 : 0.5
-        text: qsTr("Ignore TLS Errors") + ":"
       } CheckBox {
         id: _ignoreTls
 

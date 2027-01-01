@@ -125,7 +125,7 @@ Item {
     //
     Label {
       visible: _inDev.visible
-      text: qsTr("Input Device") + ":"
+      text: qsTr("Input Device")
     } Widgets.Combo {
       id: _inDev
 
@@ -145,8 +145,8 @@ Item {
     // Input channels
     //
     Label {
+      text: qsTr("Channels")
       visible: _inChan.visible
-      text: qsTr("Channels") + ":"
     } Widgets.Combo {
       id: _inChan
 
@@ -167,7 +167,7 @@ Item {
     //
     Label {
       visible: _rate.visible
-      text: qsTr("Sample Rate") + ":"
+      text: qsTr("Sample Rate")
     } Widgets.Combo {
       id: _rate
 
@@ -188,7 +188,7 @@ Item {
     //
     Label {
       visible: _inFmt.visible
-      text: qsTr("Sample Format") + ":"
+      text: qsTr("Sample Format")
     } Widgets.Combo {
       id: _inFmt
 
@@ -209,7 +209,7 @@ Item {
     //
     Label {
       visible: _inDev.visible
-      text: qsTr("Normalization") + ":"
+      text: qsTr("Normalization")
     } CheckBox {
       id: _norm
 
@@ -242,7 +242,7 @@ Item {
     //
     Label {
       visible: _outDev.visible
-      text: qsTr("Output Device") + ":"
+      text: qsTr("Output Device")
     } Widgets.Combo {
       id: _outDev
 
@@ -262,8 +262,8 @@ Item {
     // Output channels
     //
     Label {
+      text: qsTr("Channels")
       visible: _outChan.visible
-      text: qsTr("Channels") + ":"
     } Widgets.Combo {
       id: _outChan
 
@@ -284,7 +284,7 @@ Item {
     //
     Label {
       visible: _outFmt.visible
-      text: qsTr("Sample Format") + ":"
+      text: qsTr("Sample Format")
     } Widgets.Combo {
       id: _outFmt
 

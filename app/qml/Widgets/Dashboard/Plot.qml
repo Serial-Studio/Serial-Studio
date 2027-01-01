@@ -385,7 +385,7 @@ Item {
       glyph: "commands/area"
       opacity: enabled ? 1 : 0.5
       checked: root.showAreaUnderPlot
-      ToolTip.text: qsTr("Show Area Under Plot")
+      ToolTip.text: qsTr("Show area under plot")
       visible: !(root.model && root.model.xyPlot)
       enabled: plotCommon.canShowAreaUnderPlot(root.interpolationMode)
     }
@@ -404,7 +404,7 @@ Item {
       }
       glyph: "commands/x"
       checked: root.userShowXLabel
-      ToolTip.text: qsTr("Show X Axis Label")
+      ToolTip.text: qsTr("Show X axis label")
     }
 
     DashboardToolButton {
@@ -415,7 +415,7 @@ Item {
       }
       glyph: "commands/y"
       checked: root.userShowYLabel
-      ToolTip.text: qsTr("Show Y Axis Label")
+      ToolTip.text: qsTr("Show Y axis label")
     }
 
     Rectangle {
@@ -426,7 +426,7 @@ Item {
 
     DashboardToolButton {
       checked: plot.showCrosshairs
-      ToolTip.text: qsTr("Show Crosshair")
+      ToolTip.text: qsTr("Show crosshair")
       onClicked: plot.showCrosshairs = !plot.showCrosshairs
       glyph: "commands/crosshair"
     }
@@ -442,7 +442,7 @@ Item {
       glyph: "commands/sweep"
       visible: root.sweepAllowed
       checked: root.model.sweepEnabled
-      ToolTip.text: qsTr("Sweep / Trigger Mode")
+      ToolTip.text: qsTr("Sweep / trigger mode")
       onClicked: {
         root.model.sweepEnabled = !root.model.sweepEnabled
         root.resetSweepSettings()
@@ -454,7 +454,7 @@ Item {
       visible: root.sweepAllowed
       opacity: enabled ? 1 : 0.5
       enabled: root.model.sweepEnabled
-      ToolTip.text: qsTr("Trigger Settings")
+      ToolTip.text: qsTr("Trigger settings")
       onClicked: triggerDialog.openDialog(root.model, false)
     }
 
@@ -527,13 +527,13 @@ Item {
       }
       glyph: "commands/return"
       opacity: enabled ? 1 : 0.5
-      ToolTip.text: qsTr("Reset View")
+      ToolTip.text: qsTr("Reset view")
       enabled: plot.xAxis.zoom !== 1 || plot.yAxis.zoom !== 1
     }
 
     DashboardToolButton {
       glyph: "commands/settings"
-      ToolTip.text: qsTr("Axis Range Settings")
+      ToolTip.text: qsTr("Axis range settings")
       onClicked: axisRangeDialog.openDialog(plot, root.model)
     }
 

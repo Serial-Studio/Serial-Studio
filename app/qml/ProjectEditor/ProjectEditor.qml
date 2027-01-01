@@ -104,7 +104,7 @@ Widgets.SmartWindow {
     Cpp_Notifications.postInfo("OperationMode",
                                qsTr("Switched to Project File mode"),
                                qsTr("The Project Editor works on project files. To go back, "
-                                    + "choose another Operation Mode in Device Setup."))
+                                    + "choose another Operation Mode in Setup."))
   }
 
   onLinkBusyChanged: {

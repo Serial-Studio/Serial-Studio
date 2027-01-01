@@ -164,9 +164,11 @@ Menu {
     if (behavior.title !== undefined && behavior.title.length > 0)
       label = behavior.title
 
+    const suffix = node.ellipsis === true ? "\u2026" : ""
+
     const item = _itemComponent.createObject(menu.contentItem, {
                                                "objectName": node.id,
-                                               "text": root.literal(label),
+                                               "text": root.literal(label) + suffix,
                                                "behavior": behavior,
                                                "checkable": node.kind === "toggle",
                                                "checked": checked,

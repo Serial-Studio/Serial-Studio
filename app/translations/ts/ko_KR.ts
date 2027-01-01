@@ -581,7 +581,7 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>About</name>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="48"/>
+        <location filename="../../qml/Dialogs/About.qml" line="50"/>
         <source>About</source>
         <translation>정보</translation>
     </message>
@@ -591,93 +591,100 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>로컬 빌드</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="108"/>
-        <source>Version %1 (%2)</source>
-        <translation>버전 %1 (%2)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="112"/>
+        <location filename="../../qml/Dialogs/About.qml" line="120"/>
         <source>Click to copy build identity</source>
         <translation>클릭하여 빌드 식별자 복사</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="130"/>
+        <location filename="../../qml/Dialogs/About.qml" line="250"/>
+        <source>Measure how many frames per second this computer can process.</source>
+        <translation>이 컴퓨터가 처리할 수 있는 초당 프레임 수를 측정합니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="265"/>
+        <source>Provided as is, without warranty of any kind.</source>
+        <translation>어떤 종류의 보증도 없이 있는 그대로 제공됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="266"/>
+        <source>Free software under the GNU General Public License, version 3 or later. Distributed without any warranty.</source>
+        <translation>GNU General Public License 버전 3 이상에 따른 자유 소프트웨어입니다. 어떤 보증도 없이 배포됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="276"/>
+        <location filename="../../qml/Dialogs/About.qml" line="278"/>
         <source>Copyright © %1 %2</source>
         <translation>Copyright © %1 %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="136"/>
+        <location filename="../../qml/Dialogs/About.qml" line="277"/>
         <source>All Rights Reserved</source>
         <translation>All Rights Reserved</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="151"/>
-        <source>%1 is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.
-
-%1 is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</source>
-        <translation>%1은(는) 자유 소프트웨어입니다. Free Software Foundation이 발행한 GNU General Public License 버전 3 또는 그 이후 버전의 조건에 따라 재배포 및 수정할 수 있습니다.
-
-%1은(는) 유용하게 사용되기를 바라며 배포되지만, 상품성 또는 특정 목적에의 적합성에 대한 묵시적 보증을 포함한 어떠한 보증도 제공하지 않습니다. 자세한 내용은 GNU General Public License를 참조하십시오.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="170"/>
-        <source>This configuration is licensed for commercial and proprietary use. It may be used in closed-source and commercial applications, subject to the terms of the commercial license.</source>
-        <translation>이 구성은 상업적 및 독점적 사용을 위해 라이선스가 부여되었습니다. 상업 라이선스 조건에 따라 비공개 소스 및 상업용 애플리케이션에서 사용할 수 있습니다.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="184"/>
-        <source>This configuration is for personal and evaluation purposes only. Commercial use is prohibited unless a valid commercial license is activated.</source>
-        <translation>이 구성은 개인 및 평가 목적으로만 사용할 수 있습니다. 유효한 상업 라이선스가 활성화되지 않은 경우 상업적 사용은 금지됩니다.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="198"/>
-        <source>This software is provided 'as is' without warranty of any kind, express or implied, including but not limited to the warranties of merchantability or fitness for a particular purpose. In no event shall the author be liable for any damages arising from the use of this software.</source>
-        <translation>이 소프트웨어는 상품성 또는 특정 목적에의 적합성에 대한 보증을 포함하되 이에 국한되지 않는 명시적 또는 묵시적 보증 없이 '있는 그대로' 제공됩니다. 저작자는 이 소프트웨어의 사용으로 인해 발생하는 어떠한 손해에 대해서도 책임을 지지 않습니다.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="219"/>
+        <location filename="../../qml/Dialogs/About.qml" line="185"/>
         <source>Manage License</source>
         <translation>라이선스 관리</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="228"/>
+        <location filename="../../qml/Dialogs/About.qml" line="193"/>
         <source>Donate</source>
         <translation>기부</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="239"/>
+        <location filename="../../qml/Dialogs/About.qml" line="202"/>
         <source>Check for Updates</source>
         <translation>업데이트 확인</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="248"/>
+        <location filename="../../qml/Dialogs/About.qml" line="231"/>
         <source>License Agreement</source>
         <translation>라이선스 계약</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="257"/>
+        <location filename="../../qml/Dialogs/About.qml" line="223"/>
         <source>Report Bug</source>
         <translation>버그 신고</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="268"/>
+        <location filename="../../qml/Dialogs/About.qml" line="103"/>
+        <source>Version %1</source>
+        <translation>버전 %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="128"/>
+        <source>Copied</source>
+        <translation>복사됨</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="166"/>
+        <source>GPLv3 edition</source>
+        <translation>GPLv3 에디션</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="168"/>
+        <source>Licensed for commercial use</source>
+        <translation>상업용으로 라이선스됨</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="169"/>
+        <source>Personal and evaluation use only</source>
+        <translation>개인 및 평가용으로만 사용 가능</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="239"/>
         <source>Acknowledgements</source>
         <translation>감사의 글</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="277"/>
+        <location filename="../../qml/Dialogs/About.qml" line="247"/>
         <source>Benchmark</source>
         <translation>벤치마크</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="287"/>
+        <location filename="../../qml/Dialogs/About.qml" line="216"/>
         <source>Website</source>
         <translation>웹사이트</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="303"/>
-        <source>Close</source>
-        <translation>닫기</translation>
     </message>
 </context>
 <context>
@@ -722,37 +729,37 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>가속도계 구성</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="112"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="114"/>
         <source>Configure the accelerometer display range and input units.</source>
         <translation>가속도계 표시 범위 및 입력 단위를 구성합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="126"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="122"/>
         <source>Display Range</source>
         <translation>표시 범위</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="147"/>
-        <source>Max G:</source>
-        <translation>최대 G:</translation>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="131"/>
+        <source>Max G</source>
+        <translation>최대 G</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="161"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="146"/>
         <source>Enter max G value</source>
         <translation>최대 G 값 입력</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="181"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="160"/>
         <source>Input Configuration</source>
         <translation>입력 구성</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="201"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="168"/>
         <source>Input already in G</source>
         <translation>입력이 이미 G 단위임</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="235"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="200"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -765,12 +772,12 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>감사의 글</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="77"/>
+        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="89"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="88"/>
+        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="77"/>
         <source>About Qt…</source>
         <translation>QT 정보…</translation>
     </message>
@@ -778,32 +785,32 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>ActionView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="130"/>
-        <source>Change Icon</source>
-        <translation>아이콘 변경</translation>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="75"/>
+        <source>Change Icon…</source>
+        <translation>아이콘 변경…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="77"/>
         <source>Change the icon used for this action</source>
         <translation>이 액션에 사용할 아이콘 변경</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="87"/>
         <source>Duplicate</source>
         <translation>복제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="90"/>
         <source>Duplicate this action with all its settings</source>
         <translation>모든 설정과 함께 이 액션 복제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="95"/>
         <source>Delete</source>
         <translation>삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="98"/>
         <source>Delete this action from the project</source>
         <translation>프로젝트에서 이 액션 삭제</translation>
     </message>
@@ -811,77 +818,77 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>AddWidgetDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="47"/>
         <source>Add Widget</source>
         <translation>위젯 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="203"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="130"/>
         <source>Available Widgets</source>
         <translation>사용 가능한 위젯</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="212"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="139"/>
         <source>Click a row to add it to the workspace.</source>
         <translation>행을 클릭하여 작업 공간에 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="220"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="147"/>
         <source>Search…</source>
         <translation>검색…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="239"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="166"/>
         <source>Widget</source>
         <translation>위젯</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="167"/>
         <source>Group</source>
         <translation>그룹</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="241"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="168"/>
         <source>Name</source>
         <translation>이름</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="235"/>
         <source>(entire group)</source>
         <translation>(전체 그룹)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="343"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="270"/>
         <source>Already in workspace</source>
         <translation>이미 작업 공간에 있음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="271"/>
         <source>Add to workspace</source>
         <translation>작업 공간에 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="374"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="301"/>
         <source>No widgets available.</source>
         <translation>사용 가능한 위젯이 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="375"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="302"/>
         <source>No widgets match.</source>
         <translation>일치하는 위젯이 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="392"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="320"/>
         <source>%1 widgets</source>
         <translation>위젯 %1개</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="393"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="321"/>
         <source>%1 of %2 widgets</source>
         <translation>%2개 중 %1개 위젯</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="397"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="325"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -889,374 +896,374 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>AlarmBandsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="39"/>
         <source>Alarm Bands</source>
         <translation>알람 밴드</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="74"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="76"/>
         <source>Info</source>
         <translation>정보</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="75"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="155"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="157"/>
         <source>OK</source>
         <translation>확인</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="76"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="158"/>
         <source>Warning</source>
         <translation>경고</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="77"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="157"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="159"/>
         <source>Critical</source>
         <translation>심각</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="86"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="88"/>
         <source>Tachometer</source>
         <translation>타코미터</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="88"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="90"/>
         <source>Idle</source>
         <translation>유휴</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="91"/>
         <source>Operating</source>
         <translation>작동</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="92"/>
         <source>Caution</source>
         <translation>주의</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="93"/>
         <source>Redline</source>
         <translation>레드라인</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="95"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="97"/>
         <source>Speedometer</source>
         <translation>속도계</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="97"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="99"/>
         <source>Cruise</source>
         <translation>순항</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="98"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="100"/>
         <source>Fast</source>
         <translation>고속</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="99"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="101"/>
         <source>Top Speed</source>
         <translation>최고 속도</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="103"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="105"/>
         <source>Engine Temperature</source>
         <translation>엔진 온도</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="105"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="107"/>
         <source>Cold</source>
         <translation>저온</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="106"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="115"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="108"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="117"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="149"/>
         <source>Normal</source>
         <translation>보통</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="107"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="109"/>
         <source>Warm</source>
         <translation>고온</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="108"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="110"/>
         <source>Overheat</source>
         <translation>과열</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="112"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="114"/>
         <source>Pressure</source>
         <translation>압력</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="116"/>
         <source>Vacuum</source>
         <translation>진공</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="116"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="118"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="127"/>
         <source>High</source>
         <translation>높음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="117"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="119"/>
         <source>Burst</source>
         <translation>파열</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="121"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="123"/>
         <source>Battery Voltage</source>
         <translation>배터리 전압</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="123"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="125"/>
         <source>Low</source>
         <translation>낮음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="124"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="126"/>
         <source>Nominal</source>
         <translation>정상</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="131"/>
         <source>Fuel Level</source>
         <translation>연료 수준</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="131"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="133"/>
         <source>Empty</source>
         <translation>비어 있음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="134"/>
         <source>Reserve</source>
         <translation>예비</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="139"/>
         <source>Signal Strength</source>
         <translation>신호 강도</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="139"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="141"/>
         <source>No Signal</source>
         <translation>신호 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="142"/>
         <source>Weak</source>
         <translation>약함</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="143"/>
         <source>Good</source>
         <translation>양호</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="147"/>
         <source>CPU / System Load</source>
         <translation>CPU / 시스템 부하</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="150"/>
         <source>Busy</source>
         <translation>사용 중</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="151"/>
         <source>Overload</source>
         <translation>과부하</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="155"/>
         <source>OK / Warning / Critical</source>
         <translation>정상 / 경고 / 심각</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="161"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="163"/>
         <source>Indicator (On / Off)</source>
         <translation>표시기 (켜짐 / 꺼짐)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="165"/>
         <source>On</source>
         <translation>켜짐</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="169"/>
         <source>Fault Indicator</source>
         <translation>고장 표시기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="169"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="171"/>
         <source>Fault</source>
         <translation>고장</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
         <source>Select Alarm Sound</source>
         <translation>알람 사운드 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="289"/>
         <source>WAV audio (*.wav)</source>
         <translation>WAV 오디오 (*.WAV)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="289"/>
         <source>All files (*)</source>
         <translation>모든 파일 (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="322"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="324"/>
         <source>Choose Band Color</source>
         <translation>밴드 색상 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="349"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="351"/>
         <source>Presets</source>
         <translation>프리셋</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="372"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="374"/>
         <source>Preset</source>
         <translation>프리셋</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="387"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="389"/>
         <source>Choose preset…</source>
         <translation>프리셋 선택…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="498"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="499"/>
         <source>Blink</source>
         <translation>깜박임</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="505"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="506"/>
         <source>Sound</source>
         <translation>사운드</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="626"/>
-        <source>Reset to severity default</source>
-        <translation>심각도 기본값으로 재설정</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="640"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="641"/>
         <source>Click to choose a color. Right-click to reset to severity default.</source>
         <translation>클릭하여 색상을 선택하세요. 우클릭하면 심각도 기본값으로 재설정됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="641"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="642"/>
         <source>Click to choose a custom color.</source>
         <translation>클릭하여 사용자 지정 색상을 선택하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="672"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="673"/>
         <source>Flash the LED while the value sits in this band.</source>
         <translation>값이 이 범위에 있는 동안 LED를 깜박입니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="700"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="701"/>
         <source>Pick a WAV file to play for this band.</source>
         <translation>이 밴드에 재생할 WAV 파일을 선택하십시오.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="716"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="717"/>
         <source>Use the priority's default sound.</source>
         <translation>우선순위의 기본 사운드를 사용합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="789"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="790"/>
         <source>No bands defined. Pick a preset above or add a band to get started.</source>
         <translation>정의된 밴드가 없습니다. 위에서 프리셋을 선택하거나 밴드를 추가하여 시작하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="913"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="914"/>
         <source>Apply</source>
         <translation>적용</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="916"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="917"/>
         <source>Apply changes to the dataset.</source>
         <translation>데이터셋 변경 사항을 적용합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="399"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="400"/>
         <source>Range</source>
         <translation>범위</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="427"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="428"/>
         <source>Bands</source>
         <translation>밴드</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="438"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="439"/>
         <source>Add Band</source>
         <translation>밴드 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="442"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="443"/>
         <source>Add a new band continuing from the last one.</source>
         <translation>마지막 밴드에 이어서 새 밴드를 추가합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="473"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="474"/>
         <source>Min</source>
         <translation>최소값</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="479"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="480"/>
         <source>Max</source>
         <translation>최대값</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="485"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="486"/>
         <source>Severity</source>
         <translation>심각도</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="491"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="492"/>
         <source>Color</source>
         <translation>색상</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="512"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="513"/>
         <source>Label</source>
         <translation>레이블</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="726"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="627"/>
+        <source>Reset to Severity Default</source>
+        <translation>심각도 기본값으로 재설정</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="727"/>
         <source>(optional)</source>
         <translation>(선택 사항)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="743"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="744"/>
         <source>Move up.</source>
         <translation>위로 이동합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="762"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="763"/>
         <source>Move down.</source>
         <translation>아래로 이동합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="775"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="776"/>
         <source>Remove this band.</source>
         <translation>이 밴드를 제거합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="806"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="807"/>
         <source>Preview</source>
         <translation>미리보기</translation>
     </message>
@@ -1333,8 +1340,8 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Commands/AppCommandBindings.qml" line="253"/>
-        <source>Select a device in Device Setup and complete its settings to connect.</source>
-        <translation>장치 설정에서 장치를 선택하고 설정을 완료하여 연결</translation>
+        <source>Select a device in Setup and complete its settings to connect.</source>
+        <translation>설정에서 장치를 선택하고 해당 설정을 완료하여 연결하세요.</translation>
     </message>
     <message>
         <location filename="../../qml/Commands/AppCommandBindings.qml" line="255"/>
@@ -1569,67 +1576,67 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>AssistantPanel</name>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="34"/>
-        <source>Assistant</source>
-        <translation>어시스턴트</translation>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="36"/>
+        <source>AI Assistant</source>
+        <translation>AI 어시스턴트</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="145"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="147"/>
         <source>Context may be degraded</source>
         <translation>컨텍스트가 저하될 수 있음</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="161"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="163"/>
         <source>Start fresh chat</source>
         <translation>새로운 채팅 시작</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="212"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="214"/>
         <source>Remember (%1)?</source>
         <translation>기억할까요 (%1)?</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="217"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="219"/>
         <source>Remember</source>
         <translation>기억</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="226"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="228"/>
         <source>Dismiss</source>
         <translation>무시</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="258"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="260"/>
         <source>Continuing from your previous chat. Its recent context was carried over.</source>
         <translation>이전 대화를 이어갑니다. 최근 컨텍스트가 유지되었습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="314"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="316"/>
         <source>PDF</source>
         <translation>PDF</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="315"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="317"/>
         <source>Image</source>
         <translation>이미지</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="316"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="318"/>
         <source>Text</source>
         <translation>텍스트</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="317"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="319"/>
         <source>Folder</source>
         <translation>폴더</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="318"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="320"/>
         <source>Unsupported</source>
         <translation>지원되지 않음</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="370"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="372"/>
         <source>Remove attachment</source>
         <translation>첨부 파일 제거</translation>
     </message>
@@ -1663,53 +1670,53 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="191"/>
-        <source>Auto-approve edits</source>
+        <source>Auto-Approve Edits</source>
         <translation>편집 자동 승인</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="205"/>
+        <source>Allow Device Control</source>
+        <translation>장치 제어 허용</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="223"/>
+        <source>Context Health Check</source>
+        <translation>컨텍스트 상태 확인</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="239"/>
+        <source>Assistant Memory</source>
+        <translation>어시스턴트 메모리</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="255"/>
+        <source>Carry Context Into New Chats</source>
+        <translation>새 채팅으로 컨텍스트 유지</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="271"/>
+        <source>Preload Skills Automatically</source>
+        <translation>기술 자동 로드</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="287"/>
+        <source>Verify Edits Automatically</source>
+        <translation>편집 자동 확인</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="302"/>
+        <source>Manage Memory…</source>
+        <translation>메모리 관리…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="307"/>
+        <source>Manage API Keys…</source>
+        <translation>API 키 관리…</translation>
     </message>
     <message>
         <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="196"/>
         <source>Reversible project edits run without asking. A backup copy goes to your backups folder, and the project file on disk changes only when you save.</source>
         <translation>되돌릴 수 있는 프로젝트 편집은 확인 없이 실행됩니다. 백업 사본이 백업 폴더로 이동하며, 디스크의 프로젝트 파일은 저장할 때만 변경됩니다.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="205"/>
-        <source>Allow device control</source>
-        <translation>장치 제어 허용</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="223"/>
-        <source>Context health check</source>
-        <translation>컨텍스트 상태 확인</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="239"/>
-        <source>Assistant memory</source>
-        <translation>어시스턴트 메모리</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="255"/>
-        <source>Carry context into new chats</source>
-        <translation>새 채팅에 컨텍스트 유지</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="271"/>
-        <source>Preload skills automatically</source>
-        <translation>스킬 자동 사전 로드</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="287"/>
-        <source>Verify edits automatically</source>
-        <translation>편집 자동 검증</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="302"/>
-        <source>Manage memory…</source>
-        <translation>메모리 관리…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="307"/>
-        <source>Manage API keys…</source>
-        <translation>API 키 관리…</translation>
     </message>
 </context>
 <context>
@@ -1746,8 +1753,8 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>샘플 형식</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="149"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="266"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="148"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="265"/>
         <source>Channels</source>
         <translation>채널</translation>
     </message>
@@ -1765,51 +1772,51 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>축 범위 구성</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="206"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="208"/>
         <source>Configure the visible range for the plot axes. Values update in real-time as you type.</source>
         <translation>플롯 축의 표시 범위를 구성합니다. 입력 시 값이 실시간으로 업데이트됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="214"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="212"/>
         <source>X Axis</source>
         <translation>X축</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="239"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="310"/>
-        <source>Minimum:</source>
-        <translation>최소값:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="251"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="322"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="236"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="292"/>
         <source>Enter min value</source>
         <translation>최소값 입력</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="260"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="331"/>
-        <source>Maximum:</source>
-        <translation>최대값:</translation>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="223"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="279"/>
+        <source>Minimum</source>
+        <translation>최소값</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="272"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="343"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="245"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="301"/>
+        <source>Maximum</source>
+        <translation>최대값</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="258"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="314"/>
         <source>Enter max value</source>
         <translation>최대값 입력</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="287"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="269"/>
         <source>Y Axis</source>
         <translation>Y축</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="362"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="332"/>
         <source>Reset</source>
         <translation>재설정</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="372"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="344"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -1817,178 +1824,178 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>BackupRecovery</name>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="33"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="36"/>
         <source>Recover Backup</source>
         <translation>백업 복구</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="96"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="167"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="168"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="98"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="169"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="170"/>
         <source>Untitled</source>
         <translation>제목 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="99"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="101"/>
         <source>Project Loaded</source>
         <translation>프로젝트 로드됨</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="100"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="102"/>
         <source>Auto-save</source>
         <translation>자동 저장</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="101"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="121"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="103"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="123"/>
         <source>Before Restore</source>
         <translation>복원 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="102"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="108"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="104"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="110"/>
         <source>Before Delete Dataset</source>
         <translation>데이터셋 삭제 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="103"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="109"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="105"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="111"/>
         <source>Before Delete Group</source>
         <translation>그룹 삭제 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="104"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="106"/>
         <source>Before New Project</source>
         <translation>새 프로젝트 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="105"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="107"/>
         <source>Before Open Project</source>
         <translation>프로젝트 열기 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="106"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="108"/>
         <source>Before Load JSON</source>
         <translation>JSON 로드 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="107"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="109"/>
         <source>Before Apply Template</source>
         <translation>템플릿 적용 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="110"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="112"/>
         <source>Before Delete Action</source>
         <translation>액션 삭제 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="111"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="113"/>
         <source>Before Delete Output Widget</source>
         <translation>출력 위젯 삭제 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="112"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="114"/>
         <source>Before Move Dataset</source>
         <translation>데이터셋 이동 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="113"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="115"/>
         <source>Before Move Group</source>
         <translation>그룹 이동 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="114"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="116"/>
         <source>Before Delete Workspace</source>
         <translation>작업 공간 삭제 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="115"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="117"/>
         <source>Before Clear All Workspaces</source>
         <translation>모든 작업 공간 지우기 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="116"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="118"/>
         <source>Before Remove Widget</source>
         <translation>위젯 제거 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="117"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="119"/>
         <source>Before Reorder Workspaces</source>
         <translation>작업 공간 재정렬 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="118"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="119"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="120"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="121"/>
         <source>Before Batch Operation</source>
         <translation>일괄 작업 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="120"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="122"/>
         <source>Before Add Tile</source>
         <translation>타일 추가 전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="144"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="146"/>
         <source>%1 (and %2 more)</source>
         <translation>%1 (외 %2개)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="161"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="163"/>
         <source> The frame parser code also differs and will be replaced.</source>
         <translation>프레임 파서 코드도 다르므로 교체됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="166"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="168"/>
         <source>Title changes from “%1” to “%2”. Group structure unchanged.</source>
         <translation>제목이 "%1"에서 "%2"(으)로 변경됩니다. 그룹 구조는 변경되지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="171"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="173"/>
         <source>Same groups and datasets, but the frame parser code differs — restoring will replace it.</source>
         <translation>그룹과 데이터셋은 동일하지만 프레임 파서 코드가 다릅니다 — 복원 시 교체됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="173"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="175"/>
         <source>Same groups and datasets as your current project. Restoring may still revert field-level edits.</source>
         <translation>현재 프로젝트와 동일한 그룹 및 데이터셋입니다. 복원 시 필드 수준 편집 내용이 되돌려질 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="180"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="182"/>
         <source>Restoring removes %1 and brings back %2.</source>
         <translation>복원 시 %1이(가) 제거되고 %2이(가) 복구됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="183"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="185"/>
         <source>Restoring removes %1.</source>
         <translation>복원 시 %1이(가) 제거됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="185"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="187"/>
         <source>Restoring brings back %1.</source>
         <translation>복원 시 %1이(가) 복구됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="211"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="216"/>
         <source>Pick a backup to restore. The current project is saved automatically first, so the restore is reversible.</source>
         <translation>복원할 백업을 선택하세요. 현재 프로젝트는 자동으로 먼저 저장되므로 복원을 되돌릴 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="294"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="301"/>
         <source>No backups for this project yet. Edit or save the project to start the rolling backup.</source>
         <translation>이 프로젝트의 백업이 아직 없습니다. 프로젝트를 편집하거나 저장하면 롤링 백업이 시작됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="322"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="339"/>
         <source>Open Folder</source>
         <translation>폴더 열기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="330"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="351"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="336"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="362"/>
         <source>Restore</source>
         <translation>복원</translation>
     </message>
@@ -2001,177 +2008,177 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>벤치마크</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="83"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="87"/>
         <source>%1 frames/s</source>
         <translation>%1 프레임/초</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="87"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="91"/>
         <source>%1 s</source>
         <translation>%1초</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="92"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="96"/>
         <source>n/a</source>
         <translation>해당 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="94"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="98"/>
         <source>Pass</source>
         <translation>통과</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="94"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="98"/>
         <source>Fail</source>
         <translation>실패</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="124"/>
         <source>Hotpath Benchmark</source>
         <translation>Hotpath 벤치마크</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="126"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="134"/>
         <source>Measures how fast this computer can extract, parse, and visualize frames through Serial Studio's data pipeline.</source>
         <translation>이 컴퓨터가 Serial Studio의 데이터 파이프라인을 통해 프레임을 추출, 파싱 및 시각화하는 속도를 측정합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="172"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="178"/>
         <source>The interface will freeze while running</source>
         <translation>실행 중 인터페이스가 정지됩니다</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="239"/>
-        <source>Frames per phase:</source>
-        <translation>단계당 프레임 수:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="256"/>
-        <source>Minimum duration:</source>
-        <translation>최소 지속 시간:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="288"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="304"/>
         <source>Stages</source>
         <translation>단계</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="296"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="314"/>
         <source>Parsers</source>
         <translation>파서</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="308"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="328"/>
         <source>Data export</source>
         <translation>데이터 내보내기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="319"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="341"/>
         <source>Dashboard</source>
         <translation>대시보드</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="334"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="356"/>
         <source>Data</source>
         <translation>데이터</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="344"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="368"/>
         <source>Numeric only</source>
         <translation>숫자 값만</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="355"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="381"/>
         <source>Mixed (numeric + text)</source>
         <translation>혼합(숫자 + 텍스트)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="375"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="402"/>
         <source>Select at least one stage and one data type to run a benchmark.</source>
         <translation>벤치마크를 실행하려면 최소 하나의 단계와 하나의 데이터 유형을 선택하십시오.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="213"/>
-        <source>Running %1...</source>
-        <translation>%1 실행 중...</translation>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="663"/>
+        <source>Running…</source>
+        <translation>실행 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="183"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="189"/>
         <source>The window stops responding while the benchmark runs. Your project reloads automatically when it finishes.</source>
         <translation>벤치마크 실행 중에 창이 응답하지 않습니다. 완료되면 프로젝트가 자동으로 다시 로드됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="214"/>
-        <source>Preparing...</source>
-        <translation>준비 중...</translation>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="219"/>
+        <source>Running %1…</source>
+        <translation>%1 실행 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="390"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="220"/>
+        <source>Preparing…</source>
+        <translation>준비 중…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="254"/>
+        <source>Frames per phase</source>
+        <translation>단계별 프레임 수</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="272"/>
+        <source>Minimum duration</source>
+        <translation>최소 지속 시간</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="416"/>
         <source>Disconnect the active device before running a benchmark.</source>
         <translation>벤치마크를 실행하기 전에 활성 장치의 연결을 끊으십시오.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="391"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="417"/>
         <source>Close the open recording before running a benchmark.</source>
         <translation>벤치마크를 실행하기 전에 열린 녹화를 닫으십시오.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="423"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="447"/>
         <source>Pipeline</source>
         <translation>파이프라인</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="435"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="459"/>
         <source>Throughput</source>
         <translation>처리량</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="447"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="471"/>
         <source>Time</source>
         <translation>시간</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="459"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="483"/>
         <source>Result</source>
         <translation>결과</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="560"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="584"/>
         <source>Run a test to see results</source>
         <translation>결과를 보려면 테스트를 실행하십시오</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="577"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="601"/>
         <source>Peak memory: %1</source>
         <translation>피크 메모리: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="591"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="614"/>
         <source>A stage passes when it keeps up with the speed a fast device needs: about a million frames per second for the data pipeline and the built-in parsers, down to 64 thousand for JavaScript with mixed data. The export and dashboard rows are for information only.</source>
         <translation>한 단계는 빠른 기기가 필요로 하는 속도를 유지할 때 합격합니다: 데이터 파이프라인 및 내장 파서의 경우 초당 약 100만 프레임, JavaScript 혼합 데이터의 경우 64,000까지입니다. 내보내기 및 대시보드 행은 정보 제공용입니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="606"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
         <source>Copy</source>
         <translation>복사</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="613"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="640"/>
         <source>Clear</source>
         <translation>지우기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="622"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="651"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
-        <source>Running...</source>
-        <translation>실행 중...</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="663"/>
         <source>Run Benchmark</source>
         <translation>벤치마크 실행</translation>
     </message>
@@ -2399,37 +2406,42 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>장치</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="116"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="94"/>
+        <source>Scan for devices</source>
+        <translation>기기 스캔</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="117"/>
         <source>Service</source>
         <translation>서비스</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="154"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="155"/>
         <source>Characteristic</source>
         <translation>특성</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="214"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="215"/>
         <source>Scanning…</source>
         <translation>스캔 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="250"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="251"/>
         <source>No Bluetooth Adapter Detected</source>
         <translation>Bluetooth 어댑터가 감지되지 않음</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="261"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="262"/>
         <source>Connect a Bluetooth adapter or check your system settings</source>
         <translation>Bluetooth 어댑터를 연결하거나 시스템 설정을 확인하세요</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="288"/>
-        <source>This OS is not Supported Yet.</source>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="289"/>
+        <source>This OS is not supported yet.</source>
         <translation>이 OS는 아직 지원되지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="299"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="300"/>
         <source>Bluetooth LE is not supported on this operating system yet. Support will come in a future update.</source>
         <translation>Bluetooth LE는 이 운영 체제에서 아직 지원되지 않습니다. 향후 업데이트에서 지원이 제공될 예정입니다.</translation>
     </message>
@@ -2660,112 +2672,112 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>ChannelSoundsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="40"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="42"/>
         <source>Notification Channel Sounds</source>
         <translation>알림 채널 사운드</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
         <source>Select Sound File</source>
         <translation>사운드 파일 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="104"/>
         <source>WAV audio (*.wav)</source>
         <translation>WAV 오디오 (*.WAV)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="104"/>
         <source>All files (*)</source>
         <translation>모든 파일 (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="235"/>
         <source>Channel</source>
         <translation>채널</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="242"/>
         <source>Warning</source>
         <translation>경고</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="249"/>
         <source>Caution</source>
         <translation>주의</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="256"/>
         <source>Advisory</source>
         <translation>Advisory</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="330"/>
         <source>Remove this channel.</source>
         <translation>이 채널을 제거합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="204"/>
         <source>Add Channel</source>
         <translation>채널 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="131"/>
         <source>From Preferences</source>
         <translation>환경설정에서</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="143"/>
         <source>Choose a WAV file.</source>
         <translation>WAV 파일을 선택하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="170"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="172"/>
         <source>Give a notification channel its own alert sounds. For example, notifications sent to the "Engine" channel can play a horn instead of the standard tone.</source>
         <translation>알림 채널에 고유한 경고음을 지정합니다. 예를 들어 "Engine" 채널로 전송된 알림은 표준 톤 대신 경적음을 재생할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="187"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="189"/>
         <source>Channels</source>
         <translation>채널</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="206"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="208"/>
         <source>Add a row for another channel.</source>
         <translation>다른 채널에 대한 행을 추가합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="311"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="313"/>
         <source>For example, Engine</source>
         <translation>예: Engine</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="346"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="348"/>
         <source>No channels yet. Click Add Channel to give one its own sounds.</source>
         <translation>아직 채널이 없습니다. 채널 추가를 클릭하여 고유한 음을 지정하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="359"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="361"/>
         <source>A Critical notification plays the Warning sound, a Warning notification the Caution sound, and an Info notification the Advisory sound. A sound left empty uses the one from Preferences.</source>
         <translation>Critical 알림은 Warning 음을, Warning 알림은 Caution 음을, Info 알림은 Advisory 음을 재생합니다. 비어 있는 음은 환경설정의 음을 사용합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="380"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="381"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="383"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="384"/>
         <source>Discard changes.</source>
         <translation>변경 사항 폐기.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="392"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="394"/>
         <source>Apply</source>
         <translation>적용</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="396"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="398"/>
         <source>Save the channel sounds to this project.</source>
         <translation>채널 음을 이 프로젝트에 저장합니다.</translation>
     </message>
@@ -2790,12 +2802,12 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="149"/>
-        <source>Rename...</source>
+        <source>Rename…</source>
         <translation>이름 변경…</translation>
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="160"/>
-        <source>Continue in new chat</source>
+        <source>Continue in New Chat</source>
         <translation>새 채팅에서 계속</translation>
     </message>
     <message>
@@ -2804,17 +2816,32 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="206"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="169"/>
+        <source>Delete this chat?</source>
+        <translation>이 채팅을 삭제하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="170"/>
+        <source>The conversation is removed for good.</source>
+        <translation>대화가 영구적으로 삭제됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="171"/>
+        <source>Delete Chat</source>
+        <translation>채팅 삭제</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="215"/>
         <source>Rename chat</source>
         <translation>채팅 이름 변경</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="226"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="235"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="231"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="240"/>
         <source>Rename</source>
         <translation>이름 변경</translation>
     </message>
@@ -2865,7 +2892,7 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>CodeEditorToolbar</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="60"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="61"/>
         <source>Reset</source>
         <translation>재설정</translation>
     </message>
@@ -2875,62 +2902,62 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>열기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="79"/>
         <source>Undo</source>
         <translation>실행 취소</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="84"/>
         <source>Undo the last code edit</source>
         <translation>마지막 코드 편집 실행 취소</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="89"/>
         <source>Redo</source>
         <translation>다시 실행</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="94"/>
         <source>Redo the previously undone edit</source>
         <translation>이전에 실행 취소한 편집 다시 실행</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="107"/>
         <source>Cut</source>
         <translation>잘라내기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="111"/>
         <source>Cut selected code to clipboard</source>
         <translation>선택한 코드를 클립보드로 잘라내기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="120"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="116"/>
         <source>Copy</source>
         <translation>복사</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="124"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="120"/>
         <source>Copy selected code to clipboard</source>
         <translation>선택한 코드를 클립보드에 복사</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="125"/>
         <source>Paste</source>
         <translation>붙여넣기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="134"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="129"/>
         <source>Paste code from clipboard</source>
         <translation>클립보드에서 코드 붙여넣기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="143"/>
         <source>Help</source>
         <translation>도움말</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="155"/>
         <source>Validate</source>
         <translation>검증</translation>
     </message>
@@ -3516,11 +3543,6 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>CAN Bus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="139"/>
-        <source>CSV File</source>
-        <translation>CSV 파일</translation>
-    </message>
-    <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="140"/>
         <source>Canvas</source>
         <translation>Canvas</translation>
@@ -3666,19 +3688,14 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>콘솔 에코</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="174"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="175"/>
         <source>Console Only Mode</source>
         <translation>콘솔 전용 모드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="175"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="176"/>
         <source>Console Timestamps</source>
         <translation>콘솔 타임스탬프</translation>
-    </message>
-    <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="176"/>
-        <source>Console Transcript</source>
-        <translation>콘솔 기록</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="178"/>
@@ -3811,72 +3828,77 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>이 테이블의 변수를 CSV로 내보내기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
         <source>IEC 60870-5-104</source>
         <translation>IEC 60870-5-104</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
         <source>Import Variables</source>
         <translation>변수 가져오기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
         <source>Import this table's variables from CSV</source>
         <translation>CSV에서 이 테이블의 변수를 가져옵니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
         <source>InfluxDB Sink</source>
         <translation>InfluxDB Sink</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
         <source>LED Panel</source>
         <translation>LED 패널</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <source>MDF4 Recording</source>
+        <translation>MDF4 기록</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
         <source>Mark named frequencies on this dataset's FFT plot and waterfall</source>
         <translation>이 데이터셋의 FFT 플롯 및 워터폴에 명명된 주파수 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
         <source>Minimize Widget Window</source>
         <translation>위젯 창 최소화</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
         <source>Mute Sounds</source>
         <translation>소리 음소거</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
         <source>OPC UA</source>
         <translation>OPC UA</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
         <source>Open the frame parser for this device</source>
         <translation>이 장치의 프레임 파서 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
         <source>Open the historian documentation</source>
         <translation>히스토리안 문서 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
         <source>Set the value ranges that color this dataset's widget and raise alarms</source>
         <translation>이 데이터셋의 위젯을 색상으로 표시하고 알람을 발생시키는 값 범위 설정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
         <source>Show words instead of numbers for this dataset's values</source>
         <translation>이 데이터셋의 값에 숫자 대신 단어 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="395"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="396"/>
         <source>Switch to Quick Plot mode (auto-detected line format)</source>
         <translation>빠른 플롯 모드로 전환 (자동 감지된 줄 형식)</translation>
     </message>
@@ -3894,6 +3916,11 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="131"/>
         <source>Bring All to Front</source>
         <translation>모두 앞으로 가져오기</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="139"/>
+        <source>CSV Spreadsheet</source>
+        <translation>CSV 스프레드시트</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="147"/>
@@ -3919,6 +3946,11 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="170"/>
         <source>Connection</source>
         <translation>연결</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="174"/>
+        <source>Console Log</source>
+        <translation>콘솔 로그</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="177"/>
@@ -4101,827 +4133,827 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>히스토리안</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <source>Historian Database</source>
+        <translation>히스토리안 데이터베이스</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
         <source>Image</source>
         <translation>이미지</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
         <source>Image View</source>
         <translation>이미지 뷰</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
         <source>Import Protobuf Schema</source>
         <translation>Protobuf 스키마 가져오기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
         <source>Joystick Control</source>
         <translation>조이스틱 제어</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
         <source>Joysticks</source>
         <translation>조이스틱</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
         <source>Knob</source>
         <translation>노브</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
         <source>Lay another session over the selected one</source>
         <translation>선택한 세션 위에 다른 세션을 겹쳐서 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
         <source>Let joysticks move the output controls they are bound to</source>
         <translation>조이스틱이 바인딩된 출력 제어를 움직이도록 허용</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
         <source>License Management</source>
         <translation>라이선스 관리</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
         <source>Lock</source>
         <translation>잠금</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
         <source>Lock Project Editor</source>
         <translation>프로젝트 편집기 잠금</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
-        <source>MDF4 File</source>
-        <translation>MDF4 파일</translation>
-    </message>
-    <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
         <source>MQTT Publisher</source>
         <translation>MQTT 발행자</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
         <source>Macros</source>
         <translation>매크로</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
         <source>Make every hidden group visible again</source>
         <translation>숨겨진 모든 그룹을 다시 표시합니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
         <source>Manage your Serial Studio Pro license</source>
         <translation>Serial Studio Pro 라이선스 관리</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
         <source>Mark</source>
         <translation>마크</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
         <source>Menu Bar</source>
         <translation>메뉴 바</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
         <source>Meter</source>
         <translation>미터</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
         <source>Minimize</source>
         <translation>최소화</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
         <source>Modbus</source>
         <translation>Modbus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
         <source>Move Down</source>
         <translation>위로 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
         <source>Move Up</source>
         <translation>아래로 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
         <source>Move this item down among its siblings</source>
         <translation>이 항목을 형제 항목 중에서 아래로 이동합니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
         <source>Move this item out of every folder</source>
         <translation>이 항목을 모든 폴더에서 꺼냅니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
         <source>Move this item up among its siblings</source>
         <translation>이 항목을 형제 항목 중에서 위로 이동합니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
         <source>Move to Folder</source>
         <translation>폴더로 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
         <source>Multi-Plot</source>
         <translation>다중 플롯</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
         <source>Navigate Back</source>
         <translation>뒤로 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
         <source>Navigate Forward</source>
         <translation>앞으로 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
         <source>Network</source>
         <translation>네트워크</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
         <source>New</source>
         <translation>새로 만들기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
         <source>New Folder</source>
         <translation>새 폴더</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
         <source>New Project</source>
         <translation>새 프로젝트</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
         <source>New Sub-Folder</source>
         <translation>새 하위 폴더</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
         <source>Next Workspace</source>
         <translation>다음 작업 공간</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
         <source>Notifications</source>
         <translation>알림</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
         <source>Open</source>
         <translation>열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
         <source>Open CSV</source>
         <translation>CSV 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
         <source>Open MDF4</source>
         <translation>MDF4 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
         <source>Open Project</source>
         <translation>프로젝트 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
         <source>Open a session file</source>
         <translation>세션 파일 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
         <source>Open an existing JSON project</source>
         <translation>기존 JSON 프로젝트 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
         <source>Open application settings and preferences</source>
         <translation>애플리케이션 설정 및 환경설정 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
         <source>Open the Assistant</source>
         <translation>어시스턴트 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
         <source>Open the Project Editor documentation</source>
         <translation>프로젝트 편집기 문서 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
         <source>Open the Project Editor to create or modify your JSON layout</source>
         <translation>프로젝트 편집기를 열어 JSON 레이아웃 생성 또는 수정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
         <source>Open the canvas script for this group</source>
         <translation>이 그룹의 캔버스 스크립트 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
         <source>Open the project control loop</source>
         <translation>프로젝트 제어 루프 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
         <source>Open the value transform for this dataset</source>
         <translation>이 데이터셋의 값 변환 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
         <source>Open the variables documentation</source>
         <translation>변수 문서 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
         <source>Open this workspace to edit its widgets</source>
         <translation>이 작업 공간을 열어 위젯 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
         <source>Output</source>
         <translation>출력</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
         <source>Output Panel</source>
         <translation>출력 패널</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
         <source>Paste</source>
         <translation>붙여넣기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
         <source>Pause</source>
         <translation>일시정지</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
         <source>Place a mark in the session being recorded</source>
         <translation>기록 중인 세션에 마크 삽입</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
         <source>Play a CSV file as if it were live sensor data</source>
         <translation>CSV 파일을 실시간 센서 데이터처럼 재생</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
         <source>Play an MDF4 file as if it were live sensor data (Pro)</source>
         <translation>MDF4 파일을 실시간 센서 데이터처럼 재생 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
         <source>Play every alarm priority sound and walk the annunciator</source>
         <translation>모든 알람 우선순위 소리 재생 및 경보기 순회</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
         <source>Plot</source>
         <translation>플롯</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
         <source>Preferences</source>
         <translation>환경설정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
         <source>Previous Workspace</source>
         <translation>이전 작업공간</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
         <source>Problem Center</source>
         <translation>문제 센터</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
         <source>Process</source>
         <translation>프로세스</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
         <source>Project</source>
         <translation>프로젝트</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
         <source>Project Editor</source>
         <translation>프로젝트 편집기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
         <source>Project File Mode</source>
         <translation>프로젝트 파일 모드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
         <source>Protobuf</source>
         <translation>Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
         <source>Quick Plot Mode</source>
         <translation>빠른 플롯 모드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
         <source>Quit</source>
         <translation>종료</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
         <source>Rebuild the automatic workspace layout</source>
         <translation>자동 작업 공간 레이아웃 재구성</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
         <source>Redo</source>
         <translation>다시 실행</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
         <source>Redo the last undone project edit</source>
         <translation>마지막으로 취소한 프로젝트 편집 다시 실행</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
         <source>Remote Dashboard</source>
         <translation>원격 대시보드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
         <source>Remove Transform</source>
         <translation>변환 제거</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
         <source>Remove every user workspace</source>
         <translation>모든 사용자 작업 공간 제거</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
         <source>Remove the value transform from this dataset</source>
         <translation>이 데이터셋에서 값 변환 제거</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
         <source>Rename</source>
         <translation>이름 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
         <source>Rename this item</source>
         <translation>이 항목의 이름 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
         <source>Replay</source>
         <translation>재생</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
         <source>Replay selected session on the dashboard</source>
         <translation>선택한 세션을 대시보드에서 재생</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
         <source>Reset</source>
         <translation>재설정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
         <source>Reset Alarms</source>
         <translation>알람 재설정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
         <source>Reset to Auto Layout</source>
         <translation>자동 레이아웃으로 재설정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
         <source>Restore</source>
         <translation>복원</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
         <source>Restore Backup</source>
         <translation>백업 복원</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
         <source>Restore Project</source>
         <translation>프로젝트 복원</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
         <source>Restore a recent automatic snapshot of the current project</source>
         <translation>현재 프로젝트의 최근 자동 스냅샷 복원</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
         <source>Restore the project file from this session file</source>
         <translation>이 세션 파일에서 프로젝트 파일 복원</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
         <source>Resume</source>
         <translation>재개</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
         <source>Review project, link, and script diagnostics</source>
         <translation>프로젝트, 링크 및 스크립트 진단 검토</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
         <source>Run API commands and script macros interactively</source>
         <translation>API 명령 및 스크립트 매크로를 대화형으로 실행</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
         <source>Save</source>
         <translation>저장</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
         <source>Save As</source>
         <translation>다른 이름으로 저장</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
         <source>Save Project</source>
         <translation>프로젝트 저장</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
         <source>Save Project As</source>
         <translation>프로젝트를 다른 이름으로 저장</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
         <source>Save as Project</source>
         <translation>프로젝트로 저장</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
         <source>Search</source>
         <translation>검색</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
         <source>Search and run any Serial Studio command</source>
         <translation>Serial Studio 명령 검색 및 실행</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
         <source>Seed Aliases from Titles</source>
         <translation>제목에서 별칭 생성</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
         <source>Select All</source>
         <translation>모두 선택</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
         <source>Select Bluetooth Low Energy communication</source>
         <translation>Bluetooth Low Energy 통신 선택</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
         <source>Select CAN Bus communication (Pro)</source>
         <translation>CAN Bus 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
         <source>Select EtherNet/IP communication (Pro)</source>
         <translation>EtherNet/IP 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
         <source>Select HID device communication (Pro)</source>
         <translation>HID 장치 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
         <source>Select IEC 60870-5-104 communication (Pro)</source>
         <translation>IEC 60870-5-104 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
         <source>Select MODBUS communication (Pro)</source>
         <translation>MODBUS 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
         <source>Select OPC UA communication (Pro)</source>
         <translation>OPC UA 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
         <source>Select Serial port (UART) communication</source>
         <translation>직렬 포트 (UART) 통신 선택</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
         <source>Select Siemens S7comm communication (Pro)</source>
         <translation>Siemens S7comm 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
         <source>Select TCP/UDP network communication</source>
         <translation>TCP/UDP 네트워크 통신 선택</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
         <source>Select audio input device (Pro)</source>
         <translation>오디오 입력 장치 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
         <source>Select process pipe communication (Pro)</source>
         <translation>프로세스 파이프 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
         <source>Select raw USB communication (Pro)</source>
         <translation>Raw USB 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
         <source>Set a password and lock the Project Editor</source>
         <translation>비밀번호를 설정하고 프로젝트 편집기 잠금</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
         <source>Set a password to prevent session deletions</source>
         <translation>세션 삭제를 방지하려면 비밀번호를 설정하세요</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
         <source>Set up joysticks and bind them to output controls</source>
         <translation>조이스틱을 설정하고 출력 제어에 바인딩</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
         <source>Show</source>
         <translation>표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
         <source>Show All Hidden Groups</source>
         <translation>숨겨진 모든 그룹 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
         <source>Show application info and license details</source>
         <translation>애플리케이션 정보 및 라이선스 세부 정보 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
         <source>Show or hide the menu bar</source>
         <translation>메뉴 바 표시 또는 숨기기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
         <source>Show the whole run of the selected session</source>
         <translation>선택한 세션의 전체 실행 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
         <source>Show this dataset as a 2D plot</source>
         <translation>이 데이터셋을 2D 플롯으로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
         <source>Show this dataset as a bar or level</source>
         <translation>이 데이터셋을 막대 또는 레벨로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
         <source>Show this dataset as a compass</source>
         <translation>이 데이터셋을 나침반으로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
         <source>Show this dataset as a gauge</source>
         <translation>이 데이터셋을 게이지로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
         <source>Show this dataset as a waterfall plot</source>
         <translation>이 데이터셋을 워터폴 플롯으로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
         <source>Show this dataset as an FFT plot</source>
         <translation>이 데이터셋을 FFT 플롯으로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
         <source>Show this dataset as an analog meter</source>
         <translation>이 데이터셋을 아날로그 미터로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
         <source>Show timestamps in the console</source>
         <translation>콘솔에 타임스탬프 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
         <source>Siemens S7</source>
         <translation>Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="386"/>
         <source>Silence Alarms</source>
         <translation>알람 무음</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="386"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="387"/>
         <source>Silence every alarm and event sound</source>
         <translation>모든 알람 및 이벤트 소리 무음 처리</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="387"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="388"/>
         <source>Slider</source>
         <translation>슬라이더</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="388"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="389"/>
         <source>Smooth or clean up this dataset's value with a built-in filter</source>
         <translation>이 데이터셋의 값을 기본 제공 필터로 정리하거나 개선합니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="389"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="390"/>
         <source>Start Menu</source>
         <translation>시작 메뉴</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="390"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="391"/>
         <source>Stop Joystick Control</source>
         <translation>조이스틱 제어 중지</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="391"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="392"/>
         <source>Stop the alarm sound; points stay unacknowledged and a new alarm re-sounds</source>
         <translation>알람 소리 중지; 포인트는 미확인 상태로 유지되며 새 알람 시 다시 울림</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="392"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="393"/>
         <source>Stopwatch</source>
         <translation>스톱워치</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="393"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="394"/>
         <source>Switch to Console Only mode (no parsing)</source>
         <translation>콘솔 전용 모드로 전환 (파싱 없음)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="394"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="395"/>
         <source>Switch to Project File mode (parse via a project)</source>
         <translation>프로젝트 파일 모드로 전환 (프로젝트를 통한 파싱)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="396"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="397"/>
         <source>Table</source>
         <translation>테이블</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="397"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="398"/>
         <source>Test Alarm Sounds</source>
         <translation>알람 소리 테스트</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="398"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="399"/>
         <source>Text Field</source>
         <translation>텍스트 필드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="399"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="400"/>
         <source>Toggle</source>
         <translation>토글</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="400"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="401"/>
         <source>Toggle hexadecimal console display</source>
         <translation>16진수 콘솔 표시 토글</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="401"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="402"/>
         <source>Tools</source>
         <translation>도구</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="402"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="403"/>
         <source>Top Level</source>
         <translation>최상위 레벨</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="403"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="404"/>
         <source>Turn the running Quick Plot session into a project you can edit</source>
         <translation>실행 중인 Quick Plot 세션을 편집할 수 있는 프로젝트로 변환</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="404"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="405"/>
         <source>UART</source>
         <translation>UART</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="405"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="406"/>
         <source>USB</source>
         <translation>USB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="406"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="407"/>
         <source>Undo</source>
         <translation>실행 취소</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="407"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="408"/>
         <source>Undo the last project edit</source>
         <translation>마지막 프로젝트 편집 실행 취소</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="408"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="409"/>
         <source>Unlock</source>
         <translation>잠금 해제</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="409"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="410"/>
         <source>Unmute Sounds</source>
         <translation>소리 음소거 해제</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="410"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="411"/>
         <source>Variables Help</source>
         <translation>변수 도움말</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="411"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="412"/>
         <source>View</source>
         <translation>보기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="412"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="413"/>
         <source>View detailed documentation and ask questions on DeepWiki</source>
         <translation>DeepWiki에서 자세한 문서를 보고 질문하기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="413"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="414"/>
         <source>Visualizations</source>
         <translation>시각화</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="414"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="415"/>
         <source>Watch another Serial Studio instance's dashboard over the network</source>
         <translation>네트워크를 통해 다른 Serial Studio 인스턴스의 대시보드 보기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="415"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="416"/>
         <source>Waterfall</source>
         <translation>워터폴</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="416"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="417"/>
         <source>Web View</source>
         <translation>웹 뷰</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="417"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="418"/>
         <source>Window</source>
         <translation>창</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="418"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="419"/>
         <source>Zoom</source>
         <translation>확대/축소</translation>
     </message>
@@ -4939,82 +4971,82 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>세션</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="142"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="143"/>
         <source>Compare</source>
         <translation>비교</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="153"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="154"/>
         <source>This session file holds no other completed session.</source>
         <translation>이 세션 파일에는 다른 완료된 세션이 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="167"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="168"/>
         <source>Alignment</source>
         <translation>정렬</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="182"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="183"/>
         <source>Choose a session and click Compare to line the two up.</source>
         <translation>세션을 선택하고 비교를 클릭하여 두 세션을 정렬하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="194"/>
         <source>Starts</source>
         <translation>시작점</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="197"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="198"/>
         <source>Both sessions begin at zero.</source>
         <translation>두 세션 모두 0에서 시작합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="206"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="207"/>
         <source>Marks</source>
         <translation>마크</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="233"/>
         <source>Align Marks</source>
         <translation>마크 정렬</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="241"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="242"/>
         <source>Offset (s)</source>
         <translation>오프셋 (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="252"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="253"/>
         <source>Apply</source>
         <translation>적용</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="200"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="201"/>
         <source>Align Starts</source>
         <translation>시작점 정렬</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="102"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="103"/>
         <source>Lay another session of this file over the one you are exploring. Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
         <translation>탐색 중인 세션 위에 이 파일의 다른 세션을 겹쳐놓습니다. 데이터셋은 ID로 먼저 쌍을 이루고, 그 다음 이름과 단위로 쌍을 이룹니다. 각 쌍은 한 가지 색으로 표시되고, 다른 세션은 더 옅게 표시됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="116"/>
         <source>Other Session</source>
         <translation>다른 세션</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="260"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="261"/>
         <source>Aligning by marks needs at least one mark in each session.</source>
         <translation>마크로 정렬하려면 각 세션에 최소 하나의 마크가 필요합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="277"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="278"/>
         <source>Stop Comparing</source>
         <translation>비교 중지</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="287"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="289"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -5066,209 +5098,209 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>ConnectionSequenceEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="36"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="38"/>
         <source>Connection Sequence</source>
         <translation>연결 시퀀스</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="67"/>
         <source>Send BREAK</source>
         <translation>BREAK 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="68"/>
         <source>Wait</source>
         <translation>대기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="67"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="69"/>
         <source>Set Control Line</source>
         <translation>제어 라인 설정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="68"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="70"/>
         <source>Send Data</source>
         <translation>데이터 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="69"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="71"/>
         <source>Expect Reply</source>
         <translation>응답 대기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="70"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="72"/>
         <source>Clear Received Data</source>
         <translation>수신 데이터 지우기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="71"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="73"/>
         <source>Set Baud Rate</source>
         <translation>보레이트 설정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="72"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="74"/>
         <source>Set Flow Control</source>
         <translation>흐름 제어 설정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="82"/>
         <source>No Line Ending</source>
         <translation>줄 끝 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="83"/>
         <source>New Line</source>
         <translation>새 줄</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="82"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="84"/>
         <source>Carriage Return</source>
         <translation>캐리지 리턴</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="85"/>
         <source>CR + NL</source>
         <translation>CR + NL</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="290"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="292"/>
         <source>Some devices need a few steps before they start sending data, such as a reset, a wake-up command, or a reply to wait for. These steps run in order every time Serial Studio connects. If one fails, the connection stops and the console says which step failed.</source>
         <translation>일부 장치는 데이터 전송을 시작하기 전에 리셋, 웨이크업 명령, 또는 대기할 응답 등 몇 가지 단계가 필요합니다. 이러한 단계는 Serial Studio가 연결될 때마다 순서대로 실행됩니다. 하나라도 실패하면 연결이 중단되고 콘솔에 실패한 단계가 표시됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="309"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="311"/>
         <source>Steps</source>
         <translation>단계</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="322"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="324"/>
         <source>Add Step</source>
         <translation>단계 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="328"/>
         <source>Append a step at the end of the sequence.</source>
         <translation>시퀀스 끝에 단계를 추가합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="438"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="440"/>
         <source>Move up.</source>
         <translation>위로 이동합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="458"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="460"/>
         <source>Move down.</source>
         <translation>아래로 이동합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="476"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="478"/>
         <source>Remove this step.</source>
         <translation>이 단계를 제거합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="506"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="638"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="790"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="508"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="640"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="792"/>
         <source>ms</source>
         <translation>ms</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="538"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="540"/>
         <source>High</source>
         <translation>높음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="538"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="540"/>
         <source>Low</source>
         <translation>낮음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="561"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="563"/>
         <source>e.g. 15 15</source>
         <translation>예: 15 15</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="561"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="563"/>
         <source>e.g. AT<byte value="xd"/></source>
         <translation>예: AT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="568"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="570"/>
         <source>Hex</source>
         <translation>16진수</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="614"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="616"/>
         <source>Reply in hex, for example 06</source>
         <translation>16진수로 응답, 예: 06</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="615"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="617"/>
         <source>The bytes the device should send back, in hex. Write ?? for a byte that can be anything. To accept more than one reply, separate them with a vertical bar, for example 06 | 15.</source>
         <translation>장치가 보내야 할 바이트(16진수). 임의의 바이트는 ??로 표기합니다. 여러 응답을 허용하려면 수직 막대로 구분하세요. 예: 06 | 15.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="623"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="625"/>
         <source>wait up to</source>
         <translation>최대 대기 시간</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="648"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="650"/>
         <source>Continue If No Reply</source>
         <translation>응답 없을 때 계속</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="649"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="651"/>
         <source>If no matching reply arrives in time, note it in the console and go on to the next step instead of stopping the connection.</source>
         <translation>일치하는 응답이 시간 내에 도착하지 않으면 콘솔에 기록하고 연결을 중단하지 않고 다음 단계로 진행합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="666"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="668"/>
         <source>Throws away anything the device has sent so far.</source>
         <translation>장치가 지금까지 보낸 모든 데이터를 삭제합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="693"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="695"/>
         <source>baud until disconnected</source>
         <translation>보드레이트(연결 해제될 때까지)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="732"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="734"/>
         <source>No steps. Serial Studio starts reading data as soon as the port opens.</source>
         <translation>단계 없음. Serial Studio는 포트가 열리자마자 데이터 읽기를 시작합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="748"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="750"/>
         <source>Step %1: %2</source>
         <translation>단계 %1: %2</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="762"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="764"/>
         <source>Time Limit</source>
         <translation>시간 제한</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="765"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="767"/>
         <source>All steps must finish within this time, or the connection stops.</source>
         <translation>모든 단계는 이 시간 내에 완료되어야 하며, 그렇지 않으면 연결이 중단됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="802"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="803"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="804"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="805"/>
         <source>Discard changes.</source>
         <translation>변경 사항 폐기.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="815"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="817"/>
         <source>Apply</source>
         <translation>적용</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="819"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="821"/>
         <source>Apply the sequence; it runs on the next connection.</source>
         <translation>시퀀스를 적용합니다. 다음 연결 시 실행됩니다.</translation>
     </message>
@@ -6031,8 +6063,8 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="433"/>
-        <source>Quiet time:</source>
-        <translation>조용한 시간:</translation>
+        <source>Quiet time</source>
+        <translation>조용한 시간</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="449"/>
@@ -6084,13 +6116,13 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="140"/>
-        <source>Response timeout:</source>
-        <translation>응답 시간 초과:</translation>
+        <source>Response timeout</source>
+        <translation>응답 시간 초과</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="160"/>
-        <source>Quiet time:</source>
-        <translation>조용한 시간:</translation>
+        <source>Quiet time</source>
+        <translation>조용한 시간</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="178"/>
@@ -6182,8 +6214,8 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="135"/>
-        <source>Each rule colours a word wherever it appears in the console. Only the display changes: copied text and the console log stay as received. Where two rules overlap, the one higher in the list wins.</source>
-        <translation>각 규칙은 콘솔에 나타나는 단어를 색칠합니다. 표시만 변경됩니다. 복사된 텍스트와 콘솔 로그는 수신된 그대로 유지됩니다. 두 규칙이 겹치면 목록에서 위에 있는 규칙이 우선됩니다.</translation>
+        <source>Each rule colors a word wherever it appears in the console. Only the display changes: copied text and the console log stay as received. Where two rules overlap, the one higher in the list wins.</source>
+        <translation>각 규칙은 콘솔에 나타나는 단어를 색상으로 표시합니다. 표시만 변경되며, 복사된 텍스트와 콘솔 로그는 수신된 그대로 유지됩니다. 두 규칙이 겹치면 목록에서 위에 있는 규칙이 우선합니다.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="151"/>
@@ -6237,8 +6269,8 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="367"/>
-        <source>No rules yet. Add one and type the word to colour.</source>
-        <translation>규칙이 아직 없습니다. 규칙을 추가하고 색칠할 단어를 입력하세요.</translation>
+        <source>No rules yet. Add one and type the word to color.</source>
+        <translation>규칙이 없습니다. 규칙을 추가하고 색상을 지정할 단어를 입력하세요.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="378"/>
@@ -6336,8 +6368,8 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="267"/>
-        <source>Pin name</source>
-        <translation>핀 이름</translation>
+        <source>Pin name…</source>
+        <translation>핀 이름…</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="291"/>
@@ -6378,240 +6410,240 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>ConstantsLibraryDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="44"/>
         <source>Insert Constant</source>
         <translation>상수 삽입</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="130"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="132"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="134"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="67"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="68"/>
         <source>Fundamental</source>
         <translation>기본</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="63"/>
         <source>Speed of light in vacuum</source>
         <translation>진공에서의 광속</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="64"/>
         <source>Planck constant</source>
         <translation>플랑크 상수</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="65"/>
         <source>Elementary charge</source>
         <translation>기본 전하</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="133"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="66"/>
         <source>Avogadro constant</source>
         <translation>아보가드로 상수</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="134"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="67"/>
         <source>Boltzmann constant</source>
         <translation>볼츠만 상수</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="68"/>
         <source>Stefan-Boltzmann constant</source>
         <translation>슈테판-볼츠만 상수</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="137"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="70"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="71"/>
         <source>Mechanics</source>
         <translation>역학</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="70"/>
         <source>Standard gravity</source>
         <translation>표준 중력</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="71"/>
         <source>Gravitational constant</source>
         <translation>만유인력 상수</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="140"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="73"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="74"/>
         <source>Pressure</source>
         <translation>압력</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="73"/>
         <source>Standard atmosphere</source>
         <translation>표준 대기압</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="74"/>
         <source>Sea-level barometric pressure</source>
         <translation>해수면 기압</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="143"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="144"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="76"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="78"/>
         <source>Temperature</source>
         <translation>온도</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="76"/>
         <source>Absolute zero (Celsius)</source>
         <translation>절대 영도 (섭씨)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="144"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="77"/>
         <source>Water freezing point</source>
         <translation>물의 어는점</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="78"/>
         <source>Water boiling point (1 atm)</source>
         <translation>물의 끓는점 (1 atm)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="147"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="148"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="149"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="150"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="151"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="152"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="82"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="84"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="86"/>
         <source>Gases &amp; Fluids</source>
         <translation>기체 및 유체</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="80"/>
         <source>Universal gas constant</source>
         <translation>일반 기체 상수</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="81"/>
         <source>Specific gas constant (dry air)</source>
         <translation>비기체 상수 (건조 공기)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="82"/>
         <source>Specific gas constant (water vapor)</source>
         <translation>비기체 상수 (수증기)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="83"/>
         <source>Air density (sea level, 15°C)</source>
         <translation>공기 밀도 (해수면, 15°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="151"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="84"/>
         <source>Water density (4°C)</source>
         <translation>물의 밀도 (4°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="85"/>
         <source>Speed of sound in air (20°C)</source>
         <translation>공기 중 음속 (20°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="86"/>
         <source>Heat capacity ratio (dry air)</source>
         <translation>비열비 (건조 공기)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="155"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="88"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="89"/>
         <source>Electromagnetism</source>
         <translation>전자기학</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="155"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="88"/>
         <source>Vacuum permittivity</source>
         <translation>진공 유전율</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="89"/>
         <source>Vacuum permeability</source>
         <translation>진공 투자율</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="158"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="159"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="92"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="93"/>
         <source>Math</source>
         <translation>수학</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="158"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="91"/>
         <source>Pi</source>
         <translation>파이</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="92"/>
         <source>Euler's number</source>
         <translation>오일러 수</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="93"/>
         <source>Golden ratio</source>
         <translation>황금비</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="195"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="122"/>
         <source>Physics Constants</source>
         <translation>물리 상수</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
         <source>SI-unit preset values. Click a row to insert it into %1.</source>
         <translation>SI 단위 사전 설정 값. 행을 클릭하여 %1에 삽입</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="214"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
         <source>Search…</source>
         <translation>검색…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
         <source>Symbol</source>
         <translation>기호</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="161"/>
         <source>Name</source>
         <translation>이름</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="235"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="162"/>
         <source>Value</source>
         <translation>값</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="163"/>
         <source>Category</source>
         <translation>범주</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="272"/>
         <source>No constants match.</source>
         <translation>일치하는 상수 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="366"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="294"/>
         <source>%1 constants</source>
         <translation>%1개 상수</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="367"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="295"/>
         <source>%1 of %2 constants</source>
         <translation>%2개 중 %1개 상수</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="371"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="299"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -6647,52 +6679,62 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>CrashRecovery</name>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="33"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="34"/>
         <source>Recovery Options</source>
         <translation>복구 옵션</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="59"/>
-        <source>Serial Studio has closed unexpectedly several times in a row.</source>
-        <translation>Serial Studio가 연속적으로 예기치 않게 종료되었습니다.</translation>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="76"/>
+        <source>Serial Studio keeps crashing</source>
+        <translation>Serial Studio가 계속 충돌합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="84"/>
-        <source>Consecutive crashes: %1</source>
-        <translation>연속 충돌: %1</translation>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="87"/>
+        <source>It has closed unexpectedly %1 times in a row. Pick a fix; Serial Studio quits after applying it so the next launch starts clean.</source>
+        <translation>%1번 연속으로 예기치 않게 종료되었습니다. 수정 방법을 선택하세요. Serial Studio가 적용 후 종료되어 다음 실행 시 깨끗한 상태로 시작됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="92"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="104"/>
+        <source>Reset the Rendering Backend</source>
+        <translation>렌더링 백엔드 재설정</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="105"/>
+        <source>Go back to the default graphics backend.</source>
+        <translation>기본 그래픽 백엔드로 돌아갑니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="113"/>
+        <source>Skip the Last Project</source>
+        <translation>마지막 프로젝트 건너뛰기</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="114"/>
+        <source>Start without reopening the project that was loaded.</source>
+        <translation>로드된 프로젝트를 다시 열지 않고 시작합니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="124"/>
+        <source>Reset All Preferences</source>
+        <translation>모든 기본 설정 재설정</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="125"/>
+        <source>Return every setting to its default. Your license stays activated.</source>
+        <translation>모든 설정을 기본값으로 복원합니다. 라이선스는 활성화된 상태로 유지됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="156"/>
         <source>Last reported stage: %1</source>
         <translation>마지막 보고된 단계: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="100"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="165"/>
         <source>Detected at: %1</source>
         <translation>감지 시각: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="115"/>
-        <source>Pick a recovery action. Serial Studio will quit after applying it so the next launch starts clean.</source>
-        <translation>복구 작업을 선택하세요. 적용 후 Serial Studio가 종료되어 다음 실행 시 초기화됩니다.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="129"/>
-        <source>Reset Rendering Backend to Default</source>
-        <translation>렌더링 백엔드를 기본값으로 재설정</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="137"/>
-        <source>Skip Restoring the Last Opened Project</source>
-        <translation>마지막으로 열었던 프로젝트 복원 건너뛰기</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="144"/>
-        <source>Reset all Preferences</source>
-        <translation>모든 환경설정 재설정</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="162"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="184"/>
         <source>Continue Anyway</source>
         <translation>계속 진행</translation>
     </message>
@@ -6713,67 +6755,67 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>DBC 파일 미리보기</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="71"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="62"/>
         <source>DBC File: %1</source>
         <translation>DBC 파일: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="79"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="70"/>
         <source>Review the CAN messages and signals to import into a new Serial Studio project.</source>
         <translation>새 Serial Studio 프로젝트로 가져올 CAN 메시지 및 신호를 검토합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="87"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="78"/>
         <source>Messages</source>
         <translation>메시지</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="121"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="112"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="122"/>
         <source>Message Name</source>
         <translation>메시지 이름</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="128"/>
         <source>CAN ID</source>
         <translation>CAN ID</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="144"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="135"/>
         <source>Signals</source>
         <translation>신호</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="225"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="216"/>
         <source>No messages found in DBC file.</source>
         <translation>DBC 파일에서 메시지를 찾을 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="243"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="235"/>
         <source>Total: %1 messages, %2 signals</source>
         <translation>총: %1개 메시지, %2개 신호</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="252"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="244"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="264"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="256"/>
         <source>Add to Project</source>
         <translation>프로젝트에 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="269"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="261"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>새 파일을 생성하는 대신, 생성된 소스, 그룹, 테이블 및 작업 공간을 열려 있는 프로젝트에 추가합니다</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="282"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="274"/>
         <source>Create Project</source>
         <translation>프로젝트 생성</translation>
     </message>
@@ -6986,7 +7028,7 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     <name>DataModel::ControlScriptEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/ControlScriptEditor.cpp" line="157"/>
-        <source>Select Javascript file to import</source>
+        <source>Select JavaScript file to import</source>
         <translation>가져올 JavaScript 파일 선택</translation>
     </message>
     <message>
@@ -7288,6 +7330,75 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>선택 영역 서식 지정	Ctrl+I</translation>
     </message>
     <message>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="765"/>
+        <source>#
+# An arithmetic expression evaluated once per sample. No function,
+# no statements: the value of the expression is the new reading.
+# Lines starting with # are comments.
+#
+# Inputs:
+#    v     this sample's raw value
+#    t     seconds since the frame stream started
+#    dt    seconds since the previous sample
+#    n     sample index, starting at 0
+#    pi, e, nan, inf
+#
+# Other datasets of the same source by Script Alias, or by
+# dataset id in braces, plus history up to 256 samples back:
+#    v * shunt_current            by alias
+#    v * {12}                     by dataset id
+#    v - sample(shunt_current, 1) one sample ago
+#
+# Variables are readable (never writable):
+#    v * table(calibration, scale)
+#
+# Operators: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
+# Functions: abs floor ceil round sqrt cbrt exp log log10 log2
+#            sin cos tan asin acos atan sinh cosh tanh deg rad
+#            min max pow atan2 hypot clamp lerp
+#
+# Examples:
+#    v * 0.01 + 273.15            scale and offset
+#    clamp(v, 0, 100)             limit to a range
+#    v &gt; 50 ? 50 : v              conditional
+#
+v
+</source>
+        <translation>#
+# 샘플마다 한 번 평가되는 산술식입니다. 함수나
+# 명령문 없음: 식의 값이 새로운 측정값입니다.
+# #로 시작하는 줄은 주석입니다.
+#
+# 입력:
+#    v     이 샘플의 원본 값
+#    t     프레임 스트림 시작 이후 경과 시간(초)
+#    dt    이전 샘플 이후 경과 시간(초)
+#    n     샘플 인덱스(0부터 시작)
+#    pi, e, nan, inf
+#
+# 스크립트 별칭 또는 중괄호 안의 데이터셋 ID로 같은 소스의
+# 다른 데이터셋, 최대 256개 샘플까지의 이력:
+#    v * shunt_current            별칭으로
+#    v * {12}                     데이터셋 ID로
+#    v - sample(shunt_current, 1) 1개 샘플 이전
+#
+# 읽기 전용 변수(쓰기 불가):
+#    v * table(calibration, scale)
+#
+# 연산자: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
+# 함수: abs floor ceil round sqrt cbrt exp log log10 log2
+#            sin cos tan asin acos atan sinh cosh tanh deg rad
+#            min max pow atan2 hypot clamp lerp
+#
+# 예시:
+#    v * 0.01 + 273.15            스케일 및 오프셋
+#    clamp(v, 0, 100)             범위로 제한
+#    v &gt; 50 ? 50 : v              조건부
+#
+v
+</translation>
+    </message>
+    <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="799"/>
         <source>--
 -- Define a transform(value) function that receives the live
@@ -7473,75 +7584,6 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>JavaScript 라이브러리 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="765"/>
-        <source>#
-# An arithmetic expression evaluated once per sample. No function,
-# no statements: the value of the expression is the new reading.
-# Lines starting with # are comments.
-#
-# Inputs:
-#    v     this sample's raw value
-#    t     seconds since the frame stream started
-#    dt    seconds since the previous sample
-#    n     sample index, starting at 0
-#    pi, e, nan, inf
-#
-# Other datasets of the same source by Script Alias, or by
-# dataset id in braces, plus history up to 256 samples back:
-#    v * shunt_current            by alias
-#    v * {12}                     by dataset id
-#    v - sample(shunt_current, 1) one sample ago
-#
-# Data-table registers are readable (never writable):
-#    v * table(calibration, scale)
-#
-# Operators: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
-# Functions: abs floor ceil round sqrt cbrt exp log log10 log2
-#            sin cos tan asin acos atan sinh cosh tanh deg rad
-#            min max pow atan2 hypot clamp lerp
-#
-# Examples:
-#    v * 0.01 + 273.15            scale and offset
-#    clamp(v, 0, 100)             limit to a range
-#    v &gt; 50 ? 50 : v              conditional
-#
-v
-</source>
-        <translation>#
-# 샘플당 한 번 평가되는 산술 표현식입니다. 함수나 문은 사용할 수 없으며,
-# 표현식의 값이 새로운 읽기 값이 됩니다.
-# #으로 시작하는 줄은 주석입니다.
-#
-# 입력:
-#    v     이 샘플의 원시 값
-#    t     프레임 스트림 시작 이후 경과 시간(초)
-#    dt    이전 샘플 이후 경과 시간(초)
-#    n     샘플 인덱스, 0부터 시작
-#    pi, e, nan, inf
-#
-# 스크립트 별칭 또는 중괄호 안의 데이터셋 ID로 동일한 소스의
-# 다른 데이터셋 참조, 최대 256개 샘플 이전까지 기록:
-#    v * shunt_current            별칭으로
-#    v * {12}                     데이터셋 ID로
-#    v - sample(shunt_current, 1) 한 샘플 이전
-#
-# 데이터 테이블 레지스터는 읽기 전용입니다(쓰기 불가):
-#    v * table(calibration, scale)
-#
-# 연산자: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! 및 a ? b : c
-# 함수: abs floor ceil round sqrt cbrt exp log log10 log2
-#       sin cos tan asin acos atan sinh cosh tanh deg rad
-#       min max pow atan2 hypot clamp lerp
-#
-# 예제:
-#    v * 0.01 + 273.15            스케일 및 오프셋
-#    clamp(v, 0, 100)             범위 제한
-#    v &gt; 50 ? 50 : v              조건부
-#
-v
-</translation>
-    </message>
-    <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="1095"/>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="1132"/>
         <source>Error: transform() not defined</source>
@@ -7700,13 +7742,13 @@ Any unsaved changes are lost. Continue?</source>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/JsCodeEditor.cpp" line="270"/>
-        <source>Select Javascript file to import</source>
-        <translation>가져올 Javascript 파일 선택</translation>
+        <source>Select Lua file to import</source>
+        <translation>가져올 Lua 파일 선택</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/JsCodeEditor.cpp" line="270"/>
-        <source>Select Lua file to import</source>
-        <translation>가져올 Lua 파일 선택</translation>
+        <source>Select JavaScript file to import</source>
+        <translation>가져올 JavaScript 파일 선택</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/JsCodeEditor.cpp" line="297"/>
@@ -7895,7 +7937,7 @@ Any unsaved changes are lost. Continue?</source>
     <name>DataModel::OutputCodeEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/OutputCodeEditor.cpp" line="234"/>
-        <source>Select Javascript file to import</source>
+        <source>Select JavaScript file to import</source>
         <translation>가져올 JavaScript 파일 선택</translation>
     </message>
     <message>
@@ -7950,7 +7992,7 @@ Any unsaved changes are lost. Continue?</source>
     <name>DataModel::PainterCodeEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/PainterCodeEditor.cpp" line="217"/>
-        <source>Select Javascript file to import</source>
+        <source>Select JavaScript file to import</source>
         <translation>가져올 JavaScript 파일 선택</translation>
     </message>
     <message>
@@ -8952,12 +8994,12 @@ Add %4 dataset(s) using the template's defaults?</source>
         <translation>새 프로젝트</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1082"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1084"/>
         <source>Edit Control Loop</source>
         <translation>제어 루프 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1288"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1290"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -8981,97 +9023,97 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>알람 소리 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1066"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1068"/>
         <source>Change Project Title</source>
         <translation>프로젝트 제목 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1101"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1103"/>
         <source>Edit Shared Library</source>
         <translation>공유 라이브러리 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1118"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1120"/>
         <source>Edit JavaScript Library</source>
         <translation>JavaScript 라이브러리 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1134"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1136"/>
         <source>Change Point Count</source>
         <translation>포인트 개수 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1152"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1154"/>
         <source>Change Plot Time Range</source>
         <translation>플롯 시간 범위 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1174"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1176"/>
         <source>Toggle Freeze</source>
         <translation>고정 전환</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1189"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1191"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>변경 기반 변환 전환</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1206"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1208"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>고속 Lua 실행 전환</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1223"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1225"/>
         <source>Toggle Joystick Control on Connect</source>
         <translation>연결 시 조이스틱 제어 활성화</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1239"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1241"/>
         <source>Toggle Compact Session Storage</source>
         <translation>압축 세션 저장소 전환</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1255"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1257"/>
         <source>Toggle 32-Bit Session Samples</source>
         <translation>32비트 세션 샘플 전환</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1289"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>고속 Lua 실행을 활성화하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1294"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1296"/>
         <source>Fast Lua Execution</source>
         <translation>고속 Lua 실행</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1323"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1325"/>
         <source>Change Frame Start Sequence</source>
         <translation>프레임 시작 시퀀스 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1342"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1344"/>
         <source>Change Frame End Sequence</source>
         <translation>프레임 종료 시퀀스 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1361"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1363"/>
         <source>Change Checksum</source>
         <translation>체크섬 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1380"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1382"/>
         <source>Change Frame Detection</source>
         <translation>프레임 감지 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1399"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1401"/>
         <source>Change Decoder</source>
         <translation>디코더 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1418"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1420"/>
         <source>Toggle Hex Delimiters</source>
         <translation>16진수 구분자 전환</translation>
     </message>
@@ -9133,12 +9175,12 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>Serial Studio 프로젝트 파일 (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="888"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="890"/>
         <source>Untitled Project</source>
         <translation>제목 없는 프로젝트</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="909"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="911"/>
         <source>Device A</source>
         <translation>장치 A</translation>
     </message>
@@ -9439,43 +9481,43 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
     <name>DataTablesView</name>
     <message>
         <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="35"/>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="201"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="196"/>
         <source>Variables</source>
         <translation>변수</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="164"/>
         <source>Add Folder</source>
         <translation>폴더 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="165"/>
         <source>Add a top-level folder</source>
         <translation>최상위 폴더 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="175"/>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="172"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="173"/>
         <source>Add Variables Table</source>
         <translation>변수 테이블 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="294"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="289"/>
         <source>No Variables tables.</source>
         <translation>변수 테이블 없음.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="182"/>
         <source>Help</source>
         <translation>도움말</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="191"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="186"/>
         <source>Open help documentation for variables</source>
         <translation>변수 도움말 문서 열기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="200"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="195"/>
         <source>Title</source>
         <translation>제목</translation>
     </message>
@@ -9534,67 +9576,67 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 <context>
     <name>DatasetFilterEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="40"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="42"/>
         <source>Filter: %1</source>
         <translation>필터: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="41"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="43"/>
         <source>Filter</source>
         <translation>필터</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="98"/>
         <source>A filter cleans up this dataset's value after its transform runs, so the dashboard, the alarms and the exports all see the filtered value. Pick one on the left and set it up on the right. Frequencies are in hertz: Serial Studio measures how fast the value arrives and tunes the filter to match.</source>
         <translation>필터는 변환 실행 후 이 데이터셋의 값을 정리하므로 대시보드, 알람 및 내보내기에서 모두 필터링된 값을 봅니다. 왼쪽에서 하나를 선택하고 오른쪽에서 설정합니다. 주파수는 헤르츠 단위입니다. Serial Studio는 값이 도착하는 속도를 측정하고 필터를 그에 맞게 조정합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="116"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="118"/>
         <source>Filters</source>
         <translation>필터</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="144"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="146"/>
         <source>No Filter</source>
         <translation>필터 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="195"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="197"/>
         <source>Setup</source>
         <translation>설정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="283"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="285"/>
         <source>This dataset has no filter, so its value passes through unchanged. Pick a filter to see how it works and how to tune it.</source>
         <translation>이 데이터셋에는 필터가 없으므로 값이 변경되지 않고 통과합니다. 필터를 선택하여 작동 방식과 조정 방법을 확인합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="287"/>
         <source>Dataset filters are not part of this build of Serial Studio.</source>
         <translation>데이터셋 필터는 이 Serial Studio 빌드에 포함되지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="327"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="329"/>
         <source>Discard changes.</source>
         <translation>변경 사항 폐기.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="338"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="340"/>
         <source>Apply</source>
         <translation>적용</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="346"/>
         <source>Filter this dataset with these settings.</source>
         <translation>이 설정으로 데이터셋 필터링</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="347"/>
         <source>Remove the filter from this dataset.</source>
         <translation>이 데이터셋에서 필터 제거</translation>
     </message>
@@ -10084,157 +10126,152 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>이것은 계산된 데이터셋입니다: 변환이 값을 계산하므로 프레임의 위치를 읽지 않습니다. 변환이 들어오는 값을 사용하지 않으면 데이터셋이 계산됨 상태가 됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="145"/>
-        <source>Plots</source>
-        <translation>플롯</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="159"/>
         <source>Plot</source>
         <translation>플롯</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="161"/>
         <source>Show or hide a plot of this value over time.</source>
         <translation>이 값의 시간 경과에 따른 플롯을 표시하거나 숨깁니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="170"/>
         <source>Show or hide a plot of the signal's frequencies.</source>
         <translation>신호의 주파수 플롯을 표시하거나 숨깁니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="179"/>
         <source>Show or hide a scrolling picture of the frequencies over time. Uses the FFT settings.</source>
         <translation>시간 경과에 따른 주파수의 스크롤 이미지를 표시하거나 숨깁니다. FFT 설정을 사용합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="200"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="188"/>
         <source>Show or hide a bar for this value.</source>
         <translation>이 값에 대한 막대를 표시하거나 숨깁니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="213"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="198"/>
         <source>Show or hide a round gauge for this value.</source>
         <translation>이 값에 대한 원형 게이지를 표시하거나 숨깁니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="225"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="208"/>
         <source>Show or hide a compass for a direction value.</source>
         <translation>방향 값에 대한 나침반을 표시하거나 숨깁니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="237"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="218"/>
         <source>Show or hide a half-circle meter for this value.</source>
         <translation>이 값에 대한 반원형 미터를 표시하거나 숨깁니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="265"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="242"/>
         <source>Color ranges of the value, such as normal, warning and critical, and choose which ones raise alarms. Available for Bar, Gauge, Meter, LED, and Bar Panel datasets.</source>
         <translation>정상, 경고, 심각 등의 값 범위를 색상으로 지정하고 알람을 발생시킬 범위를 선택합니다. 막대, 게이지, 미터, LED 및 막대 패널 데이터셋에서 사용 가능합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="247"/>
+        <source>Frequency Markers</source>
+        <translation>주파수 마커</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="252"/>
         <source>Mark named frequencies or ranges on the FFT plot and waterfall, with optional warning and alarm levels.</source>
         <translation>FFT 플롯과 워터폴에 명명된 주파수 또는 범위를 표시하며, 선택적으로 경고 및 알람 레벨을 설정할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="256"/>
         <source>Labels</source>
         <translation>레이블</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="290"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="261"/>
         <source>Show words instead of numbers, such as Running for 1. Plots and alarms keep the number.</source>
         <translation>1과 같은 숫자 대신 단어를 표시합니다. 플롯과 알람은 숫자를 유지합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="301"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="270"/>
         <source>Calibrate, filter, or convert the value with a short formula or script.</source>
         <translation>짧은 수식 또는 스크립트로 값을 보정, 필터링 또는 변환합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="274"/>
         <source>Filter</source>
         <translation>필터</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="314"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="281"/>
         <source>Smooth the value or remove noise with a built-in filter, such as a low-pass, a median or a Kalman filter. Runs after the transform.</source>
         <translation>저역통과, 중앙값 또는 칼만 필터와 같은 내장 필터로 값을 평활화하거나 노이즈를 제거합니다. 변환 후에 실행됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="334"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="136"/>
         <source>Make a copy of this dataset with the same settings.</source>
         <translation>동일한 설정으로 이 데이터셋의 복사본 만들기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="342"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="143"/>
         <source>Remove this dataset from the group.</source>
         <translation>그룹에서 이 데이터셋 제거</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="162"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="150"/>
+        <source>Show on the Dashboard As</source>
+        <translation>대시보드에 다음으로 표시</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="168"/>
         <source>FFT Plot</source>
         <translation>FFT 플롯</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="173"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="177"/>
         <source>Waterfall</source>
         <translation>워터폴</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="191"/>
-        <source>Widgets</source>
-        <translation>위젯</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="186"/>
         <source>Bar</source>
         <translation>바</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="208"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="196"/>
         <source>Gauge</source>
         <translation>게이지</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="221"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="206"/>
         <source>Compass</source>
         <translation>나침반</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="232"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="216"/>
         <source>Meter</source>
         <translation>미터</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="273"/>
-        <source>Freq. Markers</source>
-        <translation>주파수 마커</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="231"/>
         <source>Behavior</source>
         <translation>동작</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="260"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="237"/>
         <source>Alarm Bands</source>
         <translation>알람 밴드</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="297"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="266"/>
         <source>Transform</source>
         <translation>변환</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="329"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="132"/>
         <source>Duplicate</source>
         <translation>복제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="339"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="141"/>
         <source>Delete</source>
         <translation>삭제</translation>
     </message>
@@ -10303,23 +10340,23 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="146"/>
-        <source>Type:</source>
-        <translation>유형:</translation>
+        <source>Type</source>
+        <translation>유형</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="159"/>
-        <source>Author:</source>
-        <translation>작성자:</translation>
+        <source>Author</source>
+        <translation>작성자</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="171"/>
-        <source>Version:</source>
-        <translation>버전:</translation>
+        <source>Version</source>
+        <translation>버전</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="183"/>
-        <source>License:</source>
-        <translation>라이선스:</translation>
+        <source>License</source>
+        <translation>라이선스</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="244"/>
@@ -10456,37 +10493,58 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 <context>
     <name>Donate</name>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="37"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="38"/>
         <source>Support Serial Studio</source>
         <translation>Serial Studio 후원</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="92"/>
-        <source>Support the development of %1!</source>
-        <translation>%1 개발 후원!</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="124"/>
+        <source>Keep Serial Studio moving</source>
+        <translation>Serial Studio 지속 지원</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="103"/>
-        <source>Serial Studio is free and open-source software supported by volunteers. Consider donating or getting a Pro license to support its development.</source>
-        <translation>Serial Studio는 자원봉사자들이 지원하는 무료 오픈소스 소프트웨어입니다. 개발을 지원하기 위해 기부하거나 Pro 라이선스를 구매해 주세요.</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="136"/>
+        <source>Serial Studio is free and open source. These are the ways to help it along.</source>
+        <translation>Serial Studio는 무료 오픈소스입니다. 이것이 발전을 돕는 방법입니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="116"/>
-        <source>You can also support this project by sharing it, reporting bugs and proposing new features!</source>
-        <translation>이 프로젝트를 공유하고, 버그를 보고하고, 새로운 기능을 제안하여 지원할 수도 있습니다!</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="145"/>
+        <source>Funds development and unlocks every feature.</source>
+        <translation>개발을 지원하고 모든 기능을 잠금 해제합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="130"/>
-        <source>Close</source>
-        <translation>닫기</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="150"/>
+        <source>Any amount, through PayPal.</source>
+        <translation>PayPal을 통한 모든 금액.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="141"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="154"/>
+        <source>Spread the word</source>
+        <translation>소식 공유하기</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="155"/>
+        <source>Share the project, report bugs and propose features.</source>
+        <translation>프로젝트를 공유하고, 버그를 보고하고, 기능을 제안하세요.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="185"/>
+        <source>Donate with PayPal</source>
+        <translation>PayPal로 기부</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="196"/>
+        <source>Not Now</source>
+        <translation>나중에</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="149"/>
         <source>Donate</source>
         <translation>기부</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="156"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="144"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="166"/>
         <source>Get Serial Studio Pro</source>
         <translation>Serial Studio Pro 구매</translation>
     </message>
@@ -10786,7 +10844,7 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>...그 외 %1개의 변경된 값이 더 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="315"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="316"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -12393,99 +12451,95 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>EtherNet/IP 태그</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="68"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="57"/>
         <source>Name tags exactly as the controller does, for example MotorSpeed or Program:MainProgram.Counter. Leave the element index empty for a scalar tag.</source>
         <translation>컨트롤러와 정확히 동일하게 태그 이름을 지정하십시오. 예: MotorSpeed 또는 Program:MainProgram.Counter. 스칼라 태그의 경우 요소 인덱스를 비워 두십시오.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="65"/>
         <source>Add New Tag</source>
         <translation>새 태그 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="100"/>
-        <source>Name:</source>
-        <translation>이름:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="109"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="98"/>
         <source>Channel name</source>
         <translation>채널 이름</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="113"/>
-        <source>Tag:</source>
-        <translation>태그:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="123"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="112"/>
         <source>Controller tag name</source>
         <translation>컨트롤러 태그 이름</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="128"/>
-        <source>Type:</source>
-        <translation>유형:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="151"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="140"/>
         <source>Element</source>
         <translation>요소</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="158"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="147"/>
         <source>Add Tag</source>
         <translation>태그 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="171"/>
         <source>Configured Tags</source>
         <translation>구성된 태그</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="216"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="205"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="223"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="102"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="212"/>
         <source>Tag</source>
         <translation>태그</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="231"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="88"/>
+        <source>Name</source>
+        <translation>이름</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="116"/>
+        <source>Type</source>
+        <translation>유형</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="220"/>
         <source>Action</source>
         <translation>액션</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="280"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="269"/>
         <source>Remove</source>
         <translation>제거</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="293"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="282"/>
         <source>No tags configured.
 Add controller tags above to poll them.</source>
         <translation>구성된 태그가 없습니다.
 폴링할 컨트롤러 태그를 위에 추가하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="311"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="301"/>
         <source>Total tags: %1</source>
         <translation>총 태그 수: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="317"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="307"/>
         <source>Generate Project</source>
         <translation>프로젝트 생성</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="325"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="315"/>
         <source>Clear All</source>
         <translation>모두 지우기</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="333"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="323"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -12493,7 +12547,7 @@ Add controller tags above to poll them.</source>
 <context>
     <name>EthernetIp</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="49"/>
         <source>Gateway</source>
         <translation>게이트웨이</translation>
     </message>
@@ -12503,7 +12557,7 @@ Add controller tags above to poll them.</source>
         <translation>IP 주소</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="77"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="76"/>
         <source>CIP Path</source>
         <translation>CIP 경로</translation>
     </message>
@@ -12513,7 +12567,7 @@ Add controller tags above to poll them.</source>
         <translation>1,0</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="103"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="102"/>
         <source>Controller</source>
         <translation>컨트롤러</translation>
     </message>
@@ -12561,102 +12615,102 @@ Add controller tags above to poll them.</source>
 <context>
     <name>ExamplesBrowser</name>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="35"/>
-        <source>Examples Browser</source>
-        <translation>예제 브라우저</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="121"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="125"/>
         <source>Back</source>
         <translation>뒤로</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="153"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="156"/>
         <source>Pro</source>
         <translation>Pro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="174"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="178"/>
         <source>Download &amp;&amp; Open</source>
         <translation>다운로드 및 열기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="189"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="194"/>
         <source>View on GitHub</source>
         <translation>GitHub에서 보기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="92"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="94"/>
         <source>Search in Examples…</source>
         <translation>예제 검색…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="246"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="35"/>
+        <source>Examples</source>
+        <translation>예제</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="251"/>
         <source>Fetching examples…</source>
         <translation>예제 가져오는 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="569"/>
-        <source>Loading...</source>
-        <translation>로딩 중...</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="572"/>
+        <source>Loading…</source>
+        <translation>로딩 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="570"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="573"/>
         <source>No README available.</source>
         <translation>README를 사용할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="610"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="613"/>
         <source>Copied to Clipboard</source>
         <translation>클립보드에 복사됨</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="673"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="676"/>
         <source>No screenshot available</source>
         <translation>사용 가능한 스크린샷 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="705"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="704"/>
         <source>Details</source>
         <translation>세부 정보</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="734"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="733"/>
         <source>Info</source>
         <translation>정보</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="757"/>
-        <source>Category:</source>
-        <translation>범주:</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="756"/>
+        <source>Category</source>
+        <translation>범주</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="770"/>
-        <source>Difficulty:</source>
-        <translation>난이도:</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="769"/>
+        <source>Difficulty</source>
+        <translation>난이도</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="788"/>
-        <source>Project:</source>
-        <translation>프로젝트:</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="787"/>
+        <source>Project</source>
+        <translation>프로젝트</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="830"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="829"/>
         <source>No Results Found</source>
         <translation>결과 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="841"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="840"/>
         <source>Check the spelling or try a different search term.</source>
         <translation>철자를 확인하거나 다른 검색어를 시도하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="856"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="855"/>
         <source>%1 examples</source>
         <translation>%1개 예제</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="865"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="866"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -12669,47 +12723,47 @@ Add controller tags above to poll them.</source>
         <translation>위젯 확장 허용?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="165"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="158"/>
         <source>Identifier</source>
         <translation>식별자</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="166"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="159"/>
         <source>Author</source>
         <translation>작성자</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="167"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="160"/>
         <source>Version</source>
         <translation>버전</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="168"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="161"/>
         <source>License</source>
         <translation>라이선스</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="169"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="162"/>
         <source>Installed in</source>
         <translation>설치 위치</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="213"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="203"/>
         <source>This widget runs inside Serial Studio with the same privileges as the application itself. It can read and change files on this computer, use the network, and do anything Serial Studio can do. Serial Studio does not restrict what it does, and cannot undo what it does.</source>
         <translation>이 위젯은 Serial Studio 내부에서 애플리케이션과 동일한 권한으로 실행됩니다. 이 컴퓨터의 파일을 읽고 변경할 수 있으며, 네트워크를 사용하고, Serial Studio가 할 수 있는 모든 작업을 수행할 수 있습니다. Serial Studio는 위젯의 동작을 제한하지 않으며, 수행된 작업을 취소할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="225"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="214"/>
         <source>Allow it only if you trust its author. Your answer is remembered for this version of the package; a later update asks again.</source>
         <translation>작성자를 신뢰하는 경우에만 허용하십시오. 선택한 답변은 이 패키지 버전에 대해 기억되며, 이후 업데이트 시 다시 묻습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="243"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="234"/>
         <source>Don't Allow</source>
         <translation>허용 안 함</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="251"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="244"/>
         <source>Allow</source>
         <translation>허용</translation>
     </message>
@@ -12717,92 +12771,107 @@ Add controller tags above to poll them.</source>
 <context>
     <name>ExtensionManager</name>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="34"/>
-        <source>Extension Manager</source>
-        <translation>확장 관리자</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="121"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="128"/>
         <source>Refresh</source>
         <translation>새로고침</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="135"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="143"/>
         <source>Repos</source>
         <translation>저장소</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="165"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="173"/>
         <source>Repository Settings</source>
         <translation>저장소 설정</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="177"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="187"/>
         <source>Back</source>
         <translation>뒤로</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="218"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="228"/>
         <source>Install</source>
         <translation>설치</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="235"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="246"/>
         <source>Uninstall</source>
         <translation>제거</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="262"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="250"/>
+        <source>Uninstall this extension?</source>
+        <translation>이 확장을 제거하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="251"/>
+        <source>Its files are removed from this computer.</source>
+        <translation>해당 파일이 이 컴퓨터에서 제거됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="252"/>
+        <source>Uninstall Extension</source>
+        <translation>확장 제거</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="280"/>
         <source>Run</source>
         <translation>실행</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="286"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="305"/>
         <source>Stop</source>
         <translation>중지</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="320"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="339"/>
         <source>Reset</source>
         <translation>재설정</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="80"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="82"/>
         <source>Search extensions…</source>
         <translation>확장 검색…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="370"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="34"/>
+        <source>Extensions</source>
+        <translation>확장 기능</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="389"/>
         <source>Fetching extensions…</source>
         <translation>확장 기능 가져오는 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="426"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="445"/>
         <source>No Results Found</source>
         <translation>결과 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="437"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="456"/>
         <source>Check the spelling or try a different search term.</source>
         <translation>철자를 확인하거나 다른 검색어를 시도하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="461"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="480"/>
         <source>No Extensions Available</source>
         <translation>사용 가능한 확장 기능 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="472"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="491"/>
         <source>Add a repository URL or local path in the Repos settings, then refresh.</source>
         <translation>저장소 설정에서 저장소 URL 또는 로컬 경로를 추가한 후 새로고침하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="487"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="506"/>
         <source>%1 extensions</source>
         <translation>%1개의 확장 기능</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="496"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="517"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -12885,37 +12954,47 @@ Add controller tags above to poll them.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="195"/>
-        <source>Show Area Under Plot</source>
+        <source>Show area under plot</source>
         <translation>플롯 아래 영역 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="213"/>
-        <source>Show X Axis Label</source>
+        <source>Show X axis label</source>
         <translation>X축 레이블 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="225"/>
-        <source>Show Y Axis Label</source>
+        <source>Show Y axis label</source>
         <translation>Y축 레이블 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="242"/>
-        <source>Show Crosshair</source>
+        <source>Show crosshair</source>
         <translation>십자선 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="250"/>
-        <source>Show Frequency Markers</source>
+        <source>Show frequency markers</source>
         <translation>주파수 마커 표시</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="279"/>
+        <source>Reset view</source>
+        <translation>보기 재설정</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="285"/>
+        <source>Axis range settings</source>
+        <translation>축 범위 설정</translation>
+    </message>
+    <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="302"/>
-        <source>Record Audio</source>
+        <source>Record audio</source>
         <translation>오디오 녹음</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="316"/>
-        <source>Open Recordings Folder</source>
+        <source>Open recordings folder</source>
         <translation>녹음 폴더 열기</translation>
     </message>
     <message>
@@ -12942,16 +13021,6 @@ Add controller tags above to poll them.</source>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="770"/>
         <source>Not available on a Remote Dashboard. This widget needs every raw sample, and a Remote Dashboard receives only the displayed values.</source>
         <translation>원격 대시보드에서 사용할 수 없습니다. 이 위젯은 모든 원본 샘플이 필요하며, 원격 대시보드는 표시된 값만 수신합니다.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="279"/>
-        <source>Reset View</source>
-        <translation>보기 재설정</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="285"/>
-        <source>Axis Range Settings</source>
-        <translation>축 범위 설정</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="361"/>
@@ -13083,8 +13152,8 @@ Add controller tags above to poll them.</source>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="482"/>
-        <source>Sample frame:</source>
-        <translation>샘플 프레임:</translation>
+        <source>Sample frame</source>
+        <translation>샘플 프레임</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="494"/>
@@ -13108,93 +13177,93 @@ Add controller tags above to poll them.</source>
         <translation>파일 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="103"/>
-        <source>Transfer Protocol:</source>
-        <translation>전송 프로토콜:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="136"/>
-        <source>File Selection:</source>
-        <translation>파일 선택:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="153"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="149"/>
         <source>Select File…</source>
         <translation>파일 선택…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="171"/>
-        <source>Transmission Interval:</source>
-        <translation>전송 간격:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="197"/>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="273"/>
-        <source>msecs</source>
-        <translation>ms</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="207"/>
-        <source>Block Size:</source>
-        <translation>블록 크기:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="235"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="230"/>
         <source>bytes</source>
         <translation>바이트</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="245"/>
-        <source>Timeout:</source>
-        <translation>타임아웃:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="283"/>
-        <source>Max Retries:</source>
-        <translation>최대 재시도 횟수:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="341"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="387"/>
         <source>Progress: %1%</source>
         <translation>진행률: %1%</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="374"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="407"/>
         <source>%1 / %2 bytes</source>
         <translation>%1 / %2 바이트</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="382"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="413"/>
         <source>Errors: %1</source>
         <translation>오류: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="462"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="327"/>
         <source>Activity Log</source>
         <translation>활동 로그</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="466"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="101"/>
+        <source>Transfer Protocol</source>
+        <translation>전송 프로토콜</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="129"/>
+        <source>File Selection</source>
+        <translation>파일 선택</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="162"/>
+        <source>Transmission Interval</source>
+        <translation>전송 간격</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="190"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="270"/>
+        <source>ms</source>
+        <translation>ms</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="200"/>
+        <source>Block Size</source>
+        <translation>블록 크기</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="240"/>
+        <source>Timeout</source>
+        <translation>타임아웃</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="280"/>
+        <source>Max Retries</source>
+        <translation>최대 재시도 횟수</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="335"/>
         <source>Clear</source>
         <translation>지우기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="420"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="460"/>
         <source>Pause Transmission</source>
         <translation>전송 일시정지</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="421"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="461"/>
         <source>Resume Transmission</source>
         <translation>전송 재개</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="424"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="464"/>
         <source>Stop Transmission</source>
         <translation>전송 중지</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="425"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="465"/>
         <source>Begin Transmission</source>
         <translation>전송 시작</translation>
     </message>
@@ -13210,7 +13279,7 @@ Add controller tags above to poll them.</source>
 <context>
     <name>FrameParserTest</name>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="41"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="39"/>
         <source>Test Frame Parser</source>
         <translation>프레임 파서 테스트</translation>
     </message>
@@ -13221,7 +13290,7 @@ Add controller tags above to poll them.</source>
     </message>
     <message>
         <location filename="../../qml/Dialogs/FrameParserTest.qml" line="115"/>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="237"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="234"/>
         <source>Decoder</source>
         <translation>디코더</translation>
     </message>
@@ -13253,99 +13322,99 @@ Add controller tags above to poll them.</source>
         <translation>이 프레임에 포함되지 않음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="192"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="194"/>
         <source>Pipeline Configuration</source>
         <translation>파이프라인 구성</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="214"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="209"/>
         <source>Detection</source>
         <translation>감지</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="260"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="259"/>
         <source>Start</source>
         <translation>시작</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="281"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="282"/>
         <source>End</source>
         <translation>끝</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="302"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="305"/>
         <source>Checksum</source>
         <translation>체크섬</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="327"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="334"/>
         <source>Hex Delimiters</source>
         <translation>16진수 구분자</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="344"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="351"/>
         <source>Frame Data Input</source>
         <translation>프레임 데이터 입력</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="371"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="373"/>
         <source>Enter hex bytes (e.g. 01 A2 FF)</source>
         <translation>16진수 바이트 입력 (예: 01 A2 FF)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="372"/>
-        <source>Enter raw stream bytes here...</source>
-        <translation>원시 스트림 바이트를 여기에 입력하세요...</translation>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="374"/>
+        <source>Enter raw stream bytes here…</source>
+        <translation>원본 스트림 바이트를 여기에 입력하세요…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="391"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="395"/>
         <source>Hex</source>
         <translation>16진수</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="417"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="421"/>
         <source>The sample does not contain the configured frame delimiters, so no frame will be extracted. Type them into the sample (e.g. 
  for a newline) or adjust the detection mode.</source>
         <translation>샘플에 구성된 프레임 구분자가 포함되어 있지 않아 프레임을 추출할 수 없습니다. 샘플에 구분자를 입력하거나(예: 줄바꿈의 경우 
 ) 감지 모드를 조정하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="437"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="441"/>
         <source>Pipeline Results</source>
         <translation>파이프라인 결과</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="510"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="509"/>
         <source>Stage</source>
         <translation>스테이지</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="517"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="516"/>
         <source>Value</source>
         <translation>값</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="561"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="560"/>
         <source>Extraction did not produce a complete frame. Check the start / end delimiters and the detection mode.</source>
         <translation>추출이 완전한 프레임을 생성하지 못했습니다. 시작/종료 구분자와 감지 모드를 확인하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="563"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="562"/>
         <source>Enter sample data above and press Evaluate to preview the parsed output</source>
         <translation>위에 샘플 데이터를 입력하고 평가를 눌러 파싱된 출력을 미리 보세요</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="645"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="649"/>
         <source>Clear</source>
         <translation>지우기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="656"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="662"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="663"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="672"/>
         <source>Evaluate</source>
         <translation>평가</translation>
     </message>
@@ -13353,231 +13422,231 @@ Add controller tags above to poll them.</source>
 <context>
     <name>FrequencyMarkersEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="39"/>
         <source>Frequency Markers</source>
         <translation>주파수 마커</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="73"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="75"/>
         <source>Mains Hum (50 Hz + harmonics)</source>
         <translation>전원 험 (50 Hz + 고조파)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="75"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="85"/>
         <source>Mains</source>
         <translation>전원</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="76"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="84"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="86"/>
         <source>Mains 2x</source>
         <translation>전원 2배</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="77"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="87"/>
         <source>Mains 3x</source>
         <translation>전원 3배</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="83"/>
         <source>Mains Hum (60 Hz + harmonics)</source>
         <translation>주전원 험 (60 Hz + 고조파)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="91"/>
         <source>Octave Bands (31.5 Hz - 16 kHz)</source>
         <translation>옥타브 밴드 (31.5 Hz - 16 kHz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="93"/>
         <source>31.5 Hz</source>
         <translation>31.5 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="92"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="94"/>
         <source>63 Hz</source>
         <translation>63 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="93"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="95"/>
         <source>125 Hz</source>
         <translation>125 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="94"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="96"/>
         <source>250 Hz</source>
         <translation>250 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="95"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="97"/>
         <source>500 Hz</source>
         <translation>500 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="98"/>
         <source>1 kHz</source>
         <translation>1 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="97"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="99"/>
         <source>2 kHz</source>
         <translation>2 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="98"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="100"/>
         <source>4 kHz</source>
         <translation>4 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="99"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="101"/>
         <source>8 kHz</source>
         <translation>8 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="102"/>
         <source>16 kHz</source>
         <translation>16 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="248"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="250"/>
         <source>Choose Marker Color</source>
         <translation>마커 색상 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="275"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="277"/>
         <source>Presets</source>
         <translation>프리셋</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="298"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="300"/>
         <source>Preset</source>
         <translation>프리셋</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="315"/>
         <source>Choose preset…</source>
         <translation>프리셋 선택…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="325"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="326"/>
         <source>Frequency range</source>
         <translation>주파수 범위</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="332"/>
         <source>0 - %1 Hz</source>
         <translation>0 - %1 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="354"/>
         <source>Markers</source>
         <translation>마커</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="364"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="365"/>
         <source>Add Marker</source>
         <translation>마커 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="368"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="369"/>
         <source>Add a new point marker; set an end frequency to turn it into a band.</source>
         <translation>새 포인트 마커를 추가합니다. 끝 주파수를 설정하면 밴드로 변환됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="399"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="400"/>
         <source>Start (Hz)</source>
         <translation>시작 (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="405"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="406"/>
         <source>End (Hz)</source>
         <translation>끝 (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="411"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="412"/>
         <source>Warn (dB)</source>
         <translation>경고 (dB)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="417"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="418"/>
         <source>Alarm (dB)</source>
         <translation>알람 (dB)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="423"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="424"/>
         <source>Color</source>
         <translation>색상</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="430"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="431"/>
         <source>Label</source>
         <translation>레이블</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="502"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="503"/>
         <source>(point)</source>
         <translation>(포인트)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="519"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="533"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="520"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="534"/>
         <source>(off)</source>
         <translation>(꺼짐)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="567"/>
-        <source>Reset to automatic color</source>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="568"/>
+        <source>Reset to Automatic Color</source>
         <translation>자동 색상으로 재설정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="581"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="582"/>
         <source>Click to choose a color. Right-click to reset to automatic.</source>
         <translation>클릭하여 색상을 선택하세요. 마우스 오른쪽 버튼을 클릭하면 자동으로 재설정됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="582"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="583"/>
         <source>Click to choose a custom color.</source>
         <translation>클릭하여 사용자 지정 색상을 선택하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="603"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="604"/>
         <source>(optional)</source>
         <translation>(선택 사항)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="620"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="621"/>
         <source>Move up.</source>
         <translation>위로 이동합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="639"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="640"/>
         <source>Move down.</source>
         <translation>아래로 이동합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="652"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="653"/>
         <source>Remove this marker.</source>
         <translation>이 마커를 제거합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="666"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="667"/>
         <source>No markers defined. Pick a preset above or add a marker to get started.</source>
         <translation>정의된 마커가 없습니다. 위에서 프리셋을 선택하거나 마커를 추가하여 시작하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="683"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="684"/>
         <source>Preview</source>
         <translation>미리보기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="759"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="760"/>
         <source>0 Hz</source>
         <translation>0 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="765"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="766"/>
         <source>%1 Hz</source>
         <translation>%1 Hz</translation>
     </message>
@@ -13592,12 +13661,12 @@ Add controller tags above to poll them.</source>
         <translation>변경 사항 폐기.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="798"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="799"/>
         <source>Apply</source>
         <translation>적용</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="801"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="802"/>
         <source>Apply changes to the dataset.</source>
         <translation>데이터셋 변경 사항을 적용합니다.</translation>
     </message>
@@ -13658,39 +13727,39 @@ Add controller tags above to poll them.</source>
 <context>
     <name>GPS</name>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="183"/>
-        <source>Auto Center</source>
-        <translation>자동 중심</translation>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="111"/>
+        <source>Base Map: %1</source>
+        <translation>기본 맵: %1</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="131"/>
-        <source>Plot Trajectory</source>
+        <source>Plot trajectory</source>
         <translation>궤적 플롯</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="192"/>
-        <source>Zoom In</source>
-        <translation>확대</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="201"/>
-        <source>Zoom Out</source>
-        <translation>축소</translation>
-    </message>
-    <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="147"/>
-        <source>Show Weather</source>
+        <source>Show weather</source>
         <translation>날씨 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="163"/>
-        <source>NASA Weather Overlay</source>
+        <source>NASA weather overlay</source>
         <translation>NASA 날씨 오버레이</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="111"/>
-        <source>Base Map: %1</source>
-        <translation>기본 맵: %1</translation>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="183"/>
+        <source>Auto center</source>
+        <translation>자동 중심</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="192"/>
+        <source>Zoom in</source>
+        <translation>확대</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="201"/>
+        <source>Zoom out</source>
+        <translation>축소</translation>
     </message>
 </context>
 <context>
@@ -13734,6 +13803,11 @@ Add controller tags above to poll them.</source>
         <translation>이 폴더 내부에 하위 폴더 추가</translation>
     </message>
     <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="41"/>
+        <source>This folder is empty. Use the buttons above to add a group or sub-folder.</source>
+        <translation>이 폴더는 비어 있습니다. 위의 버튼을 사용하여 그룹 또는 하위 폴더를 추가하세요.</translation>
+    </message>
+    <message>
         <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="35"/>
         <source>Add Group</source>
         <translation>그룹 추가</translation>
@@ -13773,96 +13847,81 @@ Add controller tags above to poll them.</source>
         <source>Contents</source>
         <translation>내용</translation>
     </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="41"/>
-        <source>This folder is empty. Use the toolbar to add a group or sub-folder.</source>
-        <translation>이 폴더가 비어 있습니다. 툴바를 사용하여 그룹 또는 하위 폴더를 추가하세요.</translation>
-    </message>
 </context>
 <context>
     <name>GroupView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="157"/>
-        <source>Datasets</source>
-        <translation>데이터셋</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="180"/>
         <source>Dataset</source>
         <translation>데이터셋</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="182"/>
         <source>Add a generic dataset to the current group</source>
         <translation>현재 그룹에 일반 데이터셋 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="174"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="190"/>
         <source>Plot</source>
         <translation>플롯</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="178"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="192"/>
         <source>Add a 2D plot to visualize numeric data</source>
         <translation>숫자 데이터를 시각화할 2D 플롯 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="200"/>
         <source>FFT Plot</source>
         <translation>FFT 플롯</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="191"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="202"/>
         <source>Add an FFT plot for frequency domain visualization</source>
         <translation>주파수 영역 시각화를 위한 FFT 플롯 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="197"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="210"/>
         <source>Waterfall</source>
         <translation>워터폴</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="212"/>
         <source>Add a waterfall (spectrogram) plot — uses the FFT settings</source>
         <translation>워터폴(스펙트로그램) 플롯 추가 — FFT 설정 사용</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="218"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="230"/>
         <source>Gauge</source>
         <translation>게이지</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="223"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="232"/>
         <source>Add a gauge widget for analog-style visualization</source>
         <translation>아날로그 스타일 시각화를 위한 게이지 위젯 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="230"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="240"/>
         <source>Compass</source>
         <translation>나침반</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="242"/>
         <source>Add a compass to display directional or angular data</source>
         <translation>방향 또는 각도 데이터를 표시하기 위한 나침반 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="250"/>
         <source>Meter</source>
         <translation>미터</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="244"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="252"/>
         <source>Add an analog meter (half-arc) widget</source>
         <translation>아날로그 미터(반원형) 위젯 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="258"/>
-        <source>Controls</source>
-        <translation>제어</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="144"/>
         <source>Edit the JavaScript that draws this canvas widget</source>
         <translation>이 캔버스 위젯을 그리는 JavaScript를 편집합니다</translation>
     </message>
@@ -13872,87 +13931,97 @@ Add controller tags above to poll them.</source>
         <translation>이 위젯은 아직 아무것도 표시하지 않습니다. %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="207"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="167"/>
+        <source>Add a Dataset</source>
+        <translation>데이터셋 추가</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="220"/>
         <source>Bar</source>
         <translation>바</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="210"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="222"/>
         <source>Add a bar for scaled values</source>
         <translation>스케일된 값을 표시할 바 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="264"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="263"/>
+        <source>Add a Control</source>
+        <translation>컨트롤 추가</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="276"/>
         <source>Button</source>
         <translation>버튼</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="268"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="278"/>
         <source>Add a button that sends a command on click</source>
         <translation>클릭 시 명령을 전송하는 버튼 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="274"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="285"/>
         <source>Slider</source>
         <translation>슬라이더</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="287"/>
         <source>Add a slider for sending scaled numeric values</source>
         <translation>스케일된 숫자 값을 전송하기 위한 슬라이더 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="284"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="294"/>
         <source>Toggle</source>
         <translation>토글</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="288"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="296"/>
         <source>Add a toggle switch for on/off commands</source>
         <translation>켜기/끄기 명령을 위한 토글 스위치 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="295"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="303"/>
         <source>Text Field</source>
         <translation>텍스트 필드</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="298"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="305"/>
         <source>Add a text field for typing and sending commands</source>
         <translation>명령 입력 및 전송을 위한 텍스트 필드 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="312"/>
         <source>Knob</source>
         <translation>노브</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="314"/>
         <source>Add a rotary knob for setpoint control</source>
         <translation>설정값 제어를 위한 회전 노브 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="327"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="140"/>
         <source>Edit Code</source>
         <translation>코드 편집</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="148"/>
         <source>Duplicate</source>
         <translation>복제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="151"/>
         <source>Duplicate the current group and its contents</source>
         <translation>현재 그룹 및 해당 콘텐츠 복제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="156"/>
         <source>Delete</source>
         <translation>삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="358"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="159"/>
         <source>Delete the current group and all contained datasets</source>
         <translation>현재 그룹 및 포함된 모든 데이터셋 삭제</translation>
     </message>
@@ -13965,39 +14034,39 @@ Add controller tags above to poll them.</source>
         <translation>대시보드 위젯</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="124"/>
         <source>Add Folder</source>
         <translation>폴더 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="125"/>
         <source>Add a top-level folder</source>
         <translation>최상위 폴더를 추가하세요</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="132"/>
         <source>Add Group</source>
         <translation>그룹 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="133"/>
         <source>Add a group from a template</source>
         <translation>템플릿에서 그룹을 추가하세요</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="148"/>
         <source>Title</source>
         <translation>제목</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="149"/>
         <source>Contents</source>
         <translation>내용</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="243"/>
-        <source>No groups yet. Use the toolbar to add a group or a folder.</source>
-        <translation>아직 그룹이 없습니다. 툴바를 사용하여 그룹이나 폴더를 추가하세요.</translation>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="239"/>
+        <source>No groups yet. Use the buttons above to add a group or a folder.</source>
+        <translation>아직 그룹이 없습니다. 위의 버튼을 사용하여 그룹 또는 폴더를 추가하세요.</translation>
     </message>
 </context>
 <context>
@@ -14021,7 +14090,7 @@ Add controller tags above to poll them.</source>
 <context>
     <name>HID</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/HID.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/HID.qml" line="50"/>
         <source>HID Device</source>
         <translation>HID 장치</translation>
     </message>
@@ -14085,37 +14154,37 @@ Add controller tags above to poll them.</source>
         <translation>도움말 페이지 가져오는 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="189"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="192"/>
         <source>Search…</source>
         <translation>검색…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="307"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="309"/>
         <source>Loading…</source>
         <translation>로딩 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="351"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="353"/>
         <source>Select a page from the sidebar</source>
         <translation>사이드바에서 페이지를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="381"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="383"/>
         <source>Copied to Clipboard</source>
         <translation>클립보드에 복사됨</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="413"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="417"/>
         <source>View Online</source>
         <translation>온라인으로 보기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="425"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="429"/>
         <source>%1 pages</source>
         <translation>%1 페이지</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="434"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="440"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -17911,22 +17980,22 @@ Another driver or application may already have it open. On Linux, try unloading 
 <context>
     <name>IconPicker</name>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="43"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="45"/>
         <source>Select Icon</source>
         <translation>아이콘 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="120"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="125"/>
         <source>Search Online…</source>
         <translation>온라인 검색…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="133"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="150"/>
         <source>OK</source>
         <translation>확인</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="145"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="140"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
@@ -17934,7 +18003,7 @@ Another driver or application may already have it open. On Linux, try unloading 
 <context>
     <name>Iec104</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="50"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="49"/>
         <source>Host</source>
         <translation>호스트</translation>
     </message>
@@ -17944,7 +18013,7 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>IP 주소</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="75"/>
         <source>Port</source>
         <translation>포트</translation>
     </message>
@@ -18072,29 +18141,29 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>앰버</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="244"/>
-        <source>Export Images</source>
-        <translation>이미지 내보내기</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="254"/>
-        <source>Open Export Folder</source>
-        <translation>내보내기 폴더 열기</translation>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="194"/>
+        <source>Show crosshair</source>
+        <translation>십자선 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="212"/>
-        <source>Zoom In</source>
+        <source>Zoom in</source>
         <translation>확대</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="225"/>
-        <source>Zoom Out</source>
+        <source>Zoom out</source>
         <translation>축소</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="194"/>
-        <source>Show Crosshair</source>
-        <translation>십자선 표시</translation>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="244"/>
+        <source>Export images</source>
+        <translation>이미지 내보내기</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="254"/>
+        <source>Open export folder</source>
+        <translation>내보내기 폴더 열기</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="566"/>
@@ -18136,17 +18205,17 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>InfluxDB 싱크</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="87"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="73"/>
         <source>Writing to InfluxDB</source>
         <translation>InfluxDB에 쓰는 중</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="76"/>
         <source>Not writing</source>
         <translation>쓰지 않음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="81"/>
         <source>%1 written, %2 dropped, %3 errors</source>
         <translation>%1개 작성됨, %2개 삭제됨, %3개 오류</translation>
     </message>
@@ -18154,132 +18223,132 @@ Another driver or application may already have it open. On Linux, try unloading 
 <context>
     <name>JoystickDeviceView</name>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Up</source>
         <translation>위</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Right</source>
         <translation>오른쪽</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Down</source>
         <translation>아래</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Left</source>
         <translation>왼쪽</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="49"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="50"/>
         <source>Centered</source>
         <translation>중앙</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="54"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="55"/>
         <source>%1°</source>
         <translation>%1°</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="239"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="242"/>
         <source>%1 · Vendor %2 · Product %3</source>
         <translation>%1 · 공급업체 %2 · 제품 %3</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="257"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="260"/>
         <source>Number</source>
         <translation>숫자</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="266"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="269"/>
         <source>Joystick %1</source>
         <translation>조이스틱 %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="274"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="277"/>
         <source>Layout</source>
         <translation>레이아웃</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="286"/>
         <source>Standard gamepad</source>
         <translation>표준 게임패드</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="286"/>
         <source>This joystick only</source>
         <translation>이 조이스틱만</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="293"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="296"/>
         <source>Sticks and buttons are known by name, so a control bound here works with any standard gamepad on any computer.</source>
         <translation>스틱과 버튼이 이름으로 인식되므로 여기서 바인딩된 컨트롤은 모든 컴퓨터의 모든 표준 게임패드에서 작동합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="295"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="298"/>
         <source>This joystick has no standard layout, so its inputs are numbered. A control bound here works with this joystick on this computer.</source>
         <translation>이 조이스틱은 표준 레이아웃이 없으므로 입력이 번호로 지정됩니다. 여기에 바인딩된 컨트롤은 이 컴퓨터에서 이 조이스틱과 작동합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="302"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="305"/>
         <source>Test Rumble</source>
         <translation>럼블 테스트</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="307"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="310"/>
         <source>Shakes this joystick for a moment. Nothing happens on a joystick that has no rumble motor.</source>
         <translation>이 조이스틱을 잠시 진동시킵니다. 럼블 모터가 없는 조이스틱에서는 아무 일도 일어나지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="337"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="340"/>
         <source>Left Trigger</source>
         <translation>왼쪽 트리거</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="344"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="347"/>
         <source>Right Trigger</source>
         <translation>오른쪽 트리거</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="360"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="363"/>
         <source>Left Stick</source>
         <translation>왼쪽 스틱</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="361"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="364"/>
         <source>Left Stick X</source>
         <translation>왼쪽 스틱 X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="362"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="365"/>
         <source>Left Stick Y</source>
         <translation>왼쪽 스틱 Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="368"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="371"/>
         <source>Right Stick</source>
         <translation>오른쪽 스틱</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="369"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="372"/>
         <source>Right Stick X</source>
         <translation>오른쪽 스틱 X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="370"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="373"/>
         <source>Right Stick Y</source>
         <translation>오른쪽 스틱 Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="390"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="393"/>
         <source>Axis %1</source>
         <translation>축 %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="406"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="409"/>
         <source>Hat %1</source>
         <translation>모자 %1</translation>
     </message>
@@ -18343,57 +18412,57 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>이 컴퓨터에서는 조이스틱 입력을 사용할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="283"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="287"/>
         <source>Turn off to ignore this joystick completely.</source>
         <translation>이 조이스틱을 완전히 무시하려면 끄세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="323"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="325"/>
         <source>Live Input</source>
         <translation>실시간 입력</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="357"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="359"/>
         <source>Controls</source>
         <translation>제어</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="380"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="382"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>이 프로젝트에는 아직 슬라이더, 노브, 버튼 또는 스위치가 없습니다. 먼저 Project Editor에서 Output Widget을 추가하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="436"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="438"/>
         <source>Move a stick or press a button…</source>
         <translation>스틱을 움직이거나 버튼을 누르세요…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="470"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="472"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="470"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="472"/>
         <source>Learn</source>
         <translation>학습</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="473"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="475"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>다음에 움직이는 스틱이나 누르는 버튼에 이 컨트롤을 바인딩합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="503"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="505"/>
         <source>Remove this control's joystick binding.</source>
         <translation>이 컨트롤의 조이스틱 바인딩을 제거합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="517"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="519"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>Dead zone, invert, rate mode 및 Hold는 Project Editor의 각 컨트롤 페이지에서 설정됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="538"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="539"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -18501,52 +18570,67 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>%1에 저장된 키 제거</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="279"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="262"/>
+        <source>Remove the stored key?</source>
+        <translation>저장된 키를 제거하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="263"/>
+        <source>The assistant cannot use this provider until you enter a key again.</source>
+        <translation>키를 다시 입력할 때까지 어시스턴트가 이 공급자를 사용할 수 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="264"/>
+        <source>Remove API Key</source>
+        <translation>API 키 제거</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="284"/>
         <source>http://localhost:11434/v1</source>
         <translation>http://localhost:11434/v1</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="283"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="288"/>
         <source>Install Ollama</source>
         <translation>Ollama 설치</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="284"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="289"/>
         <source>Open the Ollama download page</source>
         <translation>Ollama 다운로드 페이지 열기</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="295"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="300"/>
         <source>Apply</source>
         <translation>적용</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="310"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="315"/>
         <source>Re-query the model list</source>
         <translation>모델 목록 다시 조회</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="331"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="336"/>
         <source>Context window</source>
         <translation>컨텍스트 윈도우</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="340"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="345"/>
         <source>Tokens the model accepts, e.g. 8192</source>
         <translation>모델이 수용하는 토큰 수(예: 8192)</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="388"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="393"/>
         <source>No API keys configured yet. Add a key to get started.</source>
         <translation>아직 구성된 API 키가 없습니다. 시작하려면 키를 추가하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="391"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="396"/>
         <source>One provider is ready.</source>
         <translation>공급자 1개 준비됨.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="393"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="398"/>
         <source>%1 providers are ready.</source>
         <translation>공급자 %1개 준비됨.</translation>
     </message>
@@ -18602,153 +18686,181 @@ Another driver or application may already have it open. On Linux, try unloading 
 <context>
     <name>LicenseManagement</name>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="39"/>
-        <source>Licensing</source>
-        <translation>라이선스</translation>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="38"/>
+        <source>License Management</source>
+        <translation>라이선스 관리</translation>
+    </message>
+</context>
+<context>
+    <name>LicensePanel</name>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="80"/>
+        <source>Copied</source>
+        <translation>복사됨</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="86"/>
-        <source>Please wait…</source>
-        <translation>잠시 기다려 주세요…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="126"/>
-        <source>Activate Serial Studio Pro</source>
-        <translation>Serial Studio Pro 활성화</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="133"/>
-        <source>Paste your license key below to unlock Pro features like MQTT, 3D plotting, and more.</source>
-        <translation>MQTT, 3D 플로팅 등 Pro 기능을 잠금 해제하려면 아래에 라이선스 키를 붙여넣으세요.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="140"/>
-        <source>Yearly is the best value; Monthly and Lifetime plans are also available.</source>
-        <translation>연간 플랜이 가장 합리적이며, 월간 및 평생 플랜도 이용 가능합니다.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="152"/>
-        <source>Paste your license key here…</source>
-        <translation>라이선스 키를 여기에 붙여넣으세요…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="179"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="348"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="397"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="80"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="180"/>
         <source>Copy</source>
         <translation>복사</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="185"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="118"/>
+        <source>Activate Serial Studio Pro</source>
+        <translation>Serial Studio Pro 활성화</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="131"/>
+        <source>Paste the license key from your purchase email.</source>
+        <translation>구매 이메일에서 라이선스 키를 붙여넣으세요.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="151"/>
+        <source>Paste your license key here…</source>
+        <translation>라이선스 키를 여기에 붙여넣으세요…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="186"/>
         <source>Paste</source>
         <translation>붙여넣기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="191"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="354"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="403"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="192"/>
         <source>Select All</source>
         <translation>모두 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="244"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="441"/>
-        <source>Product</source>
-        <translation>제품</translation>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="202"/>
+        <source>Hide the license key</source>
+        <translation>라이선스 키 숨기기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="251"/>
-        <source>Serial Studio %1</source>
-        <translation>Serial Studio %1</translation>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="202"/>
+        <source>Show the license key</source>
+        <translation>라이선스 키 표시</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="262"/>
-        <source>Licensee</source>
-        <translation>라이선스 소유자</translation>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="227"/>
+        <source>Please wait…</source>
+        <translation>잠시 기다려주세요…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="281"/>
-        <source>Licensee E-Mail</source>
-        <translation>라이선스 소유자 이메일</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="298"/>
-        <source>Device Usage</source>
-        <translation>장치 사용량</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
-        <source>Unlimited devices</source>
-        <translation>무제한 장치</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
-        <source>Up to %1 devices</source>
-        <translation>최대 %1개 장치</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="311"/>
-        <source>%1 devices in use (Unlimited plan)</source>
-        <translation>%1개 장치 사용 중 (무제한 플랜)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="312"/>
-        <source>%1 of %2 devices used</source>
-        <translation>%2개 중 %1개 장치 사용됨</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="323"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="458"/>
-        <source>Device ID</source>
-        <translation>장치 ID</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="370"/>
-        <source>License Key</source>
-        <translation>라이선스 키</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="448"/>
-        <source>Serial Studio %1 (Offline)</source>
-        <translation>Serial Studio %1 (오프라인)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="475"/>
-        <source>Expires</source>
-        <translation>만료</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="482"/>
-        <source>%1 (%2 days left)</source>
-        <translation>%1 (%2일 남음)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="495"/>
-        <source>Your offline license expires soon. Request a new certificate to stay activated.</source>
-        <translation>오프라인 라이선스가 곧 만료됩니다. 활성화 상태를 유지하려면 새 인증서를 요청하십시오.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="512"/>
-        <source>Customer Portal</source>
-        <translation>고객 포털</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="523"/>
-        <source>Buy License</source>
-        <translation>라이선스 구매</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="530"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="227"/>
         <source>Activate</source>
         <translation>활성화</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="541"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="243"/>
         <source>Activate Offline…</source>
         <translation>오프라인 활성화…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="550"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="252"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="497"/>
+        <source>See Plans</source>
+        <translation>요금제 보기</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="263"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="489"/>
+        <source>Customer Portal</source>
+        <translation>고객 포털</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="291"/>
+        <source>Serial Studio Pro is active</source>
+        <translation>Serial Studio Pro 활성화됨</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="304"/>
+        <source>Your offline license expires soon. Request a new certificate to stay activated.</source>
+        <translation>오프라인 라이선스가 곧 만료됩니다. 활성화 상태를 유지하려면 새 인증서를 요청하세요.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="307"/>
+        <source>Offline license, valid for %1 more days.</source>
+        <translation>오프라인 라이선스, %1일 동안 유효합니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="311"/>
+        <source>Licensed to %1.</source>
+        <translation>%1에게 라이선스됨.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="313"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="341"/>
+        <source>Serial Studio %1</source>
+        <translation>Serial Studio %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="340"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="445"/>
+        <source>Product</source>
+        <translation>제품</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="345"/>
+        <source>Licensee</source>
+        <translation>라이선시</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="351"/>
+        <source>Licensee E-Mail</source>
+        <translation>라이선시 이메일</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="360"/>
+        <source>Device Usage</source>
+        <translation>장치 사용량</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="398"/>
+        <source>Unlimited devices</source>
+        <translation>무제한 장치</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="398"/>
+        <source>Up to %1 devices</source>
+        <translation>최대 %1개 장치</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="400"/>
+        <source>%1 devices in use (Unlimited plan)</source>
+        <translation>%1개 장치 사용 중 (무제한 플랜)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="401"/>
+        <source>%1 of %2 devices used</source>
+        <translation>%2개 중 %1개 장치 사용 중</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="409"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="452"/>
+        <source>Device ID</source>
+        <translation>장치 ID</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="416"/>
+        <source>License Key</source>
+        <translation>라이선스 키</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="446"/>
+        <source>Serial Studio %1 (Offline)</source>
+        <translation>Serial Studio %1 (오프라인)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="457"/>
+        <source>Expires</source>
+        <translation>만료</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="458"/>
+        <source>%1 (%2 days left)</source>
+        <translation>%1 (%2일 남음)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="475"/>
         <source>Deactivate</source>
         <translation>비활성화</translation>
     </message>
@@ -19088,11 +19200,6 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
         <translation>장치에서 연결을 끊으시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/MDF4/Player.cpp" line="305"/>
-        <source>You must disconnect from the current device before opening a MDF4 file.</source>
-        <translation>MDF4 파일을 열기 전에 현재 장치에서 연결을 끊어야 합니다.</translation>
-    </message>
-    <message>
         <location filename="../../../core/Storage/MDF4/Player.cpp" line="527"/>
         <source>MDF4 data may be incomplete</source>
         <translation>MDF4 데이터가 불완전할 수 있음</translation>
@@ -19108,6 +19215,11 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
         <translation>파일에 데이터 없음</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/MDF4/Player.cpp" line="305"/>
+        <source>You must disconnect from the current device before opening an MDF4 file.</source>
+        <translation>MDF4 파일을 열기 전에 현재 기기에서 연결을 해제해야 합니다.</translation>
+    </message>
+    <message>
         <location filename="../../../core/Storage/MDF4/Player.cpp" line="497"/>
         <source>The MDF4 file contains no measurement data.</source>
         <translation>MDF4 파일에 측정 데이터가 없습니다.</translation>
@@ -19116,7 +19228,7 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
 <context>
     <name>MQTT</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="103"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="102"/>
         <source>Hostname</source>
         <translation>호스트명</translation>
     </message>
@@ -19126,7 +19238,7 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
         <translation>예: broker.hivemq.com</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="120"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="119"/>
         <source>Port</source>
         <translation>포트</translation>
     </message>
@@ -19141,7 +19253,7 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
         <translation>예: sensors/#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="161"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="160"/>
         <source>Client ID</source>
         <translation>클라이언트 ID</translation>
     </message>
@@ -19151,17 +19263,17 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
         <translation>재생성</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="192"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="191"/>
         <source>Username</source>
         <translation>사용자 이름</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="209"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="208"/>
         <source>Password</source>
         <translation>비밀번호</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="227"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="225"/>
         <source>Version</source>
         <translation>버전</translation>
     </message>
@@ -19181,7 +19293,7 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
         <translation>Sparkplug</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="331"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="330"/>
         <source>Group ID</source>
         <translation>그룹 ID</translation>
     </message>
@@ -19206,22 +19318,22 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
         <translation>SSL/TLS 사용</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="401"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="400"/>
         <source>SSL Protocol</source>
         <translation>SSL 프로토콜</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="433"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="432"/>
         <source>Peer Verify</source>
         <translation>피어 검증</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="467"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="466"/>
         <source>Verify Depth</source>
         <translation>검증 깊이</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="490"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="489"/>
         <source>CA Certificates</source>
         <translation>CA 인증서</translation>
     </message>
@@ -19247,7 +19359,7 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
         <translation>찾아보기…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="542"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="541"/>
         <source>Private Key</source>
         <translation>개인 키</translation>
     </message>
@@ -19257,7 +19369,7 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
         <translation>인증서 파일 기본값 사용</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="577"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="576"/>
         <source>Key Passphrase</source>
         <translation>키 암호문</translation>
     </message>
@@ -19687,112 +19799,112 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
         <translation>[매크로] %1 불러옴</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="325"/>
-        <source>Search commands...</source>
-        <translation>명령 검색...</translation>
+        <location filename="../../qml/Dialogs/Macros.qml" line="327"/>
+        <source>Search commands…</source>
+        <translation>명령 검색…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="460"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="462"/>
         <source>Parameters</source>
         <translation>매개변수</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="461"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="463"/>
         <source>No parameters</source>
         <translation>매개변수 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="522"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="525"/>
         <source>Terminal</source>
         <translation>터미널</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="528"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="533"/>
         <source>Script</source>
         <translation>스크립트</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="619"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="626"/>
         <source>Type a command below to get started</source>
         <translation>시작하려면 아래에 명령을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="644"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="651"/>
         <source>Copy</source>
         <translation>복사</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="650"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="657"/>
         <source>Select All</source>
         <translation>모두 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="656"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="663"/>
         <source>Clear</source>
         <translation>지우기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="697"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="706"/>
         <source>command.name { "parameter": value }</source>
         <translation>command.name { "parameter": value }</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="847"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="860"/>
         <source>Run command</source>
         <translation>명령 실행</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="857"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="872"/>
         <source>Clear output</source>
         <translation>출력 지우기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="890"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="905"/>
         <source>[macro] verify: no syntax errors</source>
         <translation>[매크로] 검증: 구문 오류 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="892"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="907"/>
         <source>[macro] verify failed: %1</source>
         <translation>[매크로] 검증 실패: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="931"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="948"/>
         <source>JavaScript</source>
         <translation>JavaScript</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="931"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="948"/>
         <source>Lua</source>
         <translation>Lua</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="946"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="965"/>
         <source>Load macro</source>
         <translation>매크로 불러오기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="955"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="976"/>
         <source>Save macro</source>
         <translation>매크로 저장</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="961"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="984"/>
         <source>Verify macro</source>
         <translation>매크로 검증</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="969"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="994"/>
         <source>Run macro</source>
         <translation>매크로 실행</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="978"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="1005"/>
         <source>Stop macro</source>
         <translation>매크로 중지</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="983"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="1012"/>
         <source>Clear editor</source>
         <translation>편집기 지우기</translation>
     </message>
@@ -19971,67 +20083,67 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
 <context>
     <name>MarksFromDataDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="21"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="23"/>
         <source>Marks from Data</source>
         <translation>데이터에서 마크</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="77"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="79"/>
         <source>This session cannot be marked right now.</source>
         <translation>이 세션은 지금 마크할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="97"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="99"/>
         <source>%1 marks added.</source>
         <translation>%1개 마크 추가됨.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="136"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="138"/>
         <source>Find the moments a dataset changed and add a mark at each one. Marks made this way can be renamed or deleted like any other.</source>
         <translation>데이터셋이 변경된 순간을 찾아 각 순간에 마크를 추가합니다. 이렇게 만든 마크는 다른 마크처럼 이름을 바꾸거나 삭제할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="148"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="150"/>
         <source>Mark When</source>
         <translation>마크 조건</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="181"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="183"/>
         <source>Changes to</source>
         <translation>변경 사항</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="195"/>
         <source>Any value</source>
         <translation>모든 값</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="199"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
         <source>Every change of the dataset gets a mark.</source>
         <translation>데이터셋이 변경될 때마다 마크가 추가됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="203"/>
         <source>A mark is added each time the dataset becomes this number.</source>
         <translation>데이터셋이 이 숫자가 될 때마다 마크가 추가됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="204"/>
         <source>A mark is added each time the dataset becomes this text.</source>
         <translation>데이터셋이 이 텍스트가 될 때마다 마크가 추가됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="168"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="170"/>
         <source>Dataset</source>
         <translation>데이터셋</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="249"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="251"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="257"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="261"/>
         <source>Add Marks</source>
         <translation>마크 추가</translation>
     </message>
@@ -20165,22 +20277,37 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
         <translation>참조</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="76"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="75"/>
         <source>Something the assistant should remember…</source>
         <translation>어시스턴트가 기억해야 할 내용…</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="80"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="79"/>
         <source>Remember</source>
         <translation>기억</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="149"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="148"/>
         <source>Forget this fact</source>
         <translation>이 사실 삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="165"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="152"/>
+        <source>Forget this fact?</source>
+        <translation>이 사실을 삭제하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="153"/>
+        <source>The assistant no longer remembers it.</source>
+        <translation>어시스턴트가 더 이상 이를 기억하지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="154"/>
+        <source>Forget Fact</source>
+        <translation>사실 삭제</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="169"/>
         <source>Nothing remembered yet. Add a fact above, or approve one when the assistant proposes it in chat.</source>
         <translation>아직 기억된 내용이 없습니다. 위에 사실을 추가하거나 어시스턴트가 채팅에서 제안할 때 승인하세요.</translation>
     </message>
@@ -20259,28 +20386,28 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="362"/>
-        <source>Remember this…</source>
-        <translation>기억하기…</translation>
+        <source>Remember This</source>
+        <translation>이것 기억</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="365"/>
-        <source>As a preference about me</source>
-        <translation>나에 대한 선호사항으로</translation>
+        <source>As a Preference About Me</source>
+        <translation>내 정보로 저장</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="369"/>
-        <source>As a correction / lesson</source>
-        <translation>수정/학습 내용으로</translation>
+        <source>As a Correction / Lesson</source>
+        <translation>수정 / 학습으로 저장</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="373"/>
-        <source>As a fact about this project</source>
-        <translation>이 프로젝트에 대한 사실로서</translation>
+        <source>As a Fact About This Project</source>
+        <translation>이 프로젝트에 대한 사실로 저장</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="377"/>
-        <source>As a reference</source>
-        <translation>참조로서</translation>
+        <source>As a Reference</source>
+        <translation>참조</translation>
     </message>
 </context>
 <context>
@@ -20395,6 +20522,24 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
         <location filename="../../qml/AI/MessageWebView.qml" line="86"/>
         <source>+%1 more</source>
         <translation>+%1개 더</translation>
+    </message>
+</context>
+<context>
+    <name>MiniWindow</name>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="479"/>
+        <source>Window menu</source>
+        <translation>창 메뉴</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="534"/>
+        <source>Minimize</source>
+        <translation>최소화</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="590"/>
+        <source>Close</source>
+        <translation>닫기</translation>
     </message>
 </context>
 <context>
@@ -20977,7 +21122,7 @@ Would you like to open the download page?</source>
     <name>Misc::Utilities</name>
     <message>
         <location filename="../../../core/Ui/Misc/Utilities.cpp" line="276"/>
-        <source>Ok</source>
+        <source>OK</source>
         <translation>확인</translation>
     </message>
     <message>
@@ -21077,37 +21222,37 @@ Would you like to open the download page?</source>
 <context>
     <name>Modbus</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="50"/>
         <source>Protocol</source>
         <translation>프로토콜</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="72"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="71"/>
         <source>Serial Port</source>
         <translation>시리얼 포트</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="95"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="94"/>
         <source>Baud Rate</source>
         <translation>보레이트</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="181"/>
         <source>Parity</source>
         <translation>패리티</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="206"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="205"/>
         <source>Data Bits</source>
         <translation>데이터 비트</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="229"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="228"/>
         <source>Stop Bits</source>
         <translation>정지 비트</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="251"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="250"/>
         <source>Host</source>
         <translation>호스트</translation>
     </message>
@@ -21117,7 +21262,7 @@ Would you like to open the download page?</source>
         <translation>IP 주소</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="279"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="278"/>
         <source>Port</source>
         <translation>포트</translation>
     </message>
@@ -21175,114 +21320,114 @@ Would you like to open the download page?</source>
         <translation>Modbus 레지스터 그룹</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="66"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="55"/>
         <source>Configure multiple register groups to poll different register types in sequence.</source>
         <translation>여러 레지스터 그룹을 구성하여 다양한 레지스터 유형을 순차적으로 폴링합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="74"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="63"/>
         <source>Add New Group</source>
         <translation>새 그룹 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="98"/>
-        <source>Register Type:</source>
-        <translation>레지스터 유형:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="112"/>
-        <source>Start Address:</source>
-        <translation>시작 주소:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="121"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="110"/>
         <source>0-65535</source>
         <translation>0-65535</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="127"/>
-        <source>Register Count:</source>
-        <translation>레지스터 개수:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="136"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="125"/>
         <source>1-125</source>
         <translation>1-125</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="142"/>
-        <source>Slave Address:</source>
-        <translation>슬레이브 주소:</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="87"/>
+        <source>Register Type</source>
+        <translation>레지스터 유형</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="155"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="101"/>
+        <source>Start Address</source>
+        <translation>시작 주소</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="116"/>
+        <source>Register Count</source>
+        <translation>레지스터 개수</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="131"/>
+        <source>Slave Address</source>
+        <translation>슬레이브 주소</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="144"/>
         <source>Leave empty to use the device address</source>
         <translation>장치 주소를 사용하려면 비워 두십시오</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="162"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="151"/>
         <source>Add Group</source>
         <translation>그룹 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="187"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="176"/>
         <source>Configured Groups</source>
         <translation>구성된 그룹</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="221"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="210"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="228"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="217"/>
         <source>Type</source>
         <translation>유형</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="236"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="225"/>
         <source>Start</source>
         <translation>시작</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="243"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="232"/>
         <source>Count</source>
         <translation>개수</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="250"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="239"/>
         <source>Action</source>
         <translation>액션</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="327"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="316"/>
         <source>Remove</source>
         <translation>제거</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="339"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="328"/>
         <source>No groups configured.
 Add groups above to poll multiple register types.</source>
         <translation>구성된 그룹이 없습니다.
 여러 레지스터 유형을 폴링하려면 위에서 그룹을 추가하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="357"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="347"/>
         <source>Total groups: %1</source>
         <translation>총 그룹 수: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="363"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="353"/>
         <source>Generate Project</source>
         <translation>프로젝트 생성</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="371"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="361"/>
         <source>Clear All</source>
         <translation>모두 지우기</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="379"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="369"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -21295,77 +21440,77 @@ Add groups above to poll multiple register types.</source>
         <translation>Modbus 레지스터 맵 미리보기</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="57"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="48"/>
         <source>File: %1</source>
         <translation>파일: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="65"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="56"/>
         <source>Review the registers to import into a new Serial Studio project.</source>
         <translation>새 Serial Studio 프로젝트로 가져올 레지스터를 검토하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="73"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="64"/>
         <source>Registers</source>
         <translation>레지스터</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="107"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="98"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="114"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="105"/>
         <source>Name</source>
         <translation>이름</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="123"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="114"/>
         <source>Address</source>
         <translation>주소</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="129"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="120"/>
         <source>Type</source>
         <translation>유형</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="128"/>
         <source>Data Type</source>
         <translation>데이터 타입</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="144"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="135"/>
         <source>Units</source>
         <translation>단위</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="245"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="236"/>
         <source>No registers found in file.</source>
         <translation>파일에서 레지스터를 찾을 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="263"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="255"/>
         <source>Total: %1 registers in %2 groups</source>
         <translation>총 %2개 그룹의 레지스터 %1개</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="271"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="263"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="284"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="276"/>
         <source>Add to Project</source>
         <translation>프로젝트에 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="289"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="281"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>새 파일을 생성하는 대신, 생성된 소스, 그룹, 테이블 및 작업 공간을 열려 있는 프로젝트에 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="302"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="294"/>
         <source>Create Project</source>
         <translation>프로젝트 생성</translation>
     </message>
@@ -21378,74 +21523,79 @@ Add groups above to poll multiple register types.</source>
         <translation>MQTT 발행자</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="113"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="117"/>
         <source>Connected to broker</source>
         <translation>브로커에 연결됨</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="118"/>
         <source>Not connected</source>
         <translation>연결되지 않음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="84"/>
         <source>Test Connection</source>
         <translation>연결 테스트</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="89"/>
         <source>Probe the broker with the current settings</source>
         <translation>현재 설정으로 브로커 탐색</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="50"/>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="101"/>
         <source>Enable publishing first</source>
         <translation>먼저 게시 활성화</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="94"/>
         <source>Edit Script</source>
         <translation>스크립트 편집</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="100"/>
         <source>Edit the publisher script (Lua or JavaScript)</source>
         <translation>게시자 스크립트 편집 (Lua 또는 JavaScript)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="158"/>
-        <source>Load CA Certs</source>
-        <translation>CA 인증서 로드</translation>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="123"/>
+        <source>TLS Files</source>
+        <translation>TLS 파일</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="130"/>
         <source>Add PEM certificates from a folder</source>
         <translation>폴더에서 PEM 인증서 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="51"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="49"/>
         <source>Enable SSL/TLS first</source>
         <translation>먼저 SSL/TLS 활성화</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="128"/>
+        <source>Load CA Certs…</source>
+        <translation>CA 인증서 로드…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="135"/>
         <source>Client Certificate</source>
         <translation>클라이언트 인증서</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="168"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="138"/>
         <source>Select the PEM client certificate for mutual TLS</source>
         <translation>상호 TLS를 위한 PEM 클라이언트 인증서 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="176"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="143"/>
         <source>Private Key</source>
         <translation>개인 키</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="146"/>
         <source>Select the PEM private key for mutual TLS</source>
         <translation>상호 TLS를 위한 PEM 개인 키 선택</translation>
     </message>
@@ -21459,23 +21609,43 @@ Add groups above to poll multiple register types.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="410"/>
-        <source>Show X Axis Label</source>
+        <source>Show X axis label</source>
         <translation>X축 레이블 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="421"/>
-        <source>Show Y Axis Label</source>
+        <source>Show Y axis label</source>
         <translation>Y축 레이블 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="432"/>
-        <source>Show Crosshair</source>
+        <source>Show crosshair</source>
         <translation>십자선 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="442"/>
         <source>Lanes: one band per channel, each with its own Y range</source>
         <translation>레인: 채널당 하나의 밴드, 각각 자체 Y 범위</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="460"/>
+        <source>Sweep / trigger mode</source>
+        <translation>스윕/트리거 모드</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="471"/>
+        <source>Trigger settings</source>
+        <translation>트리거 설정</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="496"/>
+        <source>Reset view</source>
+        <translation>보기 재설정</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="502"/>
+        <source>Axis range settings</source>
+        <translation>축 범위 설정</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="515"/>
@@ -21487,26 +21657,6 @@ Add groups above to poll multiple register types.</source>
         <source>Resume</source>
         <translation>재개</translation>
     </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="460"/>
-        <source>Sweep / Trigger Mode</source>
-        <translation>스윕 / 트리거 모드</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="471"/>
-        <source>Trigger Settings</source>
-        <translation>트리거 설정</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="496"/>
-        <source>Reset View</source>
-        <translation>보기 재설정</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="502"/>
-        <source>Axis Range Settings</source>
-        <translation>축 범위 설정</translation>
-    </message>
 </context>
 <context>
     <name>MultiSelectionView</name>
@@ -21516,122 +21666,117 @@ Add groups above to poll multiple register types.</source>
         <translation>%1개 항목 선택됨</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="105"/>
-        <source>Plots</source>
-        <translation>플롯</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="143"/>
         <source>Plot</source>
         <translation>플롯</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="146"/>
         <source>Toggle 2D plot for every selected dataset</source>
         <translation>선택한 모든 데이터셋에 대해 2D 플롯 전환</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="126"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="152"/>
         <source>FFT Plot</source>
         <translation>FFT 플롯</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="155"/>
         <source>Toggle FFT plot for every selected dataset</source>
         <translation>선택한 모든 데이터셋에 FFT 플롯 토글</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="161"/>
         <source>Waterfall</source>
         <translation>워터폴</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="163"/>
         <source>Toggle waterfall for every selected dataset</source>
         <translation>선택한 모든 데이터셋에 워터폴 토글</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="160"/>
-        <source>Widgets</source>
-        <translation>위젯</translation>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="133"/>
+        <source>Show on the Dashboard As</source>
+        <translation>대시보드에 다음으로 표시</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="170"/>
         <source>Bar</source>
         <translation>바</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="169"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="173"/>
         <source>Set bar/level for every selected dataset</source>
         <translation>선택한 모든 데이터셋에 바/레벨 설정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="180"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="179"/>
         <source>Gauge</source>
         <translation>게이지</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="183"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="181"/>
         <source>Set gauge for every selected dataset</source>
         <translation>선택한 모든 데이터셋에 게이지 설정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="188"/>
         <source>Compass</source>
         <translation>나침반</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="198"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="190"/>
         <source>Set compass for every selected dataset</source>
         <translation>선택한 모든 데이터셋에 나침반 설정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="210"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="197"/>
         <source>Meter</source>
         <translation>미터</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="213"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="199"/>
         <source>Set meter for every selected dataset</source>
         <translation>선택한 모든 데이터셋에 미터 설정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="230"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="209"/>
         <source>Behavior</source>
         <translation>동작</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="218"/>
         <source>Alarm Bands</source>
         <translation>알람 밴드</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="223"/>
         <source>Define colored value ranges and apply them to the selected Bar, Gauge, Meter, LED, and Bar Panel datasets.</source>
         <translation>색상이 지정된 값 범위를 정의하고 선택한 막대, 게이지, 미터, LED 및 막대 패널 데이터셋에 적용합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="259"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="103"/>
         <source>Duplicate</source>
         <translation>복제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="261"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="106"/>
         <source>Duplicate every selected dataset</source>
         <translation>선택한 모든 데이터셋 복제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="269"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="113"/>
         <source>Delete</source>
         <translation>삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="116"/>
         <source>Delete every selected dataset</source>
         <translation>선택한 모든 데이터셋 삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="312"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="126"/>
         <source>Editing %1 items. Shared fields apply to all; per-item fields are locked.</source>
         <translation>%1개 항목 편집 중. 공유 필드는 모두 적용되며 개별 항목 필드는 잠김.</translation>
     </message>
@@ -22064,17 +22209,17 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>Network</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="107"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="106"/>
         <source>Socket Type</source>
         <translation>소켓 유형</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="167"/>
         <source>Remote Address</source>
         <translation>원격 주소</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="129"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="128"/>
         <source>Local Port</source>
         <translation>로컬 포트</translation>
     </message>
@@ -22084,8 +22229,8 @@ Add groups above to poll multiple register types.</source>
         <translation>자동 포트는 0 입력</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="200"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="239"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="199"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="238"/>
         <source>Remote Port</source>
         <translation>원격 포트</translation>
     </message>
@@ -22095,18 +22240,18 @@ Add groups above to poll multiple register types.</source>
         <translation>멀티캐스트</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="302"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="357"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="301"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="355"/>
         <source>URL</source>
         <translation>URL</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="335"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="334"/>
         <source>Send Format</source>
         <translation>전송 형식</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="389"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="387"/>
         <source>Method</source>
         <translation>메서드</translation>
     </message>
@@ -22141,7 +22286,7 @@ Add groups above to poll multiple register types.</source>
         <translation>한 줄에 하나의 %1 쌍</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="516"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="515"/>
         <source>Ignore TLS Errors</source>
         <translation>TLS 오류 무시</translation>
     </message>
@@ -22185,82 +22330,92 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>OfflineActivation</name>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="39"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="40"/>
         <source>Activate Offline</source>
         <translation>오프라인 활성화</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="57"/>
-        <source>Activate Serial Studio Pro on a machine with no internet access. No account or connection is needed on this computer.</source>
-        <translation>인터넷 연결이 없는 컴퓨터에서 Serial Studio Pro를 활성화합니다. 이 컴퓨터에는 계정이나 연결이 필요하지 않습니다.</translation>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="134"/>
+        <source>Activate without internet</source>
+        <translation>인터넷 없이 활성화</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="88"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="147"/>
+        <source>Three steps. This computer never needs a connection or an account.</source>
+        <translation>3단계. 이 컴퓨터는 연결이나 계정이 필요하지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="155"/>
         <source>Save your device file</source>
         <translation>장치 파일 저장</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="97"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="156"/>
         <source>Save this computer's device file. It identifies this machine and contains no personal information.</source>
         <translation>이 컴퓨터의 장치 파일을 저장합니다. 이 파일은 컴퓨터를 식별하며 개인 정보는 포함되지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="104"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="163"/>
         <source>Save Device File…</source>
         <translation>장치 파일 저장…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="138"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="176"/>
         <source>Get your license file</source>
         <translation>라이선스 파일 받기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="147"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="177"/>
         <source>On another computer with internet access, go to the address below, upload the device file, and enter your email and license key.</source>
         <translation>인터넷에 연결된 다른 컴퓨터에서 아래 주소로 이동하여 장치 파일을 업로드하고 이메일과 라이선스 키를 입력합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="159"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="191"/>
+        <source>Copy</source>
+        <translation>복사</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="199"/>
         <source>Open in Browser</source>
         <translation>브라우저에서 열기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="195"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="211"/>
         <source>Import your license</source>
         <translation>라이선스 가져오기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="204"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="212"/>
         <source>Copy the license file to this computer and import it. Pro features unlock immediately.</source>
         <translation>라이선스 파일을 이 컴퓨터에 복사하여 가져옵니다. Pro 기능이 즉시 활성화됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="211"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="220"/>
         <source>Import License File…</source>
         <translation>라이선스 파일 가져오기…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="226"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
         <source>Save Device File</source>
         <translation>장치 파일 저장</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="228"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="240"/>
         <source>Serial Studio device file (*.ssmachine)</source>
         <translation>Serial Studio 장치 파일 (*.ssmachine)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="237"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="249"/>
         <source>Import License File</source>
         <translation>라이선스 파일 가져오기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="250"/>
         <source>Serial Studio license (*.sslic)</source>
         <translation>Serial Studio 라이선스 (*.sslic)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="250"/>
         <source>All files (*)</source>
         <translation>모든 파일 (*)</translation>
     </message>
@@ -22301,37 +22456,37 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>OnlineIconPicker</name>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="43"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="45"/>
         <source>Search Online Icons</source>
         <translation>온라인 아이콘 검색</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="83"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="85"/>
         <source>Download failed: %1</source>
         <translation>다운로드 실패: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="113"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="121"/>
         <source>Search icons (e.g. temperature, arrow, play)…</source>
         <translation>아이콘 검색 (예: temperature, arrow, play)…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="126"/>
-        <source>Search…</source>
-        <translation>검색…</translation>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="132"/>
+        <source>Search</source>
+        <translation>검색</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="164"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="168"/>
         <source>Search for icons above to get started</source>
         <translation>시작하려면 위에서 아이콘을 검색하세요</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="282"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="297"/>
         <source>OK</source>
         <translation>확인</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="292"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="287"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
@@ -22339,7 +22494,7 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>OpcUa</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="53"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="52"/>
         <source>Endpoint</source>
         <translation>엔드포인트</translation>
     </message>
@@ -22359,7 +22514,7 @@ Add groups above to poll multiple register types.</source>
         <translation>10-60000</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="117"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="116"/>
         <source>Security</source>
         <translation>보안</translation>
     </message>
@@ -22369,12 +22524,12 @@ Add groups above to poll multiple register types.</source>
         <translation>이 엔드포인트는 선택한 인증 모드가 제시할 수 있는 사용자 ID 토큰을 제공하지 않습니다</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="169"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="168"/>
         <source>Policy</source>
         <translation>정책</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="187"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="186"/>
         <source>Mode</source>
         <translation>모드</translation>
     </message>
@@ -22389,7 +22544,7 @@ Add groups above to poll multiple register types.</source>
         <translation>이 정책은 OPC Foundation에서 더 이상 사용하지 않습니다(SHA-1 / RSA-1.5). 더 나은 방식을 지원하지 않는 컨트롤러에서만 사용하십시오.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="281"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="280"/>
         <source>Certificate</source>
         <translation>인증서</translation>
     </message>
@@ -22405,7 +22560,7 @@ Add groups above to poll multiple register types.</source>
         <translation>찾아보기…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="310"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="309"/>
         <source>Private Key</source>
         <translation>개인 키</translation>
     </message>
@@ -22430,7 +22585,7 @@ Add groups above to poll multiple register types.</source>
         <translation>암호화되지 않은 채널에서 비밀번호를 전송합니다</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="371"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="370"/>
         <source>Identity</source>
         <translation>식별 정보</translation>
     </message>
@@ -22492,12 +22647,12 @@ Add groups above to poll multiple register types.</source>
         <translation>인증</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="242"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="241"/>
         <source>Username</source>
         <translation>사용자 이름</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="261"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="260"/>
         <source>Password</source>
         <translation>비밀번호</translation>
     </message>
@@ -22525,47 +22680,47 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>OpcUaTagBrowser</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="47"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="42"/>
         <source>OPC UA Tag Browser</source>
         <translation>OPC UA 태그 브라우저</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="163"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="83"/>
         <source>Expand folders to browse the server. Tick the variables to subscribe to; ticking a folder selects every readable variable beneath it.</source>
         <translation>폴더를 확장하여 서버를 탐색하세요. 구독할 변수를 선택하고, 폴더를 선택하면 하위의 모든 읽기 가능한 변수가 선택됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="102"/>
         <source>More than 512 channels selected; very wide frames slow the dashboard.</source>
         <translation>512개 이상의 채널이 선택되었습니다. 매우 넓은 프레임은 대시보드 속도를 저하시킵니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="190"/>
-        <source>Reading the address space...</source>
-        <translation>주소 공간 읽는 중...</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="110"/>
+        <source>Reading the address space…</source>
+        <translation>주소 공간 읽는 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="200"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="120"/>
         <source>Filter by name…</source>
         <translation>이름으로 필터링…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="417"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="338"/>
         <source>%1 tag(s), %2 channel(s) selected</source>
         <translation>%1개 태그, %2개 채널 선택됨</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="426"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="347"/>
         <source>Select All Readable</source>
         <translation>읽기 가능한 항목 모두 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="435"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="356"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="444"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="365"/>
         <source>OK</source>
         <translation>확인</translation>
     </message>
@@ -22578,49 +22733,62 @@ Add groups above to poll multiple register types.</source>
         <translation>신뢰할 수 없는 OPC UA 서버</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="85"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="104"/>
         <source>Check the fingerprint against the one the server operator gave you before accepting. Accepting records the decision for this installation; it does not reconnect, so press Connect again afterwards.</source>
         <translation>수락하기 전에 서버 운영자가 제공한 지문과 대조하여 확인하십시오. 수락하면 이 설치에 대한 결정이 기록되지만 자동으로 재연결되지 않으므로 이후 다시 연결을 눌러야 합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="109"/>
-        <source>Subject:</source>
-        <translation>주체:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="122"/>
+        <source>Subject</source>
+        <translation>주체</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="120"/>
-        <source>Issuer:</source>
-        <translation>발급자:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="133"/>
+        <source>Issuer</source>
+        <translation>발급자</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="131"/>
-        <source>Application URI:</source>
-        <translation>애플리케이션 URI:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="144"/>
+        <source>Application URI</source>
+        <translation>애플리케이션 URI</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="142"/>
-        <source>Fingerprint:</source>
-        <translation>지문:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="155"/>
+        <source>Fingerprint</source>
+        <translation>지문</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="153"/>
-        <source>Valid From:</source>
-        <translation>유효 시작:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="166"/>
+        <source>Valid From</source>
+        <translation>유효 시작일</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="163"/>
-        <source>Valid Until:</source>
-        <translation>유효 만료:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="176"/>
+        <source>Valid Until</source>
+        <translation>유효 종료일</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="189"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="201"/>
         <source>Reject</source>
         <translation>거부</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="194"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="209"/>
         <source>Trust This Server</source>
         <translation>이 서버 신뢰</translation>
+    </message>
+</context>
+<context>
+    <name>OptionTile</name>
+    <message>
+        <location filename="../../qml/Widgets/OptionTile.qml" line="33"/>
+        <source>Shown</source>
+        <translation>표시됨</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/OptionTile.qml" line="34"/>
+        <source>Hidden</source>
+        <translation>숨김</translation>
     </message>
 </context>
 <context>
@@ -22631,52 +22799,57 @@ Add groups above to poll multiple register types.</source>
         <translation>출력 위젯은 Pro 라이선스가 필요합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="119"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="124"/>
+        <source>Control Type</source>
+        <translation>제어 유형</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="134"/>
         <source>Button</source>
         <translation>버튼</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="123"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="136"/>
         <source>Send a command on click</source>
         <translation>클릭 시 명령 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="128"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="144"/>
         <source>Slider</source>
         <translation>슬라이더</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="146"/>
         <source>Send scaled numeric values</source>
         <translation>스케일된 숫자 값 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="154"/>
         <source>Toggle</source>
         <translation>토글</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="156"/>
         <source>Send on/off commands</source>
         <translation>On/Off 명령 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="146"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="164"/>
         <source>Text Field</source>
         <translation>텍스트 필드</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="166"/>
         <source>Type and send arbitrary commands</source>
         <translation>임의의 명령 입력 및 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="174"/>
         <source>Knob</source>
         <translation>노브</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="176"/>
         <source>Rotary input for setpoints</source>
         <translation>설정값 입력용 회전 입력</translation>
     </message>
@@ -22686,32 +22859,32 @@ Add groups above to poll multiple register types.</source>
         <translation>출력 위젯을 구성할 수 있지만, Pro 라이선스가 있어야 대시보드에 표시됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="176"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="101"/>
         <source>Edit Code</source>
         <translation>코드 편집</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="180"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="104"/>
         <source>Edit the JavaScript that turns this control into bytes</source>
         <translation>이 컨트롤을 바이트로 변환하는 JavaScript 편집</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="189"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="108"/>
         <source>Duplicate</source>
         <translation>복제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="192"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="111"/>
         <source>Duplicate this output widget</source>
         <translation>이 출력 위젯 복제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="116"/>
         <source>Delete</source>
         <translation>삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="119"/>
         <source>Delete this output widget</source>
         <translation>이 출력 위젯 삭제</translation>
     </message>
@@ -22727,62 +22900,62 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PainterCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="80"/>
         <source>paint(ctx, w, h)</source>
         <translation>paint(ctx, w, h)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="88"/>
-        <source>Import</source>
-        <translation>가져오기</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="101"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="103"/>
         <source>Template</source>
         <translation>템플릿</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="112"/>
         <source>Format</source>
         <translation>포맷</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="35"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="37"/>
         <source>Canvas Widget Code Editor</source>
         <translation>캔버스 위젯 코드 편집기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="93"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="91"/>
+        <source>Import…</source>
+        <translation>가져오기…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="95"/>
         <source>Import canvas code from a .js file</source>
         <translation>.js 파일에서 캔버스 코드를 가져옵니다</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="104"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="106"/>
         <source>Select a built-in canvas template</source>
         <translation>내장 캔버스 템플릿 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="115"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="117"/>
         <source>Reformat the canvas code</source>
         <translation>캔버스 코드 재포맷</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="121"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="123"/>
         <source>Test</source>
         <translation>테스트</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="126"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="128"/>
         <source>Open a live preview with simulated dataset values</source>
         <translation>시뮬레이션된 데이터셋 값으로 실시간 미리보기 열기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="131"/>
         <source>Preview</source>
         <translation>미리보기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="184"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="186"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -22790,43 +22963,43 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PainterTestDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="33"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="35"/>
         <source>Canvas Live Preview</source>
         <translation>캔버스 실시간 미리보기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="36"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="41"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="38"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="43"/>
         <source>Preview</source>
         <translation>미리보기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="118"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="120"/>
         <source>Simulated datasets</source>
         <translation>시뮬레이션된 데이터셋</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="187"/>
         <source>Runtime OK</source>
         <translation>런타임 정상</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="186"/>
-        <source>Awaiting first frame...</source>
-        <translation>첫 번째 프레임 대기 중...</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="188"/>
+        <source>Awaiting first frame…</source>
+        <translation>첫 번째 프레임 대기 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="199"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="201"/>
         <source>Console</source>
         <translation>콘솔</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="241"/>
-        <source>Clear console</source>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="243"/>
+        <source>Clear Console</source>
         <translation>콘솔 지우기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="250"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="253"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -22918,12 +23091,32 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PlayerDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="185"/>
         <source>Previous mark</source>
         <translation>이전 마크</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="226"/>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="194"/>
+        <source>Previous frame</source>
+        <translation>이전 프레임</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="206"/>
+        <source>Pause</source>
+        <translation>일시정지</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="206"/>
+        <source>Play</source>
+        <translation>재생</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="221"/>
+        <source>Next frame</source>
+        <translation>다음 프레임</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="234"/>
         <source>Next mark</source>
         <translation>다음 마크</translation>
     </message>
@@ -22937,23 +23130,33 @@ Add groups above to poll multiple register types.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="388"/>
-        <source>Show Area Under Plot</source>
+        <source>Show area under plot</source>
         <translation>플롯 아래 영역 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="407"/>
-        <source>Show X Axis Label</source>
+        <source>Show X axis label</source>
         <translation>X축 레이블 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="418"/>
-        <source>Show Y Axis Label</source>
+        <source>Show Y axis label</source>
         <translation>Y축 레이블 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="429"/>
-        <source>Show Crosshair</source>
+        <source>Show crosshair</source>
         <translation>십자선 표시</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="445"/>
+        <source>Sweep / trigger mode</source>
+        <translation>스윕/트리거 모드</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="457"/>
+        <source>Trigger settings</source>
+        <translation>트리거 설정</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="485"/>
@@ -22966,6 +23169,16 @@ Add groups above to poll multiple register types.</source>
         <translation>이전 스윕을 더 많이 유지</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="530"/>
+        <source>Reset view</source>
+        <translation>보기 재설정</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="536"/>
+        <source>Axis range settings</source>
+        <translation>축 범위 설정</translation>
+    </message>
+    <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="549"/>
         <source>Pause</source>
         <translation>일시정지</translation>
@@ -22974,26 +23187,6 @@ Add groups above to poll multiple register types.</source>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="549"/>
         <source>Resume</source>
         <translation>재개</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="445"/>
-        <source>Sweep / Trigger Mode</source>
-        <translation>스윕 / 트리거 모드</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="457"/>
-        <source>Trigger Settings</source>
-        <translation>트리거 설정</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="530"/>
-        <source>Reset View</source>
-        <translation>보기 재설정</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="536"/>
-        <source>Axis Range Settings</source>
-        <translation>축 범위 설정</translation>
     </message>
 </context>
 <context>
@@ -23005,48 +23198,48 @@ Add groups above to poll multiple register types.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="211"/>
-        <source>Orbit Navigation</source>
-        <translation>궤도 탐색</translation>
+        <source>Orbit navigation</source>
+        <translation>궤도 네비게이션</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="221"/>
-        <source>Pan Navigation</source>
-        <translation>패닝 탐색</translation>
+        <source>Pan navigation</source>
+        <translation>팬 네비게이션</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="231"/>
-        <source>Orthogonal View</source>
+        <source>Orthogonal view</source>
         <translation>직교 보기</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="237"/>
-        <source>Top View</source>
-        <translation>상단 보기</translation>
+        <source>Top view</source>
+        <translation>위쪽 보기</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="243"/>
-        <source>Left View</source>
-        <translation>좌측 보기</translation>
+        <source>Left view</source>
+        <translation>왼쪽 보기</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="249"/>
-        <source>Front View</source>
-        <translation>정면 보기</translation>
+        <source>Front view</source>
+        <translation>앞쪽 보기</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="261"/>
-        <source>Auto Center</source>
+        <source>Auto center</source>
         <translation>자동 중심</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="289"/>
+        <source>Invert eye positions</source>
+        <translation>눈 위치 반전</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="277"/>
         <source>Anaglyph 3D</source>
         <translation>애너글리프 3D</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="289"/>
-        <source>Invert Eye Positions</source>
-        <translation>눈 위치 반전</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="348"/>
@@ -23125,23 +23318,23 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PlotMarkerPopup</name>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="52"/>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="61"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="56"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="65"/>
         <source>M%1</source>
         <translation>M%1</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="69"/>
-        <source>Marker name:</source>
-        <translation>마커 이름:</translation>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="73"/>
+        <source>Marker name</source>
+        <translation>마커 이름</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="81"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="85"/>
         <source>Add</source>
         <translation>추가</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="86"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="90"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
@@ -23150,8 +23343,8 @@ Add groups above to poll multiple register types.</source>
     <name>PlotRulerMenu</name>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="49"/>
-        <source>Add marker here...</source>
-        <translation>여기에 마커 추가...</translation>
+        <source>Add Marker Here…</source>
+        <translation>여기에 마커 추가…</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="56"/>
@@ -23160,13 +23353,23 @@ Add groups above to poll multiple register types.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="62"/>
-        <source>Clear all markers</source>
+        <source>Clear All Markers</source>
         <translation>모든 마커 지우기</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="71"/>
-        <source>Set time zero here</source>
+        <source>Set Time Zero Here</source>
         <translation>여기를 시간 영점으로 설정</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
+        <source>Reset Time Zero</source>
+        <translation>시간 영점 재설정</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="85"/>
+        <source>Hover Marker</source>
+        <translation>호버 마커</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="71"/>
@@ -23175,18 +23378,8 @@ Add groups above to poll multiple register types.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
-        <source>Reset time zero</source>
-        <translation>시간 영점 재설정</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
         <source>Reset zero</source>
         <translation>영점 재설정</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="85"/>
-        <source>Hover marker</source>
-        <translation>마커 호버</translation>
     </message>
 </context>
 <context>
@@ -23225,30 +23418,30 @@ Add groups above to poll multiple register types.</source>
         <translation>이 빌드는 무료 기능 세트를 포함하므로 이러한 부분은 더 간단한 대체 위젯으로 표시됩니다. 공식 Serial Studio 빌드는 설계된 대로 실행됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="118"/>
-        <source>Needs Pro: %1</source>
-        <translation>Pro 필요: %1</translation>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="148"/>
+        <source>See Plans</source>
+        <translation>요금제 보기</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="130"/>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="163"/>
+        <source>Enter License Key</source>
+        <translation>라이선스 키 입력</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="172"/>
         <source>Visit Website</source>
         <translation>웹사이트 방문</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="138"/>
-        <source>Buy License</source>
-        <translation>라이선스 구매</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="151"/>
-        <source>Activate</source>
-        <translation>활성화</translation>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="184"/>
+        <source>Hide this notice</source>
+        <translation>이 알림 숨기기</translation>
     </message>
 </context>
 <context>
     <name>ProblemCenter</name>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="42"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="41"/>
         <source>Problem Center</source>
         <translation>문제 센터</translation>
     </message>
@@ -23268,62 +23461,62 @@ Add groups above to poll multiple register types.</source>
         <translation>정보</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="192"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="194"/>
         <source>%1 errors, %2 warnings, %3 notices</source>
         <translation>오류 %1개, 경고 %2개, 알림 %3개</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="208"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="212"/>
         <source>All Severities</source>
         <translation>모든 심각도</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="229"/>
-        <source>Running Diagnostics</source>
-        <translation>진단 실행 중</translation>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="234"/>
+        <source>Running Diagnostics…</source>
+        <translation>진단 실행 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="230"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="235"/>
         <source>Run Diagnostics</source>
         <translation>진단 실행</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="236"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="242"/>
         <source>Refresh</source>
         <translation>새로고침</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="243"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="250"/>
         <source>Clear</source>
         <translation>지우기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="366"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="372"/>
         <source>Go To</source>
         <translation>이동</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="404"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="410"/>
         <source>No problems match the current filter</source>
         <translation>현재 필터와 일치하는 문제가 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="405"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="411"/>
         <source>No problems detected</source>
         <translation>감지된 문제 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="414"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="420"/>
         <source>Project, link and script checks run automatically.</source>
         <translation>프로젝트, 링크 및 스크립트 검사가 자동으로 실행됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="430"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="437"/>
         <source>Last checked at %1</source>
         <translation>마지막 검사 시각: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="439"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="447"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -23331,7 +23524,7 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>Process</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="69"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="68"/>
         <source>Mode</source>
         <translation>모드</translation>
     </message>
@@ -23346,7 +23539,7 @@ Add groups above to poll multiple register types.</source>
         <translation>명명된 파이프</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="104"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="103"/>
         <source>Executable</source>
         <translation>실행 파일</translation>
     </message>
@@ -23359,11 +23552,11 @@ Add groups above to poll multiple register types.</source>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="139"/>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="221"/>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="273"/>
-        <source>Browse</source>
-        <translation>찾아보기</translation>
+        <source>Browse…</source>
+        <translation>찾아보기…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="152"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="151"/>
         <source>Arguments</source>
         <translation>인수</translation>
     </message>
@@ -23373,7 +23566,7 @@ Add groups above to poll multiple register types.</source>
         <translation>--arg1 value1 --arg2 value2</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="186"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="185"/>
         <source>Working Dir</source>
         <translation>작업 디렉터리</translation>
     </message>
@@ -23383,7 +23576,7 @@ Add groups above to poll multiple register types.</source>
         <translation>(선택 사항) /working/directory</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="236"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="235"/>
         <source>Pipe Path</source>
         <translation>파이프 경로</translation>
     </message>
@@ -23411,64 +23604,64 @@ Add groups above to poll multiple register types.</source>
         <translation>실행 중인 프로세스 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="109"/>
         <source>Select a running process to derive a named-pipe path suggestion.</source>
         <translation>실행 중인 프로세스를 선택하여 명명된 파이프 경로 제안을 생성합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="115"/>
         <source>Filter Processes</source>
         <translation>프로세스 필터링</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="153"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
         <source>Type to filter by name…</source>
         <translation>이름으로 필터링하려면 입력하세요…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="159"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
         <source>Refresh</source>
         <translation>새로고침</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="167"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="145"/>
         <source>Running Processes</source>
         <translation>실행 중인 프로세스</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="205"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="183"/>
         <source>Process</source>
         <translation>프로세스</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="212"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="190"/>
         <source>PID</source>
         <translation>PID</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="307"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="285"/>
         <source>No processes match the filter.</source>
         <translation>필터와 일치하는 프로세스가 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="308"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="286"/>
         <source>No running processes found.
 Click Refresh to update the list.</source>
         <translation>실행 중인 프로세스를 찾을 수 없습니다.
 새로고침을 클릭하여 목록을 업데이트하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="324"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="303"/>
         <source>%1 process(es)</source>
         <translation>%1개 프로세스</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="330"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="309"/>
         <source>Select</source>
         <translation>선택</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="338"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="317"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -23479,6 +23672,11 @@ Click Refresh to update the list.</source>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="52"/>
         <source>modified</source>
         <translation>수정됨</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="106"/>
+        <source>The Project Editor works on project files. To go back, choose another Operation Mode in Setup.</source>
+        <translation>프로젝트 편집기는 프로젝트 파일에서 작동합니다. 돌아가려면 설정에서 다른 작동 모드를 선택하세요.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="581"/>
@@ -23499,11 +23697,6 @@ Click Refresh to update the list.</source>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="105"/>
         <source>Switched to Project File mode</source>
         <translation>프로젝트 파일 모드로 전환됨</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="106"/>
-        <source>The Project Editor works on project files. To go back, choose another Operation Mode in Device Setup.</source>
-        <translation>프로젝트 편집기는 프로젝트 파일에서 작동합니다. 돌아가려면 장치 설정에서 다른 작동 모드를 선택하세요.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="584"/>
@@ -23758,7 +23951,7 @@ Click Refresh to update the list.</source>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectBulkOps.cpp" line="313"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="513"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="540"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="848"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="860"/>
         <source>This action cannot be undone.</source>
         <translation>이 작업은 취소할 수 없습니다.</translation>
     </message>
@@ -24038,22 +24231,22 @@ Reload it?</source>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="118"/>
-        <source>This action cannot be undone. Do you wish to proceed?</source>
-        <translation>이 작업은 취소할 수 없습니다. 계속하시겠습니까?</translation>
+        <source>It is removed from the project. You can undo this afterwards.</source>
+        <translation>프로젝트에서 제거됩니다. 나중에 실행 취소할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="259"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="260"/>
         <source>Delete Output Widget</source>
         <translation>출력 위젯 삭제</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="296"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="297"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="370"/>
         <source>Duplicate Output Widget</source>
         <translation>출력 위젯 복제</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="398"/>
         <source>Move Output Widget</source>
         <translation>출력 위젯 이동</translation>
     </message>
@@ -24079,183 +24272,183 @@ Reload it?</source>
         <translation>샘플</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="165"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="166"/>
         <source>Edit Group</source>
         <translation>그룹 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="212"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="213"/>
         <source>Remove Transform</source>
         <translation>변환 제거</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="228"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="229"/>
         <source>Edit Dataset</source>
         <translation>데이터셋 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="271"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="272"/>
         <source>Edit Action</source>
         <translation>액션 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="292"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="293"/>
         <source>Seed Dataset Aliases</source>
         <translation>데이터셋 별칭 시드</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="329"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="330"/>
         <source>Toggle Group</source>
         <translation>그룹 토글</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="352"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="353"/>
         <source>Toggle Dataset</source>
         <translation>데이터셋 토글</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="381"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="382"/>
         <source>Do you want to delete group "%1"?</source>
         <translation>그룹 "%1"을(를) 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="388"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="389"/>
         <source>Delete Group</source>
         <translation>그룹 삭제</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="415"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="416"/>
         <source>Do you want to delete action "%1"?</source>
         <translation>액션 "%1"을(를) 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="423"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="424"/>
         <source>Delete Action</source>
         <translation>액션 삭제</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="442"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="443"/>
         <source>Do you want to delete dataset "%1"?</source>
         <translation>데이터셋 "%1"을(를) 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="456"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="457"/>
         <source>Delete Dataset</source>
         <translation>데이터셋 삭제</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="513"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1212"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="514"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1213"/>
         <source>Duplicate Group</source>
         <translation>그룹 복제</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="551"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1330"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1331"/>
         <source>Duplicate Action</source>
         <translation>액션 복제</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="580"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1273"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="581"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1274"/>
         <source>Duplicate Dataset</source>
         <translation>데이터셋 복제</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="633"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="879"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="634"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="880"/>
         <source>Add Group</source>
         <translation>그룹 추가</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="658"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="659"/>
         <source>Group</source>
         <translation>그룹</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="667"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="668"/>
         <source>Add Dataset</source>
         <translation>데이터셋 추가</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="679"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="680"/>
         <source>New Dataset</source>
         <translation>새 데이터셋</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="682"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="683"/>
         <source>New Plot</source>
         <translation>새 플롯</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="686"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="687"/>
         <source>New FFT Plot</source>
         <translation>새 FFT 플롯</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="690"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="691"/>
         <source>New Bar</source>
         <translation>새 바</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="694"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="695"/>
         <source>New Gauge</source>
         <translation>새 게이지</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="698"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="699"/>
         <source>New Compass</source>
         <translation>새 나침반</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="704"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="705"/>
         <source>New Meter</source>
         <translation>새 미터</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="708"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="709"/>
         <source>New Waterfall</source>
         <translation>새 워터폴</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="734"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="735"/>
         <source>Edit Canvas Datasets</source>
         <translation>캔버스 데이터셋 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="755"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="756"/>
         <source>Channel %1</source>
         <translation>채널 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="778"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="779"/>
         <source>Change Dataset Option</source>
         <translation>데이터셋 옵션 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="828"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="851"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="829"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="852"/>
         <source>Add Action</source>
         <translation>액션 추가</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="832"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="857"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="833"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="858"/>
         <source>New Action</source>
         <translation>새 액션</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="912"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="913"/>
         <source>Change Group Widget</source>
         <translation>그룹 위젯 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="961"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
         <source>Are you sure you want to change the group-level widget?</source>
         <translation>그룹 수준 위젯을 변경하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="963"/>
         <source>Existing datasets for this group are deleted</source>
         <translation>이 그룹의 기존 데이터셋이 삭제됩니다</translation>
     </message>
@@ -24307,23 +24500,23 @@ Reload it?</source>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1038"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1039"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="696"/>
         <source>Move Group</source>
         <translation>그룹 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1095"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1096"/>
         <source>Move Dataset</source>
         <translation>데이터셋 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1137"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1138"/>
         <source>Move Action</source>
         <translation>액션 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1357"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1358"/>
         <source>Rename Group</source>
         <translation>그룹 이름 변경</translation>
     </message>
@@ -24371,9 +24564,9 @@ Reload it?</source>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="422"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="451"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="475"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="826"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="296"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="811"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="838"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="89"/>
         <source>Name:</source>
         <translation>이름:</translation>
@@ -24404,12 +24597,12 @@ Reload it?</source>
         <translation>작업 공간 표시 대상:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1379"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1380"/>
         <source>Rename Dataset</source>
         <translation>데이터셋 이름 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1398"/>
         <source>Rename Action</source>
         <translation>액션 이름 변경</translation>
     </message>
@@ -24469,7 +24662,7 @@ Reload it?</source>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="518"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="539"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="847"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="859"/>
         <source>Delete "%1"?</source>
         <translation>"%1"을(를) 삭제하시겠습니까?</translation>
     </message>
@@ -24521,114 +24714,114 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="129"/>
-        <source>Groups using this device will move to the first device. This action cannot be undone.</source>
-        <translation>이 장치를 사용하는 그룹은 첫 번째 장치로 이동됩니다. 이 작업은 취소할 수 없습니다.</translation>
+        <source>Groups using this device will move to the first device. You can undo this afterwards.</source>
+        <translation>이 장치를 사용하는 그룹이 첫 번째 장치로 이동합니다. 나중에 실행 취소할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="138"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="139"/>
         <source>Delete Device</source>
         <translation>장치 삭제</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="176"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="177"/>
         <source>Duplicate Device</source>
         <translation>장치 복제</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="218"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="337"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="370"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="219"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="338"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="371"/>
         <source>Edit Device</source>
         <translation>장치 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="250"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="294"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="251"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <source>Rename Device</source>
         <translation>장치 이름 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="266"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="386"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="267"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="387"/>
         <source>Change Bus Type</source>
         <translation>버스 유형 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="422"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="482"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="620"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="423"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="483"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="621"/>
         <source>Edit Frame Parser</source>
         <translation>프레임 파서 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="434"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="496"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="435"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="497"/>
         <source>Change Parser Language</source>
         <translation>파서 언어 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="450"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="523"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="575"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="451"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="524"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="576"/>
         <source>Change Parser Template</source>
         <translation>파서 템플릿 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="462"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="547"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="463"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="548"/>
         <source>Change Parser Parameters</source>
         <translation>파서 매개변수 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="591"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="592"/>
         <source>Change Stream Lane</source>
         <translation>스트림 레인 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="813"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>Workspace</source>
         <translation>작업 공간</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="810"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>New Workspace</source>
         <translation>새 작업 공간</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="837"/>
         <source>Rename Workspace</source>
         <translation>작업 공간 이름 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="850"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="862"/>
         <source>Delete Workspace</source>
         <translation>작업 공간 삭제</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="912"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="924"/>
         <source>Overview</source>
         <translation>개요</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="921"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="933"/>
         <source>All Data</source>
         <translation>모든 데이터</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1195"/>
-        <source>Discard workspace customisations?</source>
-        <translation>작업 공간 사용자 지정을 취소하시겠습니까?</translation>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1207"/>
+        <source>Discard workspace customizations?</source>
+        <translation>작업 공간 사용자 정의를 버릴까요?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1196"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1208"/>
         <source>Switching off Customize discards your edits and rebuilds the workspace list from the project's groups.</source>
         <translation>사용자 지정을 끄면 편집 내용이 삭제되고 프로젝트의 그룹에서 작업 공간 목록이 다시 생성됩니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1199"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1211"/>
         <source>Customize Workspaces</source>
         <translation>작업 공간 사용자 지정</translation>
     </message>
@@ -24833,7 +25026,7 @@ Reload it?</source>
         <translation>검색…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Sections/ProjectStructure.qml" line="400"/>
+        <location filename="../../qml/ProjectEditor/Sections/ProjectStructure.qml" line="402"/>
         <source>Move Here</source>
         <translation>여기로 이동</translation>
     </message>
@@ -24844,11 +25037,6 @@ Reload it?</source>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="34"/>
         <source>Project Summary</source>
         <translation>프로젝트 요약</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="97"/>
-        <source>Project Title:</source>
-        <translation>프로젝트 제목:</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="108"/>
@@ -24866,192 +25054,197 @@ Reload it?</source>
         <translation>프로젝트 설정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="156"/>
-        <source>Time Range:</source>
-        <translation>시간 범위:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="204"/>
-        <source>Point Count:</source>
-        <translation>포인트 수:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="223"/>
-        <source>Change-Driven Transforms:</source>
-        <translation>변경 기반 변환:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="242"/>
-        <source>Fast Lua Execution:</source>
-        <translation>고속 Lua 실행:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="341"/>
-        <source>Alarm Sequence:</source>
-        <translation>알람 시퀀스:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="352"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
         <source>App preference</source>
         <translation>앱 기본 설정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="455"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="459"/>
         <source>Device</source>
         <translation>장치</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="456"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="460"/>
         <source>Devices</source>
         <translation>장치</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="371"/>
-        <source>Channel Sounds:</source>
-        <translation>채널 사운드:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="377"/>
-        <source>Edit...</source>
-        <translation>편집…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="237"/>
         <source>Runs a dataset's transform only when one of its inputs changes. Speeds up large projects that use Variables. Off by default.</source>
         <translation>입력 중 하나가 변경될 때만 데이터셋의 변환을 실행합니다. 변수를 사용하는 대규모 프로젝트의 속도를 높입니다. 기본값은 꺼짐입니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="258"/>
         <source>Runs Lua scripts faster. A script stuck in an endless loop can no longer be stopped, which can freeze Serial Studio. Off by default.</source>
         <translation>Lua 스크립트를 더 빠르게 실행합니다. 무한 루프에 갇힌 스크립트는 더 이상 중지할 수 없으므로 Serial Studio가 멈출 수 있습니다. 기본값은 꺼짐입니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="272"/>
-        <source>Joystick Control on Connect:</source>
-        <translation>연결 시 조이스틱 제어:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="284"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="288"/>
         <source>Turns Joystick Control on each time this project connects, so you do not have to. The first time, and whenever a different joystick is plugged in, you turn it on once yourself. Off by default.</source>
         <translation>이 프로젝트가 연결될 때마다 조이스틱 제어를 활성화하므로 수동으로 활성화할 필요가 없습니다. 처음에는 다른 조이스틱을 연결할 때마다 직접 한 번 활성화하면 됩니다. 기본값은 비활성화입니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="298"/>
-        <source>Compact Session Storage:</source>
-        <translation>Compact Session Storage:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="309"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="313"/>
         <source>Stores a value that repeats once per block of samples in the Historian. Much smaller recordings for projects with many slow datasets. Applies to the next session. Off by default.</source>
         <translation>히스토리안에서 샘플 블록당 한 번씩 반복되는 값을 저장합니다. 많은 느린 데이터셋이 있는 프로젝트의 경우 훨씬 작은 기록입니다. 다음 세션에 적용됩니다. 기본값은 꺼짐입니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="319"/>
-        <source>32-Bit Session Samples:</source>
-        <translation>32비트 세션 샘플:</translation>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="97"/>
+        <source>Project Title</source>
+        <translation>프로젝트 제목</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="330"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="160"/>
+        <source>Time Range</source>
+        <translation>시간 범위</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="208"/>
+        <source>Point Count</source>
+        <translation>포인트 수</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="227"/>
+        <source>Change-Driven Transforms</source>
+        <translation>변경 기반 변환</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="245"/>
+        <source>Fast Lua Execution</source>
+        <translation>고속 Lua 실행</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="276"/>
+        <source>Joystick Control on Connect</source>
+        <translation>연결 시 조이스틱 제어</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="302"/>
+        <source>Compact Session Storage</source>
+        <translation>압축 세션 저장소</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="323"/>
+        <source>32-Bit Session Samples</source>
+        <translation>32비트 세션 샘플</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="334"/>
         <source>Stores audio and other dense samples as 32-bit numbers in the Historian, halving their size. Keeps about seven significant digits. Applies to the next session. Off by default.</source>
         <translation>오디오 및 기타 고밀도 샘플을 히스토리안에 32비트 숫자로 저장하여 크기를 절반으로 줄입니다. 약 7자리의 유효숫자를 유지합니다. 다음 세션에 적용됩니다. 기본값은 꺼짐입니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="345"/>
+        <source>Alarm Sequence</source>
+        <translation>알람 시퀀스</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
         <source>Automatic reset, no lock-in (A-4)</source>
         <translation>자동 재설정, 잠금 없음 (A-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="354"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
         <source>Automatic reset, lock-in until acknowledged (A)</source>
         <translation>자동 재설정, 확인 시까지 잠금 (A)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="355"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="359"/>
         <source>Manual reset, no lock-in (M-4)</source>
         <translation>수동 재설정, 잠금 없음 (M-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="360"/>
         <source>Manual reset, lock-in until acknowledged (M)</source>
         <translation>수동 재설정, 확인 시까지 잠금 (M)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="361"/>
         <source>Ringback, no lock-in (R-4)</source>
         <translation>링백, 잠금 없음 (R-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="362"/>
         <source>Ringback, lock-in until acknowledged (R)</source>
         <translation>링백, 확인 시까지 잠금 (R)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="364"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="368"/>
         <source>What an alarm does after it clears. Automatic reset ends it by itself, manual reset waits for someone to reset it, and ringback sounds a short tone when it clears. Lock-in keeps it showing until it is acknowledged.</source>
         <translation>알람이 해제된 후 수행할 작업입니다. 자동 리셋은 자체적으로 종료되고, 수동 리셋은 누군가 리셋할 때까지 대기하며, 링백은 해제될 때 짧은 톤을 발생시킵니다. 잠금은 승인될 때까지 표시 상태를 유지합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="461"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="375"/>
+        <source>Channel Sounds</source>
+        <translation>채널 사운드</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="381"/>
+        <source>Edit…</source>
+        <translation>편집…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="465"/>
         <source>Group</source>
         <translation>그룹</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="462"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="466"/>
         <source>Groups</source>
         <translation>그룹</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="467"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="471"/>
         <source>Dataset</source>
         <translation>데이터셋</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="468"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="472"/>
         <source>Datasets</source>
         <translation>데이터셋</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="473"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="477"/>
         <source>Action</source>
         <translation>액션</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="474"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="478"/>
         <source>Actions</source>
         <translation>작업</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="562"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="566"/>
         <source>Drag a block from the palette onto the diagram, or right-click to add one. Click a block to edit it; double-click opens its page.</source>
         <translation>팔레트에서 블록을 드래그하여 다이어그램에 놓거나, 마우스 오른쪽 버튼을 클릭하여 추가하세요. 블록을 클릭하여 편집하고, 더블클릭하면 해당 페이지가 열립니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="589"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
         <source>Palette</source>
         <translation>팔레트</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="590"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
         <source>Show or hide the block palette</source>
         <translation>블록 팔레트 표시 또는 숨기기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="591"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="595"/>
         <source>Links</source>
         <translation>링크</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="592"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="596"/>
         <source>Show or hide table and computed dataset links</source>
         <translation>테이블 및 계산된 데이터셋 링크 표시 또는 숨기기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="597"/>
         <source>Inspector</source>
         <translation>검사기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="598"/>
         <source>Show or hide the settings of the selected block</source>
         <translation>선택한 블록의 설정 표시 또는 숨기기</translation>
     </message>
@@ -25059,72 +25252,72 @@ Reload it?</source>
 <context>
     <name>ProtoPreviewDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="43"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="41"/>
         <source>Protocol Buffers File Preview</source>
         <translation>Protocol Buffers 파일 미리보기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="146"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="65"/>
         <source>Proto File: %1</source>
         <translation>Proto 파일: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="73"/>
         <source>Browse the messages below, then create the project. Each message becomes a dashboard group: a message of similar numeric channels gets a Multi-Plot, and any other message gets a Data Grid.</source>
         <translation>아래 메시지를 확인한 후 프로젝트를 생성합니다. 각 메시지는 대시보드 그룹이 되며, 유사한 숫자 채널의 메시지는 Multi-Plot으로, 다른 메시지는 Data Grid로 표시됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="83"/>
         <source>Show fields for</source>
         <translation>필드 표시 대상</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="109"/>
         <source>Fields</source>
         <translation>필드</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="224"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="143"/>
         <source>Tag</source>
         <translation>태그</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="153"/>
         <source>Field Name</source>
         <translation>필드 이름</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="239"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="158"/>
         <source>Type</source>
         <translation>유형</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="245"/>
         <source>No fields in the selected message.</source>
         <translation>선택한 메시지에 필드가 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="264"/>
         <source>Total: %1 messages, %2 fields</source>
         <translation>총: %1개 메시지, %2개 필드</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="351"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="271"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="361"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="281"/>
         <source>Add to Project</source>
         <translation>프로젝트에 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="366"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="286"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>새 파일을 생성하는 대신, 생성된 소스, 그룹, 테이블 및 작업 공간을 열려 있는 프로젝트에 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="377"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="297"/>
         <source>Create Project</source>
         <translation>프로젝트 생성</translation>
     </message>
@@ -25213,8 +25406,8 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="162"/>
-        <source>Tip: pick a device in Device Setup, then press Connect. %1 opens commands.</source>
-        <translation>팁: 장치 설정에서 장치를 선택한 후 연결을 누릅니다. %1은(는) 명령을 엽니다.</translation>
+        <source>Tip: pick a device in Setup, then press Connect. %1 opens commands.</source>
+        <translation>팁: 설정에서 장치를 선택한 후 연결을 누르세요. %1은 명령을 엽니다.</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="175"/>
@@ -25290,7 +25483,7 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1066"/>
-        <source>Unsuported platform or operating system</source>
+        <source>Unsupported platform or operating system</source>
         <translation>지원되지 않는 플랫폼 또는 운영 체제</translation>
     </message>
     <message>
@@ -26198,57 +26391,57 @@ function parse(%1) { ... }
         <translation>%1에 연결됨 - 활성, %3 Hz에서 %2개 데이터셋.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="134"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="147"/>
         <source>Watch another Serial Studio instance's dashboard over the network. The view is read-only: nothing you do here reaches the remote device.</source>
         <translation>네트워크를 통해 다른 Serial Studio 인스턴스의 대시보드를 봅니다. 보기는 읽기 전용입니다: 여기서 수행하는 작업은 원격 장치에 전달되지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="148"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="164"/>
         <source>Recent</source>
         <translation>최근</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="171"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="189"/>
         <source>Host</source>
         <translation>호스트</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="181"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
         <source>Host name or IP address</source>
         <translation>호스트 이름 또는 IP 주소</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="185"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="205"/>
         <source>Port</source>
         <translation>포트</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="228"/>
         <source>Token</source>
         <translation>토큰</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="212"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="241"/>
         <source>Required only for connections from another machine</source>
         <translation>다른 장치에서 연결할 때만 필요</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="264"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="293"/>
         <source>The link is not encrypted. The token authorizes the connection but does not protect what travels over it, so use this on a trusted network or through a tunnel.</source>
         <translation>링크가 암호화되지 않았습니다. 토큰은 연결을 인증하지만 전송되는 데이터를 보호하지 않으므로, 신뢰할 수 있는 네트워크에서 사용하거나 터널을 통해 연결하십시오.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="282"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="313"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="291"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="321"/>
         <source>Detach</source>
         <translation>분리</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="301"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="331"/>
         <source>Attach</source>
         <translation>연결</translation>
     </message>
@@ -26256,288 +26449,288 @@ function parse(%1) { ... }
 <context>
     <name>ReportOptionsDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="30"/>
         <source>Generate PDF Report</source>
         <translation>PDF 보고서 생성</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="30"/>
         <source>Generate Report</source>
         <translation>보고서 생성</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="82"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
         <source>Solid</source>
         <translation>실선</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="83"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="85"/>
         <source>Dashed</source>
         <translation>파선</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="86"/>
         <source>Dotted</source>
         <translation>점선</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="106"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
         <source>A4 (210 × 297 mm)</source>
         <translation>A4 (210 × 297 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="107"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
         <source>A3 (297 × 420 mm)</source>
         <translation>A3 (297 × 420 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
         <source>A2 (420 × 594 mm)</source>
         <translation>A2 (420 × 594 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
         <source>A1 (594 × 841 mm)</source>
         <translation>A1 (594 × 841 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
         <source>A0 (841 × 1189 mm)</source>
         <translation>A0 (841 × 1189 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
         <source>A5 (148 × 210 mm)</source>
         <translation>A5 (148 × 210 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
         <source>A6 (105 × 148 mm)</source>
         <translation>A6 (105 × 148 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
         <source>B4 (250 × 353 mm)</source>
         <translation>B4 (250 × 353 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
         <source>B5 (176 × 250 mm)</source>
         <translation>B5 (176 × 250 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
         <source>Letter (8.5 × 11 in)</source>
         <translation>Letter (8.5 × 11 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
         <source>Legal (8.5 × 14 in)</source>
         <translation>Legal (8.5 × 14 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
         <source>Executive (7.25 × 10.5 in)</source>
         <translation>Executive (7.25 × 10.5 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="120"/>
         <source>Tabloid (11 × 17 in)</source>
         <translation>Tabloid (11 × 17 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="121"/>
         <source>Ledger (17 × 11 in)</source>
         <translation>Ledger (17 × 11 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="133"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
         <source>%1 — Session Report</source>
         <translation>%1 — 세션 보고서</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="324"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="137"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="326"/>
         <source>Session Report</source>
         <translation>세션 보고서</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="234"/>
         <source>Branding</source>
         <translation>브랜딩</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="238"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="240"/>
         <source>Page</source>
         <translation>페이지</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="244"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="246"/>
         <source>Sections</source>
         <translation>섹션</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="250"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="252"/>
         <source>Datasets</source>
         <translation>데이터셋</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="292"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="294"/>
         <source>Identity</source>
         <translation>식별 정보</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="306"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="308"/>
         <source>Company</source>
         <translation>회사</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="313"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="315"/>
         <source>e.g. Acme Test Systems</source>
         <translation>예: Acme Test Systems</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="317"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="319"/>
         <source>Document title</source>
         <translation>문서 제목</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="328"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="330"/>
         <source>Author</source>
         <translation>작성자</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="335"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="337"/>
         <source>Prepared by (optional)</source>
         <translation>작성자 (선택 사항)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="344"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="346"/>
         <source>Logo</source>
         <translation>로고</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="357"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="359"/>
         <source>File</source>
         <translation>파일</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="368"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
         <source>PNG, JPG or SVG (optional)</source>
         <translation>PNG, JPG 또는 SVG (선택 사항)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="372"/>
         <source>Browse…</source>
         <translation>찾아보기…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="373"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="375"/>
         <source>Clear</source>
         <translation>지우기</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="408"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="410"/>
         <source>Paper</source>
         <translation>용지</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="420"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="422"/>
         <source>Page size</source>
         <translation>페이지 크기</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="552"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="554"/>
         <source>Annotate min, max, and mean values on plots</source>
         <translation>플롯에 최소값, 최대값 및 평균값 주석 표시</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="583"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="585"/>
         <source>Include datasets</source>
         <translation>데이터셋 포함</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="597"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="599"/>
         <source>Expand All</source>
         <translation>모두 펼치기</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="606"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="608"/>
         <source>Collapse All</source>
         <translation>모두 접기</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="618"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="620"/>
         <source>Search datasets</source>
         <translation>데이터셋 검색</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="746"/>
-        <source>Loading datasets...</source>
-        <translation>데이터셋 로드 중...</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="747"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="749"/>
         <source>No datasets match your search.</source>
         <translation>검색 조건과 일치하는 데이터셋이 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="767"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="770"/>
         <source>Select at least one dataset to include.</source>
         <translation>포함할 데이터셋을 하나 이상 선택하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="787"/>
         <source>Export HTML</source>
         <translation>HTML 내보내기</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="532"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="534"/>
         <source>Cover page (logo, document title, test subtitle)</source>
         <translation>표지 (로고, 문서 제목, 테스트 부제목)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="537"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="539"/>
         <source>Test information (project, timestamps, classification and notes)</source>
         <translation>테스트 정보 (프로젝트, 타임스탬프, 분류 및 메모)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="542"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="544"/>
         <source>Measurement summary (min, max, mean, std. deviation per parameter)</source>
         <translation>측정 요약 (매개변수별 최소값, 최대값, 평균, 표준 편차)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="547"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="549"/>
         <source>Parameter trends (time-series chart per numeric parameter)</source>
         <translation>매개변수 추세 (숫자 매개변수별 시계열 차트)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="436"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="438"/>
         <source>Plot appearance</source>
         <translation>플롯 모양</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="450"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="452"/>
         <source>Line width</source>
         <translation>선 두께</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="482"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="484"/>
         <source>Line style</source>
         <translation>선 스타일</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="517"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="519"/>
         <source>Include</source>
         <translation>포함</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="776"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="748"/>
+        <source>Loading datasets…</source>
+        <translation>데이터세트 로드 중…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="778"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="787"/>
         <source>Export PDF</source>
         <translation>PDF 내보내기</translation>
     </message>
@@ -26583,17 +26776,37 @@ function parse(%1) { ... }
         <translation>로컬</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="172"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="142"/>
+        <source>Remove this repository</source>
+        <translation>이 저장소 제거</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="144"/>
+        <source>Remove this repository?</source>
+        <translation>이 저장소를 제거하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="145"/>
+        <source>Its extensions no longer appear in the list.</source>
+        <translation>해당 확장 프로그램이 더 이상 목록에 나타나지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="146"/>
+        <source>Remove Repository</source>
+        <translation>저장소 제거</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="179"/>
         <source>URL or local path…</source>
         <translation>URL 또는 로컬 경로…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="180"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="186"/>
         <source>Add</source>
         <translation>추가</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="203"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="208"/>
         <source>Browse…</source>
         <translation>찾아보기…</translation>
     </message>
@@ -26601,12 +26814,12 @@ function parse(%1) { ... }
 <context>
     <name>RuntimeReconfigure</name>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="40"/>
         <source>Connection Lost</source>
         <translation>연결 끊김</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="42"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
         <source>Device Unavailable</source>
         <translation>장치 사용 불가</translation>
     </message>
@@ -26621,48 +26834,48 @@ function parse(%1) { ... }
         <translation>Serial Studio가 장치에 연결할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="106"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="105"/>
         <source>Check the cable, power, and that no other application has taken over the device. You can try reconnecting, switch to a different device, or quit.</source>
         <translation>케이블, 전원을 확인하고 다른 애플리케이션이 장치를 점유하지 않았는지 확인하세요. 재연결을 시도하거나 다른 장치로 전환하거나 종료할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="109"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="108"/>
         <source>Make sure it's plugged in, powered on, and not already in use by another app. You can try again, pick a different device, or quit.</source>
         <translation>장치가 연결되어 있고 전원이 켜져 있으며 다른 앱에서 사용 중이 아닌지 확인하십시오. 다시 시도하거나 다른 장치를 선택하거나 종료할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="121"/>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="190"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="123"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="207"/>
         <source>Quit</source>
         <translation>종료</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="131"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="135"/>
         <source>Pick Different Device</source>
         <translation>다른 장치 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="167"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="176"/>
         <source>Connection: %1</source>
         <translation>연결: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="147"/>
         <source>Try Again</source>
         <translation>다시 시도</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="147"/>
         <source>Reconnect</source>
         <translation>재연결</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="158"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="165"/>
         <source>Pick the correct device, then press Connect.</source>
         <translation>올바른 장치를 선택한 후 연결을 누르세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="200"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="220"/>
         <source>Connect</source>
         <translation>연결</translation>
     </message>
@@ -26670,7 +26883,7 @@ function parse(%1) { ... }
 <context>
     <name>S7</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="50"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="49"/>
         <source>Host</source>
         <translation>호스트</translation>
     </message>
@@ -26680,7 +26893,7 @@ function parse(%1) { ... }
         <translation>IP 주소</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="75"/>
         <source>Rack</source>
         <translation>랙</translation>
     </message>
@@ -26690,7 +26903,7 @@ function parse(%1) { ... }
         <translation>0-7</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="100"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="99"/>
         <source>Slot</source>
         <translation>슬롯</translation>
     </message>
@@ -26738,89 +26951,89 @@ function parse(%1) { ... }
         <translation>Siemens S7 변수</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="66"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="55"/>
         <source>Address absolute memory directly: DB5.DBD20:REAL, DB1.DBX0.3, MW10:INT, IB0, QW4.</source>
         <translation>절대 메모리 직접 주소 지정: DB5.DBD20:REAL, DB1.DBX0.3, MW10:INT, IB0, QW4.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="74"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="63"/>
         <source>Add New Variable</source>
         <translation>새 변수 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="98"/>
-        <source>Name:</source>
-        <translation>이름:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="108"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="97"/>
         <source>Channel name</source>
         <translation>채널 이름</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="113"/>
-        <source>Address:</source>
-        <translation>주소:</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="86"/>
+        <source>Name</source>
+        <translation>이름</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="127"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="102"/>
+        <source>Address</source>
+        <translation>주소</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="116"/>
         <source>DB5.DBD20:REAL</source>
         <translation>DB5.DBD20:REAL</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="133"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="122"/>
         <source>Add Variable</source>
         <translation>변수 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="157"/>
         <source>Configured Variables</source>
         <translation>구성된 변수</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="202"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="191"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="210"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="199"/>
         <source>Variable</source>
         <translation>변수</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="217"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="206"/>
         <source>Action</source>
         <translation>액션</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="266"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="255"/>
         <source>Remove</source>
         <translation>제거</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="280"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="269"/>
         <source>No variables configured.
 Add absolute addresses above to poll the controller.</source>
         <translation>구성된 변수가 없습니다.
 컨트롤러를 폴링하려면 위에 절대 주소를 추가하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="298"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="288"/>
         <source>Total variables: %1</source>
         <translation>총 변수: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="304"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="294"/>
         <source>Generate Project</source>
         <translation>프로젝트 생성</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="312"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="302"/>
         <source>Clear All</source>
         <translation>모두 지우기</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="321"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="311"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -26941,167 +27154,182 @@ Add absolute addresses above to poll the controller.</source>
         <translation>%2초 동안 %1개 샘플, %3개 데이터셋</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="283"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="324"/>
         <source>Select a session to view details.</source>
         <translation>세부 정보를 보려면 세션을 선택하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="370"/>
-        <source>Project:</source>
-        <translation>프로젝트:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="383"/>
-        <source>Started:</source>
-        <translation>시작:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="396"/>
-        <source>Ended:</source>
-        <translation>종료:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="402"/>
-        <source>(in progress)</source>
-        <translation>(진행 중)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="438"/>
-        <source>Data lost:</source>
-        <translation>데이터 손실:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="502"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="548"/>
         <source>Marks</source>
         <translation>마크</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="510"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="553"/>
         <source>Marks from Data…</source>
         <translation>데이터에서 마크…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="523"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="566"/>
         <source>No marks. Use the Mark command while a session is being recorded.</source>
         <translation>마크 없음. 세션을 기록하는 동안 마크 명령을 사용하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="612"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="656"/>
         <source>Name</source>
         <translation>이름</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="624"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="668"/>
         <source>Note</source>
         <translation>노트</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="633"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="679"/>
         <source>Replay from this mark</source>
         <translation>이 마크에서 재생</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="641"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="689"/>
         <source>Rename or annotate</source>
         <translation>이름 변경 또는 주석 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="656"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="706"/>
         <source>Delete this mark</source>
         <translation>이 마크 삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="665"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="710"/>
+        <source>Delete this mark?</source>
+        <translation>이 마크를 삭제하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="711"/>
+        <source>The mark is removed from the session.</source>
+        <translation>마크가 세션에서 제거됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="712"/>
+        <source>Delete Mark</source>
+        <translation>마크 삭제</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="722"/>
         <source>Save</source>
         <translation>저장</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="675"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="734"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="817"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="791"/>
+        <source>Remove this tag</source>
+        <translation>이 태그를 제거합니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="874"/>
         <source>Shows how the project open in the editor would decode this recording, and where its values differ from the recorded ones. Nothing is saved to the recording.</source>
         <translation>편집기에서 열린 프로젝트가 이 녹화를 어떻게 디코딩하는지, 그리고 그 값이 녹화된 값과 어떻게 다른지 보여줍니다. 녹화에는 아무것도 저장되지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="458"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="514"/>
         <source>Notes</source>
         <translation>메모</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="473"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="421"/>
+        <source>%1  ·  Session %2</source>
+        <translation>%1  ·  세션 %2</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="445"/>
+        <source>Data lost while recording: %1.</source>
+        <translation>기록 중 데이터 손실: %1.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="483"/>
+        <source>Started</source>
+        <translation>시작됨</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="488"/>
+        <source>Ended</source>
+        <translation>종료됨</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="489"/>
+        <source>In progress</source>
+        <translation>진행 중</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="493"/>
+        <source>Size</source>
+        <translation>크기</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="526"/>
         <source>Add session notes…</source>
         <translation>세션 메모 추가…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="474"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="527"/>
         <source>Notes are read-only for completed sessions.</source>
         <translation>완료된 세션의 메모는 읽기 전용입니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="752"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="811"/>
         <source>New tag…</source>
         <translation>새 태그…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="839"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="896"/>
         <source>Candidate: %1 (%2)</source>
         <translation>후보: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="840"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="897"/>
         <source>untitled</source>
         <translation>제목 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="851"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="908"/>
         <source>Archived-configuration reproduction status: %1</source>
         <translation>보관된 구성 재현 상태: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="905"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="962"/>
         <source>%1: only in the current project</source>
         <translation>%1: 현재 프로젝트에만 존재</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="908"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="965"/>
         <source>%1: only in the recorded project</source>
         <translation>%1: 기록된 프로젝트에만 존재</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="910"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="967"/>
         <source>%1: %2 of %3 values changed, %4 missing, %5 extra</source>
         <translation>%1: %3개 값 중 %2개 변경됨, %4개 누락, %5개 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="926"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="983"/>
         <source>…and %1 more datasets are affected.</source>
         <translation>…그 외 %1개 데이터셋이 영향을 받았습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="688"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="747"/>
         <source>Tags</source>
         <translation>태그</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="409"/>
-        <source>Size:</source>
-        <translation>크기:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="423"/>
-        <source>Stream data:</source>
-        <translation>스트림 데이터:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="759"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="818"/>
         <source>Add</source>
         <translation>추가</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="777"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="836"/>
         <source>Project Comparison</source>
         <translation>프로젝트 비교</translation>
     </message>
@@ -27109,117 +27337,112 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SessionExplorer</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="39"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
         <source>Session Explorer</source>
         <translation>세션 탐색기</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="41"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="44"/>
         <source>Session %1 and Session %2</source>
         <translation>세션 %1 및 세션 %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="45"/>
         <source>Session %1</source>
         <translation>세션 %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="243"/>
-        <source>Run Started %1</source>
-        <translation>실행 시작 %1</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="261"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="577"/>
         <source>Whole Run</source>
         <translation>전체 실행</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="270"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
         <source>Cursors</source>
         <translation>커서</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="277"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
         <source>Zoom to Cursors</source>
         <translation>커서로 확대/축소</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="606"/>
         <source>Compare With…</source>
         <translation>비교…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="296"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="612"/>
         <source>Difference</source>
         <translation>차이</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="317"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="633"/>
         <source>Scroll to zoom, Shift+scroll to pan</source>
         <translation>스크롤하여 확대, Shift+스크롤로 이동</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="334"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="256"/>
         <source>Other session shifted by %1 s. Drag here to move it.</source>
         <translation>다른 세션이 %1초만큼 이동됨. 여기로 드래그하여 이동하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="368"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
         <source>Time from start (s)</source>
         <translation>시작부터의 시간(초)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="519"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="441"/>
         <source>Choose a dataset in the list to draw it.</source>
         <translation>목록에서 데이터셋을 선택하여 그립니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="581"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="503"/>
         <source>Between cursors: %1 s</source>
         <translation>커서 사이: %1초</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="583"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="505"/>
         <source>Click the plot to place a cursor</source>
         <translation>플롯을 클릭하여 커서 배치</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="508"/>
         <source>At A</source>
         <translation>A에서</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="587"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="509"/>
         <source>At B</source>
         <translation>B에서</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="588"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="510"/>
         <source>B - A</source>
         <translation>B - A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="589"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="511"/>
         <source>Minimum</source>
         <translation>최소값</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="590"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="512"/>
         <source>Maximum</source>
         <translation>최대값</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="591"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="513"/>
         <source>Mean</source>
         <translation>평균</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="592"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="514"/>
         <source>Samples</source>
         <translation>샘플</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="515"/>
         <source>Mean - other</source>
         <translation>평균 - 다른 것</translation>
     </message>
@@ -27227,24 +27450,24 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SessionExplorerTraces</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="75"/>
-        <source>Check a dataset to draw it, up to 16 at once. Click a drawn dataset's name to put its scale on the value axis.</source>
-        <translation>데이터셋을 선택하여 그리기(최대 16개). 그려진 데이터셋의 이름을 클릭하면 값 축에 스케일이 표시됩니다.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="116"/>
         <source>Ungrouped</source>
         <translation>그룹화되지 않음</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="162"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="169"/>
         <source>Own axis</source>
         <translation>자체 축</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="177"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="185"/>
         <source>%1 of %2 shown</source>
         <translation>%1/%2개 표시됨</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="187"/>
+        <source>%1  ·  started %2</source>
+        <translation>%1  ·  시작됨 %2</translation>
     </message>
 </context>
 <context>
@@ -27275,32 +27498,22 @@ Add absolute addresses above to poll the controller.</source>
         <translation>%1 GB</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="93"/>
-        <source>Search</source>
-        <translation>검색</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="226"/>
+        <source>%1 sessions  ·  %2</source>
+        <translation>%1개 세션  ·  %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="113"/>
-        <source>Date</source>
-        <translation>날짜</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="114"/>
-        <source>Size</source>
-        <translation>크기</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="115"/>
-        <source>Tags</source>
-        <translation>태그</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="218"/>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="210"/>
         <source>No sessions found.</source>
         <translation>세션을 찾을 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="219"/>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="102"/>
+        <source>Search…</source>
+        <translation>검색…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="211"/>
         <source>No session file open.</source>
         <translation>열린 세션 파일이 없습니다.</translation>
     </message>
@@ -28031,140 +28244,155 @@ Add absolute addresses above to poll the controller.</source>
         <translation>환경설정</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="67"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="146"/>
         <source>General</source>
         <translation>일반</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="194"/>
         <source>Export</source>
         <translation>내보내기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="123"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="201"/>
         <source>Sounds</source>
         <translation>사운드</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="107"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="186"/>
         <source>Console</source>
         <translation>콘솔</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="99"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="178"/>
         <source>Taskbar</source>
         <translation>작업 표시줄</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="154"/>
         <source>Startup</source>
         <translation>시작</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="91"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="169"/>
         <source>Layout</source>
         <translation>레이아웃</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="83"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="162"/>
         <source>Plotting</source>
         <translation>플로팅</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="132"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="210"/>
         <source>Notifications</source>
         <translation>알림</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="208"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="220"/>
+        <source>Licensing</source>
+        <translation>라이선스</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="327"/>
         <source>Reset</source>
         <translation>재설정</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="271"/>
-        <source>Close</source>
-        <translation>닫기</translation>
+        <location filename="../../qml/Dialogs/Settings.qml" line="332"/>
+        <source>Reset all preferences?</source>
+        <translation>모든 기본 설정을 재설정하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="281"/>
-        <source>Apply</source>
-        <translation>적용</translation>
+        <location filename="../../qml/Dialogs/Settings.qml" line="333"/>
+        <source>Every setting returns to its default. Your license is not affected.</source>
+        <translation>모든 설정이 기본값으로 돌아갑니다. 라이선스는 영향을 받지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="334"/>
+        <source>Reset Preferences</source>
+        <translation>기본 설정 재설정</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="394"/>
+        <source>Close</source>
+        <translation>닫기</translation>
     </message>
 </context>
 <context>
     <name>SettingsConsolePage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="50"/>
         <source>Display</source>
         <translation>디스플레이</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="61"/>
         <source>Display Mode</source>
         <translation>디스플레이 모드</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="97"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="85"/>
         <source>Font Family</source>
         <translation>글꼴 패밀리</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="121"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="109"/>
         <source>Font Size</source>
         <translation>글꼴 크기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="147"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="135"/>
         <source>Scrollback Lines</source>
         <translation>스크롤백 라인 수</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="174"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="162"/>
         <source>Show Timestamps</source>
         <translation>타임스탬프 표시</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="204"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="194"/>
         <source>Data Transmission</source>
         <translation>데이터 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="219"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="204"/>
         <source>Line Ending</source>
         <translation>줄 끝</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="243"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="228"/>
         <source>Input Mode</source>
         <translation>입력 모드</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="267"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="252"/>
         <source>Text Encoding</source>
         <translation>텍스트 인코딩</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="291"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="276"/>
         <source>Checksum</source>
         <translation>체크섬</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="315"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="300"/>
         <source>Echo Sent Data</source>
         <translation>전송 데이터 에코</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="345"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="332"/>
         <source>Escape Codes</source>
         <translation>이스케이프 코드</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="360"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="342"/>
         <source>VT100 Emulation</source>
         <translation>VT100 에뮬레이션</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="388"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="370"/>
         <source>ANSI Colors</source>
         <translation>ANSI 색상</translation>
     </message>
@@ -28172,27 +28400,27 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsExportPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="57"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="45"/>
         <source>CSV Export</source>
         <translation>CSV 내보내기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="72"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="55"/>
         <source>Row Interval (ms)</source>
         <translation>행 간격 (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="136"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="117"/>
         <source>Set to 0 to write a row for every frame received. Any other value writes one row with every channel at that interval, which keeps files small for fast or multi-device projects.</source>
         <translation>수신된 모든 프레임에 대해 행을 기록하려면 0으로 설정합니다. 다른 값은 해당 간격으로 모든 채널의 행을 하나씩 기록하여 빠른 속도 또는 다중 장치 프로젝트의 파일 크기를 줄입니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="149"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="129"/>
         <source>Video Export</source>
         <translation>비디오 내보내기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="167"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="138"/>
         <source>Save Videos by Default</source>
         <translation>기본적으로 비디오 저장</translation>
     </message>
@@ -28200,92 +28428,102 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsGeneralPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="51"/>
         <source>Appearance</source>
         <translation>모양</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="61"/>
         <source>Language</source>
         <translation>언어</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="91"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="79"/>
         <source>Theme</source>
         <translation>테마</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="119"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="110"/>
         <source>Get Themes…</source>
         <translation>테마 가져오기…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="126"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="118"/>
         <source>Icon Pack</source>
         <translation>아이콘 팩</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="149"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="142"/>
         <source>Widget Toolbar Icons</source>
         <translation>위젯 도구 모음 아이콘</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="178"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="170"/>
         <source>Window</source>
         <translation>창</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="197"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="183"/>
         <source>Custom Window Decorations</source>
         <translation>사용자 정의 창 장식</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="222"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="206"/>
         <source>Window decoration changes apply after restarting %1.</source>
         <translation>창 장식 변경 사항은 %1 재시작 후 적용됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="231"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="215"/>
         <source>Files</source>
         <translation>파일</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="247"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="225"/>
         <source>Workspace Folder</source>
         <translation>작업 공간 폴더</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="282"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="246"/>
+        <source>Choose the workspace folder</source>
+        <translation>작업 공간 폴더 선택</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="264"/>
         <source>API &amp; Plugins</source>
         <translation>API 및 플러그인</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="298"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="275"/>
         <source>Enable API Server</source>
         <translation>API 서버 활성화</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="325"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="303"/>
         <source>API Server Port</source>
         <translation>API 서버 포트</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="352"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="336"/>
         <source>Allow External API Connections</source>
         <translation>외부 API 연결 허용</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="379"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="364"/>
         <source>API Access Token</source>
         <translation>API 액세스 토큰</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="413"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="384"/>
+        <source>Generate a new token</source>
+        <translation>새 토큰 생성</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="402"/>
         <source>Export Protobuf File</source>
         <translation>Protobuf 파일 내보내기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="417"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="406"/>
         <source>Export…</source>
         <translation>내보내기…</translation>
     </message>
@@ -28293,77 +28531,77 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsLayoutPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="51"/>
         <source>Dashboard Font</source>
         <translation>대시보드 글꼴</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="61"/>
         <source>Font Family</source>
         <translation>글꼴 패밀리</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="97"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="85"/>
         <source>Font Size</source>
         <translation>글꼴 크기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Small</source>
         <translation>작게</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Normal</source>
         <translation>보통</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Large</source>
         <translation>크게</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Extra Large</source>
         <translation>매우 크게</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Custom</source>
         <translation>사용자 지정</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="172"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="162"/>
         <source>Layout</source>
         <translation>레이아웃</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="187"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="173"/>
         <source>Layout Margin</source>
         <translation>레이아웃 여백</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="214"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="200"/>
         <source>Layout Spacing</source>
         <translation>레이아웃 간격</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="241"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="227"/>
         <source>Show Actions Panel</source>
         <translation>작업 패널 표시</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="259"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="245"/>
         <source>Auto-Hide Toolbar</source>
         <translation>도구 모음 자동 숨기기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="285"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="271"/>
         <source>Show Menu Bar</source>
         <translation>메뉴 바 표시</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="311"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="297"/>
         <source>Show Alignment Guides</source>
         <translation>정렬 안내선 표시</translation>
     </message>
@@ -28371,32 +28609,32 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsNotificationsPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="60"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="44"/>
         <source>Delivery</source>
         <translation>전달</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="54"/>
         <source>System Notifications</source>
         <translation>시스템 알림</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="98"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="75"/>
         <source>Show Warning/Critical events as OS desktop notifications when Serial Studio is not the foreground window.</source>
         <translation>Serial Studio가 포그라운드 창이 아닐 때 경고/치명적 이벤트를 OS 데스크톱 알림으로 표시합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="108"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="83"/>
         <source>Application Logs</source>
         <translation>애플리케이션 로그</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="123"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="93"/>
         <source>Route Warnings to Notifications</source>
         <translation>경고를 알림으로 라우팅</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="146"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="114"/>
         <source>Off by default, because Serial Studio logs many minor warnings that would bury real alarms. Critical messages are always sent to notifications.</source>
         <translation>기본적으로 비활성화 — Serial Studio는 많은 경미한 경고를 기록하므로 이를 활성화하면 실제 알람이 묻힐 수 있습니다. 중요 메시지는 항상 알림으로 전송됩니다.</translation>
     </message>
@@ -28404,37 +28642,37 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsPlottingPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="43"/>
         <source>Data Plotting</source>
         <translation>데이터 플로팅</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="52"/>
         <source>Time Range</source>
         <translation>시간 범위</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="127"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="106"/>
         <source>Point Count</source>
         <translation>포인트 수</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="154"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="133"/>
         <source>UI Refresh Rate (Hz)</source>
         <translation>UI 새로고침 레이트 (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="185"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="162"/>
         <source>Quick Plot</source>
         <translation>빠른 플롯</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="200"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="171"/>
         <source>Ask Devices for Their Dashboard</source>
         <translation>장치에 대시보드 요청</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="223"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="192"/>
         <source>On connect in Quick Plot, sends one request line so a device that uses the Serial Studio library answers with its dashboard declaration.</source>
         <translation>Quick Plot에서 연결 시 요청 줄 하나를 전송하여 Serial Studio 라이브러리를 사용하는 장치가 대시보드 선언으로 응답하도록 합니다.</translation>
     </message>
@@ -28547,92 +28785,92 @@ Add absolute addresses above to poll the controller.</source>
         <translation>번들 사운드 사용</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="235"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="204"/>
         <source>Output</source>
         <translation>출력</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="239"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="214"/>
         <source>Enable Sounds</source>
         <translation>사운드 활성화</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="273"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="234"/>
         <source>Volume</source>
         <translation>볼륨</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="288"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="253"/>
         <source>Output Device</source>
         <translation>출력 장치</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="306"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="275"/>
         <source>The selected device is not available; sounds play on the system default.</source>
         <translation>선택한 장치를 사용할 수 없습니다. 시스템 기본 장치에서 사운드가 재생됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="309"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="284"/>
         <source>Alarms</source>
         <translation>알람</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="313"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="296"/>
         <source>Sequence (ISA-18.1)</source>
         <translation>시퀀스(ISA-18.1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="319"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="302"/>
         <source>A-4 - Automatic reset, no lock-in</source>
         <translation>A-4 - 자동 재설정, 잠금 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="320"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="303"/>
         <source>A - Automatic reset, lock-in until acknowledged</source>
         <translation>A - 자동 재설정, 확인 시까지 잠금</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="321"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="304"/>
         <source>M-4 - Manual reset, no lock-in</source>
         <translation>M-4 - 수동 재설정, 잠금 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="322"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="305"/>
         <source>M - Manual reset, lock-in until acknowledged</source>
         <translation>M - 수동 재설정, 확인할 때까지 잠금</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="323"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="306"/>
         <source>R-4 - Ringback, no lock-in</source>
         <translation>R-4 - 링백, 잠금 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="324"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="307"/>
         <source>R - Ringback, lock-in until acknowledged</source>
         <translation>R - 링백, 확인할 때까지 잠금</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="338"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="321"/>
         <source>Warning Repeat (ms)</source>
         <translation>경고 반복(ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="353"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="336"/>
         <source>Caution Repeat (ms)</source>
         <translation>주의 반복(ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="367"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="356"/>
         <source>Events</source>
         <translation>이벤트</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="399"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="396"/>
         <source>Test</source>
         <translation>테스트</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="409"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="405"/>
         <source>Reset to Bundled Sounds</source>
         <translation>번들 사운드로 재설정</translation>
     </message>
@@ -28640,82 +28878,82 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsStartupPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="62"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="54"/>
         <source>Graphics</source>
         <translation>그래픽</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="80"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="64"/>
         <source>Rendering Backend</source>
         <translation>렌더링 백엔드</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="100"/>
         <source>Display Scaling</source>
         <translation>디스플레이 배율</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="150"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="135"/>
         <source>Custom Scale (%)</source>
         <translation>사용자 지정 배율 (%)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="184"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="170"/>
         <source>HDR Output</source>
         <translation>HDR 출력</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="218"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="205"/>
         <source>System</source>
         <translation>시스템</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="233"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="215"/>
         <source>SIMD Instruction Set</source>
         <translation>SIMD 명령어 세트</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="265"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="248"/>
         <source>Reduce Motion</source>
         <translation>모션 줄이기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="291"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="274"/>
         <source>Apply Performance Hints</source>
         <translation>성능 힌트 적용</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="316"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="299"/>
         <source>Keep Display Awake</source>
         <translation>디스플레이 켜짐 유지</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="347"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="328"/>
         <source>Runs Serial Studio at a higher priority and keeps the system from slowing it down to save power. Takes effect the next time Serial Studio starts.</source>
         <translation>Serial Studio를 더 높은 우선순위로 실행하고 전력 절약을 위해 시스템이 속도를 낮추지 않도록 합니다. 다음 Serial Studio 시작 시 적용됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="357"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="340"/>
         <source>Updates &amp; News</source>
         <translation>업데이트 및 소식</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="373"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="351"/>
         <source>Automatically Check for Updates</source>
         <translation>자동으로 업데이트 확인</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="398"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="376"/>
         <source>Check for Extension Updates</source>
         <translation>확장 업데이트 확인</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="424"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="402"/>
         <source>Install Extension Updates Automatically</source>
         <translation>확장 업데이트 자동 설치</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="456"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="432"/>
         <source>Installed extensions and themes are checked when Serial Studio starts, together with application updates. Serial Studio asks before installing them unless automatic installation is enabled.</source>
         <translation>설치된 확장 및 테마는 Serial Studio 시작 시 애플리케이션 업데이트와 함께 확인됩니다. 자동 설치가 활성화되지 않은 경우 Serial Studio는 설치 전에 확인을 요청합니다.</translation>
     </message>
@@ -28723,77 +28961,77 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SettingsTaskbarPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="54"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="45"/>
         <source>Behavior</source>
         <translation>동작</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="55"/>
         <source>Always Show Taskbar Buttons</source>
         <translation>작업 표시줄 버튼 항상 표시</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="101"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="81"/>
         <source>Show Search Field</source>
         <translation>검색 필드 표시</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="127"/>
-        <source>Auto-hide Taskbar</source>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="107"/>
+        <source>Auto-Hide Taskbar</source>
         <translation>작업 표시줄 자동 숨기기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="156"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="136"/>
         <source>Hide Delay (ms)</source>
         <translation>숨기기 지연 시간 (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="191"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="171"/>
         <source>Pinned Buttons</source>
         <translation>고정된 버튼</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="209"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="182"/>
         <source>Drag a pinned button on the taskbar to reorder it.</source>
         <translation>작업 표시줄에서 고정된 버튼을 드래그하여 순서를 변경합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="230"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="203"/>
         <source>Settings</source>
         <translation>설정</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="231"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="204"/>
         <source>Console</source>
         <translation>콘솔</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="232"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="205"/>
         <source>Notifications</source>
         <translation>알림</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="233"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="206"/>
         <source>Clock</source>
         <translation>시계</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="234"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="207"/>
         <source>Stopwatch</source>
         <translation>스톱워치</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="235"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="208"/>
         <source>Pause / Resume</source>
         <translation>일시정지 / 재개</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="236"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="209"/>
         <source>File Transmission</source>
         <translation>파일 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="237"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="210"/>
         <source>AI Assistant</source>
         <translation>AI 어시스턴트</translation>
     </message>
@@ -28801,112 +29039,121 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Setup</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="34"/>
-        <source>Device Setup</source>
-        <translation>장치 설정</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="94"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="198"/>
         <source>Operation Mode</source>
         <translation>작동 모드</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="108"/>
-        <source>Console Only (No Parsing)</source>
-        <translation>콘솔 전용 (파싱 없음)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="110"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="272"/>
         <source>Shows incoming data as text or hex. Nothing is parsed or plotted.</source>
         <translation>들어오는 데이터를 텍스트 또는 16진수로 표시합니다. 파싱되거나 플롯되지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="122"/>
-        <source>Quick Plot (Auto-Detected Format)</source>
-        <translation>빠른 플롯 (자동 감지 형식)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="125"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="282"/>
         <source>Plots every line the device sends. Values separated by commas, tabs, or spaces, name and value pairs, units, and one-line JSON are detected automatically.</source>
         <translation>장치가 전송하는 모든 줄을 플롯합니다. 쉼표, 탭 또는 공백으로 구분된 값, name:value 쌍, 단위 및 한 줄 JSON이 자동으로 감지됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="145"/>
-        <source>Parse via Project File</source>
-        <translation>프로젝트 파일을 통한 파싱</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="148"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="294"/>
         <source>Builds the dashboard from a project made in the Project Editor.</source>
         <translation>프로젝트 편집기에서 만든 프로젝트로부터 대시보드를 구성합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="167"/>
-        <source>Change Project File (%1)</source>
-        <translation>프로젝트 파일 변경 (%1)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="168"/>
-        <source>Select Project File</source>
-        <translation>프로젝트 파일 선택</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="179"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="326"/>
         <source>Use Device Dashboard</source>
         <translation>기기 대시보드 사용</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="188"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="335"/>
         <source>Keep Project</source>
         <translation>프로젝트 유지</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="206"/>
-        <source>Data Export</source>
-        <translation>데이터 내보내기</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="232"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="354"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="362"/>
         <source>CSV Spreadsheet</source>
         <translation>CSV 스프레드시트</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="254"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="375"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="380"/>
         <source>Historian Database</source>
         <translation>히스토리안 데이터베이스</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="340"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="464"/>
         <source>Connection: %1</source>
         <translation>연결: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="435"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="559"/>
         <source>Each device has its own connection settings. Configure them in the Project Editor under Devices.</source>
         <translation>각 장치는 고유한 연결 설정을 가집니다. 프로젝트 편집기의 장치 탭에서 구성하십시오.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="275"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="396"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="402"/>
         <source>MDF4 Recording</source>
         <translation>MDF4 기록</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="293"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="34"/>
+        <source>Setup</source>
+        <translation>설정</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="268"/>
+        <source>Console</source>
+        <translation>콘솔</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="278"/>
+        <source>Quick Plot</source>
+        <translation>빠른 플롯</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="290"/>
+        <source>Project</source>
+        <translation>프로젝트</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="311"/>
+        <source>Change Project File</source>
+        <translation>프로젝트 파일 변경</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="316"/>
+        <source>Select Project File…</source>
+        <translation>프로젝트 파일 선택…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="347"/>
+        <source>Record</source>
+        <translation>기록</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="414"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="419"/>
         <source>Console Log</source>
         <translation>콘솔 로그</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="409"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="432"/>
+        <source>Device</source>
+        <translation>장치</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="533"/>
         <source>Multi-Device Project</source>
         <translation>다중 장치 프로젝트</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="422"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="546"/>
         <source>This project streams data from %1 independent devices.</source>
         <translation>이 프로젝트는 %1개의 독립 장치에서 데이터를 스트리밍합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="456"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="580"/>
         <source>Open Project Editor</source>
         <translation>프로젝트 편집기 열기</translation>
     </message>
@@ -28914,145 +29161,170 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>ShortcutGenerator</name>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="250"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="256"/>
         <source>Choose an Icon</source>
         <translation>아이콘 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="25"/>
-        <source>New Deployment</source>
-        <translation>새 배포</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="61"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="67"/>
         <source>%1 B</source>
         <translation>%1 B</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="64"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="70"/>
         <source>%1 KB</source>
         <translation>%1 KB</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="66"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="72"/>
         <source>%1 MB</source>
         <translation>%1 MB</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="178"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="184"/>
         <source>Save Deployment Package</source>
         <translation>배포 패키지 저장</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="182"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="188"/>
         <source>Serial Studio Deployment Package (*.ssdeploy)</source>
         <translation>Serial Studio 배포 패키지 (*.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="195"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="266"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="201"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="272"/>
         <source>Save Deployment</source>
         <translation>배포 저장</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="213"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="219"/>
         <source>Add Files</source>
         <translation>파일 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="216"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="222"/>
         <source>Images (*.png *.jpg *.jpeg *.bmp *.gif *.svg *.webp)</source>
         <translation>이미지 (*.png *.jpg *.jpeg *.bmp *.gif *.svg *.webp)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="217"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="223"/>
         <source>All files (*)</source>
         <translation>모든 파일 (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="228"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="234"/>
         <source>Add Resource Files</source>
         <translation>리소스 파일 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="239"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="245"/>
         <source>Add Resource Folder</source>
         <translation>리소스 폴더 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="353"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="434"/>
         <source>General</source>
         <translation>일반</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="359"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="442"/>
         <source>Taskbar</source>
         <translation>작업 표시줄</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="365"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="449"/>
         <source>Logging</source>
         <translation>로깅</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="371"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="457"/>
         <source>Contents</source>
         <translation>내용</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="430"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="500"/>
         <source>Output</source>
         <translation>출력</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="445"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="510"/>
         <source>Format</source>
         <translation>포맷</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="454"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="519"/>
         <source>Deployment package (.ssdeploy)</source>
         <translation>배포 패키지 (.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="455"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="520"/>
         <source>Shortcut to the project file</source>
         <translation>프로젝트 파일로의 바로가기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="492"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="550"/>
+        <source>Choose another project</source>
+        <translation>다른 프로젝트 선택</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="558"/>
         <source>Desktop Shortcut</source>
         <translation>바탕화면 바로가기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="512"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="573"/>
         <source>Identity</source>
         <translation>식별 정보</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="527"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="582"/>
         <source>Name</source>
         <translation>이름</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="539"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="595"/>
         <source>Icon</source>
         <translation>아이콘</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="575"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="631"/>
         <source>Click to choose an icon</source>
         <translation>아이콘을 선택하려면 클릭</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="677"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="682"/>
+        <source>Full Screen</source>
+        <translation>전체 화면</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="723"/>
         <source>Opens straight to the live dashboard, with no toolbar, no setup pane, and no way to view or export the project. Serial Studio quits when the device disconnects.</source>
         <translation>도구 모음, 설정 창, 프로젝트 보기 또는 내보내기 옵션 없이 라이브 대시보드로 바로 열립니다. 기기 연결이 끊어지면 Serial Studio가 종료됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="680"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="726"/>
         <source>Opens the project straight to the live dashboard, with no toolbar or setup pane. Serial Studio quits when the device disconnects.</source>
         <translation>프로젝트를 도구 모음이나 설정 창 없이 라이브 대시보드로 바로 엽니다. 기기 연결이 끊어지면 Serial Studio가 종료됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="773"/>
+        <source>Auto-Hide</source>
+        <translation>자동 숨기기</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="951"/>
+        <source>CSV Spreadsheet</source>
+        <translation>CSV 스프레드시트</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="962"/>
+        <source>MDF4 Recording</source>
+        <translation>MDF4 기록</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="973"/>
+        <source>Historian Database</source>
+        <translation>히스토리안 데이터베이스</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1050"/>
@@ -29065,260 +29337,240 @@ Add absolute addresses above to poll the controller.</source>
         <translation>합계 %1개</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1093"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1204"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1092"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1202"/>
         <source>Remove</source>
         <translation>제거</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1114"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1113"/>
         <source>Add images a Canvas script loads at run time.</source>
         <translation>Canvas 스크립트가 런타임에 로드하는 이미지를 추가합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1118"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1230"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1117"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1228"/>
         <source>Add Files…</source>
         <translation>파일 추가…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1135"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1134"/>
         <source>Helper Programs</source>
         <translation>도우미 프로그램</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1195"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1194"/>
         <source>%1 files, %2</source>
         <translation>%1개 파일, %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1225"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1223"/>
         <source>Add the files and folders the programs need. They must be inside the project's folder.</source>
         <translation>프로그램에 필요한 파일과 폴더를 추가하십시오. 프로젝트의 폴더 내에 있어야 합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1238"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1236"/>
         <source>Add Folder…</source>
         <translation>폴더 추가…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1251"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1249"/>
         <source>Missing Files</source>
         <translation>누락된 파일</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1288"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1286"/>
         <source>Export is blocked until these files exist.</source>
         <translation>이 파일들이 존재할 때까지 내보내기가 차단됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1296"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1294"/>
         <source>External Dependencies</source>
         <translation>외부 종속성</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1333"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1331"/>
         <source>The target machine must provide these.</source>
         <translation>대상 머신이 이들을 제공해야 합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1342"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1340"/>
         <source>Credentials and Private Keys</source>
         <translation>자격 증명 및 개인 키</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1373"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1371"/>
         <source>Packages are encoded, not encrypted. Anyone with the file can recover the items you include.</source>
         <translation>패키지는 인코딩되어 있으며 암호화되지 않습니다. 파일을 가진 누구나 포함된 항목을 복구할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1407"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1411"/>
         <source>Saved %1</source>
         <translation>%1 저장됨</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1417"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1421"/>
         <source>Open Package</source>
         <translation>패키지 열기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="534"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="590"/>
         <source>Deployment Name</source>
         <translation>배포 이름</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="616"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="27"/>
+        <source>Deploy Operator App</source>
+        <translation>운영자 앱 배포</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="661"/>
         <source>Theme</source>
         <translation>테마</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="624"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="670"/>
         <source>Same as Serial Studio</source>
         <translation>Serial Studio와 동일</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="647"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="693"/>
         <source>Actions Panel</source>
         <translation>작업 패널</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="659"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="889"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="705"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="902"/>
         <source>File Transmission</source>
         <translation>파일 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="724"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="756"/>
         <source>Visibility</source>
         <translation>표시 여부</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="739"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="765"/>
         <source>Mode</source>
         <translation>모드</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="746"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="772"/>
         <source>Always shown</source>
         <translation>항상 표시</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="747"/>
-        <source>Auto-hide</source>
-        <translation>자동 숨기기</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="748"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="774"/>
         <source>Hidden</source>
         <translation>숨김</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="756"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="782"/>
         <source>Search Bar</source>
         <translation>검색 바</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="778"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="804"/>
         <source>Hiding the taskbar removes window minimize/maximize/close buttons and forces auto-layout, so the dashboard always fills the available area.</source>
         <translation>작업 표시줄을 숨기면 창 최소화/최대화/닫기 버튼이 제거되고 자동 레이아웃이 강제 적용되어 대시보드가 항상 사용 가능한 영역을 채웁니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="782"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="808"/>
         <source>The taskbar slides in when the user moves the cursor near the bottom edge.</source>
         <translation>사용자가 커서를 화면 하단 가장자리 근처로 이동하면 작업 표시줄이 슬라이드되어 나타납니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="784"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="810"/>
         <source>The taskbar is permanently visible at the bottom of the dashboard.</source>
         <translation>작업 표시줄이 대시보드 하단에 항상 표시됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="797"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="818"/>
         <source>Pinned Buttons</source>
         <translation>고정된 버튼</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="814"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="827"/>
         <source>Console</source>
         <translation>콘솔</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="829"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="842"/>
         <source>Notifications</source>
         <translation>알림</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="844"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="857"/>
         <source>Clock</source>
         <translation>시계</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="859"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="872"/>
         <source>Stopwatch</source>
         <translation>스톱워치</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="874"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="887"/>
         <source>Pause</source>
         <translation>일시정지</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="977"/>
-        <source>Historian</source>
-        <translation>히스토리안</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1005"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1001"/>
         <source>Recordings are saved in the Serial Studio workspace folder</source>
         <translation>녹화는 Serial Studio 작업 공간 폴더에 저장됩니다</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="581"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="637"/>
         <source>Change Icon…</source>
         <translation>아이콘 변경…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="462"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="527"/>
         <source>Project</source>
         <translation>프로젝트</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="472"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="537"/>
         <source>Choose a project file to begin</source>
         <translation>시작할 프로젝트 파일 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="601"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="652"/>
         <source>Behavior</source>
         <translation>동작</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="636"/>
-        <source>Fullscreen</source>
-        <translation>전체 화면</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="940"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="942"/>
         <source>Recorders</source>
         <translation>레코더</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="955"/>
-        <source>CSV File</source>
-        <translation>CSV 파일</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="966"/>
-        <source>MDF4 File</source>
-        <translation>MDF4 파일</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="988"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="984"/>
         <source>Console Log</source>
         <translation>콘솔 로그</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1167"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1166"/>
         <source>The project's Control Loop can start programs on the operator's computer, such as a simulator. Serial Studio asks the operator once before the first one starts. Resources are copied to the operator's disk while the package runs, and can be read there.</source>
         <translation>프로젝트의 제어 루프는 시뮬레이터와 같은 프로그램을 운영자의 컴퓨터에서 시작할 수 있습니다. Serial Studio는 첫 번째 프로그램이 시작되기 전에 운영자에게 한 번 묻습니다. 패키지가 실행되는 동안 리소스가 운영자의 디스크에 복사되며, 거기서 읽을 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1171"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1170"/>
         <source>Turn this on to let the project's Control Loop start programs on the operator's computer, such as a simulator.</source>
         <translation>이 옵션을 켜서 프로젝트의 제어 루프가 시뮬레이터와 같은 프로그램을 운영자의 컴퓨터에서 시작하도록 허용합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1429"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1433"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1429"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1433"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1434"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1440"/>
         <source>Save</source>
         <translation>저장</translation>
     </message>
@@ -29326,47 +29578,47 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SourceFrameParserView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="242"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="241"/>
         <source>Undo</source>
         <translation>실행 취소</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="253"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="251"/>
         <source>Redo</source>
         <translation>다시 실행</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="269"/>
         <source>Cut</source>
         <translation>잘라내기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="282"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="278"/>
         <source>Copy</source>
         <translation>복사</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="292"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="287"/>
         <source>Paste</source>
         <translation>붙여넣기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="222"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="223"/>
         <source>Reset</source>
         <translation>재설정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="307"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="300"/>
         <source>Validate</source>
         <translation>검증</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="311"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="304"/>
         <source>Verify that the script compiles correctly</source>
         <translation>스크립트가 올바르게 컴파일되는지 확인</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="226"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="227"/>
         <source>Reset to the default parsing script</source>
         <translation>기본 파싱 스크립트로 재설정</translation>
     </message>
@@ -29376,57 +29628,57 @@ Add absolute addresses above to poll the controller.</source>
         <translation>열기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="237"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="236"/>
         <source>Import a script file for data parsing</source>
         <translation>데이터 파싱을 위한 스크립트 파일 가져오기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="148"/>
         <source>Select Template…</source>
         <translation>템플릿 선택…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="122"/>
+        <source>Platform</source>
+        <translation>플랫폼</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="246"/>
         <source>Undo the last code edit</source>
         <translation>마지막 코드 편집 실행 취소</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="258"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="256"/>
         <source>Redo the previously undone edit</source>
         <translation>이전에 실행 취소한 편집 다시 실행</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="276"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="273"/>
         <source>Cut selected code to clipboard</source>
         <translation>선택한 코드를 클립보드로 잘라내기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="286"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="282"/>
         <source>Copy selected code to clipboard</source>
         <translation>선택한 코드를 클립보드에 복사</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="296"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="291"/>
         <source>Paste code from clipboard</source>
         <translation>클립보드에서 코드 붙여넣기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="172"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="173"/>
         <source>Help</source>
         <translation>도움말</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="121"/>
-        <source>Platform:</source>
-        <translation>플랫폼:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="130"/>
         <source>Built-In</source>
         <translation>내장</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="164"/>
         <source>Test With Sample Data</source>
         <translation>샘플 데이터로 테스트</translation>
     </message>
@@ -29434,27 +29686,27 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SourceView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="128"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="104"/>
         <source>Duplicate</source>
         <translation>복제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="107"/>
         <source>Create a copy of this device</source>
         <translation>이 장치의 복사본 만들기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="119"/>
         <source>Remove this device</source>
         <translation>이 장치 제거</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="120"/>
         <source>The primary device cannot be removed</source>
         <translation>기본 장치는 제거할 수 없습니다</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="142"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="114"/>
         <source>Delete</source>
         <translation>삭제</translation>
     </message>
@@ -29513,6 +29765,21 @@ Add absolute addresses above to poll the controller.</source>
         <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="829"/>
         <source>Hide</source>
         <translation>숨기기</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="833"/>
+        <source>Delete "%1"?</source>
+        <translation>"%1"을(를) 삭제하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="834"/>
+        <source>The workspace and its widget layout are removed from the project.</source>
+        <translation>작업 영역 및 해당 위젯 레이아웃이 프로젝트에서 제거됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="835"/>
+        <source>Delete Workspace</source>
+        <translation>작업 공간 삭제</translation>
     </message>
     <message>
         <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="448"/>
@@ -29668,12 +29935,12 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>TableDelegate</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="157"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="171"/>
         <source>Parameter</source>
         <translation>매개변수</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="178"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="192"/>
         <source>Value</source>
         <translation>값</translation>
     </message>
@@ -29683,33 +29950,48 @@ Add absolute addresses above to poll the controller.</source>
         <translation>(사용자 지정 아이콘)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="621"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="569"/>
+        <source>Choose an icon</source>
+        <translation>아이콘 선택</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="622"/>
         <source>Choose Dataset Color</source>
         <translation>데이터셋 색상 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="641"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="642"/>
         <source>Automatic</source>
         <translation>자동</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="804"/>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="810"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="672"/>
+        <source>Choose a color</source>
+        <translation>색상 선택</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="687"/>
+        <source>Use the automatic color</source>
+        <translation>자동 색상 사용</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="807"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="813"/>
         <source>Auto</source>
         <translation>자동</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1023"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1026"/>
         <source>No</source>
         <translation>아니요</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1023"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1026"/>
         <source>Yes</source>
         <translation>예</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1225"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1228"/>
         <source>No options match your search.</source>
         <translation>검색 조건과 일치하는 옵션이 없습니다.</translation>
     </message>
@@ -29730,6 +30012,11 @@ Add absolute addresses above to poll the controller.</source>
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="40"/>
         <source>Add a sub-folder inside this folder</source>
         <translation>이 폴더 안에 하위 폴더 추가</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="42"/>
+        <source>This folder is empty. Use the buttons above to add a table or sub-folder.</source>
+        <translation>이 폴더는 비어 있습니다. 위의 버튼을 사용하여 테이블 또는 하위 폴더를 추가하세요.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="39"/>
@@ -29770,11 +30057,6 @@ Add absolute addresses above to poll the controller.</source>
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="35"/>
         <source>Variables</source>
         <translation>변수</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="42"/>
-        <source>This folder is empty. Use the toolbar to add a table or sub-folder.</source>
-        <translation>이 폴더는 비어 있습니다. 도구 모음을 사용하여 테이블 또는 하위 폴더를 추가하세요.</translation>
     </message>
 </context>
 <context>
@@ -29830,67 +30112,67 @@ Add absolute addresses above to poll the controller.</source>
         <translation>검색… (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="965"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="737"/>
+        <source>Scroll left</source>
+        <translation>왼쪽으로 스크롤</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="823"/>
+        <source>Scroll right</source>
+        <translation>오른쪽으로 스크롤</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="936"/>
+        <source>Arrange windows</source>
+        <translation>창 정렬</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="974"/>
         <source>Data is arriving faster than the scripts can process it, so some frames are being skipped. See the Problem Center for details.</source>
         <translation>데이터가 스크립트의 처리 속도보다 빠르게 도착하고 있으므로 일부 프레임이 건너뛰어지고 있습니다. 자세한 내용은 문제 센터를 참조하십시오.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="989"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="998"/>
         <source>Unfreeze Dashboard</source>
         <translation>대시보드 고정 해제</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="990"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="999"/>
         <source>Freeze Dashboard</source>
         <translation>대시보드 고정</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1034"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1010"/>
+        <source>Edit this workspace</source>
+        <translation>이 작업 공간 편집</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1046"/>
         <source>MQTT: Connected to %1</source>
         <translation>MQTT: %1에 연결됨</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1035"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1047"/>
         <source>MQTT: Not connected</source>
         <translation>MQTT: 연결되지 않음</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1061"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1073"/>
         <source>MQTT Publisher</source>
         <translation>MQTT 발행자</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1071"/>
-        <source>Status:</source>
-        <translation>상태:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1079"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1091"/>
         <source>Connected</source>
         <translation>연결됨</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1080"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1092"/>
         <source>Disconnected</source>
         <translation>연결 해제됨</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1087"/>
-        <source>Broker:</source>
-        <translation>브로커:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1100"/>
-        <source>Mode:</source>
-        <translation>모드:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1113"/>
-        <source>Messages sent:</source>
-        <translation>전송된 메시지:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1129"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1141"/>
         <source>Open MQTT Settings</source>
         <translation>MQTT 설정 열기</translation>
     </message>
@@ -29900,7 +30182,27 @@ Add absolute addresses above to poll the controller.</source>
         <translation>파일 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1193"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1083"/>
+        <source>Status</source>
+        <translation>상태</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1099"/>
+        <source>Broker</source>
+        <translation>브로커</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1112"/>
+        <source>Mode</source>
+        <translation>모드</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1125"/>
+        <source>Messages sent</source>
+        <translation>전송된 메시지</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1205"/>
         <source>Remove from Workspace</source>
         <translation>작업 공간에서 제거</translation>
     </message>
@@ -29911,11 +30213,6 @@ Add absolute addresses above to poll the controller.</source>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="224"/>
         <source>Copy</source>
         <translation>복사</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="232"/>
-        <source>Select all</source>
-        <translation>모두 선택</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="238"/>
@@ -29944,42 +30241,37 @@ Add absolute addresses above to poll the controller.</source>
         <translation>콘솔 설정</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="673"/>
-        <source>Find in console</source>
-        <translation>콘솔에서 찾기</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="710"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="714"/>
         <source>%1 of %2</source>
         <translation>%2 중 %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="711"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="715"/>
         <source>No results</source>
         <translation>결과 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="725"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="729"/>
         <source>Match case</source>
         <translation>대소문자 구분</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="739"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="743"/>
         <source>Previous match</source>
         <translation>이전 일치 항목</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="749"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="753"/>
         <source>Next match</source>
         <translation>다음 일치 항목</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="758"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="762"/>
         <source>Close search</source>
         <translation>검색 닫기</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="826"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="830"/>
         <source>Send a file to the connected device</source>
         <translation>연결된 장치로 파일 전송</translation>
     </message>
@@ -29987,6 +30279,11 @@ Add absolute addresses above to poll the controller.</source>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="305"/>
         <source>Search console output</source>
         <translation>콘솔 출력 검색</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="232"/>
+        <source>Select All</source>
+        <translation>모두 선택</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="287"/>
@@ -30080,7 +30377,7 @@ Add absolute addresses above to poll the controller.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="442"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1001"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1006"/>
         <source>Hex</source>
         <translation>16진수</translation>
     </message>
@@ -30090,57 +30387,62 @@ Add absolute addresses above to poll the controller.</source>
         <translation>Hex 디스플레이 모드</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="544"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="499"/>
+        <source>Show Timestamps</source>
+        <translation>타임스탬프 표시</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="548"/>
         <source>Scrollback Lines</source>
         <translation>스크롤백 라인 수</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="575"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="579"/>
         <source>Cyclic Send Interval (ms)</source>
         <translation>순환 전송 간격(ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="866"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="677"/>
+        <source>Find in console…</source>
+        <translation>콘솔에서 찾기…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="870"/>
         <source>Command library (history, pins and actions)</source>
         <translation>명령 라이브러리(기록, 핀 및 작업)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="892"/>
-        <source>Send Data to Device</source>
-        <translation>장치로 데이터 전송</translation>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="896"/>
+        <source>Send Data to Device…</source>
+        <translation>장치로 데이터 전송…</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1062"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1069"/>
         <source>Stop cyclic send</source>
         <translation>순환 전송 중지</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1063"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1070"/>
         <source>Repeat the current command every %1 ms</source>
         <translation>현재 명령을 매 %1ms마다 반복합니다</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1082"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1089"/>
         <source>Send data to the device</source>
         <translation>장치로 데이터 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="495"/>
-        <source>Show Timestamp</source>
-        <translation>타임스탬프 표시</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="503"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="507"/>
         <source>Echo</source>
         <translation>에코</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="520"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="524"/>
         <source>Emulate VT-100</source>
         <translation>VT-100 에뮬레이션</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="533"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="537"/>
         <source>ANSI Colors</source>
         <translation>ANSI 색상</translation>
     </message>
@@ -30387,72 +30689,72 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>TransmitCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="45"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="47"/>
         <source>Transmit Function Editor</source>
         <translation>전송 함수 편집기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="161"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="163"/>
         <source>Select Template</source>
         <translation>템플릿 선택</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="173"/>
-        <source>Import</source>
-        <translation>가져오기</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="179"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="180"/>
         <source>Import a transmit function from a .js file</source>
         <translation>.js 파일에서 전송 함수 가져오기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="186"/>
         <source>Validate</source>
         <translation>검증</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="191"/>
         <source>Verify that the script compiles and defines transmit(value)</source>
         <translation>스크립트가 컴파일되고 transmit(value)를 정의하는지 확인</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="228"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="229"/>
         <source>Produced Bytes</source>
         <translation>생성된 바이트</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="250"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="251"/>
         <source>Interact with the control to see its output</source>
         <translation>컨트롤과 상호작용하여 출력 확인</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="279"/>
         <source>%1 bytes, from the last version that compiled</source>
         <translation>%1바이트, 마지막으로 컴파일된 버전 기준</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="279"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="280"/>
         <source>%1 bytes</source>
         <translation>%1바이트</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="301"/>
-        <source>Save</source>
-        <translation>저장</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="310"/>
+        <source>Apply</source>
+        <translation>적용</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="313"/>
         <source>Validate and store the transmit function</source>
         <translation>전송 함수 검증 및 저장</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="301"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="316"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="175"/>
+        <source>Import…</source>
+        <translation>가져오기…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="304"/>
         <source>Close without storing this edit</source>
         <translation>편집 내용을 저장하지 않고 닫기</translation>
     </message>
@@ -30465,133 +30767,133 @@ Add absolute addresses above to poll the controller.</source>
         <translation>트리거 설정</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="177"/>
         <source>Trigger</source>
         <translation>트리거</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="127"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="131"/>
         <source>Mode</source>
         <translation>모드</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Auto</source>
         <translation>자동</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Normal</source>
         <translation>보통</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Single</source>
         <translation>단일</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="175"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="166"/>
         <source>Auto free-runs when nothing crosses the level.</source>
         <translation>Auto는 레벨을 교차하지 않을 때 자유 실행됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="176"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="167"/>
         <source>Normal waits for a crossing.</source>
         <translation>Normal은 교차를 기다립니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="177"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="168"/>
         <source>Single captures one sweep, then stops.</source>
         <translation>Single은 한 번의 스윕을 캡처한 후 중지합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="260"/>
-        <source>Slope:</source>
-        <translation>슬로프:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="292"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="270"/>
         <source>Trigger on a downward crossing</source>
         <translation>하강 교차 시 트리거</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="338"/>
-        <source>Timebase:</source>
-        <translation>타임베이스:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="409"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="368"/>
         <source>Leave Timebase empty to use the plot's time range, or lower it to zoom in on a fast signal. Holdoff waits a moment after each trigger before another one can fire.</source>
         <translation>타임베이스를 비워 두면 플롯의 시간 범위를 사용하거나, 빠른 신호를 확대하려면 낮추십시오. Holdoff는 각 트리거 후 다음 트리거가 발생하기 전에 잠시 대기합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="248"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="223"/>
         <source>Value to cross</source>
         <translation>교차 값</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="273"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="188"/>
+        <source>Source</source>
+        <translation>소스</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="209"/>
+        <source>Level</source>
+        <translation>수준</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="235"/>
+        <source>Slope</source>
+        <translation>기울기</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="249"/>
         <source>Rising</source>
         <translation>상승</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="277"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="253"/>
         <source>Trigger on an upward crossing</source>
         <translation>상승 교차 시 트리거</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="288"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="266"/>
         <source>Falling</source>
         <translation>하강</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="311"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="285"/>
         <source>Timing</source>
         <translation>타이밍</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="351"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="299"/>
+        <source>Timebase</source>
+        <translation>시간 기준</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="313"/>
         <source>Match time range</source>
         <translation>시간 범위 일치</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="365"/>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="396"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="327"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="358"/>
         <source>ms</source>
         <translation>ms</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="371"/>
-        <source>Holdoff:</source>
-        <translation>홀드오프:</translation>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="332"/>
+        <source>Holdoff</source>
+        <translation>홀드오프</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="384"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="346"/>
         <source>0</source>
         <translation>0</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="425"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="383"/>
         <source>Capture Next</source>
         <translation>다음 캡처</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="427"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="385"/>
         <source>Arm for one more single-shot capture</source>
         <translation>단일 샷 캡처 1회 재설정</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="235"/>
-        <source>Level:</source>
-        <translation>레벨:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="214"/>
-        <source>Source:</source>
-        <translation>소스:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="440"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="400"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -30609,22 +30911,22 @@ Add absolute addresses above to poll the controller.</source>
         <translation>시리얼 포트</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="155"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="154"/>
         <source>Baud Rate</source>
         <translation>보레이트</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="242"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="241"/>
         <source>Data Bits</source>
         <translation>데이터 비트</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="262"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="261"/>
         <source>Parity</source>
         <translation>패리티</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="284"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="283"/>
         <source>Stop Bits</source>
         <translation>스톱 비트</translation>
     </message>
@@ -31146,7 +31448,7 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>USB</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="50"/>
         <source>USB Device</source>
         <translation>USB 장치</translation>
     </message>
@@ -31176,7 +31478,7 @@ Add absolute addresses above to poll the controller.</source>
         <translation>USB 사양 (USB.org)</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="130"/>
         <source>IN Endpoint</source>
         <translation>IN 엔드포인트</translation>
     </message>
@@ -31297,7 +31599,7 @@ Add absolute addresses above to poll the controller.</source>
         <translation>OUT · 호스트 → 장치</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UsbControlComposer.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UsbControlComposer.qml" line="136"/>
         <source>Data</source>
         <translation>데이터</translation>
     </message>
@@ -31325,24 +31627,9 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>UserTableView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="164"/>
-        <source>Insert Constant</source>
-        <translation>상수 삽입</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="165"/>
         <source>Insert constant</source>
         <translation>상수 삽입</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="174"/>
-        <source>Import</source>
-        <translation>가져오기</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="184"/>
-        <source>Export</source>
-        <translation>내보내기</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="154"/>
@@ -31355,87 +31642,102 @@ Add absolute addresses above to poll the controller.</source>
         <translation>변수 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="162"/>
+        <source>Insert Constant…</source>
+        <translation>상수 삽입…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="170"/>
+        <source>Import…</source>
+        <translation>가져오기…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="173"/>
         <source>Import variables from CSV</source>
         <translation>CSV에서 변수 가져오기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="187"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="178"/>
+        <source>Export…</source>
+        <translation>내보내기…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="181"/>
         <source>Export variables to CSV</source>
         <translation>CSV로 변수 내보내기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="199"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="191"/>
         <source>Rename</source>
         <translation>이름 변경</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="194"/>
         <source>Rename table</source>
         <translation>테이블 이름 변경</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="209"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="199"/>
         <source>Delete</source>
         <translation>삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="212"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="202"/>
         <source>Delete table</source>
         <translation>테이블 삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="226"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="215"/>
         <source>Help</source>
         <translation>도움말</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="231"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="219"/>
         <source>Open help documentation for variables</source>
         <translation>변수에 대한 도움말 문서 열기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="260"/>
         <source>Variable Name</source>
         <translation>변수 이름</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="502"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="490"/>
         <source>Delete variable</source>
         <translation>변수 삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="520"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="508"/>
         <source>No variables.</source>
         <translation>변수가 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="570"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="558"/>
         <source>Variable access code copied</source>
         <translation>변수 액세스 코드 복사됨</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="271"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="259"/>
         <source>Permissions</source>
         <translation>권한</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="273"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="261"/>
         <source>Default Value</source>
         <translation>기본값</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="319"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="307"/>
         <source>Read-Only</source>
         <translation>읽기 전용</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="319"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="307"/>
         <source>Read/Write</source>
         <translation>읽기/쓰기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="469"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="457"/>
         <source>Copy access code %1 to clipboard</source>
         <translation>액세스 코드 %1 클립보드에 복사</translation>
     </message>
@@ -31443,217 +31745,217 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>ValueLabelsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="39"/>
         <source>Value Labels</source>
         <translation>값 레이블</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>Off / On</source>
         <translation>꺼짐 / 켜짐</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>Off</source>
         <translation>꺼짐</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>On</source>
         <translation>켜짐</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Closed / Open</source>
         <translation>닫힘 / 열림</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Closed</source>
         <translation>닫힘</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Open</source>
         <translation>열기</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Stopped / Running</source>
         <translation>중지됨 / 실행 중</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Stopped</source>
         <translation>중지됨</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Running</source>
         <translation>실행 중</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>No / Yes</source>
         <translation>아니오 / 예</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>No</source>
         <translation>아니오</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>Yes</source>
         <translation>예</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Low / Medium / High</source>
         <translation>낮음 / 중간 / 높음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Low</source>
         <translation>낮음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Medium</source>
         <translation>중간</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>High</source>
         <translation>높음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>OK / Warning / Fault</source>
         <translation>확인 / 경고 / 고장</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>OK</source>
         <translation>확인</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>Warning</source>
         <translation>경고</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>Fault</source>
         <translation>고장</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="151"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="153"/>
         <source>Show words instead of numbers. For example, when this dataset reports 1, the dashboard can show "Running" instead. Plots, alarms, and exports still use the number.</source>
         <translation>숫자 대신 단어를 표시합니다. 예를 들어, 이 데이터셋이 1을 보고하면 대시보드에 "실행 중"을 표시할 수 있습니다. 플롯, 알람 및 내보내기는 여전히 숫자를 사용합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="166"/>
         <source>Start From a Preset</source>
         <translation>프리셋에서 시작</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="188"/>
         <source>Preset</source>
         <translation>프리셋</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="202"/>
-        <source>Choose a preset…</source>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="204"/>
+        <source>Choose preset…</source>
         <translation>프리셋 선택…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="217"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="219"/>
         <source>Replaces the labels below.</source>
         <translation>아래 레이블을 바꿉니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="238"/>
         <source>Labels</source>
         <translation>레이블</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="249"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="251"/>
         <source>Add Label</source>
         <translation>레이블 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="255"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="257"/>
         <source>Add a row for the next number.</source>
         <translation>다음 숫자에 대한 행을 추가합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="282"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="284"/>
         <source>Number</source>
         <translation>숫자</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="289"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="291"/>
         <source>Shown As</source>
         <translation>다음으로 표시</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="354"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="356"/>
         <source>For example, Running</source>
         <translation>예: 실행 중</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="367"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="369"/>
         <source>Remove this label.</source>
         <translation>이 레이블을 제거합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="385"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="387"/>
         <source>No labels yet. Choose a preset or click Add Label.</source>
         <translation>아직 레이블이 없습니다. 사전 설정을 선택하거나 레이블 추가를 클릭하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="398"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="400"/>
         <source>A number appears more than once. Only its first row is kept when you click Apply.</source>
         <translation>숫자가 두 번 이상 나타납니다. 적용을 클릭하면 첫 번째 행만 유지됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="400"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="402"/>
         <source>Numbers with decimals are rounded to the nearest whole number before they are matched.</source>
         <translation>소수점이 있는 숫자는 일치하기 전에 가장 가까운 정수로 반올림됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="413"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="415"/>
         <source>Other Numbers</source>
         <translation>기타 숫자</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="437"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="439"/>
         <source>Any number not listed</source>
         <translation>나열되지 않은 모든 숫자</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="447"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="449"/>
         <source>Leave empty to show the number</source>
         <translation>숫자를 표시하려면 비워 두세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="468"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="469"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="472"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="473"/>
         <source>Discard changes.</source>
         <translation>변경 사항 폐기.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="480"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="482"/>
         <source>Apply</source>
         <translation>적용</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="484"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="486"/>
         <source>Save the labels to this dataset.</source>
         <translation>이 데이터셋에 레이블을 저장합니다.</translation>
     </message>
@@ -31662,33 +31964,33 @@ Add absolute addresses above to poll the controller.</source>
     <name>Waterfall</name>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="226"/>
-        <source>Show Colorbar</source>
+        <source>Show colorbar</source>
         <translation>색상 막대 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="233"/>
-        <source>Show Axes &amp; Grid</source>
+        <source>Show axes &amp; grid</source>
         <translation>축 및 격자 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="246"/>
-        <source>Show Crosshair</source>
+        <source>Show crosshair</source>
         <translation>십자선 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="253"/>
-        <source>Show Frequency Markers</source>
+        <source>Show frequency markers</source>
         <translation>주파수 마커 표시</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="271"/>
-        <source>Record Audio</source>
+        <source>Record audio</source>
         <translation>오디오 녹음</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="285"/>
-        <source>Open Recordings Folder</source>
-        <translation>녹음 폴더 열기</translation>
+        <source>Open recordings folder</source>
+        <translation>기록 폴더 열기</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="301"/>
@@ -31722,157 +32024,157 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Welcome</name>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="458"/>
         <source>Demo data</source>
         <translation>데모 데이터</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="458"/>
         <source>Not connected</source>
         <translation>연결되지 않음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="474"/>
-        <source>Motor Speed (rpm)</source>
-        <translation>모터 속도(rpm)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="493"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="494"/>
         <source>Setpoint</source>
         <translation>설정값</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="505"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="506"/>
         <source>Measured</source>
         <translation>측정값</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="626"/>
-        <source>rpm</source>
-        <translation>rpm</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="475"/>
+        <source>Motor Speed (RPM)</source>
+        <translation>모터 속도 (RPM)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="628"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="627"/>
+        <source>RPM</source>
+        <translation>RPM</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="629"/>
         <source>Speed</source>
         <translation>속도</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="633"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
         <source>A</source>
         <translation>A</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="635"/>
         <source>Phase Current</source>
         <translation>상 전류</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="686"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="687"/>
         <source>Checking your trial…</source>
         <translation>평가판 확인 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="689"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="690"/>
         <source>Your trial has ended</source>
         <translation>평가판이 만료되었습니다</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="692"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="693"/>
         <source>Welcome to %1</source>
         <translation>%1에 오신 것을 환영합니다</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="694"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
         <source>Last day of your trial</source>
         <translation>평가판의 마지막 날</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="696"/>
         <source>%1 days left in your trial</source>
         <translation>평가판에 %1일 남음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="708"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="709"/>
         <source>One moment while %1 confirms this version's trial.</source>
         <translation>%1이(가) 이 버전의 평가판을 확인하는 동안 잠시 기다려주세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="711"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="712"/>
         <source>%1 still opens, but it no longer connects to a device.</source>
         <translation>%1은(는) 계속 열리지만 더 이상 장치에 연결되지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="714"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="715"/>
         <source>Every feature stays unlocked until the trial ends. A license keeps it that way.</source>
         <translation>모든 기능은 평가판이 끝날 때까지 잠금 해제된 상태로 유지됩니다. 라이선스는 그 상태를 유지합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="717"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="718"/>
         <source>See what your device is sending, live. Try every feature free for %1 days.</source>
         <translation>장치가 전송하는 내용을 실시간으로 확인하세요. %1일 동안 모든 기능을 무료로 체험하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="731"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
         <source>Everything is unlocked</source>
         <translation>모든 기능이 잠금 해제됨</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="733"/>
         <source>Every driver, widget and export, with nothing held back.</source>
         <translation>모든 드라이버, 위젯 및 내보내기가 제한 없이 제공됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="736"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
         <source>No account, no card</source>
         <translation>계정 없음, 카드 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="738"/>
         <source>The trial starts on this computer with one click.</source>
         <translation>평가판은 한 번의 클릭으로 이 컴퓨터에서 시작됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="741"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
         <source>Open source at the core</source>
         <translation>핵심에 오픈 소스</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="743"/>
         <source>The GPLv3 edition is always free to build from source.</source>
         <translation>GPLv3 에디션은 항상 소스에서 빌드하여 무료로 사용할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="783"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="784"/>
         <source>Day %1 of %2</source>
         <translation>%1/%2일</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="792"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="793"/>
         <source>Personal, non-commercial use</source>
         <translation>개인용, 비상업적 사용</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="803"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="804"/>
         <source>When the trial ends</source>
         <translation>평가판이 종료되면</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="813"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="814"/>
         <source>Play back recorded files</source>
         <translation>기록된 파일 재생</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="817"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="818"/>
         <source>Open and edit projects</source>
         <translation>프로젝트 열기 및 편집</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="822"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
         <source>Connect to a device</source>
         <translation>장치에 연결</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="824"/>
         <source>Needs a license, or the GPLv3 edition built from source.</source>
         <translation>라이선스가 필요하거나 소스에서 빌드한 GPLv3 에디션이 필요합니다.</translation>
     </message>
@@ -32265,42 +32567,42 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>WorkspaceDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="52"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="54"/>
         <source>Edit Workspace</source>
         <translation>작업 공간 편집</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="53"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="55"/>
         <source>New Workspace</source>
         <translation>새 작업 공간</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="177"/>
-        <source>Name:</source>
-        <translation>이름:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="186"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="190"/>
         <source>My Workspace</source>
         <translation>내 작업 공간</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="201"/>
-        <source>Select widgets to include:</source>
-        <translation>포함할 위젯 선택:</translation>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="179"/>
+        <source>Name</source>
+        <translation>이름</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="209"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="204"/>
+        <source>Select widgets to include</source>
+        <translation>포함할 위젯 선택</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="215"/>
         <source>Filter widgets…</source>
         <translation>위젯 필터링…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="319"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="329"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="326"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="340"/>
         <source>OK</source>
         <translation>확인</translation>
     </message>
@@ -32321,6 +32623,11 @@ Add absolute addresses above to poll the controller.</source>
         <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="41"/>
         <source>Add a sub-folder inside this folder</source>
         <translation>이 폴더 안에 하위 폴더 추가</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="42"/>
+        <source>This folder is empty. Use the buttons above to add a workspace or sub-folder.</source>
+        <translation>이 폴더는 비어 있습니다. 위의 버튼을 사용하여 작업 공간 또는 하위 폴더를 추가하세요.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="36"/>
@@ -32362,11 +32669,6 @@ Add absolute addresses above to poll the controller.</source>
         <source>Contents</source>
         <translation>내용</translation>
     </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="42"/>
-        <source>This folder is empty. Use the toolbar to add a workspace or sub-folder.</source>
-        <translation>이 폴더가 비어 있습니다. 도구 모음을 사용하여 작업 공간 또는 하위 폴더를 추가하세요.</translation>
-    </message>
 </context>
 <context>
     <name>WorkspaceView</name>
@@ -32376,133 +32678,133 @@ Add absolute addresses above to poll the controller.</source>
         <translation>작업 공간</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="125"/>
-        <source>Add Widget</source>
-        <translation>위젯 추가</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="126"/>
         <source>Add widget to workspace</source>
         <translation>작업 공간에 위젯 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="136"/>
         <source>Move Up</source>
         <translation>위로 이동</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="137"/>
         <source>Move workspace up</source>
         <translation>작업 공간을 위로 이동합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="146"/>
         <source>Move Down</source>
         <translation>아래로 이동</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="147"/>
         <source>Move workspace down</source>
         <translation>작업 공간을 아래로 이동</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="162"/>
-        <source>Change Icon</source>
-        <translation>아이콘 변경</translation>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="125"/>
+        <source>Add Widget…</source>
+        <translation>위젯 추가…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="156"/>
+        <source>Change Icon…</source>
+        <translation>아이콘 변경…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="157"/>
         <source>Change workspace icon</source>
         <translation>작업 공간 아이콘 변경</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="179"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="171"/>
         <source>Rename</source>
         <translation>이름 변경</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="181"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="172"/>
         <source>Rename workspace</source>
         <translation>작업 공간 이름 변경</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="180"/>
         <source>Delete</source>
         <translation>삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="192"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="181"/>
         <source>Delete workspace</source>
         <translation>작업 공간 삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="214"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="222"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="203"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="211"/>
         <source>Group</source>
         <translation>그룹</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="215"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="223"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="212"/>
         <source>Widget</source>
         <translation>위젯</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="216"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="205"/>
         <source>Display Title</source>
         <translation>제목 표시</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="217"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="206"/>
         <source>Freeze Title</source>
         <translation>제목 고정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="218"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="224"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="207"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="213"/>
         <source>Type</source>
         <translation>유형</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="268"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="384"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="257"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="373"/>
         <source>(unknown)</source>
         <translation>(알 수 없음)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="286"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="275"/>
         <source>(group widget)</source>
         <translation>(그룹 위젯)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="346"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="335"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="337"/>
         <source>Title Bar</source>
         <translation>제목 표시줄</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="346"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="335"/>
         <source>Painted Title</source>
         <translation>그려진 제목</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="347"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="336"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="337"/>
         <source>Hidden</source>
         <translation>숨김</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="347"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="336"/>
         <source>Title Bar + Painted</source>
         <translation>제목 표시줄 + 그려진 제목</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="414"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="403"/>
         <source>Remove widget from workspace</source>
         <translation>작업 공간에서 위젯 제거</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="434"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="423"/>
         <source>No widgets in this workspace.</source>
         <translation>이 작업 공간에 위젯이 없습니다.</translation>
     </message>
@@ -32515,102 +32817,102 @@ Add absolute addresses above to poll the controller.</source>
         <translation>작업 공간</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="124"/>
         <source>Add Folder</source>
         <translation>폴더 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="125"/>
         <source>Add a top-level folder</source>
         <translation>최상위 폴더 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="157"/>
         <source>Customize</source>
         <translation>사용자 지정</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="158"/>
         <source>Edit workspaces manually</source>
         <translation>작업 공간 수동 편집</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="136"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="133"/>
         <source>Add Workspace</source>
         <translation>작업 공간 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="134"/>
         <source>Add workspace</source>
         <translation>작업 공간 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="179"/>
-        <source>Cleanup</source>
-        <translation>정리</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="182"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="172"/>
         <source>Remove %1 widget reference(s) whose target group or dataset no longer exists</source>
         <translation>대상 그룹 또는 데이터셋이 더 이상 존재하지 않는 위젯 참조 %1개 제거</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="175"/>
         <source>No stale widget references in any workspace</source>
         <translation>모든 작업 공간에 오래된 위젯 참조 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="228"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="218"/>
         <source>Profiles</source>
         <translation>프로파일</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="241"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="231"/>
         <source>A profile lists the folders an operator sees; a project with two or more asks which one to show when it opens.</source>
         <translation>프로파일은 운영자에게 표시되는 폴더 목록을 정의하며, 두 개 이상의 프로파일이 있는 프로젝트는 열 때 표시할 프로파일을 선택합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="142"/>
         <source>Add Profile</source>
         <translation>프로파일 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="143"/>
         <source>Add a workspace profile</source>
         <translation>작업 공간 프로파일 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="288"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="170"/>
+        <source>Clean Up</source>
+        <translation>작업 공간 정리</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="277"/>
         <source>Rename</source>
         <translation>이름 변경</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="297"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="284"/>
         <source>Delete</source>
         <translation>삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="299"/>
         <source>Title</source>
         <translation>제목</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="314"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="300"/>
         <source>Contents</source>
         <translation>콘텐츠</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="409"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="395"/>
         <source>This project has no groups to show yet. Add a group with widgets to fill the workspaces.</source>
         <translation>이 프로젝트에는 아직 표시할 그룹이 없습니다. 작업 공간을 채우려면 위젯이 있는 그룹을 추가하십시오.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="407"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="393"/>
         <source>No workspaces. Add one with the toolbar above, or reset to the auto layout.</source>
         <translation>작업 공간이 없습니다. 위 도구 모음에서 추가하거나 자동 레이아웃으로 재설정하십시오.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="415"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="401"/>
         <source>Reset to Auto Layout</source>
         <translation>자동 레이아웃으로 재설정</translation>
     </message>

@@ -86,6 +86,23 @@ NativeWindow::NativeWindow(QObject *parent)
   static auto& themeManager = Misc::ThemeManager::instance();
   connect(&themeManager, &Misc::ThemeManager::themeChanged,
           this, &NativeWindow::onThemeChanged);
+
+  [[NSNotificationCenter defaultCenter]
+    addObserverForName:NSPreferredScrollerStyleDidChangeNotification
+                object:nil
+                 queue:[NSOperationQueue mainQueue]
+            usingBlock:^(NSNotification*) {
+              Q_EMIT overlayScrollBarsChanged();
+            }];
+}
+
+/**
+ * @brief True when the system draws overlay scrollers that appear only while scrolling; this
+ *        follows "Show scroll bars" in System Settings, including its automatic mode.
+ */
+bool NativeWindow::overlayScrollBars() const
+{
+  return [NSScroller preferredScrollerStyle] == NSScrollerStyleOverlay;
 }
 
 /**

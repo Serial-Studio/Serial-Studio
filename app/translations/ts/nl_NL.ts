@@ -581,7 +581,7 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
 <context>
     <name>About</name>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="48"/>
+        <location filename="../../qml/Dialogs/About.qml" line="50"/>
         <source>About</source>
         <translation>Over</translation>
     </message>
@@ -591,93 +591,100 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>lokale build</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="108"/>
-        <source>Version %1 (%2)</source>
-        <translation>Versie %1 (%2)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="112"/>
+        <location filename="../../qml/Dialogs/About.qml" line="120"/>
         <source>Click to copy build identity</source>
         <translation>Klik om build-identiteit te kopiëren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="130"/>
+        <location filename="../../qml/Dialogs/About.qml" line="250"/>
+        <source>Measure how many frames per second this computer can process.</source>
+        <translation>Meet hoeveel frames per seconde deze computer kan verwerken.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="265"/>
+        <source>Provided as is, without warranty of any kind.</source>
+        <translation>Geleverd zoals het is, zonder enige garantie.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="266"/>
+        <source>Free software under the GNU General Public License, version 3 or later. Distributed without any warranty.</source>
+        <translation>Vrije software onder de GNU General Public License, versie 3 of later. Gedistribueerd zonder enige garantie.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="276"/>
+        <location filename="../../qml/Dialogs/About.qml" line="278"/>
         <source>Copyright © %1 %2</source>
         <translation>Copyright © %1 %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="136"/>
+        <location filename="../../qml/Dialogs/About.qml" line="277"/>
         <source>All Rights Reserved</source>
         <translation>Alle Rechten Voorbehouden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="151"/>
-        <source>%1 is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.
-
-%1 is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</source>
-        <translation>%1 is vrije software: u kunt het herdistribueren en/of wijzigen onder de voorwaarden van de GNU General Public License zoals gepubliceerd door de Free Software Foundation; ofwel versie 3 van de Licentie, of (naar uw keuze) een latere versie.
-
-%1 wordt gedistribueerd in de hoop dat het nuttig zal zijn, maar ZONDER ENIGE GARANTIE; zelfs zonder de impliciete garantie van VERKOOPBAARHEID of GESCHIKTHEID VOOR EEN BEPAALD DOEL. Zie de GNU General Public License voor meer details.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="170"/>
-        <source>This configuration is licensed for commercial and proprietary use. It may be used in closed-source and commercial applications, subject to the terms of the commercial license.</source>
-        <translation>Deze configuratie is gelicentieerd voor commercieel en eigendomsgebruik. Het mag worden gebruikt in closed-source en commerciële toepassingen, onder voorbehoud van de voorwaarden van de commerciële licentie.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="184"/>
-        <source>This configuration is for personal and evaluation purposes only. Commercial use is prohibited unless a valid commercial license is activated.</source>
-        <translation>Deze configuratie is uitsluitend voor persoonlijk gebruik en evaluatiedoeleinden. Commercieel gebruik is verboden tenzij een geldige commerciële licentie is geactiveerd.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="198"/>
-        <source>This software is provided 'as is' without warranty of any kind, express or implied, including but not limited to the warranties of merchantability or fitness for a particular purpose. In no event shall the author be liable for any damages arising from the use of this software.</source>
-        <translation>Deze software wordt geleverd 'zoals het is' zonder enige garantie, expliciet of impliciet, inclusief maar niet beperkt tot garanties van verkoopbaarheid of geschiktheid voor een bepaald doel. In geen geval is de auteur aansprakelijk voor schade voortvloeiend uit het gebruik van deze software.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="219"/>
+        <location filename="../../qml/Dialogs/About.qml" line="185"/>
         <source>Manage License</source>
         <translation>Licentie Beheren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="228"/>
+        <location filename="../../qml/Dialogs/About.qml" line="193"/>
         <source>Donate</source>
         <translation>Doneren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="239"/>
+        <location filename="../../qml/Dialogs/About.qml" line="202"/>
         <source>Check for Updates</source>
         <translation>Controleren op Updates</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="248"/>
+        <location filename="../../qml/Dialogs/About.qml" line="231"/>
         <source>License Agreement</source>
         <translation>Licentieovereenkomst</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="257"/>
+        <location filename="../../qml/Dialogs/About.qml" line="223"/>
         <source>Report Bug</source>
         <translation>Fout Melden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="268"/>
+        <location filename="../../qml/Dialogs/About.qml" line="103"/>
+        <source>Version %1</source>
+        <translation>Versie %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="128"/>
+        <source>Copied</source>
+        <translation>Gekopieerd</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="166"/>
+        <source>GPLv3 edition</source>
+        <translation>GPLv3-editie</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="168"/>
+        <source>Licensed for commercial use</source>
+        <translation>Gelicentieerd voor commercieel gebruik</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="169"/>
+        <source>Personal and evaluation use only</source>
+        <translation>Alleen voor persoonlijk en evaluatiegebruik</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/About.qml" line="239"/>
         <source>Acknowledgements</source>
         <translation>Dankbetuigingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="277"/>
+        <location filename="../../qml/Dialogs/About.qml" line="247"/>
         <source>Benchmark</source>
         <translation>Benchmark</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/About.qml" line="287"/>
+        <location filename="../../qml/Dialogs/About.qml" line="216"/>
         <source>Website</source>
         <translation>Website</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/About.qml" line="303"/>
-        <source>Close</source>
-        <translation>Sluiten</translation>
     </message>
 </context>
 <context>
@@ -722,37 +729,37 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Accelerometer Configuratie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="112"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="114"/>
         <source>Configure the accelerometer display range and input units.</source>
         <translation>Configureer het weergavebereik en de invoereenheden van de accelerometer.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="126"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="122"/>
         <source>Display Range</source>
         <translation>Weergavebereik</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="147"/>
-        <source>Max G:</source>
-        <translation>Max G:</translation>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="131"/>
+        <source>Max G</source>
+        <translation>Max G</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="161"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="146"/>
         <source>Enter max G value</source>
         <translation>Voer maximale G-waarde in</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="181"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="160"/>
         <source>Input Configuration</source>
         <translation>Invoerconfiguratie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="201"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="168"/>
         <source>Input already in G</source>
         <translation>Invoer reeds in G</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="235"/>
+        <location filename="../../qml/Dialogs/AccelerometerConfigDialog.qml" line="200"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -765,12 +772,12 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Dankbetuigingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="77"/>
+        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="89"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="88"/>
+        <location filename="../../qml/Dialogs/Acknowledgements.qml" line="77"/>
         <source>About Qt…</source>
         <translation>Over QT…</translation>
     </message>
@@ -778,32 +785,32 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
 <context>
     <name>ActionView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="130"/>
-        <source>Change Icon</source>
-        <translation>Pictogram Wijzigen</translation>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="75"/>
+        <source>Change Icon…</source>
+        <translation>Pictogram Wijzigen…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="77"/>
         <source>Change the icon used for this action</source>
         <translation>Wijzig het pictogram dat voor deze actie wordt gebruikt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="87"/>
         <source>Duplicate</source>
         <translation>Dupliceren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="90"/>
         <source>Duplicate this action with all its settings</source>
         <translation>Dupliceer deze actie met alle instellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="95"/>
         <source>Delete</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/ActionView.qml" line="98"/>
         <source>Delete this action from the project</source>
         <translation>Verwijder deze actie uit het project</translation>
     </message>
@@ -811,77 +818,77 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
 <context>
     <name>AddWidgetDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="47"/>
         <source>Add Widget</source>
         <translation>Widget Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="203"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="130"/>
         <source>Available Widgets</source>
         <translation>Beschikbare Widgets</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="212"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="139"/>
         <source>Click a row to add it to the workspace.</source>
         <translation>Klik op een rij om deze aan de werkruimte toe te voegen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="220"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="147"/>
         <source>Search…</source>
         <translation>Zoeken…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="239"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="166"/>
         <source>Widget</source>
         <translation>Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="167"/>
         <source>Group</source>
         <translation>Groep</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="241"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="168"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="235"/>
         <source>(entire group)</source>
         <translation>(volledige groep)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="343"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="270"/>
         <source>Already in workspace</source>
         <translation>Reeds in werkruimte</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="271"/>
         <source>Add to workspace</source>
         <translation>Toevoegen aan werkruimte</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="374"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="301"/>
         <source>No widgets available.</source>
         <translation>Geen widgets beschikbaar.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="375"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="302"/>
         <source>No widgets match.</source>
         <translation>Geen widgets komen overeen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="392"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="320"/>
         <source>%1 widgets</source>
         <translation>%1 widgets</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="393"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="321"/>
         <source>%1 of %2 widgets</source>
         <translation>%1 van %2 widgets</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="397"/>
+        <location filename="../../qml/ProjectEditor/Views/AddWidgetDialog.qml" line="325"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -889,374 +896,374 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
 <context>
     <name>AlarmBandsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="39"/>
         <source>Alarm Bands</source>
         <translation>Alarmbanden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="74"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="76"/>
         <source>Info</source>
         <translation>Info</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="75"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="155"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="157"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="76"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="158"/>
         <source>Warning</source>
         <translation>Waarschuwing</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="77"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="157"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="159"/>
         <source>Critical</source>
         <translation>Kritiek</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="86"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="88"/>
         <source>Tachometer</source>
         <translation>Toerenteller</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="88"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="90"/>
         <source>Idle</source>
         <translation>Stationair</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="91"/>
         <source>Operating</source>
         <translation>Bedrijf</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="92"/>
         <source>Caution</source>
         <translation>Voorzichtig</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="93"/>
         <source>Redline</source>
         <translation>Roodgebied</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="95"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="97"/>
         <source>Speedometer</source>
         <translation>Snelheidsmeter</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="97"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="99"/>
         <source>Cruise</source>
         <translation>Cruise</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="98"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="100"/>
         <source>Fast</source>
         <translation>Snel</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="99"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="101"/>
         <source>Top Speed</source>
         <translation>Topsnelheid</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="103"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="105"/>
         <source>Engine Temperature</source>
         <translation>Motortemperatuur</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="105"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="107"/>
         <source>Cold</source>
         <translation>Koud</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="106"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="115"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="108"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="117"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="149"/>
         <source>Normal</source>
         <translation>Normaal</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="107"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="109"/>
         <source>Warm</source>
         <translation>Warm</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="108"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="110"/>
         <source>Overheat</source>
         <translation>Oververhitting</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="112"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="114"/>
         <source>Pressure</source>
         <translation>Druk</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="116"/>
         <source>Vacuum</source>
         <translation>Vacuüm</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="116"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="118"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="127"/>
         <source>High</source>
         <translation>Hoog</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="117"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="119"/>
         <source>Burst</source>
         <translation>Piek</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="121"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="123"/>
         <source>Battery Voltage</source>
         <translation>Batterijspanning</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="123"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="125"/>
         <source>Low</source>
         <translation>Laag</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="124"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="126"/>
         <source>Nominal</source>
         <translation>Nominaal</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="131"/>
         <source>Fuel Level</source>
         <translation>Brandstofniveau</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="131"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="133"/>
         <source>Empty</source>
         <translation>Leeg</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="134"/>
         <source>Reserve</source>
         <translation>Reserve</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="139"/>
         <source>Signal Strength</source>
         <translation>Signaalsterkte</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="139"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="141"/>
         <source>No Signal</source>
         <translation>Geen Signaal</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="142"/>
         <source>Weak</source>
         <translation>Zwak</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="143"/>
         <source>Good</source>
         <translation>Goed</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="147"/>
         <source>CPU / System Load</source>
         <translation>CPU / Systeembelasting</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="150"/>
         <source>Busy</source>
         <translation>Bezig</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="151"/>
         <source>Overload</source>
         <translation>Overbelasting</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="155"/>
         <source>OK / Warning / Critical</source>
         <translation>OK / Waarschuwing / Kritiek</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="161"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="163"/>
         <source>Indicator (On / Off)</source>
         <translation>Indicator (Aan / Uit)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="165"/>
         <source>On</source>
         <translation>Aan</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="169"/>
         <source>Fault Indicator</source>
         <translation>Foutindicator</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="169"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="171"/>
         <source>Fault</source>
         <translation>Fout</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
         <source>Select Alarm Sound</source>
         <translation>Selecteer Alarmgeluid</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="289"/>
         <source>WAV audio (*.wav)</source>
         <translation>WAV-audio (*.WAV)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="287"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="289"/>
         <source>All files (*)</source>
         <translation>Alle bestanden (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="322"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="324"/>
         <source>Choose Band Color</source>
         <translation>Kies Bandkleur</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="349"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="351"/>
         <source>Presets</source>
         <translation>Voorinstellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="372"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="374"/>
         <source>Preset</source>
         <translation>Voorinstelling</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="387"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="389"/>
         <source>Choose preset…</source>
         <translation>Kies voorinstelling…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="498"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="499"/>
         <source>Blink</source>
         <translation>Knipperen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="505"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="506"/>
         <source>Sound</source>
         <translation>Geluid</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="626"/>
-        <source>Reset to severity default</source>
-        <translation>Herstel naar standaard ernst</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="640"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="641"/>
         <source>Click to choose a color. Right-click to reset to severity default.</source>
         <translation>Klik om een kleur te kiezen. Rechtsklik om te herstellen naar standaard ernst.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="641"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="642"/>
         <source>Click to choose a custom color.</source>
         <translation>Klik om een aangepaste kleur te kiezen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="672"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="673"/>
         <source>Flash the LED while the value sits in this band.</source>
         <translation>Laat de LED knipperen terwijl de waarde in dit bereik zit.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="700"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="701"/>
         <source>Pick a WAV file to play for this band.</source>
         <translation>Kies een WAV-bestand om af te spelen voor deze band.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="716"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="717"/>
         <source>Use the priority's default sound.</source>
         <translation>Gebruik het standaardgeluid van de prioriteit.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="789"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="790"/>
         <source>No bands defined. Pick a preset above or add a band to get started.</source>
         <translation>Geen banden gedefinieerd. Kies een voorinstelling hierboven of voeg een band toe om te beginnen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="913"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="914"/>
         <source>Apply</source>
         <translation>Toepassen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="916"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="917"/>
         <source>Apply changes to the dataset.</source>
         <translation>Wijzigingen in de dataset toepassen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="399"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="400"/>
         <source>Range</source>
         <translation>Bereik</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="427"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="428"/>
         <source>Bands</source>
         <translation>Banden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="438"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="439"/>
         <source>Add Band</source>
         <translation>Band Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="442"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="443"/>
         <source>Add a new band continuing from the last one.</source>
         <translation>Voeg een nieuwe band toe die aansluit op de laatste.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="473"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="474"/>
         <source>Min</source>
         <translation>Min</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="479"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="480"/>
         <source>Max</source>
         <translation>Max</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="485"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="486"/>
         <source>Severity</source>
         <translation>Ernst</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="491"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="492"/>
         <source>Color</source>
         <translation>Kleur</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="512"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="513"/>
         <source>Label</source>
         <translation>Label</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="726"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="627"/>
+        <source>Reset to Severity Default</source>
+        <translation>Herstellen naar Standaard Ernst</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="727"/>
         <source>(optional)</source>
         <translation>(optioneel)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="743"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="744"/>
         <source>Move up.</source>
         <translation>Omhoog verplaatsen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="762"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="763"/>
         <source>Move down.</source>
         <translation>Omlaag verplaatsen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="775"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="776"/>
         <source>Remove this band.</source>
         <translation>Verwijder deze band.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="806"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/AlarmBandsEditor.qml" line="807"/>
         <source>Preview</source>
         <translation>Voorbeeld</translation>
     </message>
@@ -1333,8 +1340,8 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
     </message>
     <message>
         <location filename="../../qml/Commands/AppCommandBindings.qml" line="253"/>
-        <source>Select a device in Device Setup and complete its settings to connect.</source>
-        <translation>Selecteer een apparaat in Apparaatinstellingen en voltooi de instellingen ervan om verbinding te maken.</translation>
+        <source>Select a device in Setup and complete its settings to connect.</source>
+        <translation>Selecteer een apparaat in Instellingen en voltooi de instellingen ervan om verbinding te maken.</translation>
     </message>
     <message>
         <location filename="../../qml/Commands/AppCommandBindings.qml" line="255"/>
@@ -1569,67 +1576,67 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
 <context>
     <name>AssistantPanel</name>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="34"/>
-        <source>Assistant</source>
-        <translation>Assistent</translation>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="36"/>
+        <source>AI Assistant</source>
+        <translation>Ai-assistent</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="145"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="147"/>
         <source>Context may be degraded</source>
         <translation>Context kan verslechterd zijn</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="161"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="163"/>
         <source>Start fresh chat</source>
         <translation>Start nieuwe chat</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="212"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="214"/>
         <source>Remember (%1)?</source>
         <translation>Onthouden (%1)?</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="217"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="219"/>
         <source>Remember</source>
         <translation>Onthouden</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="226"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="228"/>
         <source>Dismiss</source>
         <translation>Sluiten</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="258"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="260"/>
         <source>Continuing from your previous chat. Its recent context was carried over.</source>
         <translation>Verdergaan vanaf je vorige chat. De recente context is overgenomen.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="314"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="316"/>
         <source>PDF</source>
         <translation>PDF</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="315"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="317"/>
         <source>Image</source>
         <translation>Afbeelding</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="316"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="318"/>
         <source>Text</source>
         <translation>Tekst</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="317"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="319"/>
         <source>Folder</source>
         <translation>Map</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="318"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="320"/>
         <source>Unsupported</source>
         <translation>Niet Ondersteund</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/AssistantPanel.qml" line="370"/>
+        <location filename="../../qml/AI/AssistantPanel.qml" line="372"/>
         <source>Remove attachment</source>
         <translation>Bijlage verwijderen</translation>
     </message>
@@ -1663,53 +1670,53 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
     </message>
     <message>
         <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="191"/>
-        <source>Auto-approve edits</source>
-        <translation>Bewerkingen automatisch goedkeuren</translation>
+        <source>Auto-Approve Edits</source>
+        <translation>Bewerkingen Automatisch Goedkeuren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="205"/>
+        <source>Allow Device Control</source>
+        <translation>Apparaatbesturing Toestaan</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="223"/>
+        <source>Context Health Check</source>
+        <translation>Contextgezondheidscontrole</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="239"/>
+        <source>Assistant Memory</source>
+        <translation>Assistentgeheugen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="255"/>
+        <source>Carry Context Into New Chats</source>
+        <translation>Context Meenemen Naar Nieuwe Chats</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="271"/>
+        <source>Preload Skills Automatically</source>
+        <translation>Vaardigheden Automatisch Voorladen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="287"/>
+        <source>Verify Edits Automatically</source>
+        <translation>Bewerkingen Automatisch Verifiëren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="302"/>
+        <source>Manage Memory…</source>
+        <translation>Geheugen Beheren…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="307"/>
+        <source>Manage API Keys…</source>
+        <translation>API-sleutels Beheren…</translation>
     </message>
     <message>
         <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="196"/>
         <source>Reversible project edits run without asking. A backup copy goes to your backups folder, and the project file on disk changes only when you save.</source>
         <translation>Omkeerbare projectbewerkingen worden zonder vragen uitgevoerd. Een back-up gaat naar de back-upmap, en het projectbestand op schijf verandert alleen bij opslaan.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="205"/>
-        <source>Allow device control</source>
-        <translation>Apparaatbesturing toestaan</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="223"/>
-        <source>Context health check</source>
-        <translation>Contextgezondheidscontrole</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="239"/>
-        <source>Assistant memory</source>
-        <translation>Assistentgeheugen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="255"/>
-        <source>Carry context into new chats</source>
-        <translation>Context meenemen naar nieuwe chats</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="271"/>
-        <source>Preload skills automatically</source>
-        <translation>Vaardigheden automatisch voorladen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="287"/>
-        <source>Verify edits automatically</source>
-        <translation>Bewerkingen automatisch verifiëren</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="302"/>
-        <source>Manage memory…</source>
-        <translation>Geheugen beheren…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/AI/AssistantPanel/AssistantTopBar.qml" line="307"/>
-        <source>Manage API keys…</source>
-        <translation>API-sleutels beheren…</translation>
     </message>
 </context>
 <context>
@@ -1746,8 +1753,8 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Sampleformaat</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="149"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="266"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="148"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml" line="265"/>
         <source>Channels</source>
         <translation>Kanalen</translation>
     </message>
@@ -1765,51 +1772,51 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Asbereik Configuratie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="206"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="208"/>
         <source>Configure the visible range for the plot axes. Values update in real-time as you type.</source>
         <translation>Configureer het zichtbare bereik voor de plotassen. Waarden worden in realtime bijgewerkt tijdens het typen.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="214"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="212"/>
         <source>X Axis</source>
         <translation>X-as</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="239"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="310"/>
-        <source>Minimum:</source>
-        <translation>Minimum:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="251"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="322"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="236"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="292"/>
         <source>Enter min value</source>
         <translation>Voer minimale waarde in</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="260"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="331"/>
-        <source>Maximum:</source>
-        <translation>Maximum:</translation>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="223"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="279"/>
+        <source>Minimum</source>
+        <translation>Minimum</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="272"/>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="343"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="245"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="301"/>
+        <source>Maximum</source>
+        <translation>Maximum</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="258"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="314"/>
         <source>Enter max value</source>
         <translation>Voer maximale waarde in</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="287"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="269"/>
         <source>Y Axis</source>
         <translation>Y-as</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="362"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="332"/>
         <source>Reset</source>
         <translation>Resetten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="372"/>
+        <location filename="../../qml/Dialogs/AxisRangeDialog.qml" line="344"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -1817,178 +1824,178 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
 <context>
     <name>BackupRecovery</name>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="33"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="36"/>
         <source>Recover Backup</source>
         <translation>Back-up Herstellen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="96"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="167"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="168"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="98"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="169"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="170"/>
         <source>Untitled</source>
         <translation>Naamloos</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="99"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="101"/>
         <source>Project Loaded</source>
         <translation>Project Geladen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="100"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="102"/>
         <source>Auto-save</source>
         <translation>Automatisch Opslaan</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="101"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="121"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="103"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="123"/>
         <source>Before Restore</source>
         <translation>Vóór Herstellen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="102"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="108"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="104"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="110"/>
         <source>Before Delete Dataset</source>
         <translation>Vóór Dataset Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="103"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="109"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="105"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="111"/>
         <source>Before Delete Group</source>
         <translation>Vóór Groep Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="104"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="106"/>
         <source>Before New Project</source>
         <translation>Vóór Nieuw Project</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="105"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="107"/>
         <source>Before Open Project</source>
         <translation>Vóór Project Openen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="106"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="108"/>
         <source>Before Load JSON</source>
         <translation>Vóór JSON Laden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="107"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="109"/>
         <source>Before Apply Template</source>
         <translation>Vóór Sjabloon Toepassen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="110"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="112"/>
         <source>Before Delete Action</source>
         <translation>Vóór Actie Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="111"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="113"/>
         <source>Before Delete Output Widget</source>
         <translation>Vóór Uitvoerwidget Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="112"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="114"/>
         <source>Before Move Dataset</source>
         <translation>Voor Dataset Verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="113"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="115"/>
         <source>Before Move Group</source>
         <translation>Voor Groep Verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="114"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="116"/>
         <source>Before Delete Workspace</source>
         <translation>Voor Werkruimte Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="115"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="117"/>
         <source>Before Clear All Workspaces</source>
         <translation>Voor Alle Werkruimtes Wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="116"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="118"/>
         <source>Before Remove Widget</source>
         <translation>Voor Widget Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="117"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="119"/>
         <source>Before Reorder Workspaces</source>
         <translation>Voor Werkruimtes Herschikken</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="118"/>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="119"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="120"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="121"/>
         <source>Before Batch Operation</source>
         <translation>Voor Batchbewerking</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="120"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="122"/>
         <source>Before Add Tile</source>
         <translation>Voor Tegel Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="144"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="146"/>
         <source>%1 (and %2 more)</source>
         <translation>%1 (en %2 meer)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="161"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="163"/>
         <source> The frame parser code also differs and will be replaced.</source>
         <translation>De frame-parsercode verschilt ook en wordt vervangen.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="166"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="168"/>
         <source>Title changes from “%1” to “%2”. Group structure unchanged.</source>
         <translation>Titel wijzigt van "%1" naar "%2". Groepstructuur ongewijzigd.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="171"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="173"/>
         <source>Same groups and datasets, but the frame parser code differs — restoring will replace it.</source>
         <translation>Dezelfde groepen en datasets, maar de frame-parsercode verschilt — herstellen vervangt deze.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="173"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="175"/>
         <source>Same groups and datasets as your current project. Restoring may still revert field-level edits.</source>
         <translation>Dezelfde groepen en datasets als uw huidige project. Herstellen kan nog steeds wijzigingen op veldniveau terugdraaien.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="180"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="182"/>
         <source>Restoring removes %1 and brings back %2.</source>
         <translation>Herstellen verwijdert %1 en brengt %2 terug.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="183"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="185"/>
         <source>Restoring removes %1.</source>
         <translation>Herstellen verwijdert %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="185"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="187"/>
         <source>Restoring brings back %1.</source>
         <translation>Herstellen brengt %1 terug.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="211"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="216"/>
         <source>Pick a backup to restore. The current project is saved automatically first, so the restore is reversible.</source>
         <translation>Kies een back-up om te herstellen. Het huidige project wordt automatisch eerst opgeslagen, dus het herstellen is omkeerbaar.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="294"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="301"/>
         <source>No backups for this project yet. Edit or save the project to start the rolling backup.</source>
         <translation>Nog geen back-ups voor dit project. Bewerk of sla het project op om de doorlopende back-up te starten.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="322"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="339"/>
         <source>Open Folder</source>
         <translation>Map Openen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="330"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="351"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="336"/>
+        <location filename="../../qml/Dialogs/BackupRecovery.qml" line="362"/>
         <source>Restore</source>
         <translation>Herstellen</translation>
     </message>
@@ -2001,177 +2008,177 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Benchmark</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="83"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="87"/>
         <source>%1 frames/s</source>
         <translation>%1 frames/s</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="87"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="91"/>
         <source>%1 s</source>
         <translation>%1 s</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="92"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="96"/>
         <source>n/a</source>
         <translation>n.v.t.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="94"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="98"/>
         <source>Pass</source>
         <translation>Geslaagd</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="94"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="98"/>
         <source>Fail</source>
         <translation>Mislukt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="124"/>
         <source>Hotpath Benchmark</source>
         <translation>Hotpath Benchmark</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="126"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="134"/>
         <source>Measures how fast this computer can extract, parse, and visualize frames through Serial Studio's data pipeline.</source>
         <translation>Meet hoe snel deze computer frames kan extraheren, parseren en visualiseren via de datapijplijn van Serial Studio.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="172"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="178"/>
         <source>The interface will freeze while running</source>
         <translation>De interface bevriest tijdens het uitvoeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="239"/>
-        <source>Frames per phase:</source>
-        <translation>Frames per fase:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="256"/>
-        <source>Minimum duration:</source>
-        <translation>Minimale duur:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="288"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="304"/>
         <source>Stages</source>
         <translation>Fasen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="296"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="314"/>
         <source>Parsers</source>
         <translation>Parsers</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="308"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="328"/>
         <source>Data export</source>
         <translation>Data-export</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="319"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="341"/>
         <source>Dashboard</source>
         <translation>Dashboard</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="334"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="356"/>
         <source>Data</source>
         <translation>Gegevens</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="344"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="368"/>
         <source>Numeric only</source>
         <translation>Alleen numeriek</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="355"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="381"/>
         <source>Mixed (numeric + text)</source>
         <translation>Gemengd (numeriek + tekst)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="375"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="402"/>
         <source>Select at least one stage and one data type to run a benchmark.</source>
         <translation>Selecteer ten minste één fase en één datatype om een benchmark uit te voeren.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="213"/>
-        <source>Running %1...</source>
-        <translation>%1 Actief...</translation>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="663"/>
+        <source>Running…</source>
+        <translation>Actief…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="183"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="189"/>
         <source>The window stops responding while the benchmark runs. Your project reloads automatically when it finishes.</source>
         <translation>Het venster reageert niet meer terwijl de benchmark wordt uitgevoerd. Het project wordt automatisch opnieuw geladen wanneer deze klaar is.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="214"/>
-        <source>Preparing...</source>
-        <translation>Voorbereiden...</translation>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="219"/>
+        <source>Running %1…</source>
+        <translation>Actief %1…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="390"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="220"/>
+        <source>Preparing…</source>
+        <translation>Voorbereiding…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="254"/>
+        <source>Frames per phase</source>
+        <translation>Frames per fase</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="272"/>
+        <source>Minimum duration</source>
+        <translation>Minimale duur</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="416"/>
         <source>Disconnect the active device before running a benchmark.</source>
         <translation>Koppel het actieve apparaat los voordat u een benchmark uitvoert.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="391"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="417"/>
         <source>Close the open recording before running a benchmark.</source>
         <translation>Sluit de geopende opname voordat u een benchmark uitvoert.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="423"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="447"/>
         <source>Pipeline</source>
         <translation>Pipeline</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="435"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="459"/>
         <source>Throughput</source>
         <translation>Doorvoer</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="447"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="471"/>
         <source>Time</source>
         <translation>Tijd</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="459"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="483"/>
         <source>Result</source>
         <translation>Resultaat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="560"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="584"/>
         <source>Run a test to see results</source>
         <translation>Voer een test uit om resultaten te zien</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="577"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="601"/>
         <source>Peak memory: %1</source>
         <translation>Piekgeheugen: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="591"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="614"/>
         <source>A stage passes when it keeps up with the speed a fast device needs: about a million frames per second for the data pipeline and the built-in parsers, down to 64 thousand for JavaScript with mixed data. The export and dashboard rows are for information only.</source>
         <translation>Een fase slaagt wanneer deze gelijke tred houdt met de snelheid die een snel apparaat nodig heeft: ongeveer een miljoen frames per seconde voor de datapijplijn en de ingebouwde parsers, tot 64 duizend voor JavaScript met gemengde gegevens. De export- en dashboardrijen zijn alleen ter informatie.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="606"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
         <source>Copy</source>
         <translation>Kopiëren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="613"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="640"/>
         <source>Clear</source>
         <translation>Wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="622"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="651"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
-        <source>Running...</source>
-        <translation>Bezig...</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Benchmark.qml" line="631"/>
+        <location filename="../../qml/Dialogs/Benchmark.qml" line="663"/>
         <source>Run Benchmark</source>
         <translation>Benchmark Uitvoeren</translation>
     </message>
@@ -2399,37 +2406,42 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Apparaat</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="116"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="94"/>
+        <source>Scan for devices</source>
+        <translation>Apparaten scannen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="117"/>
         <source>Service</source>
         <translation>Service</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="154"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="155"/>
         <source>Characteristic</source>
         <translation>Characteristic</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="214"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="215"/>
         <source>Scanning…</source>
         <translation>Scannen…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="250"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="251"/>
         <source>No Bluetooth Adapter Detected</source>
         <translation>Geen Bluetooth-adapter Gedetecteerd</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="261"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="262"/>
         <source>Connect a Bluetooth adapter or check your system settings</source>
         <translation>Sluit een Bluetooth-adapter aan of controleer de systeeminstellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="288"/>
-        <source>This OS is not Supported Yet.</source>
-        <translation>Dit Besturingssysteem wordt nog niet Ondersteund.</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="289"/>
+        <source>This OS is not supported yet.</source>
+        <translation>Dit besturingssysteem wordt nog niet ondersteund.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="299"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/BluetoothLE.qml" line="300"/>
         <source>Bluetooth LE is not supported on this operating system yet. Support will come in a future update.</source>
         <translation>Bluetooth LE wordt op dit besturingssysteem nog niet ondersteund. Ondersteuning komt in een toekomstige update.</translation>
     </message>
@@ -2660,112 +2672,112 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
 <context>
     <name>ChannelSoundsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="40"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="42"/>
         <source>Notification Channel Sounds</source>
         <translation>Geluiden voor Meldingskanalen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
         <source>Select Sound File</source>
         <translation>Selecteer Geluidsbestand</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="104"/>
         <source>WAV audio (*.wav)</source>
         <translation>WAV-audio (*.WAV)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="104"/>
         <source>All files (*)</source>
         <translation>Alle bestanden (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="235"/>
         <source>Channel</source>
         <translation>Kanaal</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="242"/>
         <source>Warning</source>
         <translation>Waarschuwing</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="249"/>
         <source>Caution</source>
         <translation>Voorzichtig</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="256"/>
         <source>Advisory</source>
         <translation>Advisory</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="330"/>
         <source>Remove this channel.</source>
         <translation>Verwijder dit kanaal.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="204"/>
         <source>Add Channel</source>
         <translation>Voeg Kanaal Toe</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="131"/>
         <source>From Preferences</source>
         <translation>Uit Voorkeuren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="143"/>
         <source>Choose a WAV file.</source>
         <translation>Kies een WAV-bestand.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="170"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="172"/>
         <source>Give a notification channel its own alert sounds. For example, notifications sent to the "Engine" channel can play a horn instead of the standard tone.</source>
         <translation>Geef een meldingskanaal zijn eigen waarschuwingsgeluiden. Bijvoorbeeld: meldingen verzonden naar het kanaal "Engine" kunnen een hoorn afspelen in plaats van de standaardtoon.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="187"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="189"/>
         <source>Channels</source>
         <translation>Kanalen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="206"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="208"/>
         <source>Add a row for another channel.</source>
         <translation>Voeg een rij toe voor een ander kanaal.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="311"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="313"/>
         <source>For example, Engine</source>
         <translation>Bijvoorbeeld: Engine</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="346"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="348"/>
         <source>No channels yet. Click Add Channel to give one its own sounds.</source>
         <translation>Nog geen kanalen. Klik op Kanaal toevoegen om er geluiden aan toe te wijzen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="359"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="361"/>
         <source>A Critical notification plays the Warning sound, a Warning notification the Caution sound, and an Info notification the Advisory sound. A sound left empty uses the one from Preferences.</source>
         <translation>Een kritieke melding speelt het waarschuwingsgeluid af, een waarschuwingsmelding het voorzichtigheidssignaal, en een informatiemelding het advisorygeluid. Een leeg geluid gebruikt het geluid uit Voorkeuren.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="380"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="381"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="383"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="384"/>
         <source>Discard changes.</source>
         <translation>Wijzigingen verwerpen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="392"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="394"/>
         <source>Apply</source>
         <translation>Toepassen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="396"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ChannelSoundsEditor.qml" line="398"/>
         <source>Save the channel sounds to this project.</source>
         <translation>Sla de kanaalgeluiden op in dit project.</translation>
     </message>
@@ -2790,13 +2802,13 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="149"/>
-        <source>Rename...</source>
+        <source>Rename…</source>
         <translation>Hernoemen…</translation>
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="160"/>
-        <source>Continue in new chat</source>
-        <translation>Ga verder in nieuwe chat</translation>
+        <source>Continue in New Chat</source>
+        <translation>Doorgaan in nieuw gesprek</translation>
     </message>
     <message>
         <location filename="../../qml/AI/ChatSidebar.qml" line="167"/>
@@ -2804,17 +2816,32 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="206"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="169"/>
+        <source>Delete this chat?</source>
+        <translation>Dit gesprek verwijderen?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="170"/>
+        <source>The conversation is removed for good.</source>
+        <translation>Het gesprek is permanent verwijderd.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="171"/>
+        <source>Delete Chat</source>
+        <translation>Chat Verwijderen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="215"/>
         <source>Rename chat</source>
         <translation>Chat hernoemen</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="226"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="235"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/ChatSidebar.qml" line="231"/>
+        <location filename="../../qml/AI/ChatSidebar.qml" line="240"/>
         <source>Rename</source>
         <translation>Hernoemen</translation>
     </message>
@@ -2865,7 +2892,7 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
 <context>
     <name>CodeEditorToolbar</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="60"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="61"/>
         <source>Reset</source>
         <translation>Resetten</translation>
     </message>
@@ -2875,62 +2902,62 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Openen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="79"/>
         <source>Undo</source>
         <translation>Ongedaan Maken</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="84"/>
         <source>Undo the last code edit</source>
         <translation>Maak de laatste codebewerking ongedaan</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="89"/>
         <source>Redo</source>
         <translation>Opnieuw</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="94"/>
         <source>Redo the previously undone edit</source>
         <translation>Voer de eerder ongedaan gemaakte bewerking opnieuw uit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="107"/>
         <source>Cut</source>
         <translation>Knippen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="111"/>
         <source>Cut selected code to clipboard</source>
         <translation>Knip geselecteerde code naar klembord</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="120"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="116"/>
         <source>Copy</source>
         <translation>Kopiëren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="124"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="120"/>
         <source>Copy selected code to clipboard</source>
         <translation>Kopieer geselecteerde code naar klembord</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="125"/>
         <source>Paste</source>
         <translation>Plakken</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="134"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="129"/>
         <source>Paste code from clipboard</source>
         <translation>Plak code van klembord</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="143"/>
         <source>Help</source>
         <translation>Help</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/CodeEditorToolbar.qml" line="155"/>
         <source>Validate</source>
         <translation>Valideren</translation>
     </message>
@@ -3516,11 +3543,6 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>CAN-bus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="139"/>
-        <source>CSV File</source>
-        <translation>CSV-bestand</translation>
-    </message>
-    <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="140"/>
         <source>Canvas</source>
         <translation>Canvas</translation>
@@ -3666,19 +3688,14 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Console-echo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="174"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="175"/>
         <source>Console Only Mode</source>
         <translation>Alleen Consolemodus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="175"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="176"/>
         <source>Console Timestamps</source>
         <translation>Console-tijdstempels</translation>
-    </message>
-    <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="176"/>
-        <source>Console Transcript</source>
-        <translation>Console-transcript</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="178"/>
@@ -3811,72 +3828,77 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Variabelen van deze tabel exporteren naar CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
         <source>IEC 60870-5-104</source>
         <translation>IEC 60870-5-104</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
         <source>Import Variables</source>
         <translation>Variabelen Importeren</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
         <source>Import this table's variables from CSV</source>
         <translation>Variabelen van deze tabel importeren vanuit CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
         <source>InfluxDB Sink</source>
         <translation>Influxdb-sink</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
         <source>LED Panel</source>
         <translation>LED-paneel</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <source>MDF4 Recording</source>
+        <translation>MDF4-opname</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
         <source>Mark named frequencies on this dataset's FFT plot and waterfall</source>
         <translation>Benoemde frequenties op de FFT-plot en waterval van deze dataset markeren</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
         <source>Minimize Widget Window</source>
         <translation>Widgetvenster Minimaliseren</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
         <source>Mute Sounds</source>
         <translation>Geluiden Dempen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
         <source>OPC UA</source>
         <translation>OPC UA</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
         <source>Open the frame parser for this device</source>
         <translation>De frameparser voor dit apparaat openen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
         <source>Open the historian documentation</source>
         <translation>Open de historian-documentatie</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
         <source>Set the value ranges that color this dataset's widget and raise alarms</source>
         <translation>De waardebereiken instellen die de widget van deze dataset kleuren en alarmen activeren</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
         <source>Show words instead of numbers for this dataset's values</source>
         <translation>Woorden in plaats van nummers voor de waarden van deze dataset weergeven</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="395"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="396"/>
         <source>Switch to Quick Plot mode (auto-detected line format)</source>
         <translation>Schakel naar Snelle Plotmodus (automatisch gedetecteerd regelformat)</translation>
     </message>
@@ -3894,6 +3916,11 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="131"/>
         <source>Bring All to Front</source>
         <translation>Alles naar Voren Brengen</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="139"/>
+        <source>CSV Spreadsheet</source>
+        <translation>CSV-spreadsheet</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="147"/>
@@ -3919,6 +3946,11 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="170"/>
         <source>Connection</source>
         <translation>Verbinding</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="174"/>
+        <source>Console Log</source>
+        <translation>Consolelog</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="177"/>
@@ -4101,827 +4133,827 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Historian</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <source>Historian Database</source>
+        <translation>Historicus-database</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
         <source>Image</source>
         <translation>Afbeelding</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
         <source>Image View</source>
         <translation>Afbeeldingsweergave</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
         <source>Import Protobuf Schema</source>
         <translation>Importeer Protobuf-schema</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
         <source>Joystick Control</source>
         <translation>Joystickbesturing</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
         <source>Joysticks</source>
         <translation>Joysticks</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
         <source>Knob</source>
         <translation>Draaiknop</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
         <source>Lay another session over the selected one</source>
         <translation>Plaats een andere sessie over de geselecteerde</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
         <source>Let joysticks move the output controls they are bound to</source>
         <translation>Joysticks de uitvoerbesturingselementen waaraan zij zijn gekoppeld laten verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
         <source>License Management</source>
         <translation>Licentiebeheer</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
         <source>Lock</source>
         <translation>Vergrendelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
         <source>Lock Project Editor</source>
         <translation>Projectbewerker Vergrendelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
-        <source>MDF4 File</source>
-        <translation>MDF4-bestand</translation>
-    </message>
-    <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
         <source>MQTT Publisher</source>
         <translation>MQTT Publisher</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
         <source>Macros</source>
         <translation>Macro's</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
         <source>Make every hidden group visible again</source>
         <translation>Alle verborgen groepen weer zichtbaar maken</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
         <source>Manage your Serial Studio Pro license</source>
         <translation>Beheer uw Serial Studio Pro-licentie</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
         <source>Mark</source>
         <translation>Markering</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
         <source>Menu Bar</source>
         <translation>Menubalk</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
         <source>Meter</source>
         <translation>Meter</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
         <source>Minimize</source>
         <translation>Minimaliseren</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
         <source>Modbus</source>
         <translation>Modbus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
         <source>Move Down</source>
         <translation>Omlaag Verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
         <source>Move Up</source>
         <translation>Omhoog Verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
         <source>Move this item down among its siblings</source>
         <translation>Dit item omlaag verplaatsen tussen zijn siblings</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
         <source>Move this item out of every folder</source>
         <translation>Dit item uit alle mappen verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
         <source>Move this item up among its siblings</source>
         <translation>Dit item omhoog verplaatsen tussen zijn siblings</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
         <source>Move to Folder</source>
         <translation>Naar Map Verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
         <source>Multi-Plot</source>
         <translation>Meervoudige Plot</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
         <source>Navigate Back</source>
         <translation>Navigeer Terug</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
         <source>Navigate Forward</source>
         <translation>Vooruit Navigeren</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
         <source>Network</source>
         <translation>Netwerk</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
         <source>New</source>
         <translation>Nieuw</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
         <source>New Folder</source>
         <translation>Nieuwe Map</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
         <source>New Project</source>
         <translation>Nieuw Project</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
         <source>New Sub-Folder</source>
         <translation>Nieuwe Submap</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
         <source>Next Workspace</source>
         <translation>Volgende Werkruimte</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
         <source>Notifications</source>
         <translation>Meldingen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
         <source>Open</source>
         <translation>Openen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
         <source>Open CSV</source>
         <translation>CSV Openen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
         <source>Open MDF4</source>
         <translation>MDF4 Openen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
         <source>Open Project</source>
         <translation>Project Openen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
         <source>Open a session file</source>
         <translation>Sessiebestand openen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
         <source>Open an existing JSON project</source>
         <translation>Een bestaand JSON-project openen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
         <source>Open application settings and preferences</source>
         <translation>Applicatie-instellingen en voorkeuren openen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
         <source>Open the Assistant</source>
         <translation>De Assistent openen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
         <source>Open the Project Editor documentation</source>
         <translation>De Project Editor-documentatie openen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
         <source>Open the Project Editor to create or modify your JSON layout</source>
         <translation>De Project Editor openen om uw JSON-indeling te maken of te wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
         <source>Open the canvas script for this group</source>
         <translation>Open het canvas-script voor deze groep</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
         <source>Open the project control loop</source>
         <translation>Open de projectbesturingslus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
         <source>Open the value transform for this dataset</source>
         <translation>Open de waardetransformatie voor deze dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
         <source>Open the variables documentation</source>
         <translation>Open de variabelen-documentatie</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
         <source>Open this workspace to edit its widgets</source>
         <translation>Open deze werkruimte om de widgets te bewerken</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
         <source>Output</source>
         <translation>Uitvoer</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
         <source>Output Panel</source>
         <translation>Uitvoerpaneel</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
         <source>Paste</source>
         <translation>Plakken</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
         <source>Pause</source>
         <translation>Pauzeren</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
         <source>Place a mark in the session being recorded</source>
         <translation>Plaats een markering in de sessie die wordt opgenomen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
         <source>Play a CSV file as if it were live sensor data</source>
         <translation>Een CSV-bestand afspelen alsof het live sensorgegevens zijn</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
         <source>Play an MDF4 file as if it were live sensor data (Pro)</source>
         <translation>Een MDF4-bestand afspelen alsof het live sensorgegevens zijn (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
         <source>Play every alarm priority sound and walk the annunciator</source>
         <translation>Speel elk alarmprioriteitsgeluid af en doorloop de annunciator</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
         <source>Plot</source>
         <translation>Plot</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
         <source>Preferences</source>
         <translation>Voorkeuren</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
         <source>Previous Workspace</source>
         <translation>Vorige Werkruimte</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
         <source>Problem Center</source>
         <translation>Probleemcentrum</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
         <source>Process</source>
         <translation>Proces</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
         <source>Project</source>
         <translation>Project</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
         <source>Project Editor</source>
         <translation>Projecteditor</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
         <source>Project File Mode</source>
         <translation>Projectbestandsmodus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
         <source>Protobuf</source>
         <translation>Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
         <source>Quick Plot Mode</source>
         <translation>Snelle Plotmodus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
         <source>Quit</source>
         <translation>Afsluiten</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
         <source>Rebuild the automatic workspace layout</source>
         <translation>Herbouw de automatische werkruimte-indeling</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
         <source>Redo</source>
         <translation>Opnieuw</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
         <source>Redo the last undone project edit</source>
         <translation>Voer de laatst ongedaan gemaakte projectbewerking opnieuw uit</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
         <source>Remote Dashboard</source>
         <translation>Dashboard op Afstand</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
         <source>Remove Transform</source>
         <translation>Transformatie Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
         <source>Remove every user workspace</source>
         <translation>Verwijder alle gebruikerswerkruimtes</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
         <source>Remove the value transform from this dataset</source>
         <translation>Verwijder de waardetransformatie uit deze dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
         <source>Rename</source>
         <translation>Hernoemen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
         <source>Rename this item</source>
         <translation>Hernoem dit item</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
         <source>Replay</source>
         <translation>Afspelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
         <source>Replay selected session on the dashboard</source>
         <translation>Speel geselecteerde sessie af op het dashboard</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
         <source>Reset</source>
         <translation>Resetten</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
         <source>Reset Alarms</source>
         <translation>Alarmen Resetten</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
         <source>Reset to Auto Layout</source>
         <translation>Herstel naar Automatische Indeling</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
         <source>Restore</source>
         <translation>Herstellen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
         <source>Restore Backup</source>
         <translation>Back-up Herstellen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
         <source>Restore Project</source>
         <translation>Project Herstellen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
         <source>Restore a recent automatic snapshot of the current project</source>
         <translation>Herstel een recente automatische momentopname van het huidige project</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
         <source>Restore the project file from this session file</source>
         <translation>Herstel het projectbestand uit dit sessiebestand</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
         <source>Resume</source>
         <translation>Hervatten</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
         <source>Review project, link, and script diagnostics</source>
         <translation>Bekijk project-, link- en scriptdiagnose</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
         <source>Run API commands and script macros interactively</source>
         <translation>Voer API-opdrachten en scriptmacro's interactief uit</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
         <source>Save</source>
         <translation>Opslaan</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
         <source>Save As</source>
         <translation>Opslaan Als</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
         <source>Save Project</source>
         <translation>Project Opslaan</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
         <source>Save Project As</source>
         <translation>Project Opslaan Als</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
         <source>Save as Project</source>
         <translation>Project Opslaan Als</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
         <source>Search</source>
         <translation>Zoeken</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
         <source>Search and run any Serial Studio command</source>
         <translation>Zoek en voer elke Serial Studio-opdracht uit</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
         <source>Seed Aliases from Titles</source>
         <translation>Aliassen Afleiden van Titels</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
         <source>Select All</source>
         <translation>Alles Selecteren</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
         <source>Select Bluetooth Low Energy communication</source>
         <translation>Selecteer Bluetooth Low Energy-communicatie</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
         <source>Select CAN Bus communication (Pro)</source>
         <translation>Selecteer CAN Bus-communicatie (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
         <source>Select EtherNet/IP communication (Pro)</source>
         <translation>Selecteer EtherNet/IP-communicatie (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
         <source>Select HID device communication (Pro)</source>
         <translation>Selecteer HID-apparaatcommunicatie (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
         <source>Select IEC 60870-5-104 communication (Pro)</source>
         <translation>Selecteer IEC 60870-5-104-communicatie (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
         <source>Select MODBUS communication (Pro)</source>
         <translation>Selecteer MODBUS-communicatie (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
         <source>Select OPC UA communication (Pro)</source>
         <translation>Selecteer OPC UA-communicatie (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
         <source>Select Serial port (UART) communication</source>
         <translation>Selecteer seriële poort (UART) communicatie</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
         <source>Select Siemens S7comm communication (Pro)</source>
         <translation>Selecteer Siemens S7comm-communicatie (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
         <source>Select TCP/UDP network communication</source>
         <translation>Selecteer TCP/UDP-netwerkcommunicatie</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
         <source>Select audio input device (Pro)</source>
         <translation>Selecteer audio-invoerapparaat (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
         <source>Select process pipe communication (Pro)</source>
         <translation>Selecteer process pipe-communicatie (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
         <source>Select raw USB communication (Pro)</source>
         <translation>Selecteer ruwe USB-communicatie (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
         <source>Set a password and lock the Project Editor</source>
         <translation>Stel een wachtwoord in en vergrendel de Projecteditor</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
         <source>Set a password to prevent session deletions</source>
         <translation>Stel een wachtwoord in om sessieverwijderingen te voorkomen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
         <source>Set up joysticks and bind them to output controls</source>
         <translation>Joysticks instellen en aan uitvoerbesturingselementen koppelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
         <source>Show</source>
         <translation>Tonen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
         <source>Show All Hidden Groups</source>
         <translation>Toon Alle Verborgen Groepen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
         <source>Show application info and license details</source>
         <translation>Toon applicatie-informatie en licentiegegevens</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
         <source>Show or hide the menu bar</source>
         <translation>Menubalk weergeven of verbergen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
         <source>Show the whole run of the selected session</source>
         <translation>Toon de volledige uitvoering van de geselecteerde sessie</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
         <source>Show this dataset as a 2D plot</source>
         <translation>Toon deze dataset als een 2D-grafiek</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
         <source>Show this dataset as a bar or level</source>
         <translation>Toon deze dataset als een balk of niveau</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
         <source>Show this dataset as a compass</source>
         <translation>Toon deze dataset als een kompas</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
         <source>Show this dataset as a gauge</source>
         <translation>Toon deze dataset als een meter</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
         <source>Show this dataset as a waterfall plot</source>
         <translation>Toon deze dataset als een waterval-grafiek</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
         <source>Show this dataset as an FFT plot</source>
         <translation>Toon deze dataset als een FFT-grafiek</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
         <source>Show this dataset as an analog meter</source>
         <translation>Toon deze dataset als een analoge meter</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
         <source>Show timestamps in the console</source>
         <translation>Toon tijdstempels in de console</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
         <source>Siemens S7</source>
         <translation>Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="386"/>
         <source>Silence Alarms</source>
         <translation>Alarmen Dempen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="386"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="387"/>
         <source>Silence every alarm and event sound</source>
         <translation>Demp elk alarm- en gebeurtenisgeluid</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="387"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="388"/>
         <source>Slider</source>
         <translation>Schuifregelaar</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="388"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="389"/>
         <source>Smooth or clean up this dataset's value with a built-in filter</source>
         <translation>Dit dataset opschonen of gladstrijken met een ingebouwd filter</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="389"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="390"/>
         <source>Start Menu</source>
         <translation>Startmenu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="390"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="391"/>
         <source>Stop Joystick Control</source>
         <translation>Joystickbesturing Stoppen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="391"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="392"/>
         <source>Stop the alarm sound; points stay unacknowledged and a new alarm re-sounds</source>
         <translation>Stop het alarmgeluid; punten blijven onbevestigd en een nieuw alarm klinkt opnieuw</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="392"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="393"/>
         <source>Stopwatch</source>
         <translation>Stopwatch</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="393"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="394"/>
         <source>Switch to Console Only mode (no parsing)</source>
         <translation>Schakel naar Console-modus (geen parsing)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="394"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="395"/>
         <source>Switch to Project File mode (parse via a project)</source>
         <translation>Schakel naar Projectbestand-modus (parse via een project)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="396"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="397"/>
         <source>Table</source>
         <translation>Tabel</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="397"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="398"/>
         <source>Test Alarm Sounds</source>
         <translation>Alarmgeluiden Testen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="398"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="399"/>
         <source>Text Field</source>
         <translation>Tekstveld</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="399"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="400"/>
         <source>Toggle</source>
         <translation>Schakelaar</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="400"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="401"/>
         <source>Toggle hexadecimal console display</source>
         <translation>Schakel hexadecimale consoleweergave</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="401"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="402"/>
         <source>Tools</source>
         <translation>Hulpmiddelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="402"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="403"/>
         <source>Top Level</source>
         <translation>Hoogste Niveau</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="403"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="404"/>
         <source>Turn the running Quick Plot session into a project you can edit</source>
         <translation>De actieve Quick Plot-sessie omzetten in een project dat u kunt bewerken</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="404"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="405"/>
         <source>UART</source>
         <translation>UART</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="405"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="406"/>
         <source>USB</source>
         <translation>USB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="406"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="407"/>
         <source>Undo</source>
         <translation>Ongedaan Maken</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="407"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="408"/>
         <source>Undo the last project edit</source>
         <translation>Maak de laatste projectbewerking ongedaan</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="408"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="409"/>
         <source>Unlock</source>
         <translation>Ontgrendelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="409"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="410"/>
         <source>Unmute Sounds</source>
         <translation>Geluiden Ontdempen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="410"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="411"/>
         <source>Variables Help</source>
         <translation>Variabelen Help</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="411"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="412"/>
         <source>View</source>
         <translation>Weergave</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="412"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="413"/>
         <source>View detailed documentation and ask questions on DeepWiki</source>
         <translation>Bekijk gedetailleerde documentatie en stel vragen op DeepWiki</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="413"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="414"/>
         <source>Visualizations</source>
         <translation>Visualisaties</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="414"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="415"/>
         <source>Watch another Serial Studio instance's dashboard over the network</source>
         <translation>Bekijk het dashboard van een andere Serial Studio-instantie via het netwerk</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="415"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="416"/>
         <source>Waterfall</source>
         <translation>Waterval</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="416"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="417"/>
         <source>Web View</source>
         <translation>Webweergave</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="417"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="418"/>
         <source>Window</source>
         <translation>Venster</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="418"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="419"/>
         <source>Zoom</source>
         <translation>Zoomen</translation>
     </message>
@@ -4939,82 +4971,82 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Sessie</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="142"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="143"/>
         <source>Compare</source>
         <translation>Vergelijken</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="153"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="154"/>
         <source>This session file holds no other completed session.</source>
         <translation>Dit sessiebestand bevat geen andere voltooide sessie.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="167"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="168"/>
         <source>Alignment</source>
         <translation>Uitlijning</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="182"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="183"/>
         <source>Choose a session and click Compare to line the two up.</source>
         <translation>Kies een sessie en klik Vergelijken om de twee uit te lijnen.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="194"/>
         <source>Starts</source>
         <translation>Starts</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="197"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="198"/>
         <source>Both sessions begin at zero.</source>
         <translation>Beide sessies beginnen op nul.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="206"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="207"/>
         <source>Marks</source>
         <translation>Markeringen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="233"/>
         <source>Align Marks</source>
         <translation>Markeringen Uitlijnen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="241"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="242"/>
         <source>Offset (s)</source>
         <translation>Offset (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="252"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="253"/>
         <source>Apply</source>
         <translation>Toepassen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="200"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="201"/>
         <source>Align Starts</source>
         <translation>Starts Uitlijnen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="102"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="103"/>
         <source>Lay another session of this file over the one you are exploring. Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
         <translation>Leg een andere sessie van dit bestand over degene die u verkent. Datasets worden gekoppeld op identiteit, vervolgens op naam en eenheid. Elk paar wordt in één kleur getekend, de andere sessie zwakker.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="116"/>
         <source>Other Session</source>
         <translation>Andere Sessie</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="260"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="261"/>
         <source>Aligning by marks needs at least one mark in each session.</source>
         <translation>Uitlijning op markeringen vereist minstens één markering in elke sessie.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="277"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="278"/>
         <source>Stop Comparing</source>
         <translation>Stop met Vergelijken</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="287"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="289"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -5066,209 +5098,209 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
 <context>
     <name>ConnectionSequenceEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="36"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="38"/>
         <source>Connection Sequence</source>
         <translation>Verbindingsvolgorde</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="67"/>
         <source>Send BREAK</source>
         <translation>BREAK Verzenden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="68"/>
         <source>Wait</source>
         <translation>Wachten</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="67"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="69"/>
         <source>Set Control Line</source>
         <translation>Besturingsleiding Instellen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="68"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="70"/>
         <source>Send Data</source>
         <translation>Gegevens Verzenden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="69"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="71"/>
         <source>Expect Reply</source>
         <translation>Antwoord Verwachten</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="70"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="72"/>
         <source>Clear Received Data</source>
         <translation>Ontvangen Gegevens Wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="71"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="73"/>
         <source>Set Baud Rate</source>
         <translation>Baudrate Instellen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="72"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="74"/>
         <source>Set Flow Control</source>
         <translation>Stroomregeling Instellen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="82"/>
         <source>No Line Ending</source>
         <translation>Geen Regeleindiging</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="83"/>
         <source>New Line</source>
         <translation>Nieuwe Regel</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="82"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="84"/>
         <source>Carriage Return</source>
         <translation>Carriage Return</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="85"/>
         <source>CR + NL</source>
         <translation>CR + NL</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="290"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="292"/>
         <source>Some devices need a few steps before they start sending data, such as a reset, a wake-up command, or a reply to wait for. These steps run in order every time Serial Studio connects. If one fails, the connection stops and the console says which step failed.</source>
         <translation>Sommige apparaten hebben enkele stappen nodig voordat ze gegevens gaan verzenden, zoals een reset, een wake-up-commando of een antwoord om op te wachten. Deze stappen worden in volgorde uitgevoerd telkens wanneer Serial Studio verbinding maakt. Als een stap mislukt, stopt de verbinding en toont de console welke stap is mislukt.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="309"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="311"/>
         <source>Steps</source>
         <translation>Stappen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="322"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="324"/>
         <source>Add Step</source>
         <translation>Stap Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="328"/>
         <source>Append a step at the end of the sequence.</source>
         <translation>Voeg een stap toe aan het einde van de reeks.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="438"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="440"/>
         <source>Move up.</source>
         <translation>Omhoog verplaatsen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="458"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="460"/>
         <source>Move down.</source>
         <translation>Omlaag verplaatsen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="476"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="478"/>
         <source>Remove this step.</source>
         <translation>Verwijder deze stap.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="506"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="638"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="790"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="508"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="640"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="792"/>
         <source>ms</source>
         <translation>ms</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="538"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="540"/>
         <source>High</source>
         <translation>Hoog</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="538"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="540"/>
         <source>Low</source>
         <translation>Laag</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="561"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="563"/>
         <source>e.g. 15 15</source>
         <translation>bijvoorbeeld 15 15</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="561"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="563"/>
         <source>e.g. AT<byte value="xd"/></source>
         <translation>bijvoorbeeld AT</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="568"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="570"/>
         <source>Hex</source>
         <translation>Hex</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="614"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="616"/>
         <source>Reply in hex, for example 06</source>
         <translation>Antwoord in hex, bijvoorbeeld 06</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="615"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="617"/>
         <source>The bytes the device should send back, in hex. Write ?? for a byte that can be anything. To accept more than one reply, separate them with a vertical bar, for example 06 | 15.</source>
         <translation>De bytes die het apparaat terug moet sturen, in hex. Schrijf ?? voor een byte die alles kan zijn. Om meer dan één antwoord te accepteren, scheid ze met een verticale streep, bijvoorbeeld 06 | 15.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="623"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="625"/>
         <source>wait up to</source>
         <translation>wacht tot</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="648"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="650"/>
         <source>Continue If No Reply</source>
         <translation>Doorgaan Als Geen Antwoord</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="649"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="651"/>
         <source>If no matching reply arrives in time, note it in the console and go on to the next step instead of stopping the connection.</source>
         <translation>Als er geen passend antwoord op tijd aankomt, noteer dit in de console en ga naar de volgende stap in plaats van de verbinding te stoppen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="666"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="668"/>
         <source>Throws away anything the device has sent so far.</source>
         <translation>Verwijdert alles wat het apparaat tot nu toe heeft verzonden.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="693"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="695"/>
         <source>baud until disconnected</source>
         <translation>baud totdat verbroken</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="732"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="734"/>
         <source>No steps. Serial Studio starts reading data as soon as the port opens.</source>
         <translation>Geen stappen. Serial Studio begint gegevens te lezen zodra de poort wordt geopend.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="748"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="750"/>
         <source>Step %1: %2</source>
         <translation>Stap %1: %2</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="762"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="764"/>
         <source>Time Limit</source>
         <translation>Tijdslimiet</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="765"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="767"/>
         <source>All steps must finish within this time, or the connection stops.</source>
         <translation>Alle stappen moeten binnen deze tijd worden voltooid, anders stopt de verbinding.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="802"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="803"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="804"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="805"/>
         <source>Discard changes.</source>
         <translation>Wijzigingen verwerpen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="815"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="817"/>
         <source>Apply</source>
         <translation>Toepassen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="819"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ConnectionSequenceEditor.qml" line="821"/>
         <source>Apply the sequence; it runs on the next connection.</source>
         <translation>Pas de reeks toe; deze wordt uitgevoerd bij de volgende verbinding.</translation>
     </message>
@@ -6031,8 +6063,8 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="433"/>
-        <source>Quiet time:</source>
-        <translation>Stille tijd:</translation>
+        <source>Quiet time</source>
+        <translation>Stille periode</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="449"/>
@@ -6084,13 +6116,13 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="140"/>
-        <source>Response timeout:</source>
-        <translation>Antwoordtijdslimiet:</translation>
+        <source>Response timeout</source>
+        <translation>Antwoordtijdslimiet</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="160"/>
-        <source>Quiet time:</source>
-        <translation>Stille tijd:</translation>
+        <source>Quiet time</source>
+        <translation>Stille periode</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="178"/>
@@ -6182,8 +6214,8 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="135"/>
-        <source>Each rule colours a word wherever it appears in the console. Only the display changes: copied text and the console log stay as received. Where two rules overlap, the one higher in the list wins.</source>
-        <translation>Elke regel kleurt een woord overal waar het in de console verschijnt. Alleen de weergave verandert: gekopieerde tekst en het consolelogboek blijven zoals ontvangen. Waar twee regels elkaar overlappen, wint degene hoger in de lijst.</translation>
+        <source>Each rule colors a word wherever it appears in the console. Only the display changes: copied text and the console log stay as received. Where two rules overlap, the one higher in the list wins.</source>
+        <translation>Elke regel kleurt een woord overal in de console. Alleen de weergave verandert: gekopieerde tekst en het consolelogboek blijven ongewijzigd. Waar twee regels elkaar overlappen, wint degene hoger in de lijst.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="151"/>
@@ -6237,8 +6269,8 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="367"/>
-        <source>No rules yet. Add one and type the word to colour.</source>
-        <translation>Nog geen regels. Voeg er een toe en typ het woord om in te kleuren.</translation>
+        <source>No rules yet. Add one and type the word to color.</source>
+        <translation>Nog geen regels. Voeg er een toe en typ het woord dat u wilt kleuren.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="378"/>
@@ -6336,8 +6368,8 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="267"/>
-        <source>Pin name</source>
-        <translation>Pinnaam</translation>
+        <source>Pin name…</source>
+        <translation>Pinnaam…</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="291"/>
@@ -6378,240 +6410,240 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
 <context>
     <name>ConstantsLibraryDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="44"/>
         <source>Insert Constant</source>
         <translation>Constante Invoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="130"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="132"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="134"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="67"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="68"/>
         <source>Fundamental</source>
         <translation>Fundamenteel</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="63"/>
         <source>Speed of light in vacuum</source>
         <translation>Lichtsnelheid in vacuüm</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="64"/>
         <source>Planck constant</source>
         <translation>Planck-constante</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="65"/>
         <source>Elementary charge</source>
         <translation>Elementaire lading</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="133"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="66"/>
         <source>Avogadro constant</source>
         <translation>Avogadro-constante</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="134"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="67"/>
         <source>Boltzmann constant</source>
         <translation>Boltzmann-constante</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="68"/>
         <source>Stefan-Boltzmann constant</source>
         <translation>Stefan-Boltzmann-constante</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="137"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="70"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="71"/>
         <source>Mechanics</source>
         <translation>Mechanica</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="70"/>
         <source>Standard gravity</source>
         <translation>Standaardzwaartekracht</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="71"/>
         <source>Gravitational constant</source>
         <translation>Gravitatieconstante</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="140"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="73"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="74"/>
         <source>Pressure</source>
         <translation>Druk</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="73"/>
         <source>Standard atmosphere</source>
         <translation>Standaardatmosfeer</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="74"/>
         <source>Sea-level barometric pressure</source>
         <translation>Barometrische druk op zeeniveau</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="143"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="144"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="76"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="78"/>
         <source>Temperature</source>
         <translation>Temperatuur</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="76"/>
         <source>Absolute zero (Celsius)</source>
         <translation>Absoluut nulpunt (Celsius)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="144"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="77"/>
         <source>Water freezing point</source>
         <translation>Vriespunt van water</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="145"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="78"/>
         <source>Water boiling point (1 atm)</source>
         <translation>Kookpunt van water (1 atm)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="147"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="148"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="149"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="150"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="151"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="152"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="80"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="82"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="84"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="86"/>
         <source>Gases &amp; Fluids</source>
         <translation>Gassen en Vloeistoffen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="80"/>
         <source>Universal gas constant</source>
         <translation>Universele gasconstante</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="81"/>
         <source>Specific gas constant (dry air)</source>
         <translation>Specifieke gasconstante (droge lucht)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="82"/>
         <source>Specific gas constant (water vapor)</source>
         <translation>Specifieke gasconstante (waterdamp)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="83"/>
         <source>Air density (sea level, 15°C)</source>
         <translation>Luchtdichtheid (zeeniveau, 15°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="151"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="84"/>
         <source>Water density (4°C)</source>
         <translation>Waterdichtheid (4°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="85"/>
         <source>Speed of sound in air (20°C)</source>
         <translation>Geluidssnelheid in lucht (20°C)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="86"/>
         <source>Heat capacity ratio (dry air)</source>
         <translation>Warmtecapaciteitsverhouding (droge lucht)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="155"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="88"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="89"/>
         <source>Electromagnetism</source>
         <translation>Elektromagnetisme</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="155"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="88"/>
         <source>Vacuum permittivity</source>
         <translation>Vacuümpermittiviteit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="156"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="89"/>
         <source>Vacuum permeability</source>
         <translation>Vacuümpermeabiliteit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="158"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="159"/>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="92"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="93"/>
         <source>Math</source>
         <translation>Wiskunde</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="158"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="91"/>
         <source>Pi</source>
         <translation>Pi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="92"/>
         <source>Euler's number</source>
         <translation>Getal van Euler</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="93"/>
         <source>Golden ratio</source>
         <translation>Gulden snede</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="195"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="122"/>
         <source>Physics Constants</source>
         <translation>Natuurkundige Constanten</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="131"/>
         <source>SI-unit preset values. Click a row to insert it into %1.</source>
         <translation>SI-eenheid vooringestelde waarden. Klik op een rij om deze in te voegen in %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="214"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="141"/>
         <source>Search…</source>
         <translation>Zoeken…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="160"/>
         <source>Symbol</source>
         <translation>Symbool</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="161"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="235"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="162"/>
         <source>Value</source>
         <translation>Waarde</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="163"/>
         <source>Category</source>
         <translation>Categorie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="272"/>
         <source>No constants match.</source>
         <translation>Geen overeenkomende constanten.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="366"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="294"/>
         <source>%1 constants</source>
         <translation>%1 constanten</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="367"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="295"/>
         <source>%1 of %2 constants</source>
         <translation>%1 van %2 constanten</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="371"/>
+        <location filename="../../qml/ProjectEditor/Views/ConstantsLibraryDialog.qml" line="299"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -6647,52 +6679,62 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
 <context>
     <name>CrashRecovery</name>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="33"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="34"/>
         <source>Recovery Options</source>
         <translation>Herstelopties</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="59"/>
-        <source>Serial Studio has closed unexpectedly several times in a row.</source>
-        <translation>Serial Studio is onverwacht meerdere keren achter elkaar afgesloten.</translation>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="76"/>
+        <source>Serial Studio keeps crashing</source>
+        <translation>Serial Studio blijft vastlopen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="84"/>
-        <source>Consecutive crashes: %1</source>
-        <translation>Opeenvolgende crashes: %1</translation>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="87"/>
+        <source>It has closed unexpectedly %1 times in a row. Pick a fix; Serial Studio quits after applying it so the next launch starts clean.</source>
+        <translation>Het is %1 keer achter elkaar onverwacht gesloten. Kies een oplossing; Serial Studio sluit af na toepassing zodat de volgende start schoon begint.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="92"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="104"/>
+        <source>Reset the Rendering Backend</source>
+        <translation>Rendering-backend herstellen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="105"/>
+        <source>Go back to the default graphics backend.</source>
+        <translation>Ga terug naar de standaard grafische backend.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="113"/>
+        <source>Skip the Last Project</source>
+        <translation>Laatste Project overslaan</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="114"/>
+        <source>Start without reopening the project that was loaded.</source>
+        <translation>Start zonder het project dat was geladen opnieuw te openen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="124"/>
+        <source>Reset All Preferences</source>
+        <translation>Alle Voorkeuren Herstellen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="125"/>
+        <source>Return every setting to its default. Your license stays activated.</source>
+        <translation>Zet elke instelling terug op standaard. Uw licentie blijft geactiveerd.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="156"/>
         <source>Last reported stage: %1</source>
         <translation>Laatst gerapporteerde fase: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="100"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="165"/>
         <source>Detected at: %1</source>
         <translation>Gedetecteerd op: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="115"/>
-        <source>Pick a recovery action. Serial Studio will quit after applying it so the next launch starts clean.</source>
-        <translation>Kies een herstelactie. Serial Studio sluit na het toepassen hiervan zodat het volgende opstarten schoon begint.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="129"/>
-        <source>Reset Rendering Backend to Default</source>
-        <translation>Rendering-backend Resetten naar Standaard</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="137"/>
-        <source>Skip Restoring the Last Opened Project</source>
-        <translation>Overslaan van het Herstellen van het Laatst Geopende Project</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="144"/>
-        <source>Reset all Preferences</source>
-        <translation>Alle Voorkeuren Resetten</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="162"/>
+        <location filename="../../qml/Dialogs/CrashRecovery.qml" line="184"/>
         <source>Continue Anyway</source>
         <translation>Toch Doorgaan</translation>
     </message>
@@ -6713,67 +6755,67 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>DBC-bestandsvoorbeeld</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="71"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="62"/>
         <source>DBC File: %1</source>
         <translation>DBC-bestand: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="79"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="70"/>
         <source>Review the CAN messages and signals to import into a new Serial Studio project.</source>
         <translation>Bekijk de CAN-berichten en signalen om te importeren in een nieuw Serial Studio-project.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="87"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="78"/>
         <source>Messages</source>
         <translation>Berichten</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="121"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="112"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="122"/>
         <source>Message Name</source>
         <translation>Berichtnaam</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="128"/>
         <source>CAN ID</source>
         <translation>CAN-ID</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="144"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="135"/>
         <source>Signals</source>
         <translation>Signalen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="225"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="216"/>
         <source>No messages found in DBC file.</source>
         <translation>Geen berichten gevonden in DBC-bestand.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="243"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="235"/>
         <source>Total: %1 messages, %2 signals</source>
         <translation>Totaal: %1 berichten, %2 signalen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="252"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="244"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="264"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="256"/>
         <source>Add to Project</source>
         <translation>Aan Project Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="269"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="261"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>De gegenereerde bron, groepen, tabellen en werkruimtes aan het geopende project toevoegen, in plaats van een nieuw bestand te maken</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="282"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/DBCPreviewDialog.qml" line="274"/>
         <source>Create Project</source>
         <translation>Project Aanmaken</translation>
     </message>
@@ -6986,7 +7028,7 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
     <name>DataModel::ControlScriptEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/ControlScriptEditor.cpp" line="157"/>
-        <source>Select Javascript file to import</source>
+        <source>Select JavaScript file to import</source>
         <translation>Selecteer Javascript-bestand om te importeren</translation>
     </message>
     <message>
@@ -7288,6 +7330,75 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Selectie Formatteren	ctrl+i</translation>
     </message>
     <message>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="765"/>
+        <source>#
+# An arithmetic expression evaluated once per sample. No function,
+# no statements: the value of the expression is the new reading.
+# Lines starting with # are comments.
+#
+# Inputs:
+#    v     this sample's raw value
+#    t     seconds since the frame stream started
+#    dt    seconds since the previous sample
+#    n     sample index, starting at 0
+#    pi, e, nan, inf
+#
+# Other datasets of the same source by Script Alias, or by
+# dataset id in braces, plus history up to 256 samples back:
+#    v * shunt_current            by alias
+#    v * {12}                     by dataset id
+#    v - sample(shunt_current, 1) one sample ago
+#
+# Variables are readable (never writable):
+#    v * table(calibration, scale)
+#
+# Operators: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
+# Functions: abs floor ceil round sqrt cbrt exp log log10 log2
+#            sin cos tan asin acos atan sinh cosh tanh deg rad
+#            min max pow atan2 hypot clamp lerp
+#
+# Examples:
+#    v * 0.01 + 273.15            scale and offset
+#    clamp(v, 0, 100)             limit to a range
+#    v &gt; 50 ? 50 : v              conditional
+#
+v
+</source>
+        <translation>#
+# Een rekenkundige uitdrukking die eenmaal per monster wordt geëvalueerd. Geen functie,
+# geen statements: de waarde van de uitdrukking is de nieuwe meting.
+# Regels die beginnen met # zijn opmerkingen.
+#
+# Invoer:
+#    v     deze meting's onbewerkte waarde
+#    t     seconden sinds de framestream is gestart
+#    dt    seconden sinds de vorige meting
+#    n     meetindex, beginnend bij 0
+#    pi, e, nan, inf
+#
+# Andere datasets van dezelfde bron op Script Alias, of op
+# dataset-id tussen accolades, plus geschiedenis tot 256 metingen terug:
+#    v * shunt_current            op alias
+#    v * {12}                     op dataset-id
+#    v - sample(shunt_current, 1) één meting geleden
+#
+# Variabelen zijn leesbaar (nooit schrijfbaar):
+#    v * table(calibration, scale)
+#
+# Operatoren: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
+# Functies: abs floor ceil round sqrt cbrt exp log log10 log2
+#           sin cos tan asin acos atan sinh cosh tanh deg rad
+#           min max pow atan2 hypot clamp lerp
+#
+# Voorbeelden:
+#    v * 0.01 + 273.15            schaal en offset
+#    clamp(v, 0, 100)             beperken tot een bereik
+#    v &gt; 50 ? 50 : v              voorwaardelijk
+#
+v
+</translation>
+    </message>
+    <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="799"/>
         <source>--
 -- Define a transform(value) function that receives the live
@@ -7473,75 +7584,6 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Javascript-bibliotheek Openen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="765"/>
-        <source>#
-# An arithmetic expression evaluated once per sample. No function,
-# no statements: the value of the expression is the new reading.
-# Lines starting with # are comments.
-#
-# Inputs:
-#    v     this sample's raw value
-#    t     seconds since the frame stream started
-#    dt    seconds since the previous sample
-#    n     sample index, starting at 0
-#    pi, e, nan, inf
-#
-# Other datasets of the same source by Script Alias, or by
-# dataset id in braces, plus history up to 256 samples back:
-#    v * shunt_current            by alias
-#    v * {12}                     by dataset id
-#    v - sample(shunt_current, 1) one sample ago
-#
-# Data-table registers are readable (never writable):
-#    v * table(calibration, scale)
-#
-# Operators: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! and a ? b : c
-# Functions: abs floor ceil round sqrt cbrt exp log log10 log2
-#            sin cos tan asin acos atan sinh cosh tanh deg rad
-#            min max pow atan2 hypot clamp lerp
-#
-# Examples:
-#    v * 0.01 + 273.15            scale and offset
-#    clamp(v, 0, 100)             limit to a range
-#    v &gt; 50 ? 50 : v              conditional
-#
-v
-</source>
-        <translation>#
-# Een rekenkundige expressie die eenmaal per sample wordt geëvalueerd. Geen functie,
-# geen statements: de waarde van de expressie is de nieuwe meting.
-# Regels die beginnen met # zijn commentaar.
-#
-# Invoer:
-#    v     de ruwe waarde van dit sample
-#    t     seconden sinds de framestream is gestart
-#    dt    seconden sinds het vorige sample
-#    n     sample-index, beginnend bij 0
-#    pi, e, nan, inf
-#
-# Andere datasets van dezelfde bron via Script Alias, of via
-# dataset-id tussen accolades, plus geschiedenis tot 256 samples terug:
-#    v * shunt_current            via alias
-#    v * {12}                     via dataset-id
-#    v - sample(shunt_current, 1) één sample geleden
-#
-# Datatabellen registers zijn leesbaar (nooit schrijfbaar):
-#    v * table(calibration, scale)
-#
-# Operatoren: + - * / % ^ &lt; &lt;= &gt; &gt;= == != &amp;&amp; || ! en a ? b : c
-# Functies: abs floor ceil round sqrt cbrt exp log log10 log2
-#           sin cos tan asin acos atan sinh cosh tanh deg rad
-#           min max pow atan2 hypot clamp lerp
-#
-# Voorbeelden:
-#    v * 0.01 + 273.15            schalen en offset
-#    clamp(v, 0, 100)             beperken tot een bereik
-#    v &gt; 50 ? 50 : v              voorwaardelijk
-#
-v
-</translation>
-    </message>
-    <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="1095"/>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="1132"/>
         <source>Error: transform() not defined</source>
@@ -7700,13 +7742,13 @@ Niet-opgeslagen wijzigingen gaan verloren. Doorgaan?</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/JsCodeEditor.cpp" line="270"/>
-        <source>Select Javascript file to import</source>
-        <translation>Selecteer Javascript-bestand om te importeren</translation>
+        <source>Select Lua file to import</source>
+        <translation>Selecteer Lua-bestand om te importeren</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/JsCodeEditor.cpp" line="270"/>
-        <source>Select Lua file to import</source>
-        <translation>Selecteer Lua-bestand om te importeren</translation>
+        <source>Select JavaScript file to import</source>
+        <translation>Selecteer Javascript-bestand om te importeren</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/JsCodeEditor.cpp" line="297"/>
@@ -7895,7 +7937,7 @@ Niet-opgeslagen wijzigingen gaan verloren. Doorgaan?</translation>
     <name>DataModel::OutputCodeEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/OutputCodeEditor.cpp" line="234"/>
-        <source>Select Javascript file to import</source>
+        <source>Select JavaScript file to import</source>
         <translation>Selecteer Javascript-bestand om te importeren</translation>
     </message>
     <message>
@@ -7950,7 +7992,7 @@ Niet-opgeslagen wijzigingen gaan verloren. Doorgaan?</translation>
     <name>DataModel::PainterCodeEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/PainterCodeEditor.cpp" line="217"/>
-        <source>Select Javascript file to import</source>
+        <source>Select JavaScript file to import</source>
         <translation>Selecteer Javascript-bestand om te importeren</translation>
     </message>
     <message>
@@ -8952,12 +8994,12 @@ Voeg %4 dataset(s) toe met de standaardwaarden van de sjabloon?</translation>
         <translation>Nieuw Project</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1082"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1084"/>
         <source>Edit Control Loop</source>
         <translation>Regellus Bewerken</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1288"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1290"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -8981,97 +9023,97 @@ Schakel dit alleen in voor scripts die u vertrouwt en eerst in Safe mode hebt ge
         <translation>Alarmgeluiden Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1066"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1068"/>
         <source>Change Project Title</source>
         <translation>Projecttitel Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1101"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1103"/>
         <source>Edit Shared Library</source>
         <translation>Gedeelde Bibliotheek Bewerken</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1118"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1120"/>
         <source>Edit JavaScript Library</source>
         <translation>Javascript-bibliotheek Bewerken</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1134"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1136"/>
         <source>Change Point Count</source>
         <translation>Puntenaantal Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1152"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1154"/>
         <source>Change Plot Time Range</source>
         <translation>Plotbereik Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1174"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1176"/>
         <source>Toggle Freeze</source>
         <translation>Bevriezen Schakelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1189"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1191"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>Wijzigingsgestuurde Transformaties Schakelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1206"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1208"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>Schakel Snelle Lua-uitvoering In/uit</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1223"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1225"/>
         <source>Toggle Joystick Control on Connect</source>
         <translation>Joystickbesturing bij Verbinding Inschakelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1239"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1241"/>
         <source>Toggle Compact Session Storage</source>
         <translation>Compacte Sessieopslag In-/uitschakelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1255"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1257"/>
         <source>Toggle 32-Bit Session Samples</source>
         <translation>32-Bits Sessiemonsters In-/uitschakelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1289"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>Snelle Lua-Uitvoering Inschakelen?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1294"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1296"/>
         <source>Fast Lua Execution</source>
         <translation>Snelle Lua-uitvoering</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1323"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1325"/>
         <source>Change Frame Start Sequence</source>
         <translation>Framestartreeks Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1342"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1344"/>
         <source>Change Frame End Sequence</source>
         <translation>Frameeindreeks Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1361"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1363"/>
         <source>Change Checksum</source>
         <translation>Checksum Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1380"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1382"/>
         <source>Change Frame Detection</source>
         <translation>Framedetectie Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1399"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1401"/>
         <source>Change Decoder</source>
         <translation>Decoder Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1418"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1420"/>
         <source>Toggle Hex Delimiters</source>
         <translation>Hex-scheidingstekens Schakelen</translation>
     </message>
@@ -9133,12 +9175,12 @@ Schakel dit alleen in voor scripts die u vertrouwt en eerst in Safe mode hebt ge
         <translation>Serial Studio-projectbestanden (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="888"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="890"/>
         <source>Untitled Project</source>
         <translation>Naamloos Project</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="909"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="911"/>
         <source>Device A</source>
         <translation>Apparaat A</translation>
     </message>
@@ -9439,43 +9481,43 @@ Schakel dit alleen in voor scripts die u vertrouwt en eerst in Safe mode hebt ge
     <name>DataTablesView</name>
     <message>
         <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="35"/>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="201"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="196"/>
         <source>Variables</source>
         <translation>Variabelen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="164"/>
         <source>Add Folder</source>
         <translation>Map Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="165"/>
         <source>Add a top-level folder</source>
         <translation>Een map op het hoogste niveau toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="175"/>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="172"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="173"/>
         <source>Add Variables Table</source>
         <translation>Variabelentabel Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="294"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="289"/>
         <source>No Variables tables.</source>
         <translation>Geen Variabelentabellen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="182"/>
         <source>Help</source>
         <translation>Help</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="191"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="186"/>
         <source>Open help documentation for variables</source>
         <translation>Helpdocumentatie voor variabelen openen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="200"/>
+        <location filename="../../qml/ProjectEditor/Views/DataTablesView.qml" line="195"/>
         <source>Title</source>
         <translation>Titel</translation>
     </message>
@@ -9534,67 +9576,67 @@ Schakel dit alleen in voor scripts die u vertrouwt en eerst in Safe mode hebt ge
 <context>
     <name>DatasetFilterEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="40"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="42"/>
         <source>Filter: %1</source>
         <translation>Filter: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="41"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="43"/>
         <source>Filter</source>
         <translation>Filter</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="98"/>
         <source>A filter cleans up this dataset's value after its transform runs, so the dashboard, the alarms and the exports all see the filtered value. Pick one on the left and set it up on the right. Frequencies are in hertz: Serial Studio measures how fast the value arrives and tunes the filter to match.</source>
         <translation>Een filter zuivert de waarde van dit dataset na de transformatie, zodat het dashboard, de alarmen en de exports allemaal de gefilterde waarde zien. Kies er een links en stel deze rechts in. Frequenties zijn in hertz: Serial Studio meet hoe snel de waarde aankomt en stemt het filter hierop af.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="116"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="118"/>
         <source>Filters</source>
         <translation>Filters</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="144"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="146"/>
         <source>No Filter</source>
         <translation>Geen Filter</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="195"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="197"/>
         <source>Setup</source>
         <translation>Instellen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="283"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="285"/>
         <source>This dataset has no filter, so its value passes through unchanged. Pick a filter to see how it works and how to tune it.</source>
         <translation>Dit dataset heeft geen filter, dus de waarde gaat ongewijzigd door. Kies een filter om te zien hoe het werkt en hoe u het kunt afstellen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="287"/>
         <source>Dataset filters are not part of this build of Serial Studio.</source>
         <translation>Datasetfilters maken geen deel uit van deze build van Serial Studio.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="327"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="329"/>
         <source>Discard changes.</source>
         <translation>Wijzigingen verwerpen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="338"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="340"/>
         <source>Apply</source>
         <translation>Toepassen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="346"/>
         <source>Filter this dataset with these settings.</source>
         <translation>Filter deze dataset met deze instellingen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="347"/>
         <source>Remove the filter from this dataset.</source>
         <translation>Verwijder het filter uit deze dataset.</translation>
     </message>
@@ -10084,157 +10126,152 @@ Schakel dit alleen in voor scripts die u vertrouwt en eerst in Safe mode hebt ge
         <translation>Dit is een berekende dataset: de transformatie berekent de waarde, dus deze leest geen positie in de frame. Een dataset wordt berekend wanneer de transformatie de inkomende waarde niet gebruikt.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="145"/>
-        <source>Plots</source>
-        <translation>Grafieken</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="159"/>
         <source>Plot</source>
         <translation>Plot</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="161"/>
         <source>Show or hide a plot of this value over time.</source>
         <translation>Een grafiek van deze waarde in de loop van de tijd weergeven of verbergen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="170"/>
         <source>Show or hide a plot of the signal's frequencies.</source>
         <translation>Een grafiek van de frequenties van het signaal weergeven of verbergen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="179"/>
         <source>Show or hide a scrolling picture of the frequencies over time. Uses the FFT settings.</source>
         <translation>Een scrollend beeld van de frequenties in de loop van de tijd weergeven of verbergen. Gebruikt de FFT-instellingen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="200"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="188"/>
         <source>Show or hide a bar for this value.</source>
         <translation>Toon of verberg een balk voor deze waarde.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="213"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="198"/>
         <source>Show or hide a round gauge for this value.</source>
         <translation>Toon of verberg een ronde meter voor deze waarde.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="225"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="208"/>
         <source>Show or hide a compass for a direction value.</source>
         <translation>Toon of verberg een kompas voor een richtingswaarde.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="237"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="218"/>
         <source>Show or hide a half-circle meter for this value.</source>
         <translation>Toon of verberg een halfronde meter voor deze waarde.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="265"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="242"/>
         <source>Color ranges of the value, such as normal, warning and critical, and choose which ones raise alarms. Available for Bar, Gauge, Meter, LED, and Bar Panel datasets.</source>
         <translation>Waardebereiken van de waarde, zoals normaal, waarschuwing en kritiek, en kies welke alarmen activeren. Beschikbaar voor Bar, Gauge, Meter, LED en Bar Panel datasets.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="247"/>
+        <source>Frequency Markers</source>
+        <translation>Frequentiemarkeringen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="252"/>
         <source>Mark named frequencies or ranges on the FFT plot and waterfall, with optional warning and alarm levels.</source>
         <translation>Markeer benoemde frequenties of bereiken op de FFT-plot en waterval, met optionele waarschuwings- en alarmniveaus.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="285"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="256"/>
         <source>Labels</source>
         <translation>Labels</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="290"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="261"/>
         <source>Show words instead of numbers, such as Running for 1. Plots and alarms keep the number.</source>
         <translation>Toon woorden in plaats van getallen, zoals Running voor 1. Plots en alarmen behouden het getal.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="301"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="270"/>
         <source>Calibrate, filter, or convert the value with a short formula or script.</source>
         <translation>Kalibreer, filter of converteer de waarde met een korte formule of script.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="274"/>
         <source>Filter</source>
         <translation>Filter</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="314"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="281"/>
         <source>Smooth the value or remove noise with a built-in filter, such as a low-pass, a median or a Kalman filter. Runs after the transform.</source>
         <translation>Vloei de waarde af of verwijder ruis met een ingebouwd filter, zoals een laagdoorlaatfilter, een medianfilter of een Kalmanfilter. Wordt uitgevoerd na de transformatie.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="334"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="136"/>
         <source>Make a copy of this dataset with the same settings.</source>
         <translation>Maak een kopie van deze dataset met dezelfde instellingen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="342"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="143"/>
         <source>Remove this dataset from the group.</source>
         <translation>Verwijder deze dataset uit de groep.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="162"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="150"/>
+        <source>Show on the Dashboard As</source>
+        <translation>Toon op het Dashboard als</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="168"/>
         <source>FFT Plot</source>
         <translation>FFT-plot</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="173"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="177"/>
         <source>Waterfall</source>
         <translation>Waterval</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="191"/>
-        <source>Widgets</source>
-        <translation>Widgets</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="186"/>
         <source>Bar</source>
         <translation>Balk</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="208"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="196"/>
         <source>Gauge</source>
         <translation>Meter</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="221"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="206"/>
         <source>Compass</source>
         <translation>Kompas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="232"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="216"/>
         <source>Meter</source>
         <translation>Meter</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="273"/>
-        <source>Freq. Markers</source>
-        <translation>Freq. Markeringen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="231"/>
         <source>Behavior</source>
         <translation>Gedrag</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="260"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="237"/>
         <source>Alarm Bands</source>
         <translation>Alarmbanden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="297"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="266"/>
         <source>Transform</source>
         <translation>Transformatie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="329"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="132"/>
         <source>Duplicate</source>
         <translation>Dupliceren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="339"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="141"/>
         <source>Delete</source>
         <translation>Verwijderen</translation>
     </message>
@@ -10303,23 +10340,23 @@ Schakel dit alleen in voor scripts die u vertrouwt en eerst in Safe mode hebt ge
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="146"/>
-        <source>Type:</source>
-        <translation>Type:</translation>
+        <source>Type</source>
+        <translation>Type</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="159"/>
-        <source>Author:</source>
-        <translation>Auteur:</translation>
+        <source>Author</source>
+        <translation>Auteur</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="171"/>
-        <source>Version:</source>
-        <translation>Versie:</translation>
+        <source>Version</source>
+        <translation>Versie</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="183"/>
-        <source>License:</source>
-        <translation>Licentie:</translation>
+        <source>License</source>
+        <translation>Licentie</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ExtensionManager/DetailPage.qml" line="244"/>
@@ -10456,37 +10493,58 @@ Schakel dit alleen in voor scripts die u vertrouwt en eerst in Safe mode hebt ge
 <context>
     <name>Donate</name>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="37"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="38"/>
         <source>Support Serial Studio</source>
         <translation>Ondersteun Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="92"/>
-        <source>Support the development of %1!</source>
-        <translation>Ondersteun de ontwikkeling van %1!</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="124"/>
+        <source>Keep Serial Studio moving</source>
+        <translation>Serial Studio in beweging houden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="103"/>
-        <source>Serial Studio is free and open-source software supported by volunteers. Consider donating or getting a Pro license to support its development.</source>
-        <translation>Serial Studio is gratis en open-source software ondersteund door vrijwilligers. Overweeg te doneren of een Pro-licentie aan te schaffen om de ontwikkeling te ondersteunen.</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="136"/>
+        <source>Serial Studio is free and open source. These are the ways to help it along.</source>
+        <translation>Serial Studio is gratis en open source. Dit zijn de manieren om het te ondersteunen.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="116"/>
-        <source>You can also support this project by sharing it, reporting bugs and proposing new features!</source>
-        <translation>Je kunt dit project ook ondersteunen door het te delen, bugs te melden en nieuwe functies voor te stellen!</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="145"/>
+        <source>Funds development and unlocks every feature.</source>
+        <translation>Financiert de ontwikkeling en ontgrendelt elke functie.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="130"/>
-        <source>Close</source>
-        <translation>Sluiten</translation>
+        <location filename="../../qml/Dialogs/Donate.qml" line="150"/>
+        <source>Any amount, through PayPal.</source>
+        <translation>Elk bedrag, via PayPal.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="141"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="154"/>
+        <source>Spread the word</source>
+        <translation>Verspreid het woord</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="155"/>
+        <source>Share the project, report bugs and propose features.</source>
+        <translation>Deel het project, meld bugs en stel functies voor.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="185"/>
+        <source>Donate with PayPal</source>
+        <translation>Doneren via PayPal</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="196"/>
+        <source>Not Now</source>
+        <translation>Niet Nu</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Donate.qml" line="149"/>
         <source>Donate</source>
         <translation>Doneren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="156"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="144"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="166"/>
         <source>Get Serial Studio Pro</source>
         <translation>Serial Studio Pro Aanschaffen</translation>
     </message>
@@ -10786,7 +10844,7 @@ Schakel dit alleen in voor scripts die u vertrouwt en eerst in Safe mode hebt ge
         <translation>...en %1 meer gewijzigde waarden.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="315"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="316"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -12393,99 +12451,95 @@ Schakel dit alleen in voor scripts die u vertrouwt en eerst in Safe mode hebt ge
         <translation>Ethernet/IP-tags</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="68"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="57"/>
         <source>Name tags exactly as the controller does, for example MotorSpeed or Program:MainProgram.Counter. Leave the element index empty for a scalar tag.</source>
         <translation>Benoem tags exact zoals de controller dat doet, bijvoorbeeld MotorSpeed of Program:MainProgram.Counter. Laat de element-index leeg voor een scalaire tag.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="65"/>
         <source>Add New Tag</source>
         <translation>Nieuwe Tag Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="100"/>
-        <source>Name:</source>
-        <translation>Naam:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="109"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="98"/>
         <source>Channel name</source>
         <translation>Kanaalnaam</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="113"/>
-        <source>Tag:</source>
-        <translation>Tag:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="123"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="112"/>
         <source>Controller tag name</source>
         <translation>Controller tag-naam</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="128"/>
-        <source>Type:</source>
-        <translation>Type:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="151"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="140"/>
         <source>Element</source>
         <translation>Element</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="158"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="147"/>
         <source>Add Tag</source>
         <translation>Tag Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="171"/>
         <source>Configured Tags</source>
         <translation>Geconfigureerde Tags</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="216"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="205"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="223"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="102"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="212"/>
         <source>Tag</source>
         <translation>Tag</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="231"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="88"/>
+        <source>Name</source>
+        <translation>Naam</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="116"/>
+        <source>Type</source>
+        <translation>Type</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="220"/>
         <source>Action</source>
         <translation>Actie</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="280"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="269"/>
         <source>Remove</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="293"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="282"/>
         <source>No tags configured.
 Add controller tags above to poll them.</source>
         <translation>Geen tags geconfigureerd.
 Voeg hierboven controller-tags toe om ze te pollen.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="311"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="301"/>
         <source>Total tags: %1</source>
         <translation>Totaal aantal tags: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="317"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="307"/>
         <source>Generate Project</source>
         <translation>Project Genereren</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="325"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="315"/>
         <source>Clear All</source>
         <translation>Alles Wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="333"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EipTagsDialog.qml" line="323"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -12493,7 +12547,7 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
 <context>
     <name>EthernetIp</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="49"/>
         <source>Gateway</source>
         <translation>Gateway</translation>
     </message>
@@ -12503,7 +12557,7 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
         <translation>IP-adres</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="77"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="76"/>
         <source>CIP Path</source>
         <translation>Cip-pad</translation>
     </message>
@@ -12513,7 +12567,7 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
         <translation>1,0</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="103"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/EthernetIp.qml" line="102"/>
         <source>Controller</source>
         <translation>Controller</translation>
     </message>
@@ -12561,102 +12615,102 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
 <context>
     <name>ExamplesBrowser</name>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="35"/>
-        <source>Examples Browser</source>
-        <translation>Voorbeeldbrowser</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="121"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="125"/>
         <source>Back</source>
         <translation>Terug</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="153"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="156"/>
         <source>Pro</source>
         <translation>Pro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="174"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="178"/>
         <source>Download &amp;&amp; Open</source>
         <translation>Downloaden &amp;&amp; Openen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="189"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="194"/>
         <source>View on GitHub</source>
         <translation>Bekijken op GitHub</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="92"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="94"/>
         <source>Search in Examples…</source>
         <translation>Zoeken in Voorbeelden…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="246"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="35"/>
+        <source>Examples</source>
+        <translation>Voorbeelden</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="251"/>
         <source>Fetching examples…</source>
         <translation>Voorbeelden ophalen…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="569"/>
-        <source>Loading...</source>
-        <translation>Laden...</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="572"/>
+        <source>Loading…</source>
+        <translation>Laden…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="570"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="573"/>
         <source>No README available.</source>
         <translation>Geen README beschikbaar.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="610"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="613"/>
         <source>Copied to Clipboard</source>
         <translation>Gekopieerd naar Klembord</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="673"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="676"/>
         <source>No screenshot available</source>
         <translation>Geen schermafbeelding beschikbaar</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="705"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="704"/>
         <source>Details</source>
         <translation>Details</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="734"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="733"/>
         <source>Info</source>
         <translation>Info</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="757"/>
-        <source>Category:</source>
-        <translation>Categorie:</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="756"/>
+        <source>Category</source>
+        <translation>Categorie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="770"/>
-        <source>Difficulty:</source>
-        <translation>Moeilijkheidsgraad:</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="769"/>
+        <source>Difficulty</source>
+        <translation>Moeilijkheidsgraad</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="788"/>
-        <source>Project:</source>
-        <translation>Project:</translation>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="787"/>
+        <source>Project</source>
+        <translation>Project</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="830"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="829"/>
         <source>No Results Found</source>
         <translation>Geen Resultaten Gevonden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="841"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="840"/>
         <source>Check the spelling or try a different search term.</source>
         <translation>Controleer de spelling of probeer een andere zoekterm.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="856"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="855"/>
         <source>%1 examples</source>
         <translation>%1 voorbeelden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="865"/>
+        <location filename="../../qml/Dialogs/ExamplesBrowser.qml" line="866"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -12669,47 +12723,47 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
         <translation>Widgetextensie Toestaan?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="165"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="158"/>
         <source>Identifier</source>
         <translation>Identificatie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="166"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="159"/>
         <source>Author</source>
         <translation>Auteur</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="167"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="160"/>
         <source>Version</source>
         <translation>Versie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="168"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="161"/>
         <source>License</source>
         <translation>Licentie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="169"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="162"/>
         <source>Installed in</source>
         <translation>Geïnstalleerd in</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="213"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="203"/>
         <source>This widget runs inside Serial Studio with the same privileges as the application itself. It can read and change files on this computer, use the network, and do anything Serial Studio can do. Serial Studio does not restrict what it does, and cannot undo what it does.</source>
         <translation>Deze widget draait binnen Serial Studio met dezelfde rechten als de applicatie zelf. Het kan bestanden op deze computer lezen en wijzigen, het netwerk gebruiken en alles doen wat Serial Studio kan doen. Serial Studio beperkt niet wat het doet en kan niet ongedaan maken wat het doet.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="225"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="214"/>
         <source>Allow it only if you trust its author. Your answer is remembered for this version of the package; a later update asks again.</source>
         <translation>Sta het alleen toe als u de auteur vertrouwt. Uw antwoord wordt onthouden voor deze versie van het pakket; een latere update vraagt opnieuw.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="243"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="234"/>
         <source>Don't Allow</source>
         <translation>Niet Toestaan</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="251"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="244"/>
         <source>Allow</source>
         <translation>Toestaan</translation>
     </message>
@@ -12717,92 +12771,107 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
 <context>
     <name>ExtensionManager</name>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="34"/>
-        <source>Extension Manager</source>
-        <translation>Extensiebeheer</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="121"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="128"/>
         <source>Refresh</source>
         <translation>Vernieuwen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="135"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="143"/>
         <source>Repos</source>
         <translation>Repo's</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="165"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="173"/>
         <source>Repository Settings</source>
         <translation>Repository-instellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="177"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="187"/>
         <source>Back</source>
         <translation>Terug</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="218"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="228"/>
         <source>Install</source>
         <translation>Installeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="235"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="246"/>
         <source>Uninstall</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="262"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="250"/>
+        <source>Uninstall this extension?</source>
+        <translation>Deze extensie verwijderen?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="251"/>
+        <source>Its files are removed from this computer.</source>
+        <translation>De bestanden worden van deze computer verwijderd.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="252"/>
+        <source>Uninstall Extension</source>
+        <translation>Extensie Verwijderen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="280"/>
         <source>Run</source>
         <translation>Uitvoeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="286"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="305"/>
         <source>Stop</source>
         <translation>Stoppen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="320"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="339"/>
         <source>Reset</source>
         <translation>Resetten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="80"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="82"/>
         <source>Search extensions…</source>
         <translation>Extensies zoeken…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="370"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="34"/>
+        <source>Extensions</source>
+        <translation>Extensies</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="389"/>
         <source>Fetching extensions…</source>
         <translation>Extensies ophalen…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="426"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="445"/>
         <source>No Results Found</source>
         <translation>Geen Resultaten Gevonden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="437"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="456"/>
         <source>Check the spelling or try a different search term.</source>
         <translation>Controleer de spelling of probeer een andere zoekterm.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="461"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="480"/>
         <source>No Extensions Available</source>
         <translation>Geen Extensies Beschikbaar</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="472"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="491"/>
         <source>Add a repository URL or local path in the Repos settings, then refresh.</source>
         <translation>Voeg een repository-URL of lokaal pad toe in de Repos-instellingen en vernieuw daarna.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="487"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="506"/>
         <source>%1 extensions</source>
         <translation>%1 extensies</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="496"/>
+        <location filename="../../qml/Dialogs/ExtensionManager.qml" line="517"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -12885,38 +12954,48 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="195"/>
-        <source>Show Area Under Plot</source>
-        <translation>Toon Gebied Onder Plot</translation>
+        <source>Show area under plot</source>
+        <translation>Gebied onder plot tonen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="213"/>
-        <source>Show X Axis Label</source>
-        <translation>Toon X-aslabel</translation>
+        <source>Show X axis label</source>
+        <translation>X-aslabel tonen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="225"/>
-        <source>Show Y Axis Label</source>
-        <translation>Toon Y-aslabel</translation>
+        <source>Show Y axis label</source>
+        <translation>Y-aslabel tonen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="242"/>
-        <source>Show Crosshair</source>
-        <translation>Toon Kruisdraad</translation>
+        <source>Show crosshair</source>
+        <translation>Kruishaar tonen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="250"/>
-        <source>Show Frequency Markers</source>
-        <translation>Toon Frequentiemarkeringen</translation>
+        <source>Show frequency markers</source>
+        <translation>Frequentiemarkeringen Tonen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="279"/>
+        <source>Reset view</source>
+        <translation>Weergave Resetten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="285"/>
+        <source>Axis range settings</source>
+        <translation>Asbereik Configuratie</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="302"/>
-        <source>Record Audio</source>
-        <translation>Audio Opnemen</translation>
+        <source>Record audio</source>
+        <translation>Audio opnemen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="316"/>
-        <source>Open Recordings Folder</source>
-        <translation>Opnamemap Openen</translation>
+        <source>Open recordings folder</source>
+        <translation>Map met opnamen openen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="332"/>
@@ -12942,16 +13021,6 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="770"/>
         <source>Not available on a Remote Dashboard. This widget needs every raw sample, and a Remote Dashboard receives only the displayed values.</source>
         <translation>Niet beschikbaar op een Remote Dashboard. Deze widget heeft elke onbewerkte sample nodig, en een Remote Dashboard ontvangt alleen de weergegeven waarden.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="279"/>
-        <source>Reset View</source>
-        <translation>Weergave Resetten</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="285"/>
-        <source>Axis Range Settings</source>
-        <translation>Asbereik Instellingen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/FFTPlot.qml" line="361"/>
@@ -13083,8 +13152,8 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="482"/>
-        <source>Sample frame:</source>
-        <translation>Voorbeeldframe:</translation>
+        <source>Sample frame</source>
+        <translation>Voorbeeldframe</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="494"/>
@@ -13108,93 +13177,93 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
         <translation>Bestandsoverdracht</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="103"/>
-        <source>Transfer Protocol:</source>
-        <translation>Overdrachtsprotocol:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="136"/>
-        <source>File Selection:</source>
-        <translation>Bestandsselectie:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="153"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="149"/>
         <source>Select File…</source>
         <translation>Selecteer Bestand…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="171"/>
-        <source>Transmission Interval:</source>
-        <translation>Transmissie-interval:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="197"/>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="273"/>
-        <source>msecs</source>
-        <translation>msecs</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="207"/>
-        <source>Block Size:</source>
-        <translation>Blokgrootte:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="235"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="230"/>
         <source>bytes</source>
         <translation>bytes</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="245"/>
-        <source>Timeout:</source>
-        <translation>Time-out:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="283"/>
-        <source>Max Retries:</source>
-        <translation>Max. Pogingen:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="341"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="387"/>
         <source>Progress: %1%</source>
         <translation>Voortgang: %1%</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="374"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="407"/>
         <source>%1 / %2 bytes</source>
         <translation>%1 / %2 bytes</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="382"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="413"/>
         <source>Errors: %1</source>
         <translation>Fouten: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="462"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="327"/>
         <source>Activity Log</source>
         <translation>Activiteitenlogboek</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="466"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="101"/>
+        <source>Transfer Protocol</source>
+        <translation>Overdrachtsprotocol</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="129"/>
+        <source>File Selection</source>
+        <translation>Bestandsselectie</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="162"/>
+        <source>Transmission Interval</source>
+        <translation>Overdrachtsinterval</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="190"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="270"/>
+        <source>ms</source>
+        <translation>ms</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="200"/>
+        <source>Block Size</source>
+        <translation>Blokgrootte</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="240"/>
+        <source>Timeout</source>
+        <translation>Time-out</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="280"/>
+        <source>Max Retries</source>
+        <translation>Max. Pogingen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="335"/>
         <source>Clear</source>
         <translation>Wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="420"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="460"/>
         <source>Pause Transmission</source>
         <translation>Transmissie Pauzeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="421"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="461"/>
         <source>Resume Transmission</source>
         <translation>Transmissie Hervatten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="424"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="464"/>
         <source>Stop Transmission</source>
         <translation>Transmissie Stoppen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FileTransmission.qml" line="425"/>
+        <location filename="../../qml/Dialogs/FileTransmission.qml" line="465"/>
         <source>Begin Transmission</source>
         <translation>Transmissie Starten</translation>
     </message>
@@ -13210,7 +13279,7 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
 <context>
     <name>FrameParserTest</name>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="41"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="39"/>
         <source>Test Frame Parser</source>
         <translation>Frameparser Testen</translation>
     </message>
@@ -13221,7 +13290,7 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/FrameParserTest.qml" line="115"/>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="237"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="234"/>
         <source>Decoder</source>
         <translation>Decoder</translation>
     </message>
@@ -13254,99 +13323,99 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
         <translation>niet in dit frame</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="192"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="194"/>
         <source>Pipeline Configuration</source>
         <translation>Pipelineconfiguratie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="214"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="209"/>
         <source>Detection</source>
         <translation>Detectie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="260"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="259"/>
         <source>Start</source>
         <translation>Start</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="281"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="282"/>
         <source>End</source>
         <translation>Einde</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="302"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="305"/>
         <source>Checksum</source>
         <translation>Checksum</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="327"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="334"/>
         <source>Hex Delimiters</source>
         <translation>Hex-scheidingstekens</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="344"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="351"/>
         <source>Frame Data Input</source>
         <translation>Frame-gegevensinvoer</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="371"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="373"/>
         <source>Enter hex bytes (e.g. 01 A2 FF)</source>
         <translation>Voer hex-bytes in (bijv. 01 A2 FF)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="372"/>
-        <source>Enter raw stream bytes here...</source>
-        <translation>Voer hier ruwe stream-bytes in...</translation>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="374"/>
+        <source>Enter raw stream bytes here…</source>
+        <translation>Voer hier onbewerkte streamgegevens in…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="391"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="395"/>
         <source>Hex</source>
         <translation>Hex</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="417"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="421"/>
         <source>The sample does not contain the configured frame delimiters, so no frame will be extracted. Type them into the sample (e.g. 
  for a newline) or adjust the detection mode.</source>
         <translation>Het voorbeeld bevat niet de geconfigureerde frame-scheidingstekens, dus er wordt geen frame geëxtraheerd. Typ ze in het voorbeeld (bijv. 
  voor een nieuwe regel) of pas de detectiemodus aan.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="437"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="441"/>
         <source>Pipeline Results</source>
         <translation>Pipelineresultaten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="510"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="509"/>
         <source>Stage</source>
         <translation>Klaarzetten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="517"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="516"/>
         <source>Value</source>
         <translation>Waarde</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="561"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="560"/>
         <source>Extraction did not produce a complete frame. Check the start / end delimiters and the detection mode.</source>
         <translation>Extractie heeft geen compleet frame opgeleverd. Controleer de start-/eindscheidingstekens en de detectiemodus.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="563"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="562"/>
         <source>Enter sample data above and press Evaluate to preview the parsed output</source>
         <translation>Voer hierboven voorbeeldgegevens in en druk op Evalueren om de geparseerde uitvoer te bekijken</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="645"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="649"/>
         <source>Clear</source>
         <translation>Wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="656"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="662"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="663"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="672"/>
         <source>Evaluate</source>
         <translation>Evalueren</translation>
     </message>
@@ -13354,231 +13423,231 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
 <context>
     <name>FrequencyMarkersEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="39"/>
         <source>Frequency Markers</source>
         <translation>Frequentiemarkeringen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="73"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="75"/>
         <source>Mains Hum (50 Hz + harmonics)</source>
         <translation>Netbrom (50 Hz + harmonischen)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="75"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="83"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="77"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="85"/>
         <source>Mains</source>
         <translation>Netbrom</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="76"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="84"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="86"/>
         <source>Mains 2x</source>
         <translation>Netbrom 2x</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="77"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="85"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="87"/>
         <source>Mains 3x</source>
         <translation>Netbrom 3x</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="81"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="83"/>
         <source>Mains Hum (60 Hz + harmonics)</source>
         <translation>Netbrom (60 Hz + harmonischen)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="91"/>
         <source>Octave Bands (31.5 Hz - 16 kHz)</source>
         <translation>Octaafbanden (31,5 Hz - 16 kHz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="91"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="93"/>
         <source>31.5 Hz</source>
         <translation>31,5 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="92"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="94"/>
         <source>63 Hz</source>
         <translation>63 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="93"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="95"/>
         <source>125 Hz</source>
         <translation>125 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="94"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="96"/>
         <source>250 Hz</source>
         <translation>250 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="95"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="97"/>
         <source>500 Hz</source>
         <translation>500 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="96"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="98"/>
         <source>1 kHz</source>
         <translation>1 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="97"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="99"/>
         <source>2 kHz</source>
         <translation>2 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="98"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="100"/>
         <source>4 kHz</source>
         <translation>4 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="99"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="101"/>
         <source>8 kHz</source>
         <translation>8 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="102"/>
         <source>16 kHz</source>
         <translation>16 kHz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="248"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="250"/>
         <source>Choose Marker Color</source>
         <translation>Kies Markeringskleur</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="275"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="277"/>
         <source>Presets</source>
         <translation>Voorinstellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="298"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="300"/>
         <source>Preset</source>
         <translation>Voorinstelling</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="315"/>
         <source>Choose preset…</source>
         <translation>Kies voorinstelling…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="325"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="326"/>
         <source>Frequency range</source>
         <translation>Frequentiebereik</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="332"/>
         <source>0 - %1 Hz</source>
         <translation>0 - %1 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="354"/>
         <source>Markers</source>
         <translation>Markeringen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="364"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="365"/>
         <source>Add Marker</source>
         <translation>Markering Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="368"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="369"/>
         <source>Add a new point marker; set an end frequency to turn it into a band.</source>
         <translation>Voeg een nieuwe puntmarkering toe; stel een eindfrequentie in om er een band van te maken.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="399"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="400"/>
         <source>Start (Hz)</source>
         <translation>Start (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="405"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="406"/>
         <source>End (Hz)</source>
         <translation>Einde (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="411"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="412"/>
         <source>Warn (dB)</source>
         <translation>Waarschuwing (dB)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="417"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="418"/>
         <source>Alarm (dB)</source>
         <translation>Alarm (dB)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="423"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="424"/>
         <source>Color</source>
         <translation>Kleur</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="430"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="431"/>
         <source>Label</source>
         <translation>Label</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="502"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="503"/>
         <source>(point)</source>
         <translation>(punt)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="519"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="533"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="520"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="534"/>
         <source>(off)</source>
         <translation>(uit)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="567"/>
-        <source>Reset to automatic color</source>
-        <translation>Herstel naar automatische kleur</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="568"/>
+        <source>Reset to Automatic Color</source>
+        <translation>Opnieuw instellen op Automatische Kleur</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="581"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="582"/>
         <source>Click to choose a color. Right-click to reset to automatic.</source>
         <translation>Klik om een kleur te kiezen. Rechtsklik om te resetten naar automatisch.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="582"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="583"/>
         <source>Click to choose a custom color.</source>
         <translation>Klik om een aangepaste kleur te kiezen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="603"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="604"/>
         <source>(optional)</source>
         <translation>(optioneel)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="620"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="621"/>
         <source>Move up.</source>
         <translation>Omhoog verplaatsen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="639"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="640"/>
         <source>Move down.</source>
         <translation>Omlaag verplaatsen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="652"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="653"/>
         <source>Remove this marker.</source>
         <translation>Deze markering verwijderen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="666"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="667"/>
         <source>No markers defined. Pick a preset above or add a marker to get started.</source>
         <translation>Geen markeringen gedefinieerd. Kies een voorinstelling hierboven of voeg een markering toe om te beginnen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="683"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="684"/>
         <source>Preview</source>
         <translation>Voorbeeld</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="759"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="760"/>
         <source>0 Hz</source>
         <translation>0 Hz</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="765"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="766"/>
         <source>%1 Hz</source>
         <translation>%1 Hz</translation>
     </message>
@@ -13593,12 +13662,12 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
         <translation>Wijzigingen verwerpen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="798"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="799"/>
         <source>Apply</source>
         <translation>Toepassen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="801"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="802"/>
         <source>Apply changes to the dataset.</source>
         <translation>Wijzigingen in de dataset toepassen.</translation>
     </message>
@@ -13659,39 +13728,39 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
 <context>
     <name>GPS</name>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="183"/>
-        <source>Auto Center</source>
-        <translation>Automatisch Centreren</translation>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="111"/>
+        <source>Base Map: %1</source>
+        <translation>Basiskaart: %1</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="131"/>
-        <source>Plot Trajectory</source>
-        <translation>Traject Plotten</translation>
+        <source>Plot trajectory</source>
+        <translation>Trajectorie uitzetten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="147"/>
+        <source>Show weather</source>
+        <translation>Weergegevens tonen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="163"/>
+        <source>NASA weather overlay</source>
+        <translation>NASA-weeroverlays</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="183"/>
+        <source>Auto center</source>
+        <translation>Automatisch centreren</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="192"/>
-        <source>Zoom In</source>
+        <source>Zoom in</source>
         <translation>Inzoomen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="201"/>
-        <source>Zoom Out</source>
+        <source>Zoom out</source>
         <translation>Uitzoomen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="147"/>
-        <source>Show Weather</source>
-        <translation>Weer Tonen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="163"/>
-        <source>NASA Weather Overlay</source>
-        <translation>NASA Weeroverlay</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/GPS.qml" line="111"/>
-        <source>Base Map: %1</source>
-        <translation>Basiskaart: %1</translation>
     </message>
 </context>
 <context>
@@ -13735,6 +13804,11 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
         <translation>Een submap toevoegen binnen deze map</translation>
     </message>
     <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="41"/>
+        <source>This folder is empty. Use the buttons above to add a group or sub-folder.</source>
+        <translation>Deze map is leeg. Gebruik de knoppen hierboven om een groep of submap toe te voegen.</translation>
+    </message>
+    <message>
         <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="35"/>
         <source>Add Group</source>
         <translation>Groep Toevoegen</translation>
@@ -13774,96 +13848,81 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
         <source>Contents</source>
         <translation>Inhoud</translation>
     </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupFolderView.qml" line="41"/>
-        <source>This folder is empty. Use the toolbar to add a group or sub-folder.</source>
-        <translation>Deze map is leeg. Gebruik de werkbalk om een groep of submap toe te voegen.</translation>
-    </message>
 </context>
 <context>
     <name>GroupView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="157"/>
-        <source>Datasets</source>
-        <translation>Datasets</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="180"/>
         <source>Dataset</source>
         <translation>Dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="182"/>
         <source>Add a generic dataset to the current group</source>
         <translation>Voeg een generieke dataset toe aan de huidige groep</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="174"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="190"/>
         <source>Plot</source>
         <translation>Plot</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="178"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="192"/>
         <source>Add a 2D plot to visualize numeric data</source>
         <translation>Voeg een 2D-plot toe om numerieke gegevens te visualiseren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="200"/>
         <source>FFT Plot</source>
         <translation>FFT-plot</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="191"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="202"/>
         <source>Add an FFT plot for frequency domain visualization</source>
         <translation>Voeg een FFT-plot toe voor frequentiedomeinvisualisatie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="197"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="210"/>
         <source>Waterfall</source>
         <translation>Waterval</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="212"/>
         <source>Add a waterfall (spectrogram) plot — uses the FFT settings</source>
         <translation>Waterval (spectrogram) plot toevoegen — gebruikt de FFT-instellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="218"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="230"/>
         <source>Gauge</source>
         <translation>Meter</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="223"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="232"/>
         <source>Add a gauge widget for analog-style visualization</source>
         <translation>Voeg een meterwidget toe voor analoge visualisatie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="230"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="240"/>
         <source>Compass</source>
         <translation>Kompas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="242"/>
         <source>Add a compass to display directional or angular data</source>
         <translation>Voeg een kompas toe om richtings- of hoekgegevens weer te geven</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="250"/>
         <source>Meter</source>
         <translation>Meter</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="244"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="252"/>
         <source>Add an analog meter (half-arc) widget</source>
         <translation>Voeg een analoge meter (halve boog) widget toe</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="258"/>
-        <source>Controls</source>
-        <translation>Besturing</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="144"/>
         <source>Edit the JavaScript that draws this canvas widget</source>
         <translation>Bewerk de JavaScript die deze canvas-widget tekent</translation>
     </message>
@@ -13873,87 +13932,97 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
         <translation>Deze widget toont nog niets. %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="207"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="167"/>
+        <source>Add a Dataset</source>
+        <translation>Dataset Toevoegen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="220"/>
         <source>Bar</source>
         <translation>Balk</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="210"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="222"/>
         <source>Add a bar for scaled values</source>
         <translation>Voeg een balk toe voor geschaalde waarden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="264"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="263"/>
+        <source>Add a Control</source>
+        <translation>Voeg een Bediening Toe</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="276"/>
         <source>Button</source>
         <translation>Knop</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="268"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="278"/>
         <source>Add a button that sends a command on click</source>
         <translation>Voeg een knop toe die bij klikken een commando verzendt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="274"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="285"/>
         <source>Slider</source>
         <translation>Schuifregelaar</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="287"/>
         <source>Add a slider for sending scaled numeric values</source>
         <translation>Voeg een schuifregelaar toe voor het verzenden van geschaalde numerieke waarden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="284"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="294"/>
         <source>Toggle</source>
         <translation>Schakelaar</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="288"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="296"/>
         <source>Add a toggle switch for on/off commands</source>
         <translation>Voeg een schakelaar toe voor aan/uit-commando's</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="295"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="303"/>
         <source>Text Field</source>
         <translation>Tekstveld</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="298"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="305"/>
         <source>Add a text field for typing and sending commands</source>
         <translation>Voeg een tekstveld toe voor het typen en verzenden van commando's</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="312"/>
         <source>Knob</source>
         <translation>Draaiknop</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="308"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="314"/>
         <source>Add a rotary knob for setpoint control</source>
         <translation>Voeg een draaiknop toe voor setpoint-besturing</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="327"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="140"/>
         <source>Edit Code</source>
         <translation>Code Bewerken</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="148"/>
         <source>Duplicate</source>
         <translation>Dupliceren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="151"/>
         <source>Duplicate the current group and its contents</source>
         <translation>Dupliceer de huidige groep en de inhoud ervan</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="156"/>
         <source>Delete</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="358"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupView.qml" line="159"/>
         <source>Delete the current group and all contained datasets</source>
         <translation>Verwijder de huidige groep en alle datasets erin</translation>
     </message>
@@ -13966,39 +14035,39 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
         <translation>Dashboardwidgets</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="124"/>
         <source>Add Folder</source>
         <translation>Map Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="125"/>
         <source>Add a top-level folder</source>
         <translation>Voeg een map op het hoogste niveau toe</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="135"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="132"/>
         <source>Add Group</source>
         <translation>Groep Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="133"/>
         <source>Add a group from a template</source>
         <translation>Voeg een groep toe vanuit een sjabloon</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="148"/>
         <source>Title</source>
         <translation>Titel</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="153"/>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="149"/>
         <source>Contents</source>
         <translation>Inhoud</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="243"/>
-        <source>No groups yet. Use the toolbar to add a group or a folder.</source>
-        <translation>Nog geen groepen. Gebruik de werkbalk om een groep of map toe te voegen.</translation>
+        <location filename="../../qml/ProjectEditor/Views/GroupsView.qml" line="239"/>
+        <source>No groups yet. Use the buttons above to add a group or a folder.</source>
+        <translation>Nog geen groepen. Gebruik de knoppen hierboven om een groep of map toe te voegen.</translation>
     </message>
 </context>
 <context>
@@ -14022,7 +14091,7 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
 <context>
     <name>HID</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/HID.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/HID.qml" line="50"/>
         <source>HID Device</source>
         <translation>HID-apparaat</translation>
     </message>
@@ -14086,37 +14155,37 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
         <translation>Helppagina's ophalen…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="189"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="192"/>
         <source>Search…</source>
         <translation>Zoeken…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="307"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="309"/>
         <source>Loading…</source>
         <translation>Laden…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="351"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="353"/>
         <source>Select a page from the sidebar</source>
         <translation>Selecteer een pagina uit de zijbalk</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="381"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="383"/>
         <source>Copied to Clipboard</source>
         <translation>Gekopieerd naar Klembord</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="413"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="417"/>
         <source>View Online</source>
         <translation>Online Bekijken</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="425"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="429"/>
         <source>%1 pages</source>
         <translation>%1 pagina's</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/HelpCenter.qml" line="434"/>
+        <location filename="../../qml/Dialogs/HelpCenter.qml" line="440"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -17912,22 +17981,22 @@ Een ander stuurprogramma of toepassing heeft deze mogelijk al geopend. Probeer o
 <context>
     <name>IconPicker</name>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="43"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="45"/>
         <source>Select Icon</source>
         <translation>Selecteer Pictogram</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="120"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="125"/>
         <source>Search Online…</source>
         <translation>Online Zoeken…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="133"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="150"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/IconPicker.qml" line="145"/>
+        <location filename="../../qml/Dialogs/IconPicker.qml" line="140"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
@@ -17935,7 +18004,7 @@ Een ander stuurprogramma of toepassing heeft deze mogelijk al geopend. Probeer o
 <context>
     <name>Iec104</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="50"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="49"/>
         <source>Host</source>
         <translation>Host</translation>
     </message>
@@ -17945,7 +18014,7 @@ Een ander stuurprogramma of toepassing heeft deze mogelijk al geopend. Probeer o
         <translation>IP-adres</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Iec104.qml" line="75"/>
         <source>Port</source>
         <translation>Poort</translation>
     </message>
@@ -18073,29 +18142,29 @@ Een ander stuurprogramma of toepassing heeft deze mogelijk al geopend. Probeer o
         <translation>Amber</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="244"/>
-        <source>Export Images</source>
-        <translation>Afbeeldingen Exporteren</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="254"/>
-        <source>Open Export Folder</source>
-        <translation>Exportmap Openen</translation>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="194"/>
+        <source>Show crosshair</source>
+        <translation>Kruisdraad tonen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="212"/>
-        <source>Zoom In</source>
+        <source>Zoom in</source>
         <translation>Inzoomen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="225"/>
-        <source>Zoom Out</source>
+        <source>Zoom out</source>
         <translation>Uitzoomen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="194"/>
-        <source>Show Crosshair</source>
-        <translation>Toon Kruisdraad</translation>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="244"/>
+        <source>Export images</source>
+        <translation>Afbeeldingen exporteren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="254"/>
+        <source>Open export folder</source>
+        <translation>Exportmap openen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ImageView.qml" line="566"/>
@@ -18137,17 +18206,17 @@ Een ander stuurprogramma of toepassing heeft deze mogelijk al geopend. Probeer o
         <translation>Influxdb-sink</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="87"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="73"/>
         <source>Writing to InfluxDB</source>
         <translation>Schrijven naar InfluxDB</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="76"/>
         <source>Not writing</source>
         <translation>Niet aan het schrijven</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="100"/>
+        <location filename="../../qml/ProjectEditor/Views/InfluxSinkView.qml" line="81"/>
         <source>%1 written, %2 dropped, %3 errors</source>
         <translation>%1 geschreven, %2 verworpen, %3 fouten</translation>
     </message>
@@ -18155,132 +18224,132 @@ Een ander stuurprogramma of toepassing heeft deze mogelijk al geopend. Probeer o
 <context>
     <name>JoystickDeviceView</name>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Up</source>
         <translation>Omhoog</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Right</source>
         <translation>Rechts</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Down</source>
         <translation>Omlaag</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="37"/>
         <source>Left</source>
         <translation>Links</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="49"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="50"/>
         <source>Centered</source>
         <translation>Gecentreerd</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="54"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="55"/>
         <source>%1°</source>
         <translation>%1°</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="239"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="242"/>
         <source>%1 · Vendor %2 · Product %3</source>
         <translation>%1 · Fabrikant %2 · Product %3</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="257"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="260"/>
         <source>Number</source>
         <translation>Getal</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="266"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="269"/>
         <source>Joystick %1</source>
         <translation>Joystick %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="274"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="277"/>
         <source>Layout</source>
         <translation>Indeling</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="286"/>
         <source>Standard gamepad</source>
         <translation>Standaard gamepad</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="286"/>
         <source>This joystick only</source>
         <translation>Alleen deze joystick</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="293"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="296"/>
         <source>Sticks and buttons are known by name, so a control bound here works with any standard gamepad on any computer.</source>
         <translation>Sticks en knoppen zijn bekend bij naam, dus een besturing die hier is gekoppeld, werkt met elke standaard gamepad op elke computer.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="295"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="298"/>
         <source>This joystick has no standard layout, so its inputs are numbered. A control bound here works with this joystick on this computer.</source>
         <translation>Deze joystick heeft geen standaardindeling, dus de ingangen zijn genummerd. Een besturing die hier is gekoppeld, werkt met deze joystick op deze computer.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="302"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="305"/>
         <source>Test Rumble</source>
         <translation>Trillingen Testen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="307"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="310"/>
         <source>Shakes this joystick for a moment. Nothing happens on a joystick that has no rumble motor.</source>
         <translation>Laat deze joystick even trillen. Niets gebeurt op een joystick zonder trilmotor.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="337"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="340"/>
         <source>Left Trigger</source>
         <translation>Linker Trigger</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="344"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="347"/>
         <source>Right Trigger</source>
         <translation>Rechter Trigger</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="360"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="363"/>
         <source>Left Stick</source>
         <translation>Linker Stick</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="361"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="364"/>
         <source>Left Stick X</source>
         <translation>Linker Stick X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="362"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="365"/>
         <source>Left Stick Y</source>
         <translation>Linker Stick Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="368"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="371"/>
         <source>Right Stick</source>
         <translation>Rechter Stick</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="369"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="372"/>
         <source>Right Stick X</source>
         <translation>Rechter Stick X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="370"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="373"/>
         <source>Right Stick Y</source>
         <translation>Rechter Stick Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="390"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="393"/>
         <source>Axis %1</source>
         <translation>As %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="406"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="409"/>
         <source>Hat %1</source>
         <translation>Hoed %1</translation>
     </message>
@@ -18344,57 +18413,57 @@ Een ander stuurprogramma of toepassing heeft deze mogelijk al geopend. Probeer o
         <translation>Joystick-invoer is niet beschikbaar op deze computer.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="283"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="287"/>
         <source>Turn off to ignore this joystick completely.</source>
         <translation>Schakel uit om deze joystick volledig te negeren.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="323"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="325"/>
         <source>Live Input</source>
         <translation>Live Invoer</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="357"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="359"/>
         <source>Controls</source>
         <translation>Besturing</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="380"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="382"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>Dit project heeft nog geen schuifregelaars, draaiknoppen, knoppen of schakelaars. Voeg eerst een uitvoerpaneel toe in de Project Editor.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="436"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="438"/>
         <source>Move a stick or press a button…</source>
         <translation>Beweeg een stick of druk op een knop…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="470"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="472"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="470"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="472"/>
         <source>Learn</source>
         <translation>Leren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="473"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="475"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>Bind dit besturingselement aan de volgende stick die u beweegt of knop die u indrukt.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="503"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="505"/>
         <source>Remove this control's joystick binding.</source>
         <translation>Verwijder de joystick-binding van dit besturingselement.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="517"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="519"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>Dode zone, inversie, snelheidsmodus en Hold worden ingesteld op de pagina van elk besturingselement in de Project Editor.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="538"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="539"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -18502,52 +18571,67 @@ Een ander stuurprogramma of toepassing heeft deze mogelijk al geopend. Probeer o
         <translation>Verwijder de opgeslagen sleutel voor %1</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="279"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="262"/>
+        <source>Remove the stored key?</source>
+        <translation>Opgeslagen sleutel verwijderen?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="263"/>
+        <source>The assistant cannot use this provider until you enter a key again.</source>
+        <translation>De assistent kan deze provider niet gebruiken totdat u opnieuw een sleutel invoert.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="264"/>
+        <source>Remove API Key</source>
+        <translation>API-sleutel Verwijderen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="284"/>
         <source>http://localhost:11434/v1</source>
         <translation>http://localhost:11434/v1</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="283"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="288"/>
         <source>Install Ollama</source>
         <translation>Installeer Ollama</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="284"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="289"/>
         <source>Open the Ollama download page</source>
         <translation>Open de Ollama-downloadpagina</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="295"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="300"/>
         <source>Apply</source>
         <translation>Toepassen</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="310"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="315"/>
         <source>Re-query the model list</source>
         <translation>Modellijst opnieuw ophalen</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="331"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="336"/>
         <source>Context window</source>
         <translation>Contextvenster</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="340"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="345"/>
         <source>Tokens the model accepts, e.g. 8192</source>
         <translation>Tokens die het model accepteert, bijv. 8192</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="388"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="393"/>
         <source>No API keys configured yet. Add a key to get started.</source>
         <translation>Nog geen API-sleutels geconfigureerd. Voeg een sleutel toe om te beginnen.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="391"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="396"/>
         <source>One provider is ready.</source>
         <translation>Eén provider is gereed.</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/KeyManagerDialog.qml" line="393"/>
+        <location filename="../../qml/AI/KeyManagerDialog.qml" line="398"/>
         <source>%1 providers are ready.</source>
         <translation>%1 providers zijn gereed.</translation>
     </message>
@@ -18603,153 +18687,181 @@ Een ander stuurprogramma of toepassing heeft deze mogelijk al geopend. Probeer o
 <context>
     <name>LicenseManagement</name>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="39"/>
-        <source>Licensing</source>
-        <translation>Licenties</translation>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="38"/>
+        <source>License Management</source>
+        <translation>Licentiebeheer</translation>
+    </message>
+</context>
+<context>
+    <name>LicensePanel</name>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="80"/>
+        <source>Copied</source>
+        <translation>Gekopieerd</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="86"/>
-        <source>Please wait…</source>
-        <translation>Even geduld…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="126"/>
-        <source>Activate Serial Studio Pro</source>
-        <translation>Serial Studio Pro Activeren</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="133"/>
-        <source>Paste your license key below to unlock Pro features like MQTT, 3D plotting, and more.</source>
-        <translation>Plak hieronder uw licentiesleutel om Pro-functies zoals MQTT, 3D-plotting en meer te ontgrendelen.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="140"/>
-        <source>Yearly is the best value; Monthly and Lifetime plans are also available.</source>
-        <translation>Jaarlijks biedt de beste waarde; Maandelijkse en Levenslange abonnementen zijn ook beschikbaar.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="152"/>
-        <source>Paste your license key here…</source>
-        <translation>Plak hier uw licentiesleutel…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="179"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="348"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="397"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="80"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="180"/>
         <source>Copy</source>
         <translation>Kopiëren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="185"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="118"/>
+        <source>Activate Serial Studio Pro</source>
+        <translation>Serial Studio Pro Activeren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="131"/>
+        <source>Paste the license key from your purchase email.</source>
+        <translation>Plak de licentiesleutel uit uw aankoopemail.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="151"/>
+        <source>Paste your license key here…</source>
+        <translation>Plak hier uw licentiesleutel…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="186"/>
         <source>Paste</source>
         <translation>Plakken</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="191"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="354"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="403"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="192"/>
         <source>Select All</source>
         <translation>Alles Selecteren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="244"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="441"/>
-        <source>Product</source>
-        <translation>Product</translation>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="202"/>
+        <source>Hide the license key</source>
+        <translation>Licentiesleutel verbergen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="251"/>
-        <source>Serial Studio %1</source>
-        <translation>Serial Studio %1</translation>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="202"/>
+        <source>Show the license key</source>
+        <translation>Licentiesleutel weergeven</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="262"/>
-        <source>Licensee</source>
-        <translation>Licentiehouder</translation>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="227"/>
+        <source>Please wait…</source>
+        <translation>Even geduld…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="281"/>
-        <source>Licensee E-Mail</source>
-        <translation>E-mailadres Licentiehouder</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="298"/>
-        <source>Device Usage</source>
-        <translation>Apparaatgebruik</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
-        <source>Unlimited devices</source>
-        <translation>Onbeperkte apparaten</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
-        <source>Up to %1 devices</source>
-        <translation>Tot %1 apparaten</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="311"/>
-        <source>%1 devices in use (Unlimited plan)</source>
-        <translation>%1 apparaten in gebruik (Onbeperkt abonnement)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="312"/>
-        <source>%1 of %2 devices used</source>
-        <translation>%1 van %2 apparaten gebruikt</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="323"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="458"/>
-        <source>Device ID</source>
-        <translation>Apparaat-ID</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="370"/>
-        <source>License Key</source>
-        <translation>Licentiesleutel</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="448"/>
-        <source>Serial Studio %1 (Offline)</source>
-        <translation>Serial Studio %1 (Offline)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="475"/>
-        <source>Expires</source>
-        <translation>Verloopt</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="482"/>
-        <source>%1 (%2 days left)</source>
-        <translation>%1 (nog %2 dagen)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="495"/>
-        <source>Your offline license expires soon. Request a new certificate to stay activated.</source>
-        <translation>Je offline licentie verloopt binnenkort. Vraag een nieuw certificaat aan om geactiveerd te blijven.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="512"/>
-        <source>Customer Portal</source>
-        <translation>Klantportaal</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="523"/>
-        <source>Buy License</source>
-        <translation>Licentie Kopen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="530"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="227"/>
         <source>Activate</source>
         <translation>Activeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="541"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="243"/>
         <source>Activate Offline…</source>
         <translation>Offline Activeren…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="550"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="252"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="497"/>
+        <source>See Plans</source>
+        <translation>Abonnementen Bekijken</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="263"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="489"/>
+        <source>Customer Portal</source>
+        <translation>Klantportaal</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="291"/>
+        <source>Serial Studio Pro is active</source>
+        <translation>Serial Studio Pro is actief</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="304"/>
+        <source>Your offline license expires soon. Request a new certificate to stay activated.</source>
+        <translation>Uw offlinelicentie verloopt binnenkort. Vraag een nieuw certificaat aan om geactiveerd te blijven.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="307"/>
+        <source>Offline license, valid for %1 more days.</source>
+        <translation>Offlinelicentie, geldig voor nog %1 dagen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="311"/>
+        <source>Licensed to %1.</source>
+        <translation>Gelicentieerd aan %1.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="313"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="341"/>
+        <source>Serial Studio %1</source>
+        <translation>Serial Studio %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="340"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="445"/>
+        <source>Product</source>
+        <translation>Product</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="345"/>
+        <source>Licensee</source>
+        <translation>Licentiehouder</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="351"/>
+        <source>Licensee E-Mail</source>
+        <translation>E-mailadres Licentiehouder</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="360"/>
+        <source>Device Usage</source>
+        <translation>Apparaatgebruik</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="398"/>
+        <source>Unlimited devices</source>
+        <translation>Onbeperkte apparaten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="398"/>
+        <source>Up to %1 devices</source>
+        <translation>Tot %1 apparaten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="400"/>
+        <source>%1 devices in use (Unlimited plan)</source>
+        <translation>%1 apparaten in gebruik (Onbeperkt plan)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="401"/>
+        <source>%1 of %2 devices used</source>
+        <translation>%1 van %2 apparaten gebruikt</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="409"/>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="452"/>
+        <source>Device ID</source>
+        <translation>Apparaat-ID</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="416"/>
+        <source>License Key</source>
+        <translation>Licentiesleutel</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="446"/>
+        <source>Serial Studio %1 (Offline)</source>
+        <translation>Serial Studio %1 (Offline)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="457"/>
+        <source>Expires</source>
+        <translation>Vervalt</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="458"/>
+        <source>%1 (%2 days left)</source>
+        <translation>%1 (%2 dagen resterend)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicensePanel.qml" line="475"/>
         <source>Deactivate</source>
         <translation>Deactiveren</translation>
     </message>
@@ -19089,11 +19201,6 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
         <translation>Verbinding met apparaat verbreken?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/MDF4/Player.cpp" line="305"/>
-        <source>You must disconnect from the current device before opening a MDF4 file.</source>
-        <translation>U moet de verbinding met het huidige apparaat verbreken voordat u een MDF4-bestand opent.</translation>
-    </message>
-    <message>
         <location filename="../../../core/Storage/MDF4/Player.cpp" line="527"/>
         <source>MDF4 data may be incomplete</source>
         <translation>MDF4-gegevens kunnen onvolledig zijn</translation>
@@ -19109,6 +19216,11 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
         <translation>Geen gegevens in bestand</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/MDF4/Player.cpp" line="305"/>
+        <source>You must disconnect from the current device before opening an MDF4 file.</source>
+        <translation>U moet de verbinding met het huidige apparaat verbreken voordat u een MDF4-bestand opent.</translation>
+    </message>
+    <message>
         <location filename="../../../core/Storage/MDF4/Player.cpp" line="497"/>
         <source>The MDF4 file contains no measurement data.</source>
         <translation>Het MDF4-bestand bevat geen meetgegevens.</translation>
@@ -19117,7 +19229,7 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
 <context>
     <name>MQTT</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="103"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="102"/>
         <source>Hostname</source>
         <translation>Hostnaam</translation>
     </message>
@@ -19127,7 +19239,7 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
         <translation>bijv. broker.hivemq.com</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="120"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="119"/>
         <source>Port</source>
         <translation>Poort</translation>
     </message>
@@ -19142,7 +19254,7 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
         <translation>bijv. sensors/#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="161"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="160"/>
         <source>Client ID</source>
         <translation>Client-ID</translation>
     </message>
@@ -19152,17 +19264,17 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
         <translation>Opnieuw Genereren</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="192"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="191"/>
         <source>Username</source>
         <translation>Gebruikersnaam</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="209"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="208"/>
         <source>Password</source>
         <translation>Wachtwoord</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="227"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="225"/>
         <source>Version</source>
         <translation>Versie</translation>
     </message>
@@ -19182,7 +19294,7 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
         <translation>Sparkplug</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="331"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="330"/>
         <source>Group ID</source>
         <translation>Groep-ID</translation>
     </message>
@@ -19207,22 +19319,22 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
         <translation>SSL/TLS Gebruiken</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="401"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="400"/>
         <source>SSL Protocol</source>
         <translation>SSL-protocol</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="433"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="432"/>
         <source>Peer Verify</source>
         <translation>Peer Verifiëren</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="467"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="466"/>
         <source>Verify Depth</source>
         <translation>Verificatiediepte</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="490"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="489"/>
         <source>CA Certificates</source>
         <translation>Ca-certificaten</translation>
     </message>
@@ -19248,7 +19360,7 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
         <translation>Bladeren…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="542"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="541"/>
         <source>Private Key</source>
         <translation>Privésleutel</translation>
     </message>
@@ -19258,7 +19370,7 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
         <translation>Standaard naar het certificaatbestand</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="577"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/MQTT.qml" line="576"/>
         <source>Key Passphrase</source>
         <translation>Sleutelwachtwoord</translation>
     </message>
@@ -19688,112 +19800,112 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
         <translation>[macro] %1 geladen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="325"/>
-        <source>Search commands...</source>
-        <translation>Zoek opdrachten...</translation>
+        <location filename="../../qml/Dialogs/Macros.qml" line="327"/>
+        <source>Search commands…</source>
+        <translation>Opdrachten zoeken…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="460"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="462"/>
         <source>Parameters</source>
         <translation>Parameters</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="461"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="463"/>
         <source>No parameters</source>
         <translation>Geen parameters</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="522"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="525"/>
         <source>Terminal</source>
         <translation>Terminal</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="528"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="533"/>
         <source>Script</source>
         <translation>Script</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="619"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="626"/>
         <source>Type a command below to get started</source>
         <translation>Typ hieronder een opdracht om te beginnen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="644"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="651"/>
         <source>Copy</source>
         <translation>Kopiëren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="650"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="657"/>
         <source>Select All</source>
         <translation>Alles Selecteren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="656"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="663"/>
         <source>Clear</source>
         <translation>Wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="697"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="706"/>
         <source>command.name { "parameter": value }</source>
         <translation>opdracht.naam { "parameter": waarde }</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="847"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="860"/>
         <source>Run command</source>
         <translation>Commando uitvoeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="857"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="872"/>
         <source>Clear output</source>
         <translation>Uitvoer wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="890"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="905"/>
         <source>[macro] verify: no syntax errors</source>
         <translation>[macro] verificatie: geen syntaxfouten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="892"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="907"/>
         <source>[macro] verify failed: %1</source>
         <translation>[macro] verificatie mislukt: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="931"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="948"/>
         <source>JavaScript</source>
         <translation>Javascript</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="931"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="948"/>
         <source>Lua</source>
         <translation>Lua</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="946"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="965"/>
         <source>Load macro</source>
         <translation>Macro laden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="955"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="976"/>
         <source>Save macro</source>
         <translation>Macro opslaan</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="961"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="984"/>
         <source>Verify macro</source>
         <translation>Verifieer Macro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="969"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="994"/>
         <source>Run macro</source>
         <translation>Voer Macro Uit</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="978"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="1005"/>
         <source>Stop macro</source>
         <translation>Stop Macro</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Macros.qml" line="983"/>
+        <location filename="../../qml/Dialogs/Macros.qml" line="1012"/>
         <source>Clear editor</source>
         <translation>Wis Editor</translation>
     </message>
@@ -19972,67 +20084,67 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
 <context>
     <name>MarksFromDataDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="21"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="23"/>
         <source>Marks from Data</source>
         <translation>Markeringen uit gegevens</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="77"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="79"/>
         <source>This session cannot be marked right now.</source>
         <translation>Deze sessie kan op dit moment niet worden gemarkeerd.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="97"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="99"/>
         <source>%1 marks added.</source>
         <translation>%1 markeringen toegevoegd.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="136"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="138"/>
         <source>Find the moments a dataset changed and add a mark at each one. Marks made this way can be renamed or deleted like any other.</source>
         <translation>Zoek de momenten waarop een dataset veranderde en voeg op elk moment een markering toe. Op deze manier gemaakte markeringen kunnen worden hernoemd of verwijderd zoals elke ander.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="148"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="150"/>
         <source>Mark When</source>
         <translation>Markering Wanneer</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="181"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="183"/>
         <source>Changes to</source>
         <translation>Wijzigingen in</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="195"/>
         <source>Any value</source>
         <translation>Elke waarde</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="199"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
         <source>Every change of the dataset gets a mark.</source>
         <translation>Elke wijziging van de dataset krijgt een markering.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="203"/>
         <source>A mark is added each time the dataset becomes this number.</source>
         <translation>Een markering wordt toegevoegd telkens wanneer de dataset deze waarde wordt.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="204"/>
         <source>A mark is added each time the dataset becomes this text.</source>
         <translation>Een markering wordt toegevoegd telkens wanneer de dataset deze tekst wordt.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="168"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="170"/>
         <source>Dataset</source>
         <translation>Dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="249"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="251"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="257"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="261"/>
         <source>Add Marks</source>
         <translation>Markeringen Toevoegen</translation>
     </message>
@@ -20166,22 +20278,37 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
         <translation>referentie</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="76"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="75"/>
         <source>Something the assistant should remember…</source>
         <translation>Iets dat de assistent moet onthouden…</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="80"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="79"/>
         <source>Remember</source>
         <translation>Onthouden</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="149"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="148"/>
         <source>Forget this fact</source>
         <translation>Vergeet dit feit</translation>
     </message>
     <message>
-        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="165"/>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="152"/>
+        <source>Forget this fact?</source>
+        <translation>Dit feit vergeten?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="153"/>
+        <source>The assistant no longer remembers it.</source>
+        <translation>De assistent onthoudt het niet meer.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="154"/>
+        <source>Forget Fact</source>
+        <translation>Feit Vergeten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/AI/MemoryManagerDialog.qml" line="169"/>
         <source>Nothing remembered yet. Add a fact above, or approve one when the assistant proposes it in chat.</source>
         <translation>Nog niets onthouden. Voeg hierboven een feit toe of keur er een goed wanneer de assistent dit voorstelt in de chat.</translation>
     </message>
@@ -20260,28 +20387,28 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="362"/>
-        <source>Remember this…</source>
-        <translation>Onthoud dit…</translation>
+        <source>Remember This</source>
+        <translation>Dit Onthouden</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="365"/>
-        <source>As a preference about me</source>
-        <translation>Als voorkeur over mij</translation>
+        <source>As a Preference About Me</source>
+        <translation>Als Voorkeur Over Mij</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="369"/>
-        <source>As a correction / lesson</source>
-        <translation>Als correctie / les</translation>
+        <source>As a Correction / Lesson</source>
+        <translation>Als Correctie / Les</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="373"/>
-        <source>As a fact about this project</source>
-        <translation>Als een feit over dit project</translation>
+        <source>As a Fact About This Project</source>
+        <translation>Als Feit Over Dit Project</translation>
     </message>
     <message>
         <location filename="../../qml/AI/MessageBubble.qml" line="377"/>
-        <source>As a reference</source>
-        <translation>Als referentie</translation>
+        <source>As a Reference</source>
+        <translation>Als Referentie</translation>
     </message>
 </context>
 <context>
@@ -20396,6 +20523,24 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
         <location filename="../../qml/AI/MessageWebView.qml" line="86"/>
         <source>+%1 more</source>
         <translation>+%1 meer</translation>
+    </message>
+</context>
+<context>
+    <name>MiniWindow</name>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="479"/>
+        <source>Window menu</source>
+        <translation>Venstermenu</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="534"/>
+        <source>Minimize</source>
+        <translation>Minimaliseren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/MiniWindow.qml" line="590"/>
+        <source>Close</source>
+        <translation>Sluiten</translation>
     </message>
 </context>
 <context>
@@ -20978,8 +21123,8 @@ Wilt u de downloadpagina openen?</translation>
     <name>Misc::Utilities</name>
     <message>
         <location filename="../../../core/Ui/Misc/Utilities.cpp" line="276"/>
-        <source>Ok</source>
-        <translation>Ok</translation>
+        <source>OK</source>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/Misc/Utilities.cpp" line="278"/>
@@ -21078,37 +21223,37 @@ Wilt u de downloadpagina openen?</translation>
 <context>
     <name>Modbus</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="50"/>
         <source>Protocol</source>
         <translation>Protocol</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="72"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="71"/>
         <source>Serial Port</source>
         <translation>Seriële Poort</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="95"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="94"/>
         <source>Baud Rate</source>
         <translation>Baudrate</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="181"/>
         <source>Parity</source>
         <translation>Pariteit</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="206"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="205"/>
         <source>Data Bits</source>
         <translation>Databits</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="229"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="228"/>
         <source>Stop Bits</source>
         <translation>Stopbits</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="251"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="250"/>
         <source>Host</source>
         <translation>Host</translation>
     </message>
@@ -21118,7 +21263,7 @@ Wilt u de downloadpagina openen?</translation>
         <translation>IP-adres</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="279"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Modbus.qml" line="278"/>
         <source>Port</source>
         <translation>Poort</translation>
     </message>
@@ -21176,114 +21321,114 @@ Wilt u de downloadpagina openen?</translation>
         <translation>Modbus-registergroepen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="66"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="55"/>
         <source>Configure multiple register groups to poll different register types in sequence.</source>
         <translation>Configureer meerdere registergroepen om verschillende registertypes achtereenvolgens te pollen.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="74"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="63"/>
         <source>Add New Group</source>
         <translation>Nieuwe Groep Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="98"/>
-        <source>Register Type:</source>
-        <translation>Registertype:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="112"/>
-        <source>Start Address:</source>
-        <translation>Startadres:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="121"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="110"/>
         <source>0-65535</source>
         <translation>0-65535</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="127"/>
-        <source>Register Count:</source>
-        <translation>Aantal Registers:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="136"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="125"/>
         <source>1-125</source>
         <translation>1-125</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="142"/>
-        <source>Slave Address:</source>
-        <translation>Slave-adres:</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="87"/>
+        <source>Register Type</source>
+        <translation>Registertype</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="155"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="101"/>
+        <source>Start Address</source>
+        <translation>Startadres</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="116"/>
+        <source>Register Count</source>
+        <translation>Registeraantal</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="131"/>
+        <source>Slave Address</source>
+        <translation>Slave-adres</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="144"/>
         <source>Leave empty to use the device address</source>
         <translation>Laat leeg om het apparaatadres te gebruiken</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="162"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="151"/>
         <source>Add Group</source>
         <translation>Groep Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="187"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="176"/>
         <source>Configured Groups</source>
         <translation>Geconfigureerde Groepen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="221"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="210"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="228"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="217"/>
         <source>Type</source>
         <translation>Type</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="236"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="225"/>
         <source>Start</source>
         <translation>Start</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="243"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="232"/>
         <source>Count</source>
         <translation>Aantal</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="250"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="239"/>
         <source>Action</source>
         <translation>Actie</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="327"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="316"/>
         <source>Remove</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="339"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="328"/>
         <source>No groups configured.
 Add groups above to poll multiple register types.</source>
         <translation>Geen groepen geconfigureerd.
 Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="357"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="347"/>
         <source>Total groups: %1</source>
         <translation>Totaal aantal groepen: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="363"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="353"/>
         <source>Generate Project</source>
         <translation>Project Genereren</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="371"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="361"/>
         <source>Clear All</source>
         <translation>Alles Wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="379"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusGroupsDialog.qml" line="369"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -21296,77 +21441,77 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Voorbeeld Modbus-registerkaart</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="57"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="48"/>
         <source>File: %1</source>
         <translation>Bestand: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="65"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="56"/>
         <source>Review the registers to import into a new Serial Studio project.</source>
         <translation>Controleer de registers om te importeren in een nieuw Serial Studio-project.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="73"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="64"/>
         <source>Registers</source>
         <translation>Registers</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="107"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="98"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="114"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="105"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="123"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="114"/>
         <source>Address</source>
         <translation>Adres</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="129"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="120"/>
         <source>Type</source>
         <translation>Type</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="128"/>
         <source>Data Type</source>
         <translation>Gegevenstype</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="144"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="135"/>
         <source>Units</source>
         <translation>Eenheden</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="245"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="236"/>
         <source>No registers found in file.</source>
         <translation>Geen registers gevonden in bestand.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="263"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="255"/>
         <source>Total: %1 registers in %2 groups</source>
         <translation>Totaal: %1 registers in %2 groepen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="271"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="263"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="284"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="276"/>
         <source>Add to Project</source>
         <translation>Toevoegen aan Project</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="289"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="281"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>Voeg de gegenereerde bron, groepen, tabellen en werkruimtes toe aan het geopende project, in plaats van een nieuw bestand aan te maken</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="302"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ModbusPreviewDialog.qml" line="294"/>
         <source>Create Project</source>
         <translation>Project Aanmaken</translation>
     </message>
@@ -21379,74 +21524,79 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>MQTT Publisher</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="113"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="117"/>
         <source>Connected to broker</source>
         <translation>Verbonden met broker</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="118"/>
         <source>Not connected</source>
         <translation>Niet verbonden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="84"/>
         <source>Test Connection</source>
         <translation>Test Verbinding</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="89"/>
         <source>Probe the broker with the current settings</source>
         <translation>Test de broker met de huidige instellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="50"/>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="133"/>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="48"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="90"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="101"/>
         <source>Enable publishing first</source>
         <translation>Schakel publiceren eerst in</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="94"/>
         <source>Edit Script</source>
         <translation>Script Bewerken</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="100"/>
         <source>Edit the publisher script (Lua or JavaScript)</source>
         <translation>Bewerk het publisher-script (Lua of JavaScript)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="158"/>
-        <source>Load CA Certs</source>
-        <translation>Ca-certificaten Laden</translation>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="123"/>
+        <source>TLS Files</source>
+        <translation>TLS-bestanden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="130"/>
         <source>Add PEM certificates from a folder</source>
         <translation>Voeg PEM-certificaten toe vanuit een map</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="51"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="49"/>
         <source>Enable SSL/TLS first</source>
         <translation>Schakel SSL/TLS eerst in</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="128"/>
+        <source>Load CA Certs…</source>
+        <translation>Ca-certificaten Laden…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="135"/>
         <source>Client Certificate</source>
         <translation>Clientcertificaat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="168"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="138"/>
         <source>Select the PEM client certificate for mutual TLS</source>
         <translation>Selecteer het PEM-clientcertificaat voor wederzijdse TLS</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="176"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="143"/>
         <source>Private Key</source>
         <translation>Privésleutel</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/MqttPublisherView.qml" line="146"/>
         <source>Select the PEM private key for mutual TLS</source>
         <translation>Selecteer de PEM-privésleutel voor wederzijdse TLS</translation>
     </message>
@@ -21460,23 +21610,43 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="410"/>
-        <source>Show X Axis Label</source>
-        <translation>Toon X-aslabel</translation>
+        <source>Show X axis label</source>
+        <translation>X-aslabel tonen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="421"/>
-        <source>Show Y Axis Label</source>
-        <translation>Toon Y-aslabel</translation>
+        <source>Show Y axis label</source>
+        <translation>Y-aslabel tonen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="432"/>
-        <source>Show Crosshair</source>
-        <translation>Toon Kruisdraad</translation>
+        <source>Show crosshair</source>
+        <translation>Kruishaar tonen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="442"/>
         <source>Lanes: one band per channel, each with its own Y range</source>
         <translation>Banden: één band per kanaal, elk met zijn eigen Y-bereik</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="460"/>
+        <source>Sweep / trigger mode</source>
+        <translation>Sweep-/triggermodus</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="471"/>
+        <source>Trigger settings</source>
+        <translation>Triggerinstellingen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="496"/>
+        <source>Reset view</source>
+        <translation>Weergave resetten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="502"/>
+        <source>Axis range settings</source>
+        <translation>Asbereik Instellingen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="515"/>
@@ -21488,26 +21658,6 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <source>Resume</source>
         <translation>Hervatten</translation>
     </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="460"/>
-        <source>Sweep / Trigger Mode</source>
-        <translation>Sweep- / Triggermodus</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="471"/>
-        <source>Trigger Settings</source>
-        <translation>Triggerinstellingen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="496"/>
-        <source>Reset View</source>
-        <translation>Weergave Resetten</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="502"/>
-        <source>Axis Range Settings</source>
-        <translation>Asbereik Instellingen</translation>
-    </message>
 </context>
 <context>
     <name>MultiSelectionView</name>
@@ -21517,122 +21667,117 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>%1 items geselecteerd</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="105"/>
-        <source>Plots</source>
-        <translation>Grafieken</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="143"/>
         <source>Plot</source>
         <translation>Plot</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="114"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="146"/>
         <source>Toggle 2D plot for every selected dataset</source>
         <translation>2D-plot in-/uitschakelen voor elke geselecteerde dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="126"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="152"/>
         <source>FFT Plot</source>
         <translation>FFT-plot</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="155"/>
         <source>Toggle FFT plot for every selected dataset</source>
         <translation>Schakel FFT-grafiek in voor elke geselecteerde dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="161"/>
         <source>Waterfall</source>
         <translation>Waterval</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="143"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="163"/>
         <source>Toggle waterfall for every selected dataset</source>
         <translation>Schakel waterval in voor elke geselecteerde dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="160"/>
-        <source>Widgets</source>
-        <translation>Widgets</translation>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="133"/>
+        <source>Show on the Dashboard As</source>
+        <translation>Weergegeven op het Dashboard Als</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="170"/>
         <source>Bar</source>
         <translation>Balk</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="169"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="173"/>
         <source>Set bar/level for every selected dataset</source>
         <translation>Stel balk/niveau in voor elke geselecteerde dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="180"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="179"/>
         <source>Gauge</source>
         <translation>Meter</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="183"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="181"/>
         <source>Set gauge for every selected dataset</source>
         <translation>Stel meter in voor elke geselecteerde dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="188"/>
         <source>Compass</source>
         <translation>Kompas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="198"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="190"/>
         <source>Set compass for every selected dataset</source>
         <translation>Stel kompas in voor elke geselecteerde dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="210"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="197"/>
         <source>Meter</source>
         <translation>Meter</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="213"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="199"/>
         <source>Set meter for every selected dataset</source>
         <translation>Stel meter in voor elke geselecteerde dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="230"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="209"/>
         <source>Behavior</source>
         <translation>Gedrag</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="218"/>
         <source>Alarm Bands</source>
         <translation>Alarmbanden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="240"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="223"/>
         <source>Define colored value ranges and apply them to the selected Bar, Gauge, Meter, LED, and Bar Panel datasets.</source>
         <translation>Definieer gekleurde waardebereiken en pas ze toe op de geselecteerde Bar, Gauge, Meter, LED en Bar Panel datasets.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="259"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="103"/>
         <source>Duplicate</source>
         <translation>Dupliceren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="261"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="106"/>
         <source>Duplicate every selected dataset</source>
         <translation>Dupliceer elke geselecteerde dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="269"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="113"/>
         <source>Delete</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="116"/>
         <source>Delete every selected dataset</source>
         <translation>Verwijder elke geselecteerde dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="312"/>
+        <location filename="../../qml/ProjectEditor/Views/MultiSelectionView.qml" line="126"/>
         <source>Editing %1 items. Shared fields apply to all; per-item fields are locked.</source>
         <translation>%1 items bewerken. Gedeelde velden gelden voor alle; per-item velden zijn vergrendeld.</translation>
     </message>
@@ -22065,12 +22210,12 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
 <context>
     <name>Network</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="107"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="106"/>
         <source>Socket Type</source>
         <translation>Sockettype</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="129"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="128"/>
         <source>Local Port</source>
         <translation>Lokale Poort</translation>
     </message>
@@ -22080,13 +22225,13 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Typ 0 voor automatische poort</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="167"/>
         <source>Remote Address</source>
         <translation>Extern Adres</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="200"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="239"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="199"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="238"/>
         <source>Remote Port</source>
         <translation>Externe Poort</translation>
     </message>
@@ -22096,18 +22241,18 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Multicast</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="302"/>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="357"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="301"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="355"/>
         <source>URL</source>
         <translation>URL</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="335"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="334"/>
         <source>Send Format</source>
         <translation>Verzendformaat</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="389"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="387"/>
         <source>Method</source>
         <translation>Methode</translation>
     </message>
@@ -22142,7 +22287,7 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Eén %1-paar per regel</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="516"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Network.qml" line="515"/>
         <source>Ignore TLS Errors</source>
         <translation>TLS-fouten Negeren</translation>
     </message>
@@ -22186,82 +22331,92 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
 <context>
     <name>OfflineActivation</name>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="39"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="40"/>
         <source>Activate Offline</source>
         <translation>Offline Activeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="57"/>
-        <source>Activate Serial Studio Pro on a machine with no internet access. No account or connection is needed on this computer.</source>
-        <translation>Activeer Serial Studio Pro op een machine zonder internettoegang. Geen account of verbinding nodig op deze computer.</translation>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="134"/>
+        <source>Activate without internet</source>
+        <translation>Activeren zonder internet</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="88"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="147"/>
+        <source>Three steps. This computer never needs a connection or an account.</source>
+        <translation>Drie stappen. Deze computer heeft nooit een verbinding of account nodig.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="155"/>
         <source>Save your device file</source>
         <translation>Sla uw apparaatbestand op</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="97"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="156"/>
         <source>Save this computer's device file. It identifies this machine and contains no personal information.</source>
         <translation>Sla het apparaatbestand van deze computer op. Het identificeert deze machine en bevat geen persoonlijke informatie.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="104"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="163"/>
         <source>Save Device File…</source>
         <translation>Apparaatbestand Opslaan…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="138"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="176"/>
         <source>Get your license file</source>
         <translation>Verkrijg uw licentiebestand</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="147"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="177"/>
         <source>On another computer with internet access, go to the address below, upload the device file, and enter your email and license key.</source>
         <translation>Ga op een andere computer met internettoegang naar het onderstaande adres, upload het apparaatbestand en voer uw e-mailadres en licentiesleutel in.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="159"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="191"/>
+        <source>Copy</source>
+        <translation>Kopiëren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="199"/>
         <source>Open in Browser</source>
         <translation>Openen in Browser</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="195"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="211"/>
         <source>Import your license</source>
         <translation>Importeer uw licentie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="204"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="212"/>
         <source>Copy the license file to this computer and import it. Pro features unlock immediately.</source>
         <translation>Kopieer het licentiebestand naar deze computer en importeer het. Pro-functies worden onmiddellijk ontgrendeld.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="211"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="220"/>
         <source>Import License File…</source>
         <translation>Licentiebestand Importeren…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="226"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
         <source>Save Device File</source>
         <translation>Apparaatbestand Opslaan</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="228"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="240"/>
         <source>Serial Studio device file (*.ssmachine)</source>
         <translation>Serial Studio apparaatbestand (*.ssmachine)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="237"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="249"/>
         <source>Import License File</source>
         <translation>Licentiebestand Importeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="250"/>
         <source>Serial Studio license (*.sslic)</source>
         <translation>Serial Studio licentie (*.sslic)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="238"/>
+        <location filename="../../qml/Dialogs/OfflineActivation.qml" line="250"/>
         <source>All files (*)</source>
         <translation>Alle bestanden (*)</translation>
     </message>
@@ -22302,37 +22457,37 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
 <context>
     <name>OnlineIconPicker</name>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="43"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="45"/>
         <source>Search Online Icons</source>
         <translation>Online Pictogrammen Zoeken</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="83"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="85"/>
         <source>Download failed: %1</source>
         <translation>Download mislukt: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="113"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="121"/>
         <source>Search icons (e.g. temperature, arrow, play)…</source>
         <translation>Pictogrammen zoeken (bijv. temperatuur, pijl, afspelen)…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="126"/>
-        <source>Search…</source>
-        <translation>Zoeken…</translation>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="132"/>
+        <source>Search</source>
+        <translation>Zoeken</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="164"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="168"/>
         <source>Search for icons above to get started</source>
         <translation>Zoek hierboven naar pictogrammen om te beginnen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="282"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="297"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="292"/>
+        <location filename="../../qml/Dialogs/OnlineIconPicker.qml" line="287"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
@@ -22340,7 +22495,7 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
 <context>
     <name>OpcUa</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="53"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="52"/>
         <source>Endpoint</source>
         <translation>Eindpunt</translation>
     </message>
@@ -22360,7 +22515,7 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>10-60000</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="117"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="116"/>
         <source>Security</source>
         <translation>Beveiliging</translation>
     </message>
@@ -22370,12 +22525,12 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Dit eindpunt biedt geen gebruikersidentiteitstoken dat de geselecteerde authenticatiemodus kan presenteren</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="169"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="168"/>
         <source>Policy</source>
         <translation>Beleid</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="187"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="186"/>
         <source>Mode</source>
         <translation>Modus</translation>
     </message>
@@ -22390,7 +22545,7 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Dit beleid is verouderd verklaard door de OPC Foundation (SHA-1 / RSA-1.5). Gebruik het alleen voor controllers die niets beters ondersteunen.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="281"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="280"/>
         <source>Certificate</source>
         <translation>Certificaat</translation>
     </message>
@@ -22406,7 +22561,7 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Bladeren…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="310"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="309"/>
         <source>Private Key</source>
         <translation>Privésleutel</translation>
     </message>
@@ -22431,7 +22586,7 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Wachtwoord toch verzenden via dit onversleutelde kanaal</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="371"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="370"/>
         <source>Identity</source>
         <translation>Identiteit</translation>
     </message>
@@ -22493,12 +22648,12 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Authenticatie</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="242"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="241"/>
         <source>Username</source>
         <translation>Gebruikersnaam</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="261"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUa.qml" line="260"/>
         <source>Password</source>
         <translation>Wachtwoord</translation>
     </message>
@@ -22526,47 +22681,47 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
 <context>
     <name>OpcUaTagBrowser</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="47"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="42"/>
         <source>OPC UA Tag Browser</source>
         <translation>OPC UA Tag Browser</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="163"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="83"/>
         <source>Expand folders to browse the server. Tick the variables to subscribe to; ticking a folder selects every readable variable beneath it.</source>
         <translation>Vouw mappen uit om de server te verkennen. Vink de variabelen aan om te abonneren; een map aanvinken selecteert elke leesbare variabele eronder.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="182"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="102"/>
         <source>More than 512 channels selected; very wide frames slow the dashboard.</source>
         <translation>Meer dan 512 kanalen geselecteerd; zeer brede frames vertragen het dashboard.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="190"/>
-        <source>Reading the address space...</source>
-        <translation>Adresruimte wordt gelezen...</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="110"/>
+        <source>Reading the address space…</source>
+        <translation>Adresruimte wordt gelezen…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="200"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="120"/>
         <source>Filter by name…</source>
         <translation>Filteren op naam…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="417"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="338"/>
         <source>%1 tag(s), %2 channel(s) selected</source>
         <translation>%1 tag(s), %2 kanaal/kanalen geselecteerd</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="426"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="347"/>
         <source>Select All Readable</source>
         <translation>Selecteer Alle Leesbare</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="435"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="356"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="444"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/OpcUaTagBrowser.qml" line="365"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
@@ -22579,49 +22734,62 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Niet-vertrouwde OPC Ua-server</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="85"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="104"/>
         <source>Check the fingerprint against the one the server operator gave you before accepting. Accepting records the decision for this installation; it does not reconnect, so press Connect again afterwards.</source>
         <translation>Controleer de vingerafdruk met de vingerafdruk die de serverbeheerder heeft verstrekt voordat u accepteert. Accepteren registreert de beslissing voor deze installatie; er wordt niet opnieuw verbonden, dus druk daarna opnieuw op Verbinden.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="109"/>
-        <source>Subject:</source>
-        <translation>Onderwerp:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="122"/>
+        <source>Subject</source>
+        <translation>Onderwerp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="120"/>
-        <source>Issuer:</source>
-        <translation>Uitgever:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="133"/>
+        <source>Issuer</source>
+        <translation>Uitgever</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="131"/>
-        <source>Application URI:</source>
-        <translation>Applicatie-URI:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="144"/>
+        <source>Application URI</source>
+        <translation>Toepassings-URI</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="142"/>
-        <source>Fingerprint:</source>
-        <translation>Vingerafdruk:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="155"/>
+        <source>Fingerprint</source>
+        <translation>Vingerafdruk</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="153"/>
-        <source>Valid From:</source>
-        <translation>Geldig Vanaf:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="166"/>
+        <source>Valid From</source>
+        <translation>Geldig Van</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="163"/>
-        <source>Valid Until:</source>
-        <translation>Geldig Tot:</translation>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="176"/>
+        <source>Valid Until</source>
+        <translation>Geldig Tot</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="189"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="201"/>
         <source>Reject</source>
         <translation>Weigeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="194"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="209"/>
         <source>Trust This Server</source>
         <translation>Vertrouw Deze Server</translation>
+    </message>
+</context>
+<context>
+    <name>OptionTile</name>
+    <message>
+        <location filename="../../qml/Widgets/OptionTile.qml" line="33"/>
+        <source>Shown</source>
+        <translation>Weergegeven</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/OptionTile.qml" line="34"/>
+        <source>Hidden</source>
+        <translation>Verborgen</translation>
     </message>
 </context>
 <context>
@@ -22632,52 +22800,57 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Uitvoerwidgets vereisen een Pro-licentie.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="119"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="124"/>
+        <source>Control Type</source>
+        <translation>Besturingstype</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="134"/>
         <source>Button</source>
         <translation>Knop</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="123"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="136"/>
         <source>Send a command on click</source>
         <translation>Stuur een commando bij klikken</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="128"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="144"/>
         <source>Slider</source>
         <translation>Schuifregelaar</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="132"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="146"/>
         <source>Send scaled numeric values</source>
         <translation>Stuur geschaalde numerieke waarden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="137"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="154"/>
         <source>Toggle</source>
         <translation>Schakelaar</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="141"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="156"/>
         <source>Send on/off commands</source>
         <translation>Aan/uit-commando's verzenden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="146"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="164"/>
         <source>Text Field</source>
         <translation>Tekstveld</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="166"/>
         <source>Type and send arbitrary commands</source>
         <translation>Willekeurige commando's typen en verzenden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="174"/>
         <source>Knob</source>
         <translation>Draaiknop</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="159"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="176"/>
         <source>Rotary input for setpoints</source>
         <translation>Draai-invoer voor setpoints</translation>
     </message>
@@ -22687,32 +22860,32 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Uitvoerwidgets kunnen worden geconfigureerd, maar verschijnen alleen op het dashboard met een Pro-licentie.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="176"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="101"/>
         <source>Edit Code</source>
         <translation>Code Bewerken</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="180"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="104"/>
         <source>Edit the JavaScript that turns this control into bytes</source>
         <translation>Bewerk de JavaScript die deze besturing omzet naar bytes</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="189"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="108"/>
         <source>Duplicate</source>
         <translation>Dupliceren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="192"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="111"/>
         <source>Duplicate this output widget</source>
         <translation>Deze uitvoerwidget dupliceren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="116"/>
         <source>Delete</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/OutputWidgetView.qml" line="119"/>
         <source>Delete this output widget</source>
         <translation>Deze uitvoerwidget verwijderen</translation>
     </message>
@@ -22728,62 +22901,62 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
 <context>
     <name>PainterCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="78"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="80"/>
         <source>paint(ctx, w, h)</source>
         <translation>paint(ctx, w, h)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="88"/>
-        <source>Import</source>
-        <translation>Importeren</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="101"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="103"/>
         <source>Template</source>
         <translation>Sjabloon</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="110"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="112"/>
         <source>Format</source>
         <translation>Formatteren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="35"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="37"/>
         <source>Canvas Widget Code Editor</source>
         <translation>Canvas-widget Code-editor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="93"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="91"/>
+        <source>Import…</source>
+        <translation>Importeren…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="95"/>
         <source>Import canvas code from a .js file</source>
         <translation>Importeer canvas-code uit een .js-bestand</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="104"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="106"/>
         <source>Select a built-in canvas template</source>
         <translation>Selecteer een ingebouwd canvassjabloon</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="115"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="117"/>
         <source>Reformat the canvas code</source>
         <translation>Herformatteer de canvas-code</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="121"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="123"/>
         <source>Test</source>
         <translation>Test</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="126"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="128"/>
         <source>Open a live preview with simulated dataset values</source>
         <translation>Open een live voorvertoning met gesimuleerde datasetwaardes</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="131"/>
         <source>Preview</source>
         <translation>Voorvertoning</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="184"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="186"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -22791,43 +22964,43 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
 <context>
     <name>PainterTestDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="33"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="35"/>
         <source>Canvas Live Preview</source>
         <translation>Canvas Live Voorbeeld</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="36"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="41"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="38"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="43"/>
         <source>Preview</source>
         <translation>Voorbeeld</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="118"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="120"/>
         <source>Simulated datasets</source>
         <translation>Gesimuleerde datasets</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="187"/>
         <source>Runtime OK</source>
         <translation>Runtime OK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="186"/>
-        <source>Awaiting first frame...</source>
-        <translation>Wachten op eerste frame...</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="188"/>
+        <source>Awaiting first frame…</source>
+        <translation>Wachten op eerste frame…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="199"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="201"/>
         <source>Console</source>
         <translation>Console</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="241"/>
-        <source>Clear console</source>
-        <translation>Console wissen</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="243"/>
+        <source>Clear Console</source>
+        <translation>Console Wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="250"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="253"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -22919,12 +23092,32 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
 <context>
     <name>PlayerDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="185"/>
         <source>Previous mark</source>
         <translation>Vorige markering</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="226"/>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="194"/>
+        <source>Previous frame</source>
+        <translation>Vorige frame</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="206"/>
+        <source>Pause</source>
+        <translation>Pauzeren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="206"/>
+        <source>Play</source>
+        <translation>Afspelen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="221"/>
+        <source>Next frame</source>
+        <translation>Volgende frame</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="234"/>
         <source>Next mark</source>
         <translation>Volgende markering</translation>
     </message>
@@ -22938,23 +23131,33 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="388"/>
-        <source>Show Area Under Plot</source>
-        <translation>Toon Gebied Onder Plot</translation>
+        <source>Show area under plot</source>
+        <translation>Gebied onder plot tonen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="407"/>
-        <source>Show X Axis Label</source>
-        <translation>Toon X-aslabel</translation>
+        <source>Show X axis label</source>
+        <translation>X-asLabel tonen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="418"/>
-        <source>Show Y Axis Label</source>
-        <translation>Toon Y-aslabel</translation>
+        <source>Show Y axis label</source>
+        <translation>Y-asLabel tonen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="429"/>
-        <source>Show Crosshair</source>
-        <translation>Toon Kruisdraad</translation>
+        <source>Show crosshair</source>
+        <translation>Kruishaar tonen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="445"/>
+        <source>Sweep / trigger mode</source>
+        <translation>Sweep-/triggermodus</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="457"/>
+        <source>Trigger settings</source>
+        <translation>Triggerinstellingen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="485"/>
@@ -22967,6 +23170,16 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Meer eerdere sweeps bewaren</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="530"/>
+        <source>Reset view</source>
+        <translation>Weergave resetten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="536"/>
+        <source>Axis range settings</source>
+        <translation>Asbereik Instellingen</translation>
+    </message>
+    <message>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="549"/>
         <source>Pause</source>
         <translation>Pauzeren</translation>
@@ -22975,26 +23188,6 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="549"/>
         <source>Resume</source>
         <translation>Hervatten</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="445"/>
-        <source>Sweep / Trigger Mode</source>
-        <translation>Sweep- / Triggermodus</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="457"/>
-        <source>Trigger Settings</source>
-        <translation>Triggerinstellingen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="530"/>
-        <source>Reset View</source>
-        <translation>Weergave Resetten</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot.qml" line="536"/>
-        <source>Axis Range Settings</source>
-        <translation>Asbereik Instellingen</translation>
     </message>
 </context>
 <context>
@@ -23006,48 +23199,48 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="211"/>
-        <source>Orbit Navigation</source>
-        <translation>Orbit Navigatie</translation>
+        <source>Orbit navigation</source>
+        <translation>Orbitale navigatie</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="221"/>
-        <source>Pan Navigation</source>
-        <translation>Pan Navigatie</translation>
+        <source>Pan navigation</source>
+        <translation>Pannavigatie</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="231"/>
-        <source>Orthogonal View</source>
-        <translation>Orthogonale Weergave</translation>
+        <source>Orthogonal view</source>
+        <translation>Orthogonale weergave</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="237"/>
-        <source>Top View</source>
+        <source>Top view</source>
         <translation>Bovenaanzicht</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="243"/>
-        <source>Left View</source>
+        <source>Left view</source>
         <translation>Linkeraanzicht</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="249"/>
-        <source>Front View</source>
+        <source>Front view</source>
         <translation>Vooraanzicht</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="261"/>
-        <source>Auto Center</source>
-        <translation>Automatisch Centreren</translation>
+        <source>Auto center</source>
+        <translation>Automatisch centreren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="289"/>
+        <source>Invert eye positions</source>
+        <translation>Oogposities omkeren</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="277"/>
         <source>Anaglyph 3D</source>
         <translation>Anaglyph 3D</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="289"/>
-        <source>Invert Eye Positions</source>
-        <translation>Oogposities Omkeren</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Plot3D.qml" line="348"/>
@@ -23126,23 +23319,23 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
 <context>
     <name>PlotMarkerPopup</name>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="52"/>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="61"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="56"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="65"/>
         <source>M%1</source>
         <translation>M%1</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="69"/>
-        <source>Marker name:</source>
-        <translation>Markeringsnaam:</translation>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="73"/>
+        <source>Marker name</source>
+        <translation>Markernaam</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="81"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="85"/>
         <source>Add</source>
         <translation>Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="86"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotMarkerPopup.qml" line="90"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
@@ -23151,8 +23344,8 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
     <name>PlotRulerMenu</name>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="49"/>
-        <source>Add marker here...</source>
-        <translation>Markering hier toevoegen...</translation>
+        <source>Add Marker Here…</source>
+        <translation>Markering Hier Toevoegen…</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="56"/>
@@ -23161,13 +23354,23 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="62"/>
-        <source>Clear all markers</source>
-        <translation>Alle markeringen wissen</translation>
+        <source>Clear All Markers</source>
+        <translation>Alle Markeringen Wissen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="71"/>
-        <source>Set time zero here</source>
-        <translation>Tijdnulpunt hier instellen</translation>
+        <source>Set Time Zero Here</source>
+        <translation>Tijdnulpunt Hier Instellen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
+        <source>Reset Time Zero</source>
+        <translation>Tijdnulpunt Resetten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="85"/>
+        <source>Hover Marker</source>
+        <translation>Zweeflabel</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="71"/>
@@ -23176,18 +23379,8 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
-        <source>Reset time zero</source>
-        <translation>Tijdnulpunt resetten</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="77"/>
         <source>Reset zero</source>
         <translation>Nulpunt resetten</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotRulerMenu.qml" line="85"/>
-        <source>Hover marker</source>
-        <translation>Zwevende markering</translation>
     </message>
 </context>
 <context>
@@ -23226,30 +23419,30 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Deze build bevat de gratis functieset, dus deze onderdelen worden weergegeven met eenvoudigere fallback-widgets. De officiële Serial Studio-build voert ze uit zoals ontworpen.</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="118"/>
-        <source>Needs Pro: %1</source>
-        <translation>Vereist Pro: %1</translation>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="148"/>
+        <source>See Plans</source>
+        <translation>Abonnementen Bekijken</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="130"/>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="163"/>
+        <source>Enter License Key</source>
+        <translation>Licentiesleutel Invoeren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="172"/>
         <source>Visit Website</source>
         <translation>Bezoek Website</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="138"/>
-        <source>Buy License</source>
-        <translation>Licentie Kopen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/ProNotice.qml" line="151"/>
-        <source>Activate</source>
-        <translation>Activeren</translation>
+        <location filename="../../qml/Widgets/ProNotice.qml" line="184"/>
+        <source>Hide this notice</source>
+        <translation>Dit bericht verbergen</translation>
     </message>
 </context>
 <context>
     <name>ProblemCenter</name>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="42"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="41"/>
         <source>Problem Center</source>
         <translation>Probleemcentrum</translation>
     </message>
@@ -23269,62 +23462,62 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Informatie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="192"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="194"/>
         <source>%1 errors, %2 warnings, %3 notices</source>
         <translation>%1 fouten, %2 waarschuwingen, %3 meldingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="208"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="212"/>
         <source>All Severities</source>
         <translation>Alle Ernstniveaus</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="229"/>
-        <source>Running Diagnostics</source>
-        <translation>Diagnostiek Uitvoeren</translation>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="234"/>
+        <source>Running Diagnostics…</source>
+        <translation>Diagnostiek Uitvoeren…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="230"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="235"/>
         <source>Run Diagnostics</source>
         <translation>Diagnostiek Uitvoeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="236"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="242"/>
         <source>Refresh</source>
         <translation>Vernieuwen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="243"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="250"/>
         <source>Clear</source>
         <translation>Wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="366"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="372"/>
         <source>Go To</source>
         <translation>Ga Naar</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="404"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="410"/>
         <source>No problems match the current filter</source>
         <translation>Geen problemen komen overeen met het huidige filter.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="405"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="411"/>
         <source>No problems detected</source>
         <translation>Geen problemen gedetecteerd</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="414"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="420"/>
         <source>Project, link and script checks run automatically.</source>
         <translation>Project-, link- en scriptcontroles worden automatisch uitgevoerd.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="430"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="437"/>
         <source>Last checked at %1</source>
         <translation>Laatst gecontroleerd om %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="439"/>
+        <location filename="../../qml/Dialogs/ProblemCenter.qml" line="447"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -23332,7 +23525,7 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
 <context>
     <name>Process</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="69"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="68"/>
         <source>Mode</source>
         <translation>Modus</translation>
     </message>
@@ -23347,7 +23540,7 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Named Pipe</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="104"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="103"/>
         <source>Executable</source>
         <translation>Uitvoerbaar Bestand</translation>
     </message>
@@ -23360,11 +23553,11 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="139"/>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="221"/>
         <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="273"/>
-        <source>Browse</source>
-        <translation>Bladeren</translation>
+        <source>Browse…</source>
+        <translation>Bladeren…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="152"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="151"/>
         <source>Arguments</source>
         <translation>Argumenten</translation>
     </message>
@@ -23374,7 +23567,7 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>--arg1 waarde1 --arg2 waarde2</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="186"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="185"/>
         <source>Working Dir</source>
         <translation>Werkmap</translation>
     </message>
@@ -23384,7 +23577,7 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>(optioneel) /werk/map</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="236"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/Process.qml" line="235"/>
         <source>Pipe Path</source>
         <translation>Pipe-pad</translation>
     </message>
@@ -23412,64 +23605,64 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Selecteer Actief Proces</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="109"/>
         <source>Select a running process to derive a named-pipe path suggestion.</source>
         <translation>Selecteer een actief proces om een named-pipe-padsuggestie af te leiden.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="115"/>
         <source>Filter Processes</source>
         <translation>Filter Processen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="153"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
         <source>Type to filter by name…</source>
         <translation>Typ om op naam te filteren…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="159"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
         <source>Refresh</source>
         <translation>Vernieuwen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="167"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="145"/>
         <source>Running Processes</source>
         <translation>Actieve Processen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="205"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="183"/>
         <source>Process</source>
         <translation>Proces</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="212"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="190"/>
         <source>PID</source>
         <translation>PID</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="307"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="285"/>
         <source>No processes match the filter.</source>
         <translation>Geen processen komen overeen met het filter.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="308"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="286"/>
         <source>No running processes found.
 Click Refresh to update the list.</source>
         <translation>Geen actieve processen gevonden.
 Klik op Vernieuwen om de lijst bij te werken.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="324"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="303"/>
         <source>%1 process(es)</source>
         <translation>%1 proces(sen)</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="330"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="309"/>
         <source>Select</source>
         <translation>Selecteren</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="338"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="317"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -23480,6 +23673,11 @@ Klik op Vernieuwen om de lijst bij te werken.</translation>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="52"/>
         <source>modified</source>
         <translation>gewijzigd</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="106"/>
+        <source>The Project Editor works on project files. To go back, choose another Operation Mode in Setup.</source>
+        <translation>De Projecteditor werkt met projectbestanden. Kies een ander Bedrijfsmodus in Instellingen om terug te gaan.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="581"/>
@@ -23500,11 +23698,6 @@ Klik op Vernieuwen om de lijst bij te werken.</translation>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="105"/>
         <source>Switched to Project File mode</source>
         <translation>Overgeschakeld naar Projectbestandsmodus</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="106"/>
-        <source>The Project Editor works on project files. To go back, choose another Operation Mode in Device Setup.</source>
-        <translation>De Project Editor werkt met projectbestanden. Kies een ander Bedrijfsmodus in Apparaatinstelling om terug te gaan.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="584"/>
@@ -23759,7 +23952,7 @@ Klik op Vernieuwen om de lijst bij te werken.</translation>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectBulkOps.cpp" line="313"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="513"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="540"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="848"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="860"/>
         <source>This action cannot be undone.</source>
         <translation>Deze actie kan niet ongedaan worden gemaakt.</translation>
     </message>
@@ -24039,22 +24232,22 @@ Opnieuw laden?</translation>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="118"/>
-        <source>This action cannot be undone. Do you wish to proceed?</source>
-        <translation>Deze actie kan niet ongedaan worden gemaakt. Doorgaan?</translation>
+        <source>It is removed from the project. You can undo this afterwards.</source>
+        <translation>Het wordt uit het project verwijderd. U kunt dit later ongedaan maken.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="259"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="260"/>
         <source>Delete Output Widget</source>
         <translation>Uitvoerwidget Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="296"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="297"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="370"/>
         <source>Duplicate Output Widget</source>
         <translation>Uitvoerwidget Dupliceren</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="398"/>
         <source>Move Output Widget</source>
         <translation>Uitvoerwidget Verplaatsen</translation>
     </message>
@@ -24080,183 +24273,183 @@ Opnieuw laden?</translation>
         <translation>Samples</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="165"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="166"/>
         <source>Edit Group</source>
         <translation>Groep Bewerken</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="212"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="213"/>
         <source>Remove Transform</source>
         <translation>Transformatie Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="228"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="229"/>
         <source>Edit Dataset</source>
         <translation>Dataset Bewerken</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="271"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="272"/>
         <source>Edit Action</source>
         <translation>Actie Bewerken</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="292"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="293"/>
         <source>Seed Dataset Aliases</source>
         <translation>Dataset-aliassen Initialiseren</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="329"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="330"/>
         <source>Toggle Group</source>
         <translation>Groep Schakelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="352"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="353"/>
         <source>Toggle Dataset</source>
         <translation>Dataset Schakelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="381"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="382"/>
         <source>Do you want to delete group "%1"?</source>
         <translation>Wil je groep "%1" verwijderen?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="388"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="389"/>
         <source>Delete Group</source>
         <translation>Groep Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="415"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="416"/>
         <source>Do you want to delete action "%1"?</source>
         <translation>Wil je actie "%1" verwijderen?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="423"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="424"/>
         <source>Delete Action</source>
         <translation>Actie Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="442"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="443"/>
         <source>Do you want to delete dataset "%1"?</source>
         <translation>Wil je dataset "%1" verwijderen?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="456"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="457"/>
         <source>Delete Dataset</source>
         <translation>Dataset Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="513"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1212"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="514"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1213"/>
         <source>Duplicate Group</source>
         <translation>Groep Dupliceren</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="551"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1330"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1331"/>
         <source>Duplicate Action</source>
         <translation>Actie Dupliceren</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="580"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1273"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="581"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1274"/>
         <source>Duplicate Dataset</source>
         <translation>Dataset Dupliceren</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="633"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="879"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="634"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="880"/>
         <source>Add Group</source>
         <translation>Groep Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="658"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="659"/>
         <source>Group</source>
         <translation>Groep</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="667"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="668"/>
         <source>Add Dataset</source>
         <translation>Dataset Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="679"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="680"/>
         <source>New Dataset</source>
         <translation>Nieuwe Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="682"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="683"/>
         <source>New Plot</source>
         <translation>Nieuwe Plot</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="686"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="687"/>
         <source>New FFT Plot</source>
         <translation>Nieuwe FFT-plot</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="690"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="691"/>
         <source>New Bar</source>
         <translation>Nieuwe Staafdiagram</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="694"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="695"/>
         <source>New Gauge</source>
         <translation>Nieuwe Meter</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="698"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="699"/>
         <source>New Compass</source>
         <translation>Nieuw Kompas</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="704"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="705"/>
         <source>New Meter</source>
         <translation>Nieuwe Meter</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="708"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="709"/>
         <source>New Waterfall</source>
         <translation>Nieuwe Waterval</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="734"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="735"/>
         <source>Edit Canvas Datasets</source>
         <translation>Canvasdatasets Bewerken</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="755"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="756"/>
         <source>Channel %1</source>
         <translation>Kanaal %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="778"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="779"/>
         <source>Change Dataset Option</source>
         <translation>Dataset-optie Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="828"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="851"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="829"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="852"/>
         <source>Add Action</source>
         <translation>Actie Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="832"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="857"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="833"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="858"/>
         <source>New Action</source>
         <translation>Nieuwe Actie</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="912"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="913"/>
         <source>Change Group Widget</source>
         <translation>Groepswidget Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="961"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
         <source>Are you sure you want to change the group-level widget?</source>
         <translation>Weet u zeker dat u de widget op groepsniveau wilt wijzigen?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="963"/>
         <source>Existing datasets for this group are deleted</source>
         <translation>Bestaande datasets voor deze groep worden verwijderd</translation>
     </message>
@@ -24308,23 +24501,23 @@ Opnieuw laden?</translation>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1038"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1039"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="696"/>
         <source>Move Group</source>
         <translation>Groep Verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1095"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1096"/>
         <source>Move Dataset</source>
         <translation>Dataset Verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1137"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1138"/>
         <source>Move Action</source>
         <translation>Actie Verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1357"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1358"/>
         <source>Rename Group</source>
         <translation>Groep Hernoemen</translation>
     </message>
@@ -24372,9 +24565,9 @@ Opnieuw laden?</translation>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="422"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="451"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="475"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="826"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="296"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="811"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="838"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="89"/>
         <source>Name:</source>
         <translation>Naam:</translation>
@@ -24405,12 +24598,12 @@ Opnieuw laden?</translation>
         <translation>Toon de werkruimtes van:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1379"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1380"/>
         <source>Rename Dataset</source>
         <translation>Dataset Hernoemen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1398"/>
         <source>Rename Action</source>
         <translation>Actie Hernoemen</translation>
     </message>
@@ -24470,7 +24663,7 @@ Opnieuw laden?</translation>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="518"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="539"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="847"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="859"/>
         <source>Delete "%1"?</source>
         <translation>"%1" Verwijderen?</translation>
     </message>
@@ -24522,114 +24715,114 @@ Opnieuw laden?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="129"/>
-        <source>Groups using this device will move to the first device. This action cannot be undone.</source>
-        <translation>Groepen die dit apparaat gebruiken worden verplaatst naar het eerste apparaat. Deze actie kan niet ongedaan worden gemaakt.</translation>
+        <source>Groups using this device will move to the first device. You can undo this afterwards.</source>
+        <translation>Groepen die dit apparaat gebruiken, worden verplaatst naar het eerste apparaat. U kunt dit later ongedaan maken.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="138"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="139"/>
         <source>Delete Device</source>
         <translation>Apparaat Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="176"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="177"/>
         <source>Duplicate Device</source>
         <translation>Apparaat Dupliceren</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="218"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="337"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="370"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="219"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="338"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="371"/>
         <source>Edit Device</source>
         <translation>Apparaat Bewerken</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="250"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="294"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="251"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <source>Rename Device</source>
         <translation>Apparaat Hernoemen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="266"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="386"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="267"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="387"/>
         <source>Change Bus Type</source>
         <translation>Bustype Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="422"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="482"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="620"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="423"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="483"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="621"/>
         <source>Edit Frame Parser</source>
         <translation>Frame-parser Bewerken</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="434"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="496"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="435"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="497"/>
         <source>Change Parser Language</source>
         <translation>Parsertaal Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="450"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="523"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="575"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="451"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="524"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="576"/>
         <source>Change Parser Template</source>
         <translation>Parsersjabloon Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="462"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="547"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="463"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="548"/>
         <source>Change Parser Parameters</source>
         <translation>Parserparameters Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="591"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="592"/>
         <source>Change Stream Lane</source>
         <translation>Streamlane Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="397"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="813"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>Workspace</source>
         <translation>Werkruimte</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="810"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>New Workspace</source>
         <translation>Nieuwe Werkruimte</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="837"/>
         <source>Rename Workspace</source>
         <translation>Werkruimte Hernoemen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="850"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="862"/>
         <source>Delete Workspace</source>
         <translation>Werkruimte Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="912"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="924"/>
         <source>Overview</source>
         <translation>Overzicht</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="921"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="933"/>
         <source>All Data</source>
         <translation>Alle Gegevens</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1195"/>
-        <source>Discard workspace customisations?</source>
-        <translation>Werkruimte-aanpassingen verwijderen?</translation>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1207"/>
+        <source>Discard workspace customizations?</source>
+        <translation>Werkruimtecustomisaties verwijderen?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1196"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1208"/>
         <source>Switching off Customize discards your edits and rebuilds the workspace list from the project's groups.</source>
         <translation>Aanpassen uitschakelen verwijdert uw bewerkingen en herbouwt de werkruimtelijst vanuit de groepen van het project.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1199"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1211"/>
         <source>Customize Workspaces</source>
         <translation>Werkruimten Aanpassen</translation>
     </message>
@@ -24834,7 +25027,7 @@ Opnieuw laden?</translation>
         <translation>Zoeken…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Sections/ProjectStructure.qml" line="400"/>
+        <location filename="../../qml/ProjectEditor/Sections/ProjectStructure.qml" line="402"/>
         <source>Move Here</source>
         <translation>Hierheen Verplaatsen</translation>
     </message>
@@ -24845,11 +25038,6 @@ Opnieuw laden?</translation>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="34"/>
         <source>Project Summary</source>
         <translation>Projectoverzicht</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="97"/>
-        <source>Project Title:</source>
-        <translation>Projecttitel:</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="108"/>
@@ -24867,192 +25055,197 @@ Opnieuw laden?</translation>
         <translation>Projectinstellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="156"/>
-        <source>Time Range:</source>
-        <translation>Tijdbereik:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="204"/>
-        <source>Point Count:</source>
-        <translation>Aantal Punten:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="223"/>
-        <source>Change-Driven Transforms:</source>
-        <translation>Wijzigingsgestuurde Transformaties:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="242"/>
-        <source>Fast Lua Execution:</source>
-        <translation>Snelle Lua-uitvoering:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="341"/>
-        <source>Alarm Sequence:</source>
-        <translation>Alarmsequentie:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="352"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
         <source>App preference</source>
         <translation>App-voorkeur</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="455"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="459"/>
         <source>Device</source>
         <translation>Apparaat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="456"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="460"/>
         <source>Devices</source>
         <translation>Apparaten</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="371"/>
-        <source>Channel Sounds:</source>
-        <translation>Kanaalgeluiden:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="377"/>
-        <source>Edit...</source>
-        <translation>Bewerken…</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="233"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="237"/>
         <source>Runs a dataset's transform only when one of its inputs changes. Speeds up large projects that use Variables. Off by default.</source>
         <translation>Voert de Transform van een dataset alleen uit wanneer een van de invoeren verandert. Versnelt grote projecten die Variabelen gebruiken. Standaard uitgeschakeld.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="254"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="258"/>
         <source>Runs Lua scripts faster. A script stuck in an endless loop can no longer be stopped, which can freeze Serial Studio. Off by default.</source>
         <translation>Voert Lua-scripts sneller uit. Een script dat in een oneindige lus vast zit, kan niet meer worden gestopt, wat Serial Studio kan bevriezen. Standaard uitgeschakeld.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="272"/>
-        <source>Joystick Control on Connect:</source>
-        <translation>Joystickbesturing bij Verbinding:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="284"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="288"/>
         <source>Turns Joystick Control on each time this project connects, so you do not have to. The first time, and whenever a different joystick is plugged in, you turn it on once yourself. Off by default.</source>
         <translation>Schakelt Joystickbesturing in telkens wanneer dit project verbindt, zodat u dat niet hoeft te doen. De eerste keer, en wanneer een ander joystick wordt aangesloten, schakelt u het zelf eenmaal in. Standaard uit.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="298"/>
-        <source>Compact Session Storage:</source>
-        <translation>Compacte Sessieopslag:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="309"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="313"/>
         <source>Stores a value that repeats once per block of samples in the Historian. Much smaller recordings for projects with many slow datasets. Applies to the next session. Off by default.</source>
         <translation>Slaat een waarde op die eenmaal per blok monsters in de Historian wordt herhaald. Veel kleinere opnamen voor projecten met veel trage datasets. Van toepassing op de volgende sessie. Standaard uitgeschakeld.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="319"/>
-        <source>32-Bit Session Samples:</source>
-        <translation>32-Bits Sessie Samples</translation>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="97"/>
+        <source>Project Title</source>
+        <translation>Projecttitel</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="330"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="160"/>
+        <source>Time Range</source>
+        <translation>Tijdsbereik</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="208"/>
+        <source>Point Count</source>
+        <translation>Aantal Punten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="227"/>
+        <source>Change-Driven Transforms</source>
+        <translation>Wijzigingsgestuurde Transformaties</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="245"/>
+        <source>Fast Lua Execution</source>
+        <translation>Snelle Lua-uitvoering</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="276"/>
+        <source>Joystick Control on Connect</source>
+        <translation>Joystickbesturing bij Verbinding</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="302"/>
+        <source>Compact Session Storage</source>
+        <translation>Compacte Sessieopslag</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="323"/>
+        <source>32-Bit Session Samples</source>
+        <translation>32-Bits Sessiemonsters</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="334"/>
         <source>Stores audio and other dense samples as 32-bit numbers in the Historian, halving their size. Keeps about seven significant digits. Applies to the next session. Off by default.</source>
         <translation>Slaat audio en andere dichte samples op als 32-bits getallen in de Historian, waardoor hun grootte wordt gehalveerd. Behoudt ongeveer zeven significante cijfers. Van toepassing op de volgende sessie. Standaard uitgeschakeld.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="353"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="345"/>
+        <source>Alarm Sequence</source>
+        <translation>Alarmvolgorde</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
         <source>Automatic reset, no lock-in (A-4)</source>
         <translation>A-4 - Automatische reset, geen vergrendeling</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="354"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
         <source>Automatic reset, lock-in until acknowledged (A)</source>
         <translation>A - Automatische reset, vergrendeld tot bevestiging</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="355"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="359"/>
         <source>Manual reset, no lock-in (M-4)</source>
         <translation>M-4 - Handmatige reset, geen vergrendeling</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="360"/>
         <source>Manual reset, lock-in until acknowledged (M)</source>
         <translation>M - Handmatige reset, vergrendeld tot bevestiging</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="361"/>
         <source>Ringback, no lock-in (R-4)</source>
         <translation>R-4 - Terugbellen, geen vergrendeling</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="362"/>
         <source>Ringback, lock-in until acknowledged (R)</source>
         <translation>R - Terugbellen, vergrendeld tot bevestiging</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="364"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="368"/>
         <source>What an alarm does after it clears. Automatic reset ends it by itself, manual reset waits for someone to reset it, and ringback sounds a short tone when it clears. Lock-in keeps it showing until it is acknowledged.</source>
         <translation>Wat een alarm doet nadat het is opgeheven. Automatische reset beëindigt het vanzelf, handmatige reset wacht tot iemand het reset, en terugbellen geeft een korte toon wanneer het opgeheven wordt. Vergrendeling houdt het zichtbaar totdat het is bevestigd.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="461"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="375"/>
+        <source>Channel Sounds</source>
+        <translation>Geluiden voor Kanalen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="381"/>
+        <source>Edit…</source>
+        <translation>Bewerken…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="465"/>
         <source>Group</source>
         <translation>Groep</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="462"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="466"/>
         <source>Groups</source>
         <translation>Groepen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="467"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="471"/>
         <source>Dataset</source>
         <translation>Dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="468"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="472"/>
         <source>Datasets</source>
         <translation>Datasets</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="473"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="477"/>
         <source>Action</source>
         <translation>Actie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="474"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="478"/>
         <source>Actions</source>
         <translation>Acties</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="562"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="566"/>
         <source>Drag a block from the palette onto the diagram, or right-click to add one. Click a block to edit it; double-click opens its page.</source>
         <translation>Sleep een blok vanuit het palet naar het diagram, of klik met de rechtermuisknop om er een toe te voegen. Klik op een blok om het te bewerken; dubbelklik opent de bijbehorende pagina.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="589"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
         <source>Palette</source>
         <translation>Palet</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="590"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
         <source>Show or hide the block palette</source>
         <translation>Het blokpalet weergeven of verbergen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="591"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="595"/>
         <source>Links</source>
         <translation>Koppelingen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="592"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="596"/>
         <source>Show or hide table and computed dataset links</source>
         <translation>Tabel- en berekende datasetlinks weergeven of verbergen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="597"/>
         <source>Inspector</source>
         <translation>Inspector</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="598"/>
         <source>Show or hide the settings of the selected block</source>
         <translation>De instellingen van het geselecteerde blok weergeven of verbergen</translation>
     </message>
@@ -25060,72 +25253,72 @@ Opnieuw laden?</translation>
 <context>
     <name>ProtoPreviewDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="43"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="41"/>
         <source>Protocol Buffers File Preview</source>
         <translation>Voorbeeld Protocol Buffers-bestand</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="146"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="65"/>
         <source>Proto File: %1</source>
         <translation>Proto-bestand: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="154"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="73"/>
         <source>Browse the messages below, then create the project. Each message becomes a dashboard group: a message of similar numeric channels gets a Multi-Plot, and any other message gets a Data Grid.</source>
         <translation>Blader door de onderstaande berichten en maak vervolgens het project aan. Elk bericht wordt een dashboardgroep: een bericht met vergelijkbare numerieke kanalen krijgt een Multi-Plot, en elk ander bericht krijgt een DataGrid.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="83"/>
         <source>Show fields for</source>
         <translation>Velden weergeven voor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="109"/>
         <source>Fields</source>
         <translation>Velden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="224"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="143"/>
         <source>Tag</source>
         <translation>Tag</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="234"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="153"/>
         <source>Field Name</source>
         <translation>Veldnaam</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="239"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="158"/>
         <source>Type</source>
         <translation>Type</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="245"/>
         <source>No fields in the selected message.</source>
         <translation>Geen velden in het geselecteerde bericht.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="344"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="264"/>
         <source>Total: %1 messages, %2 fields</source>
         <translation>Totaal: %1 berichten, %2 velden</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="351"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="271"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="361"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="281"/>
         <source>Add to Project</source>
         <translation>Aan Project Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="366"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="286"/>
         <source>Add the generated source, groups, tables and workspaces to the project that is open, instead of creating a new file</source>
         <translation>De gegenereerde bron, groepen, tabellen en werkruimtes toevoegen aan het geopende project, in plaats van een nieuw bestand te maken</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="377"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ProtoPreviewDialog.qml" line="297"/>
         <source>Create Project</source>
         <translation>Project Aanmaken</translation>
     </message>
@@ -25215,8 +25408,8 @@ Opnieuw laden?</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="162"/>
-        <source>Tip: pick a device in Device Setup, then press Connect. %1 opens commands.</source>
-        <translation>Tip: selecteer een apparaat in Apparaatinstelling en druk op Verbinden. %1 opent opdrachten.</translation>
+        <source>Tip: pick a device in Setup, then press Connect. %1 opens commands.</source>
+        <translation>Tip: selecteer een apparaat in Instellingen en druk vervolgens op Verbinden. %1 opent opdrachten.</translation>
     </message>
     <message>
         <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="175"/>
@@ -25292,7 +25485,7 @@ Opnieuw laden?</translation>
     </message>
     <message>
         <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1066"/>
-        <source>Unsuported platform or operating system</source>
+        <source>Unsupported platform or operating system</source>
         <translation>Niet-ondersteund platform of besturingssysteem</translation>
     </message>
     <message>
@@ -26203,57 +26396,57 @@ De scheidingsteken-parameter is niet langer nodig.</translation>
         <translation>Gekoppeld met %1 - actief, %2 datasets op %3 Hz.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="134"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="147"/>
         <source>Watch another Serial Studio instance's dashboard over the network. The view is read-only: nothing you do here reaches the remote device.</source>
         <translation>Bekijk het dashboard van een andere Serial Studio-instantie via het netwerk. De weergave is alleen-lezen: niets wat u hier doet bereikt het externe apparaat.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="148"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="164"/>
         <source>Recent</source>
         <translation>Recent</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="171"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="189"/>
         <source>Host</source>
         <translation>Host</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="181"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
         <source>Host name or IP address</source>
         <translation>Hostnaam of IP-adres</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="185"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="205"/>
         <source>Port</source>
         <translation>Poort</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="228"/>
         <source>Token</source>
         <translation>Token</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="212"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="241"/>
         <source>Required only for connections from another machine</source>
         <translation>Alleen vereist voor verbindingen vanaf een andere machine</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="264"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="293"/>
         <source>The link is not encrypted. The token authorizes the connection but does not protect what travels over it, so use this on a trusted network or through a tunnel.</source>
         <translation>De verbinding is niet versleuteld. De token autoriseert de verbinding maar beschermt niet wat eroverheen reist, dus gebruik dit alleen op een vertrouwd netwerk of via een tunnel.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="282"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="313"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="291"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="321"/>
         <source>Detach</source>
         <translation>Loskoppelen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="301"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="331"/>
         <source>Attach</source>
         <translation>Koppelen</translation>
     </message>
@@ -26261,288 +26454,288 @@ De scheidingsteken-parameter is niet langer nodig.</translation>
 <context>
     <name>ReportOptionsDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="30"/>
         <source>Generate PDF Report</source>
         <translation>PDF-rapport Genereren</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="30"/>
         <source>Generate Report</source>
         <translation>Rapport Genereren</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="82"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
         <source>Solid</source>
         <translation>Ononderbroken</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="83"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="85"/>
         <source>Dashed</source>
         <translation>Gestreept</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="86"/>
         <source>Dotted</source>
         <translation>Gestippeld</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="106"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
         <source>A4 (210 × 297 mm)</source>
         <translation>A4 (210 × 297 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="107"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
         <source>A3 (297 × 420 mm)</source>
         <translation>A3 (297 × 420 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
         <source>A2 (420 × 594 mm)</source>
         <translation>A2 (420 × 594 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
         <source>A1 (594 × 841 mm)</source>
         <translation>A1 (594 × 841 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
         <source>A0 (841 × 1189 mm)</source>
         <translation>A0 (841 × 1189 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
         <source>A5 (148 × 210 mm)</source>
         <translation>A5 (148 × 210 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
         <source>A6 (105 × 148 mm)</source>
         <translation>A6 (105 × 148 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
         <source>B4 (250 × 353 mm)</source>
         <translation>B4 (250 × 353 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
         <source>B5 (176 × 250 mm)</source>
         <translation>B5 (176 × 250 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
         <source>Letter (8.5 × 11 in)</source>
         <translation>Letter (8,5 × 11 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
         <source>Legal (8.5 × 14 in)</source>
         <translation>Legal (8,5 × 14 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
         <source>Executive (7.25 × 10.5 in)</source>
         <translation>Executive (7,25 × 10,5 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="120"/>
         <source>Tabloid (11 × 17 in)</source>
         <translation>Tabloid (11 × 17 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="121"/>
         <source>Ledger (17 × 11 in)</source>
         <translation>Ledger (17 × 11 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="133"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
         <source>%1 — Session Report</source>
         <translation>%1 — Sessierapport</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="324"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="137"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="326"/>
         <source>Session Report</source>
         <translation>Sessierapport</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="234"/>
         <source>Branding</source>
         <translation>Branding</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="238"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="240"/>
         <source>Page</source>
         <translation>Pagina</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="244"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="246"/>
         <source>Sections</source>
         <translation>Secties</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="250"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="252"/>
         <source>Datasets</source>
         <translation>Datasets</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="292"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="294"/>
         <source>Identity</source>
         <translation>Identiteit</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="306"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="308"/>
         <source>Company</source>
         <translation>Bedrijf</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="313"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="315"/>
         <source>e.g. Acme Test Systems</source>
         <translation>bijv. Acme Test Systems</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="317"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="319"/>
         <source>Document title</source>
         <translation>Documenttitel</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="328"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="330"/>
         <source>Author</source>
         <translation>Auteur</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="335"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="337"/>
         <source>Prepared by (optional)</source>
         <translation>Opgesteld door (optioneel)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="344"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="346"/>
         <source>Logo</source>
         <translation>Logo</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="357"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="359"/>
         <source>File</source>
         <translation>Bestand</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="368"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
         <source>PNG, JPG or SVG (optional)</source>
         <translation>PNG, JPG of SVG (optioneel)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="372"/>
         <source>Browse…</source>
         <translation>Bladeren…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="373"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="375"/>
         <source>Clear</source>
         <translation>Wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="408"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="410"/>
         <source>Paper</source>
         <translation>Papier</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="420"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="422"/>
         <source>Page size</source>
         <translation>Paginaformaat</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="552"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="554"/>
         <source>Annotate min, max, and mean values on plots</source>
         <translation>Annoteer min-, max- en gemiddelde waarden op grafieken</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="583"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="585"/>
         <source>Include datasets</source>
         <translation>Datasets opnemen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="597"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="599"/>
         <source>Expand All</source>
         <translation>Alles Uitvouwen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="606"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="608"/>
         <source>Collapse All</source>
         <translation>Alles Samenvouwen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="618"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="620"/>
         <source>Search datasets</source>
         <translation>Datasets zoeken</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="746"/>
-        <source>Loading datasets...</source>
-        <translation>Datasets laden...</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="747"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="749"/>
         <source>No datasets match your search.</source>
         <translation>Geen datasets komen overeen met uw zoekopdracht.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="767"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="770"/>
         <source>Select at least one dataset to include.</source>
         <translation>Selecteer ten minste één dataset om op te nemen.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="787"/>
         <source>Export HTML</source>
         <translation>HTML Exporteren</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="532"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="534"/>
         <source>Cover page (logo, document title, test subtitle)</source>
         <translation>Voorblad (logo, documenttitel, testondertitel)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="537"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="539"/>
         <source>Test information (project, timestamps, classification and notes)</source>
         <translation>Testinformatie (project, tijdstempels, classificatie en notities)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="542"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="544"/>
         <source>Measurement summary (min, max, mean, std. deviation per parameter)</source>
         <translation>Meetsamenvating (min, max, gemiddelde, standaarddeviatie per parameter)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="547"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="549"/>
         <source>Parameter trends (time-series chart per numeric parameter)</source>
         <translation>Parametertrends (tijdreeksgrafiek per numerieke parameter)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="436"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="438"/>
         <source>Plot appearance</source>
         <translation>Plotweergave</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="450"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="452"/>
         <source>Line width</source>
         <translation>Lijnbreedte</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="482"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="484"/>
         <source>Line style</source>
         <translation>Lijnstijl</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="517"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="519"/>
         <source>Include</source>
         <translation>Opnemen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="776"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="748"/>
+        <source>Loading datasets…</source>
+        <translation>Datasets laden…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="778"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="787"/>
         <source>Export PDF</source>
         <translation>Exporteer PDF</translation>
     </message>
@@ -26588,17 +26781,37 @@ De scheidingsteken-parameter is niet langer nodig.</translation>
         <translation>LOKAAL</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="172"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="142"/>
+        <source>Remove this repository</source>
+        <translation>Deze opslagplaats verwijderen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="144"/>
+        <source>Remove this repository?</source>
+        <translation>Deze opslagplaats verwijderen?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="145"/>
+        <source>Its extensions no longer appear in the list.</source>
+        <translation>De extensies ervan verschijnen niet meer in de lijst.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="146"/>
+        <source>Remove Repository</source>
+        <translation>Opslagplaats Verwijderen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="179"/>
         <source>URL or local path…</source>
         <translation>URL of lokaal pad…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="180"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="186"/>
         <source>Add</source>
         <translation>Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="203"/>
+        <location filename="../../qml/Dialogs/ExtensionManager/ReposPage.qml" line="208"/>
         <source>Browse…</source>
         <translation>Bladeren…</translation>
     </message>
@@ -26606,12 +26819,12 @@ De scheidingsteken-parameter is niet langer nodig.</translation>
 <context>
     <name>RuntimeReconfigure</name>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="40"/>
         <source>Connection Lost</source>
         <translation>Verbinding Verbroken</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="42"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
         <source>Device Unavailable</source>
         <translation>Apparaat Niet Beschikbaar</translation>
     </message>
@@ -26626,48 +26839,48 @@ De scheidingsteken-parameter is niet langer nodig.</translation>
         <translation>Serial Studio kon uw apparaat niet bereiken.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="106"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="105"/>
         <source>Check the cable, power, and that no other application has taken over the device. You can try reconnecting, switch to a different device, or quit.</source>
         <translation>Controleer de kabel, voeding en of geen andere toepassing het apparaat heeft overgenomen. U kunt proberen opnieuw te verbinden, een ander apparaat kiezen of afsluiten.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="109"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="108"/>
         <source>Make sure it's plugged in, powered on, and not already in use by another app. You can try again, pick a different device, or quit.</source>
         <translation>Controleer of het is aangesloten, ingeschakeld en niet al in gebruik is door een andere app. U kunt het opnieuw proberen, een ander apparaat kiezen of afsluiten.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="121"/>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="190"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="123"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="207"/>
         <source>Quit</source>
         <translation>Afsluiten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="131"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="135"/>
         <source>Pick Different Device</source>
         <translation>Kies Ander Apparaat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="167"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="176"/>
         <source>Connection: %1</source>
         <translation>Verbinding: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="147"/>
         <source>Try Again</source>
         <translation>Opnieuw Proberen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="147"/>
         <source>Reconnect</source>
         <translation>Opnieuw Verbinden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="158"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="165"/>
         <source>Pick the correct device, then press Connect.</source>
         <translation>Kies het juiste apparaat en druk op Verbinden.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="200"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="220"/>
         <source>Connect</source>
         <translation>Verbinden</translation>
     </message>
@@ -26675,7 +26888,7 @@ De scheidingsteken-parameter is niet langer nodig.</translation>
 <context>
     <name>S7</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="50"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="49"/>
         <source>Host</source>
         <translation>Host</translation>
     </message>
@@ -26685,7 +26898,7 @@ De scheidingsteken-parameter is niet langer nodig.</translation>
         <translation>IP-adres</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="76"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="75"/>
         <source>Rack</source>
         <translation>Rack</translation>
     </message>
@@ -26695,7 +26908,7 @@ De scheidingsteken-parameter is niet langer nodig.</translation>
         <translation>0-7</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="100"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7.qml" line="99"/>
         <source>Slot</source>
         <translation>Slot</translation>
     </message>
@@ -26743,89 +26956,89 @@ De scheidingsteken-parameter is niet langer nodig.</translation>
         <translation>Siemens S7 Variabelen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="66"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="55"/>
         <source>Address absolute memory directly: DB5.DBD20:REAL, DB1.DBX0.3, MW10:INT, IB0, QW4.</source>
         <translation>Adresseer absoluut geheugen direct: DB5.DBD20:REAL, DB1.DBX0.3, MW10:INT, IB0, QW4.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="74"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="63"/>
         <source>Add New Variable</source>
         <translation>Nieuwe Variabele Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="98"/>
-        <source>Name:</source>
-        <translation>Naam:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="108"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="97"/>
         <source>Channel name</source>
         <translation>Kanaalnaam</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="113"/>
-        <source>Address:</source>
-        <translation>Adres:</translation>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="86"/>
+        <source>Name</source>
+        <translation>Naam</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="127"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="102"/>
+        <source>Address</source>
+        <translation>Adres</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="116"/>
         <source>DB5.DBD20:REAL</source>
         <translation>DB5.DBD20:REAL</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="133"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="122"/>
         <source>Add Variable</source>
         <translation>Variabele Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="157"/>
         <source>Configured Variables</source>
         <translation>Geconfigureerde Variabelen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="202"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="191"/>
         <source>#</source>
         <translation>#</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="210"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="199"/>
         <source>Variable</source>
         <translation>Variabele</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="217"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="206"/>
         <source>Action</source>
         <translation>Actie</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="266"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="255"/>
         <source>Remove</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="280"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="269"/>
         <source>No variables configured.
 Add absolute addresses above to poll the controller.</source>
         <translation>Geen variabelen geconfigureerd.
 Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="298"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="288"/>
         <source>Total variables: %1</source>
         <translation>Totaal aantal variabelen: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="304"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="294"/>
         <source>Generate Project</source>
         <translation>Project Genereren</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="312"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="302"/>
         <source>Clear All</source>
         <translation>Alles Wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="321"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/S7VariablesDialog.qml" line="311"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -26946,167 +27159,182 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>%1 samples over %2 s, %3 datasets</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="283"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="324"/>
         <source>Select a session to view details.</source>
         <translation>Selecteer een sessie om details te bekijken.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="370"/>
-        <source>Project:</source>
-        <translation>Project:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="383"/>
-        <source>Started:</source>
-        <translation>Gestart:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="396"/>
-        <source>Ended:</source>
-        <translation>Beëindigd:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="402"/>
-        <source>(in progress)</source>
-        <translation>(bezig)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="438"/>
-        <source>Data lost:</source>
-        <translation>Gegevens verloren:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="502"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="548"/>
         <source>Marks</source>
         <translation>Markeringen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="510"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="553"/>
         <source>Marks from Data…</source>
         <translation>Markeringen uit Gegevens…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="523"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="566"/>
         <source>No marks. Use the Mark command while a session is being recorded.</source>
         <translation>Geen markeringen. Gebruik de Markeercommando terwijl een sessie wordt opgenomen.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="612"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="656"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="624"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="668"/>
         <source>Note</source>
         <translation>Notitie</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="633"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="679"/>
         <source>Replay from this mark</source>
         <translation>Afspelen vanaf deze markering</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="641"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="689"/>
         <source>Rename or annotate</source>
         <translation>Hernoemen of annoteren</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="656"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="706"/>
         <source>Delete this mark</source>
         <translation>Deze markering verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="665"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="710"/>
+        <source>Delete this mark?</source>
+        <translation>Deze markering verwijderen?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="711"/>
+        <source>The mark is removed from the session.</source>
+        <translation>De markering wordt uit de sessie verwijderd.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="712"/>
+        <source>Delete Mark</source>
+        <translation>Markering Verwijderen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="722"/>
         <source>Save</source>
         <translation>Opslaan</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="675"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="734"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="817"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="791"/>
+        <source>Remove this tag</source>
+        <translation>Dit label verwijderen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="874"/>
         <source>Shows how the project open in the editor would decode this recording, and where its values differ from the recorded ones. Nothing is saved to the recording.</source>
         <translation>Toont hoe het project dat in de editor is geopend deze opname zou decoderen, en waar de waarden ervan verschillen van de opgenomen waarden. Er wordt niets in de opname opgeslagen.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="458"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="514"/>
         <source>Notes</source>
         <translation>Notities</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="473"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="421"/>
+        <source>%1  ·  Session %2</source>
+        <translation>%1  ·  Sessie %2</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="445"/>
+        <source>Data lost while recording: %1.</source>
+        <translation>Gegevens verloren tijdens opname: %1.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="483"/>
+        <source>Started</source>
+        <translation>Gestart</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="488"/>
+        <source>Ended</source>
+        <translation>Beëindigd</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="489"/>
+        <source>In progress</source>
+        <translation>Bezig</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="493"/>
+        <source>Size</source>
+        <translation>Grootte</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="526"/>
         <source>Add session notes…</source>
         <translation>Sessienotities toevoegen…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="474"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="527"/>
         <source>Notes are read-only for completed sessions.</source>
         <translation>Notities zijn alleen-lezen voor voltooide sessies.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="752"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="811"/>
         <source>New tag…</source>
         <translation>Nieuwe tag…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="839"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="896"/>
         <source>Candidate: %1 (%2)</source>
         <translation>Kandidaat: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="840"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="897"/>
         <source>untitled</source>
         <translation>naamloos</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="851"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="908"/>
         <source>Archived-configuration reproduction status: %1</source>
         <translation>Gearchiveerde-configuratie reproductiestatus: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="905"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="962"/>
         <source>%1: only in the current project</source>
         <translation>%1: alleen in het huidige project</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="908"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="965"/>
         <source>%1: only in the recorded project</source>
         <translation>%1: alleen in het opgenomen project</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="910"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="967"/>
         <source>%1: %2 of %3 values changed, %4 missing, %5 extra</source>
         <translation>%1: %2 van %3 waarden gewijzigd, %4 ontbrekend, %5 extra</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="926"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="983"/>
         <source>…and %1 more datasets are affected.</source>
         <translation>…en %1 meer datasets zijn beïnvloed.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="688"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="747"/>
         <source>Tags</source>
         <translation>Tags</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="409"/>
-        <source>Size:</source>
-        <translation>Grootte:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="423"/>
-        <source>Stream data:</source>
-        <translation>Streamgegevens:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="759"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="818"/>
         <source>Add</source>
         <translation>Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="777"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="836"/>
         <source>Project Comparison</source>
         <translation>Projectvergelijking</translation>
     </message>
@@ -27114,117 +27342,112 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>SessionExplorer</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="39"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
         <source>Session Explorer</source>
         <translation>Sessieverkenner</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="41"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="44"/>
         <source>Session %1 and Session %2</source>
         <translation>Sessie %1 en Sessie %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="45"/>
         <source>Session %1</source>
         <translation>Sessie %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="243"/>
-        <source>Run Started %1</source>
-        <translation>Uitvoering Gestart %1</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="261"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="577"/>
         <source>Whole Run</source>
         <translation>Volledige Uitvoering</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="270"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
         <source>Cursors</source>
         <translation>Cursors</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="277"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
         <source>Zoom to Cursors</source>
         <translation>Inzoomen op Cursors</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="606"/>
         <source>Compare With…</source>
         <translation>Vergelijken Met…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="296"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="612"/>
         <source>Difference</source>
         <translation>Verschil</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="317"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="633"/>
         <source>Scroll to zoom, Shift+scroll to pan</source>
         <translation>Scroll om in/uit te zoomen, Shift+scroll om te pannen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="334"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="256"/>
         <source>Other session shifted by %1 s. Drag here to move it.</source>
         <translation>Andere sessie verschoven met %1 s. Sleep hier om deze te verplaatsen.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="368"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
         <source>Time from start (s)</source>
         <translation>Tijd vanaf start (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="519"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="441"/>
         <source>Choose a dataset in the list to draw it.</source>
         <translation>Kies een dataset in de lijst om deze te tekenen.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="581"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="503"/>
         <source>Between cursors: %1 s</source>
         <translation>Tussen cursors: %1 s</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="583"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="505"/>
         <source>Click the plot to place a cursor</source>
         <translation>Klik op de plot om een cursor te plaatsen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="508"/>
         <source>At A</source>
         <translation>Bij A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="587"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="509"/>
         <source>At B</source>
         <translation>Bij B</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="588"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="510"/>
         <source>B - A</source>
         <translation>B - A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="589"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="511"/>
         <source>Minimum</source>
         <translation>Minimum</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="590"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="512"/>
         <source>Maximum</source>
         <translation>Maximum</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="591"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="513"/>
         <source>Mean</source>
         <translation>Gemiddelde</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="592"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="514"/>
         <source>Samples</source>
         <translation>Samples</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="515"/>
         <source>Mean - other</source>
         <translation>Gemiddelde - overige</translation>
     </message>
@@ -27232,24 +27455,24 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>SessionExplorerTraces</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="75"/>
-        <source>Check a dataset to draw it, up to 16 at once. Click a drawn dataset's name to put its scale on the value axis.</source>
-        <translation>Vink een dataset aan om deze te tekenen, maximaal 16 tegelijk. Klik op de naam van een getekende dataset om de schaal ervan op de waardeassen te plaatsen.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="116"/>
         <source>Ungrouped</source>
         <translation>Niet Gegroepeerd</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="162"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="169"/>
         <source>Own axis</source>
         <translation>Eigen as</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="177"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="185"/>
         <source>%1 of %2 shown</source>
         <translation>%1 van %2 weergegeven</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="187"/>
+        <source>%1  ·  started %2</source>
+        <translation>%1  ·  gestart %2</translation>
     </message>
 </context>
 <context>
@@ -27280,32 +27503,22 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>%1 GB</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="93"/>
-        <source>Search</source>
-        <translation>Zoeken</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="226"/>
+        <source>%1 sessions  ·  %2</source>
+        <translation>%1 sessies  ·  %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="113"/>
-        <source>Date</source>
-        <translation>Datum</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="114"/>
-        <source>Size</source>
-        <translation>Grootte</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="115"/>
-        <source>Tags</source>
-        <translation>Tags</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="218"/>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="210"/>
         <source>No sessions found.</source>
         <translation>Geen sessies gevonden.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="219"/>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="102"/>
+        <source>Search…</source>
+        <translation>Zoeken…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionList.qml" line="211"/>
         <source>No session file open.</source>
         <translation>Geen sessiebestand geopend.</translation>
     </message>
@@ -28036,140 +28249,155 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Voorkeuren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="67"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="146"/>
         <source>General</source>
         <translation>Algemeen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="194"/>
         <source>Export</source>
         <translation>Exporteren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="123"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="201"/>
         <source>Sounds</source>
         <translation>Geluiden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="107"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="186"/>
         <source>Console</source>
         <translation>Console</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="99"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="178"/>
         <source>Taskbar</source>
         <translation>Taakbalk</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="154"/>
         <source>Startup</source>
         <translation>Opstarten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="91"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="169"/>
         <source>Layout</source>
         <translation>Indeling</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="83"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="162"/>
         <source>Plotting</source>
         <translation>Weergave</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="132"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="210"/>
         <source>Notifications</source>
         <translation>Meldingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="208"/>
+        <location filename="../../qml/Dialogs/Settings.qml" line="220"/>
+        <source>Licensing</source>
+        <translation>Licenties</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="327"/>
         <source>Reset</source>
         <translation>Resetten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="271"/>
-        <source>Close</source>
-        <translation>Sluiten</translation>
+        <location filename="../../qml/Dialogs/Settings.qml" line="332"/>
+        <source>Reset all preferences?</source>
+        <translation>Alle voorkeuren herstellen?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings.qml" line="281"/>
-        <source>Apply</source>
-        <translation>Toepassen</translation>
+        <location filename="../../qml/Dialogs/Settings.qml" line="333"/>
+        <source>Every setting returns to its default. Your license is not affected.</source>
+        <translation>Elke instelling keert terug naar de standaardwaarde. Uw licentie wordt niet beïnvloed.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="334"/>
+        <source>Reset Preferences</source>
+        <translation>Voorkeuren Herstellen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings.qml" line="394"/>
+        <source>Close</source>
+        <translation>Sluiten</translation>
     </message>
 </context>
 <context>
     <name>SettingsConsolePage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="50"/>
         <source>Display</source>
         <translation>Weergave</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="61"/>
         <source>Display Mode</source>
         <translation>Weergavemodus</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="97"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="85"/>
         <source>Font Family</source>
         <translation>Lettertypefamilie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="121"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="109"/>
         <source>Font Size</source>
         <translation>Lettergrootte</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="147"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="135"/>
         <source>Scrollback Lines</source>
         <translation>Scrollback-regels</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="174"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="162"/>
         <source>Show Timestamps</source>
         <translation>Tijdstempels Tonen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="204"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="194"/>
         <source>Data Transmission</source>
         <translation>Gegevensoverdracht</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="219"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="204"/>
         <source>Line Ending</source>
         <translation>Regeleindiging</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="243"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="228"/>
         <source>Input Mode</source>
         <translation>Invoermodus</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="267"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="252"/>
         <source>Text Encoding</source>
         <translation>Tekstcodering</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="291"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="276"/>
         <source>Checksum</source>
         <translation>Checksum</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="315"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="300"/>
         <source>Echo Sent Data</source>
         <translation>Echo Verzonden Gegevens</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="345"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="332"/>
         <source>Escape Codes</source>
         <translation>Escape-codes</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="360"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="342"/>
         <source>VT100 Emulation</source>
         <translation>Vt100-emulatie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="388"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsConsolePage.qml" line="370"/>
         <source>ANSI Colors</source>
         <translation>Ansi-kleuren</translation>
     </message>
@@ -28177,27 +28405,27 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>SettingsExportPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="57"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="45"/>
         <source>CSV Export</source>
         <translation>CSV-export</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="72"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="55"/>
         <source>Row Interval (ms)</source>
         <translation>Rij-Interval (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="136"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="117"/>
         <source>Set to 0 to write a row for every frame received. Any other value writes one row with every channel at that interval, which keeps files small for fast or multi-device projects.</source>
         <translation>Ingesteld op 0 om voor elk ontvangen frame een rij te schrijven. Elke andere waarde schrijft één rij met elk kanaal op dat interval, wat bestanden klein houdt voor snelle of multi-device projecten.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="149"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="129"/>
         <source>Video Export</source>
         <translation>Video-export</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="167"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsExportPage.qml" line="138"/>
         <source>Save Videos by Default</source>
         <translation>Video's Standaard Opslaan</translation>
     </message>
@@ -28205,92 +28433,102 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>SettingsGeneralPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="51"/>
         <source>Appearance</source>
         <translation>Uiterlijk</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="61"/>
         <source>Language</source>
         <translation>Taal</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="91"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="79"/>
         <source>Theme</source>
         <translation>Thema</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="119"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="110"/>
         <source>Get Themes…</source>
         <translation>Thema's Ophalen…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="126"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="118"/>
         <source>Icon Pack</source>
         <translation>Pictogrampakket</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="149"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="142"/>
         <source>Widget Toolbar Icons</source>
         <translation>Pictogrammen in Widgetbalk</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="178"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="170"/>
         <source>Window</source>
         <translation>Venster</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="197"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="183"/>
         <source>Custom Window Decorations</source>
         <translation>Aangepaste Vensterdecoratief</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="222"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="206"/>
         <source>Window decoration changes apply after restarting %1.</source>
         <translation>Wijzigingen in vensterdecoratief worden toegepast na het herstarten van %1.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="231"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="215"/>
         <source>Files</source>
         <translation>Bestanden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="247"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="225"/>
         <source>Workspace Folder</source>
         <translation>Werkruimtemap</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="282"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="246"/>
+        <source>Choose the workspace folder</source>
+        <translation>Kies de werkruimtemap</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="264"/>
         <source>API &amp; Plugins</source>
         <translation>API &amp; Plugins</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="298"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="275"/>
         <source>Enable API Server</source>
         <translation>API-server Inschakelen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="325"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="303"/>
         <source>API Server Port</source>
         <translation>API-serverpoort</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="352"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="336"/>
         <source>Allow External API Connections</source>
         <translation>Externe API-verbindingen Toestaan</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="379"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="364"/>
         <source>API Access Token</source>
         <translation>API-toegangstoken</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="413"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="384"/>
+        <source>Generate a new token</source>
+        <translation>Genereer een nieuw token</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="402"/>
         <source>Export Protobuf File</source>
         <translation>Protobuf-bestand Exporteren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="417"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsGeneralPage.qml" line="406"/>
         <source>Export…</source>
         <translation>Exporteren…</translation>
     </message>
@@ -28298,77 +28536,77 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>SettingsLayoutPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="51"/>
         <source>Dashboard Font</source>
         <translation>Dashboard-lettertype</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="61"/>
         <source>Font Family</source>
         <translation>Lettertypefamilie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="97"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="85"/>
         <source>Font Size</source>
         <translation>Lettergrootte</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Small</source>
         <translation>Klein</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Normal</source>
         <translation>Normaal</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Large</source>
         <translation>Groot</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Extra Large</source>
         <translation>Extra Groot</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="109"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="98"/>
         <source>Custom</source>
         <translation>Aangepast</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="172"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="162"/>
         <source>Layout</source>
         <translation>Indeling</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="187"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="173"/>
         <source>Layout Margin</source>
         <translation>Marge Indeling</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="214"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="200"/>
         <source>Layout Spacing</source>
         <translation>Afstand Indeling</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="241"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="227"/>
         <source>Show Actions Panel</source>
         <translation>Actiepaneel Tonen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="259"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="245"/>
         <source>Auto-Hide Toolbar</source>
         <translation>Werkbalk Automatisch Verbergen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="285"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="271"/>
         <source>Show Menu Bar</source>
         <translation>Menubalk Tonen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="311"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsLayoutPage.qml" line="297"/>
         <source>Show Alignment Guides</source>
         <translation>Uitlijningshulplijnen Tonen</translation>
     </message>
@@ -28376,32 +28614,32 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>SettingsNotificationsPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="60"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="44"/>
         <source>Delivery</source>
         <translation>Aflevering</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="54"/>
         <source>System Notifications</source>
         <translation>Systeemmeldingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="98"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="75"/>
         <source>Show Warning/Critical events as OS desktop notifications when Serial Studio is not the foreground window.</source>
         <translation>Toon waarschuwingen/kritieke gebeurtenissen als OS-desktopmeldingen wanneer Serial Studio niet het actieve venster is.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="108"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="83"/>
         <source>Application Logs</source>
         <translation>Applicatielogboeken</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="123"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="93"/>
         <source>Route Warnings to Notifications</source>
         <translation>Stuur Waarschuwingen naar Meldingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="146"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsNotificationsPage.qml" line="114"/>
         <source>Off by default, because Serial Studio logs many minor warnings that would bury real alarms. Critical messages are always sent to notifications.</source>
         <translation>Standaard uit, omdat Serial Studio veel kleine waarschuwingen logt die echte alarmen zouden overstemmen. Kritieke berichten worden altijd naar meldingen verzonden.</translation>
     </message>
@@ -28409,37 +28647,37 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>SettingsPlottingPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="58"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="43"/>
         <source>Data Plotting</source>
         <translation>Gegevensweergave</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="73"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="52"/>
         <source>Time Range</source>
         <translation>Tijdsbereik</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="127"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="106"/>
         <source>Point Count</source>
         <translation>Aantal Punten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="154"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="133"/>
         <source>UI Refresh Rate (Hz)</source>
         <translation>Ui-verversingsfrequentie (Hz)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="185"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="162"/>
         <source>Quick Plot</source>
         <translation>Snelle Plot</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="200"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="171"/>
         <source>Ask Devices for Their Dashboard</source>
         <translation>Apparaten om hun Dashboard vragen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="223"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsPlottingPage.qml" line="192"/>
         <source>On connect in Quick Plot, sends one request line so a device that uses the Serial Studio library answers with its dashboard declaration.</source>
         <translation>Bij verbinding in Quick Plot stuurt één aanvraagregel zodat een apparaat dat de Serial Studio-bibliotheek gebruikt, antwoordt met zijn dashboarddeclaratie.</translation>
     </message>
@@ -28552,92 +28790,92 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Gebruik het meegeleverde geluid</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="235"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="204"/>
         <source>Output</source>
         <translation>Uitvoer</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="239"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="214"/>
         <source>Enable Sounds</source>
         <translation>Geluiden Inschakelen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="273"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="234"/>
         <source>Volume</source>
         <translation>Volume</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="288"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="253"/>
         <source>Output Device</source>
         <translation>Uitvoerapparaat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="306"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="275"/>
         <source>The selected device is not available; sounds play on the system default.</source>
         <translation>Het geselecteerde apparaat is niet beschikbaar; geluiden worden afgespeeld op de systeemstandaard.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="309"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="284"/>
         <source>Alarms</source>
         <translation>Alarmen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="313"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="296"/>
         <source>Sequence (ISA-18.1)</source>
         <translation>Volgorde (ISA-18.1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="319"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="302"/>
         <source>A-4 - Automatic reset, no lock-in</source>
         <translation>A-4 - Automatische reset, geen vergrendeling</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="320"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="303"/>
         <source>A - Automatic reset, lock-in until acknowledged</source>
         <translation>A - Automatische reset, vergrendeld tot bevestiging</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="321"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="304"/>
         <source>M-4 - Manual reset, no lock-in</source>
         <translation>M-4 - Handmatige reset, geen vergrendeling</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="322"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="305"/>
         <source>M - Manual reset, lock-in until acknowledged</source>
         <translation>M - Handmatige reset, vergrendelen tot bevestiging</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="323"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="306"/>
         <source>R-4 - Ringback, no lock-in</source>
         <translation>R-4 - Terugbelsignaal, geen vergrendeling</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="324"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="307"/>
         <source>R - Ringback, lock-in until acknowledged</source>
         <translation>R - Terugbelsignaal, vergrendelen tot bevestiging</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="338"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="321"/>
         <source>Warning Repeat (ms)</source>
         <translation>Waarschuwing Herhaling (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="353"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="336"/>
         <source>Caution Repeat (ms)</source>
         <translation>Voorzichtig Herhaling (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="367"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="356"/>
         <source>Events</source>
         <translation>Gebeurtenissen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="399"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="396"/>
         <source>Test</source>
         <translation>Test</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="409"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsSoundsPage.qml" line="405"/>
         <source>Reset to Bundled Sounds</source>
         <translation>Herstel naar Meegeleverde Geluiden</translation>
     </message>
@@ -28645,82 +28883,82 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>SettingsStartupPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="62"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="54"/>
         <source>Graphics</source>
         <translation>Grafisch</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="80"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="64"/>
         <source>Rendering Backend</source>
         <translation>Rendering-backend</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="115"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="100"/>
         <source>Display Scaling</source>
         <translation>Weergaveschaling</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="150"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="135"/>
         <source>Custom Scale (%)</source>
         <translation>Aangepaste Schaal (%)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="184"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="170"/>
         <source>HDR Output</source>
         <translation>Hdr-uitvoer</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="218"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="205"/>
         <source>System</source>
         <translation>Systeem</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="233"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="215"/>
         <source>SIMD Instruction Set</source>
         <translation>Simd-instructieset</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="265"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="248"/>
         <source>Reduce Motion</source>
         <translation>Beweging Verminderen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="291"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="274"/>
         <source>Apply Performance Hints</source>
         <translation>Prestatietips Toepassen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="316"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="299"/>
         <source>Keep Display Awake</source>
         <translation>Scherm Actief Houden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="347"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="328"/>
         <source>Runs Serial Studio at a higher priority and keeps the system from slowing it down to save power. Takes effect the next time Serial Studio starts.</source>
         <translation>Voert Serial Studio uit met hogere prioriteit en voorkomt dat het systeem het vertraagt om energie te besparen. Wordt van kracht bij de volgende start van Serial Studio.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="357"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="340"/>
         <source>Updates &amp; News</source>
         <translation>Updates &amp; Nieuws</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="373"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="351"/>
         <source>Automatically Check for Updates</source>
         <translation>Automatisch Controleren op Updates</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="398"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="376"/>
         <source>Check for Extension Updates</source>
         <translation>Controleer op Extensie-updates</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="424"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="402"/>
         <source>Install Extension Updates Automatically</source>
         <translation>Extensie-updates Automatisch Installeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="456"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsStartupPage.qml" line="432"/>
         <source>Installed extensions and themes are checked when Serial Studio starts, together with application updates. Serial Studio asks before installing them unless automatic installation is enabled.</source>
         <translation>Geïnstalleerde extensies en thema's worden gecontroleerd wanneer Serial Studio start, samen met applicatie-updates. Serial Studio vraagt om bevestiging voordat ze worden geïnstalleerd, tenzij automatische installatie is ingeschakeld.</translation>
     </message>
@@ -28728,77 +28966,77 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>SettingsTaskbarPage</name>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="54"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="45"/>
         <source>Behavior</source>
         <translation>Gedrag</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="75"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="55"/>
         <source>Always Show Taskbar Buttons</source>
         <translation>Taakbalkknoppen Altijd Tonen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="101"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="81"/>
         <source>Show Search Field</source>
         <translation>Zoekveld Tonen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="127"/>
-        <source>Auto-hide Taskbar</source>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="107"/>
+        <source>Auto-Hide Taskbar</source>
         <translation>Taakbalk Automatisch Verbergen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="156"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="136"/>
         <source>Hide Delay (ms)</source>
         <translation>Verbergvertraging (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="191"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="171"/>
         <source>Pinned Buttons</source>
         <translation>Vastgezette Knoppen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="209"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="182"/>
         <source>Drag a pinned button on the taskbar to reorder it.</source>
         <translation>Sleep een vastgezette knop op de taakbalk om de volgorde te wijzigen.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="230"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="203"/>
         <source>Settings</source>
         <translation>Instellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="231"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="204"/>
         <source>Console</source>
         <translation>Console</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="232"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="205"/>
         <source>Notifications</source>
         <translation>Meldingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="233"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="206"/>
         <source>Clock</source>
         <translation>Klok</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="234"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="207"/>
         <source>Stopwatch</source>
         <translation>Stopwatch</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="235"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="208"/>
         <source>Pause / Resume</source>
         <translation>Pauzeren / Hervatten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="236"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="209"/>
         <source>File Transmission</source>
         <translation>Bestandsoverdracht</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="237"/>
+        <location filename="../../qml/Dialogs/Settings/SettingsTaskbarPage.qml" line="210"/>
         <source>AI Assistant</source>
         <translation>Ai-assistent</translation>
     </message>
@@ -28806,112 +29044,121 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>Setup</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="34"/>
-        <source>Device Setup</source>
-        <translation>Apparaatconfiguratie</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="94"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="198"/>
         <source>Operation Mode</source>
         <translation>Bedrijfsmodus</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="108"/>
-        <source>Console Only (No Parsing)</source>
-        <translation>Alleen Console (Geen Parsing)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="110"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="272"/>
         <source>Shows incoming data as text or hex. Nothing is parsed or plotted.</source>
         <translation>Toont inkomende gegevens als tekst of hex. Niets wordt geparseerd of geplot.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="122"/>
-        <source>Quick Plot (Auto-Detected Format)</source>
-        <translation>Snelle Plot (Automatisch Gedetecteerd Formaat)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="125"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="282"/>
         <source>Plots every line the device sends. Values separated by commas, tabs, or spaces, name and value pairs, units, and one-line JSON are detected automatically.</source>
         <translation>Zet elke regel die het apparaat verzendt uit. Waarden gescheiden door komma's, tabs of spaties, naam- en waardeparen, eenheden en JSON op één regel worden automatisch gedetecteerd.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="145"/>
-        <source>Parse via Project File</source>
-        <translation>Parseren via Projectbestand</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="148"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="294"/>
         <source>Builds the dashboard from a project made in the Project Editor.</source>
         <translation>Bouwt het dashboard op uit een project gemaakt in de Projecteditor.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="167"/>
-        <source>Change Project File (%1)</source>
-        <translation>Wijzig Projectbestand (%1)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="168"/>
-        <source>Select Project File</source>
-        <translation>Selecteer Projectbestand</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="179"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="326"/>
         <source>Use Device Dashboard</source>
         <translation>Apparaatdashboard Gebruiken</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="188"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="335"/>
         <source>Keep Project</source>
         <translation>Project Behouden</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="206"/>
-        <source>Data Export</source>
-        <translation>Data-export</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="232"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="354"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="362"/>
         <source>CSV Spreadsheet</source>
         <translation>CSV-spreadsheet</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="254"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="375"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="380"/>
         <source>Historian Database</source>
         <translation>Historicus-database</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="340"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="464"/>
         <source>Connection: %1</source>
         <translation>Verbinding: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="435"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="559"/>
         <source>Each device has its own connection settings. Configure them in the Project Editor under Devices.</source>
         <translation>Elk apparaat heeft zijn eigen verbindingsinstellingen. Configureer deze in de Projecteditor onder Apparaten.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="275"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="396"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="402"/>
         <source>MDF4 Recording</source>
         <translation>MDF4-opname</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="293"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="34"/>
+        <source>Setup</source>
+        <translation>Instellen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="268"/>
+        <source>Console</source>
+        <translation>Console</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="278"/>
+        <source>Quick Plot</source>
+        <translation>Snelle Plot</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="290"/>
+        <source>Project</source>
+        <translation>Project</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="311"/>
+        <source>Change Project File</source>
+        <translation>Projectbestand Wijzigen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="316"/>
+        <source>Select Project File…</source>
+        <translation>Selecteer Projectbestand…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="347"/>
+        <source>Record</source>
+        <translation>Opnemen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="414"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="419"/>
         <source>Console Log</source>
         <translation>Consolelog</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="409"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="432"/>
+        <source>Device</source>
+        <translation>Apparaat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="533"/>
         <source>Multi-Device Project</source>
         <translation>Multi-apparaat Project</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="422"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="546"/>
         <source>This project streams data from %1 independent devices.</source>
         <translation>Dit project streamt gegevens van %1 onafhankelijke apparaten.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="456"/>
+        <location filename="../../qml/MainWindow/Panes/Setup.qml" line="580"/>
         <source>Open Project Editor</source>
         <translation>Projecteditor Openen</translation>
     </message>
@@ -28919,145 +29166,170 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>ShortcutGenerator</name>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="250"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="256"/>
         <source>Choose an Icon</source>
         <translation>Kies een Pictogram</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="25"/>
-        <source>New Deployment</source>
-        <translation>Nieuwe Implementatie</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="61"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="67"/>
         <source>%1 B</source>
         <translation>%1 B</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="64"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="70"/>
         <source>%1 KB</source>
         <translation>%1 KB</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="66"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="72"/>
         <source>%1 MB</source>
         <translation>%1 MB</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="178"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="184"/>
         <source>Save Deployment Package</source>
         <translation>Implementatiepakket Opslaan</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="182"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="188"/>
         <source>Serial Studio Deployment Package (*.ssdeploy)</source>
         <translation>Serial Studio Implementatiepakket (*.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="195"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="266"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="201"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="272"/>
         <source>Save Deployment</source>
         <translation>Implementatie Opslaan</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="213"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="219"/>
         <source>Add Files</source>
         <translation>Bestanden Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="216"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="222"/>
         <source>Images (*.png *.jpg *.jpeg *.bmp *.gif *.svg *.webp)</source>
         <translation>Afbeeldingen (*.png *.jpg *.jpeg *.bmp *.gif *.svg *.webp)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="217"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="223"/>
         <source>All files (*)</source>
         <translation>Alle bestanden (*)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="228"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="234"/>
         <source>Add Resource Files</source>
         <translation>Bronbestanden Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="239"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="245"/>
         <source>Add Resource Folder</source>
         <translation>Bronmap Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="353"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="434"/>
         <source>General</source>
         <translation>Algemeen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="359"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="442"/>
         <source>Taskbar</source>
         <translation>Taakbalk</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="365"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="449"/>
         <source>Logging</source>
         <translation>Logboekregistratie</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="371"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="457"/>
         <source>Contents</source>
         <translation>Inhoud</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="430"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="500"/>
         <source>Output</source>
         <translation>Uitvoer</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="445"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="510"/>
         <source>Format</source>
         <translation>Formatteren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="454"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="519"/>
         <source>Deployment package (.ssdeploy)</source>
         <translation>Implementatiepakket (.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="455"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="520"/>
         <source>Shortcut to the project file</source>
         <translation>Snelkoppeling naar het projectbestand</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="492"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="550"/>
+        <source>Choose another project</source>
+        <translation>Kies een ander project</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="558"/>
         <source>Desktop Shortcut</source>
         <translation>Bureaubladsnelkoppeling</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="512"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="573"/>
         <source>Identity</source>
         <translation>Identiteit</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="527"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="582"/>
         <source>Name</source>
         <translation>Naam</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="539"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="595"/>
         <source>Icon</source>
         <translation>Pictogram</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="575"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="631"/>
         <source>Click to choose an icon</source>
         <translation>Klik om een pictogram te kiezen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="677"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="682"/>
+        <source>Full Screen</source>
+        <translation>Volledig Scherm</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="723"/>
         <source>Opens straight to the live dashboard, with no toolbar, no setup pane, and no way to view or export the project. Serial Studio quits when the device disconnects.</source>
         <translation>Opent rechtstreeks naar het live dashboard, zonder werkbalk, instellingenpaneel en zonder mogelijkheid om het project weer te geven of te exporteren. Serial Studio sluit af wanneer het apparaat verbreekt.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="680"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="726"/>
         <source>Opens the project straight to the live dashboard, with no toolbar or setup pane. Serial Studio quits when the device disconnects.</source>
         <translation>Opent het project rechtstreeks naar het live dashboard, zonder werkbalk of instellingenpaneel. Serial Studio sluit af wanneer het apparaat verbreekt.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="773"/>
+        <source>Auto-Hide</source>
+        <translation>Automatisch Verbergen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="951"/>
+        <source>CSV Spreadsheet</source>
+        <translation>CSV-spreadsheet</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="962"/>
+        <source>MDF4 Recording</source>
+        <translation>MDF4-opname</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="973"/>
+        <source>Historian Database</source>
+        <translation>Historicus-database</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1050"/>
@@ -29070,260 +29342,240 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>%1 in totaal</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1093"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1204"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1092"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1202"/>
         <source>Remove</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1114"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1113"/>
         <source>Add images a Canvas script loads at run time.</source>
         <translation>Voeg afbeeldingen toe die een Canvas-script tijdens runtime laadt.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1118"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1230"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1117"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1228"/>
         <source>Add Files…</source>
         <translation>Bestanden Toevoegen…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1135"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1134"/>
         <source>Helper Programs</source>
         <translation>Hulpprogramma's</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1195"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1194"/>
         <source>%1 files, %2</source>
         <translation>%1 bestanden, %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1225"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1223"/>
         <source>Add the files and folders the programs need. They must be inside the project's folder.</source>
         <translation>Voeg de bestanden en mappen toe die de programma's nodig hebben. Ze moeten zich in de map van het project bevinden.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1238"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1236"/>
         <source>Add Folder…</source>
         <translation>Map Toevoegen…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1251"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1249"/>
         <source>Missing Files</source>
         <translation>Ontbrekende Bestanden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1288"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1286"/>
         <source>Export is blocked until these files exist.</source>
         <translation>Export is geblokkeerd totdat deze bestanden bestaan.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1296"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1294"/>
         <source>External Dependencies</source>
         <translation>Externe Afhankelijkheden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1333"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1331"/>
         <source>The target machine must provide these.</source>
         <translation>De doelmachine moet deze leveren.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1342"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1340"/>
         <source>Credentials and Private Keys</source>
         <translation>Referenties en Privésleutels</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1373"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1371"/>
         <source>Packages are encoded, not encrypted. Anyone with the file can recover the items you include.</source>
         <translation>Pakketten zijn gecodeerd, niet versleuteld. Iedereen met het bestand kan de items die u opneemt herstellen.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1407"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1411"/>
         <source>Saved %1</source>
         <translation>%1 Opgeslagen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1417"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1421"/>
         <source>Open Package</source>
         <translation>Pakket Openen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="534"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="590"/>
         <source>Deployment Name</source>
         <translation>Implementatienaam</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="616"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="27"/>
+        <source>Deploy Operator App</source>
+        <translation>Operator-app Implementeren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="661"/>
         <source>Theme</source>
         <translation>Thema</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="624"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="670"/>
         <source>Same as Serial Studio</source>
         <translation>Hetzelfde als Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="647"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="693"/>
         <source>Actions Panel</source>
         <translation>Actiepaneel</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="659"/>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="889"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="705"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="902"/>
         <source>File Transmission</source>
         <translation>Bestandsoverdracht</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="724"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="756"/>
         <source>Visibility</source>
         <translation>Zichtbaarheid</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="739"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="765"/>
         <source>Mode</source>
         <translation>Modus</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="746"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="772"/>
         <source>Always shown</source>
         <translation>Altijd Zichtbaar</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="747"/>
-        <source>Auto-hide</source>
-        <translation>Automatisch Verbergen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="748"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="774"/>
         <source>Hidden</source>
         <translation>Verborgen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="756"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="782"/>
         <source>Search Bar</source>
         <translation>Zoekbalk</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="778"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="804"/>
         <source>Hiding the taskbar removes window minimize/maximize/close buttons and forces auto-layout, so the dashboard always fills the available area.</source>
         <translation>Het verbergen van de taakbalk verwijdert de knoppen voor minimaliseren/maximaliseren/sluiten en forceert automatische indeling, zodat het dashboard altijd het beschikbare gebied vult.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="782"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="808"/>
         <source>The taskbar slides in when the user moves the cursor near the bottom edge.</source>
         <translation>De taakbalk schuift naar binnen wanneer de cursor naar de onderrand wordt bewogen.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="784"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="810"/>
         <source>The taskbar is permanently visible at the bottom of the dashboard.</source>
         <translation>De taakbalk is permanent zichtbaar onderaan het dashboard.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="797"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="818"/>
         <source>Pinned Buttons</source>
         <translation>Vastgezette Knoppen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="814"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="827"/>
         <source>Console</source>
         <translation>Console</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="829"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="842"/>
         <source>Notifications</source>
         <translation>Meldingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="844"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="857"/>
         <source>Clock</source>
         <translation>Klok</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="859"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="872"/>
         <source>Stopwatch</source>
         <translation>Stopwatch</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="874"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="887"/>
         <source>Pause</source>
         <translation>Pauzeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="977"/>
-        <source>Historian</source>
-        <translation>Historicus</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1005"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1001"/>
         <source>Recordings are saved in the Serial Studio workspace folder</source>
         <translation>Opnames worden opgeslagen in de Serial Studio-werkruimtemap</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="581"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="637"/>
         <source>Change Icon…</source>
         <translation>Pictogram Wijzigen…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="462"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="527"/>
         <source>Project</source>
         <translation>Project</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="472"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="537"/>
         <source>Choose a project file to begin</source>
         <translation>Kies een projectbestand om te beginnen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="601"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="652"/>
         <source>Behavior</source>
         <translation>Gedrag</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="636"/>
-        <source>Fullscreen</source>
-        <translation>Volledig Scherm</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="940"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="942"/>
         <source>Recorders</source>
         <translation>Recorders</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="955"/>
-        <source>CSV File</source>
-        <translation>CSV-bestand</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="966"/>
-        <source>MDF4 File</source>
-        <translation>MDF4-bestand</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="988"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="984"/>
         <source>Console Log</source>
         <translation>Consolelog</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1167"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1166"/>
         <source>The project's Control Loop can start programs on the operator's computer, such as a simulator. Serial Studio asks the operator once before the first one starts. Resources are copied to the operator's disk while the package runs, and can be read there.</source>
         <translation>De projectbesturingslus kan programma's op de computer van de operator starten, zoals een simulator. Serial Studio vraagt de operator eenmaal voordat de eerste start. Resources worden naar de schijf van de operator gekopieerd terwijl het pakket wordt uitgevoerd en kunnen daar worden gelezen.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1171"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1170"/>
         <source>Turn this on to let the project's Control Loop start programs on the operator's computer, such as a simulator.</source>
         <translation>Zet dit aan om de projectbesturingslus toe te staan programma's op de computer van de operator te starten, zoals een simulator.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1429"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1433"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1429"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1433"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1434"/>
+        <location filename="../../qml/Dialogs/ShortcutGenerator.qml" line="1440"/>
         <source>Save</source>
         <translation>Opslaan</translation>
     </message>
@@ -29331,47 +29583,47 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>SourceFrameParserView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="242"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="241"/>
         <source>Undo</source>
         <translation>Ongedaan Maken</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="253"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="251"/>
         <source>Redo</source>
         <translation>Opnieuw</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="269"/>
         <source>Cut</source>
         <translation>Knippen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="282"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="278"/>
         <source>Copy</source>
         <translation>Kopiëren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="292"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="287"/>
         <source>Paste</source>
         <translation>Plakken</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="222"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="223"/>
         <source>Reset</source>
         <translation>Resetten</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="307"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="300"/>
         <source>Validate</source>
         <translation>Valideren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="311"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="304"/>
         <source>Verify that the script compiles correctly</source>
         <translation>Controleer of het script correct compileert</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="226"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="227"/>
         <source>Reset to the default parsing script</source>
         <translation>Resetten naar het standaard parsing-script</translation>
     </message>
@@ -29381,57 +29633,57 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Openen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="237"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="236"/>
         <source>Import a script file for data parsing</source>
         <translation>Importeer een scriptbestand voor data-parsing</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="148"/>
         <source>Select Template…</source>
         <translation>Selecteer Sjabloon…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="122"/>
+        <source>Platform</source>
+        <translation>Platform</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="246"/>
         <source>Undo the last code edit</source>
         <translation>Maak de laatste codebewerking ongedaan</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="258"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="256"/>
         <source>Redo the previously undone edit</source>
         <translation>Voer de eerder ongedaan gemaakte bewerking opnieuw uit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="276"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="273"/>
         <source>Cut selected code to clipboard</source>
         <translation>Knip geselecteerde code naar klembord</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="286"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="282"/>
         <source>Copy selected code to clipboard</source>
         <translation>Kopieer geselecteerde code naar klembord</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="296"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="291"/>
         <source>Paste code from clipboard</source>
         <translation>Plak code van klembord</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="172"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="173"/>
         <source>Help</source>
         <translation>Help</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="121"/>
-        <source>Platform:</source>
-        <translation>Platform:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="129"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="130"/>
         <source>Built-In</source>
         <translation>Ingebouwd</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceFrameParserView.qml" line="164"/>
         <source>Test With Sample Data</source>
         <translation>Test met Voorbeeldgegevens</translation>
     </message>
@@ -29439,27 +29691,27 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>SourceView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="128"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="104"/>
         <source>Duplicate</source>
         <translation>Dupliceren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="107"/>
         <source>Create a copy of this device</source>
         <translation>Een kopie van dit apparaat maken</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="119"/>
         <source>Remove this device</source>
         <translation>Dit apparaat verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="148"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="120"/>
         <source>The primary device cannot be removed</source>
         <translation>Het primaire apparaat kan niet worden verwijderd</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="142"/>
+        <location filename="../../qml/ProjectEditor/Views/SourceView.qml" line="114"/>
         <source>Delete</source>
         <translation>Verwijderen</translation>
     </message>
@@ -29553,6 +29805,21 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="829"/>
         <source>Hide</source>
         <translation>Verbergen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="833"/>
+        <source>Delete "%1"?</source>
+        <translation>"%1" Verwijderen?</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="834"/>
+        <source>The workspace and its widget layout are removed from the project.</source>
+        <translation>De werkruimte en de widgetindeling worden uit het project verwijderd.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/StartMenu.qml" line="835"/>
+        <source>Delete Workspace</source>
+        <translation>Werkruimte Verwijderen</translation>
     </message>
 </context>
 <context>
@@ -29673,12 +29940,12 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>TableDelegate</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="157"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="171"/>
         <source>Parameter</source>
         <translation>Parameter</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="178"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="192"/>
         <source>Value</source>
         <translation>Waarde</translation>
     </message>
@@ -29688,33 +29955,48 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>(Aangepast Pictogram)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="621"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="569"/>
+        <source>Choose an icon</source>
+        <translation>Kies een pictogram</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="622"/>
         <source>Choose Dataset Color</source>
         <translation>Kies Datasetkleur</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="641"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="642"/>
         <source>Automatic</source>
         <translation>Automatisch</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="804"/>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="810"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="672"/>
+        <source>Choose a color</source>
+        <translation>Kies een kleur</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="687"/>
+        <source>Use the automatic color</source>
+        <translation>Gebruik de automatische kleur</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="807"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="813"/>
         <source>Auto</source>
         <translation>Auto</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1023"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1026"/>
         <source>No</source>
         <translation>Nee</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1023"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1026"/>
         <source>Yes</source>
         <translation>Ja</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1225"/>
+        <location filename="../../qml/ProjectEditor/Views/TableDelegate.qml" line="1228"/>
         <source>No options match your search.</source>
         <translation>Geen opties komen overeen met uw zoekopdracht.</translation>
     </message>
@@ -29735,6 +30017,11 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="40"/>
         <source>Add a sub-folder inside this folder</source>
         <translation>Een submap toevoegen binnen deze map</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="42"/>
+        <source>This folder is empty. Use the buttons above to add a table or sub-folder.</source>
+        <translation>Deze map is leeg. Gebruik de knoppen hierboven om een tabel of submap toe te voegen.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="39"/>
@@ -29775,11 +30062,6 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="35"/>
         <source>Variables</source>
         <translation>Variabelen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/TableFolderView.qml" line="42"/>
-        <source>This folder is empty. Use the toolbar to add a table or sub-folder.</source>
-        <translation>Deze map is leeg. Gebruik de werkbalk om een tabel of submap toe te voegen.</translation>
     </message>
 </context>
 <context>
@@ -29835,67 +30117,67 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Zoeken… (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="965"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="737"/>
+        <source>Scroll left</source>
+        <translation>Naar links schuiven</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="823"/>
+        <source>Scroll right</source>
+        <translation>Naar rechts schuiven</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="936"/>
+        <source>Arrange windows</source>
+        <translation>Vensters rangschikken</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="974"/>
         <source>Data is arriving faster than the scripts can process it, so some frames are being skipped. See the Problem Center for details.</source>
         <translation>Data arriveert sneller dan scripts kunnen verwerken; sommige frames worden overgeslagen. Zie het Probleemcentrum voor details.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="989"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="998"/>
         <source>Unfreeze Dashboard</source>
         <translation>Dashboard Ontgrendelen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="990"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="999"/>
         <source>Freeze Dashboard</source>
         <translation>Dashboard Vergrendelen</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1034"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1010"/>
+        <source>Edit this workspace</source>
+        <translation>Deze werkruimte bewerken</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1046"/>
         <source>MQTT: Connected to %1</source>
         <translation>MQTT: Verbonden met %1</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1035"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1047"/>
         <source>MQTT: Not connected</source>
         <translation>MQTT: Niet verbonden</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1061"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1073"/>
         <source>MQTT Publisher</source>
         <translation>MQTT Publisher</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1071"/>
-        <source>Status:</source>
-        <translation>Status:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1079"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1091"/>
         <source>Connected</source>
         <translation>Verbonden</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1080"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1092"/>
         <source>Disconnected</source>
         <translation>Niet Verbonden</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1087"/>
-        <source>Broker:</source>
-        <translation>Broker:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1100"/>
-        <source>Mode:</source>
-        <translation>Modus:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1113"/>
-        <source>Messages sent:</source>
-        <translation>Verzonden berichten:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1129"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1141"/>
         <source>Open MQTT Settings</source>
         <translation>MQTT-instellingen Openen</translation>
     </message>
@@ -29905,7 +30187,27 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Bestandsoverdracht</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1193"/>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1083"/>
+        <source>Status</source>
+        <translation>Status</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1099"/>
+        <source>Broker</source>
+        <translation>Broker</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1112"/>
+        <source>Mode</source>
+        <translation>Modus</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1125"/>
+        <source>Messages sent</source>
+        <translation>Berichten verzonden</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Dashboard/Taskbar.qml" line="1205"/>
         <source>Remove from Workspace</source>
         <translation>Verwijderen uit Werkruimte</translation>
     </message>
@@ -29916,11 +30218,6 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="224"/>
         <source>Copy</source>
         <translation>Kopiëren</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="232"/>
-        <source>Select all</source>
-        <translation>Alles Selecteren</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="238"/>
@@ -29949,42 +30246,37 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Console-instellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="673"/>
-        <source>Find in console</source>
-        <translation>Zoeken in console</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="710"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="714"/>
         <source>%1 of %2</source>
         <translation>%1 van %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="711"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="715"/>
         <source>No results</source>
         <translation>Geen resultaten</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="725"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="729"/>
         <source>Match case</source>
         <translation>Hoofdlettergevoelig</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="739"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="743"/>
         <source>Previous match</source>
         <translation>Vorige overeenkomst</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="749"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="753"/>
         <source>Next match</source>
         <translation>Volgende overeenkomst</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="758"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="762"/>
         <source>Close search</source>
         <translation>Zoekopdracht sluiten</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="826"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="830"/>
         <source>Send a file to the connected device</source>
         <translation>Bestand naar aangesloten apparaat verzenden</translation>
     </message>
@@ -29992,6 +30284,11 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="305"/>
         <source>Search console output</source>
         <translation>Console-uitvoer doorzoeken</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="232"/>
+        <source>Select All</source>
+        <translation>Alles Selecteren</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="287"/>
@@ -30085,7 +30382,7 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="442"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1001"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1006"/>
         <source>Hex</source>
         <translation>Hex</translation>
     </message>
@@ -30095,57 +30392,62 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Hex-weergavemodus</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="544"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="499"/>
+        <source>Show Timestamps</source>
+        <translation>Tijdstempels Tonen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="548"/>
         <source>Scrollback Lines</source>
         <translation>Scrollback-regels</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="575"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="579"/>
         <source>Cyclic Send Interval (ms)</source>
         <translation>Cyclisch Verzendinterval (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="866"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="677"/>
+        <source>Find in console…</source>
+        <translation>Zoeken in console…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="870"/>
         <source>Command library (history, pins and actions)</source>
         <translation>Opdrachtbibliotheek (geschiedenis, pinnen en acties)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="892"/>
-        <source>Send Data to Device</source>
-        <translation>Gegevens naar Apparaat Verzenden</translation>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="896"/>
+        <source>Send Data to Device…</source>
+        <translation>Gegevens naar het apparaat verzenden…</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1062"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1069"/>
         <source>Stop cyclic send</source>
         <translation>Cyclisch verzenden stoppen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1063"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1070"/>
         <source>Repeat the current command every %1 ms</source>
         <translation>Herhaal de huidige opdracht elke %1 ms</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1082"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1089"/>
         <source>Send data to the device</source>
         <translation>Gegevens naar het apparaat verzenden</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="495"/>
-        <source>Show Timestamp</source>
-        <translation>Tijdstempel Tonen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="503"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="507"/>
         <source>Echo</source>
         <translation>Echo</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="520"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="524"/>
         <source>Emulate VT-100</source>
         <translation>VT-100 Emuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="533"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="537"/>
         <source>ANSI Colors</source>
         <translation>Ansi-kleuren</translation>
     </message>
@@ -30392,72 +30694,72 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>TransmitCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="45"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="47"/>
         <source>Transmit Function Editor</source>
         <translation>Transmissiefunctie-editor</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="161"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="163"/>
         <source>Select Template</source>
         <translation>Selecteer Sjabloon</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="173"/>
-        <source>Import</source>
-        <translation>Importeren</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="179"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="180"/>
         <source>Import a transmit function from a .js file</source>
         <translation>Een verzendfunctie importeren vanuit een .js-bestand</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="186"/>
         <source>Validate</source>
         <translation>Valideren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="191"/>
         <source>Verify that the script compiles and defines transmit(value)</source>
         <translation>Controleer of het script compileert en transmit(value) definieert</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="228"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="229"/>
         <source>Produced Bytes</source>
         <translation>Geproduceerde Bytes</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="250"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="251"/>
         <source>Interact with the control to see its output</source>
         <translation>Interactie met de besturing om de uitvoer te zien</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="278"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="279"/>
         <source>%1 bytes, from the last version that compiled</source>
         <translation>%1 bytes, van de laatst gecompileerde versie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="279"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="280"/>
         <source>%1 bytes</source>
         <translation>%1 bytes</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="301"/>
-        <source>Save</source>
-        <translation>Opslaan</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="310"/>
+        <source>Apply</source>
+        <translation>Toepassen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="313"/>
         <source>Validate and store the transmit function</source>
         <translation>Verzendfunctie valideren en opslaan</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="301"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="316"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="175"/>
+        <source>Import…</source>
+        <translation>Importeren…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="304"/>
         <source>Close without storing this edit</source>
         <translation>Sluiten zonder deze bewerking op te slaan</translation>
     </message>
@@ -30470,133 +30772,133 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Triggerinstellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="177"/>
         <source>Trigger</source>
         <translation>Trigger</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="127"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="131"/>
         <source>Mode</source>
         <translation>Modus</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Auto</source>
         <translation>Auto</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Normal</source>
         <translation>Normaal</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="152"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="143"/>
         <source>Single</source>
         <translation>Enkel</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="175"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="166"/>
         <source>Auto free-runs when nothing crosses the level.</source>
         <translation>Auto loopt vrij door wanneer niets het niveau kruist.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="176"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="167"/>
         <source>Normal waits for a crossing.</source>
         <translation>Normaal wacht op een kruising.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="177"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="168"/>
         <source>Single captures one sweep, then stops.</source>
         <translation>Enkel legt één sweep vast en stopt dan.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="260"/>
-        <source>Slope:</source>
-        <translation>Helling:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="292"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="270"/>
         <source>Trigger on a downward crossing</source>
         <translation>Trigger op een neerwaartse kruising</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="338"/>
-        <source>Timebase:</source>
-        <translation>Tijdbasis:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="409"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="368"/>
         <source>Leave Timebase empty to use the plot's time range, or lower it to zoom in on a fast signal. Holdoff waits a moment after each trigger before another one can fire.</source>
         <translation>Laat Tijdbasis leeg om het tijdsbereik van de plot te gebruiken, of verlaag het om in te zoomen op een snel signaal. Holdoff wacht even na elke trigger voordat een volgende kan afgaan.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="248"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="223"/>
         <source>Value to cross</source>
         <translation>Te kruisen waarde</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="273"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="188"/>
+        <source>Source</source>
+        <translation>Bron</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="209"/>
+        <source>Level</source>
+        <translation>Niveau</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="235"/>
+        <source>Slope</source>
+        <translation>Helling</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="249"/>
         <source>Rising</source>
         <translation>Stijgend</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="277"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="253"/>
         <source>Trigger on an upward crossing</source>
         <translation>Trigger op een opwaartse kruising</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="288"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="266"/>
         <source>Falling</source>
         <translation>Dalend</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="311"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="285"/>
         <source>Timing</source>
         <translation>Timing</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="351"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="299"/>
+        <source>Timebase</source>
+        <translation>Tijdbasis</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="313"/>
         <source>Match time range</source>
         <translation>Tijdbereik matchen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="365"/>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="396"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="327"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="358"/>
         <source>ms</source>
         <translation>ms</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="371"/>
-        <source>Holdoff:</source>
-        <translation>Holdoff:</translation>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="332"/>
+        <source>Holdoff</source>
+        <translation>Holdoff</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="384"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="346"/>
         <source>0</source>
         <translation>0</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="425"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="383"/>
         <source>Capture Next</source>
         <translation>Volgende Vastleggen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="427"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="385"/>
         <source>Arm for one more single-shot capture</source>
         <translation>Activeren voor Nog Eén Eenmalige Vastlegging</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="235"/>
-        <source>Level:</source>
-        <translation>Niveau:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="214"/>
-        <source>Source:</source>
-        <translation>Bron:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="440"/>
+        <location filename="../../qml/Dialogs/TriggerDialog.qml" line="400"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -30614,22 +30916,22 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Seriële Poort</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="155"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="154"/>
         <source>Baud Rate</source>
         <translation>Baudrate</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="242"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="241"/>
         <source>Data Bits</source>
         <translation>Databits</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="262"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="261"/>
         <source>Parity</source>
         <translation>Pariteit</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="284"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="283"/>
         <source>Stop Bits</source>
         <translation>Stopbits</translation>
     </message>
@@ -31151,7 +31453,7 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>USB</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="51"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="50"/>
         <source>USB Device</source>
         <translation>USB-apparaat</translation>
     </message>
@@ -31181,7 +31483,7 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>USB-specificaties (USB.org)</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="131"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/USB.qml" line="130"/>
         <source>IN Endpoint</source>
         <translation>In-eindpunt</translation>
     </message>
@@ -31302,7 +31604,7 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>OUT · host → apparaat</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UsbControlComposer.qml" line="137"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UsbControlComposer.qml" line="136"/>
         <source>Data</source>
         <translation>Gegevens</translation>
     </message>
@@ -31330,24 +31632,9 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>UserTableView</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="164"/>
-        <source>Insert Constant</source>
-        <translation>Constante Invoegen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="167"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="165"/>
         <source>Insert constant</source>
         <translation>Constante invoegen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="174"/>
-        <source>Import</source>
-        <translation>Importeren</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="184"/>
-        <source>Export</source>
-        <translation>Exporteren</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="154"/>
@@ -31360,87 +31647,102 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Variabele toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="177"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="162"/>
+        <source>Insert Constant…</source>
+        <translation>Constante Invoegen…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="170"/>
+        <source>Import…</source>
+        <translation>Importeren…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="173"/>
         <source>Import variables from CSV</source>
         <translation>Variabelen importeren uit CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="187"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="178"/>
+        <source>Export…</source>
+        <translation>Exporteren…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="181"/>
         <source>Export variables to CSV</source>
         <translation>Variabelen exporteren naar CSV</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="199"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="191"/>
         <source>Rename</source>
         <translation>Hernoemen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="202"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="194"/>
         <source>Rename table</source>
         <translation>Tabel hernoemen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="209"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="199"/>
         <source>Delete</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="212"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="202"/>
         <source>Delete table</source>
         <translation>Tabel verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="226"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="215"/>
         <source>Help</source>
         <translation>Help</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="231"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="219"/>
         <source>Open help documentation for variables</source>
         <translation>Helpdocumentatie voor variabelen openen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="272"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="260"/>
         <source>Variable Name</source>
         <translation>Variabelenaam</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="502"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="490"/>
         <source>Delete variable</source>
         <translation>Variabele verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="520"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="508"/>
         <source>No variables.</source>
         <translation>Geen variabelen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="570"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="558"/>
         <source>Variable access code copied</source>
         <translation>Variabele-toegangscode gekopieerd</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="271"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="259"/>
         <source>Permissions</source>
         <translation>Machtigingen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="273"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="261"/>
         <source>Default Value</source>
         <translation>Standaardwaarde</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="319"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="307"/>
         <source>Read-Only</source>
         <translation>Alleen-lezen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="319"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="307"/>
         <source>Read/Write</source>
         <translation>Lezen/schrijven</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="469"/>
+        <location filename="../../qml/ProjectEditor/Views/UserTableView.qml" line="457"/>
         <source>Copy access code %1 to clipboard</source>
         <translation>Toegangscode %1 naar klembord kopiëren</translation>
     </message>
@@ -31448,217 +31750,217 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>ValueLabelsEditor</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="37"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="39"/>
         <source>Value Labels</source>
         <translation>Waardelabels</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>Off / On</source>
         <translation>Uit / Aan</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>Off</source>
         <translation>Uit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="61"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
         <source>On</source>
         <translation>Aan</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Closed / Open</source>
         <translation>Gesloten / Open</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Closed</source>
         <translation>Gesloten</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="62"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
         <source>Open</source>
         <translation>Openen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Stopped / Running</source>
         <translation>Gestopt / Actief</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Stopped</source>
         <translation>Gestopt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="63"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
         <source>Running</source>
         <translation>Actief</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>No / Yes</source>
         <translation>Nee / Ja</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>No</source>
         <translation>Nee</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="64"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
         <source>Yes</source>
         <translation>Ja</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Low / Medium / High</source>
         <translation>Laag / Gemiddeld / Hoog</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Low</source>
         <translation>Laag</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>Medium</source>
         <translation>Gemiddeld</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="65"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="67"/>
         <source>High</source>
         <translation>Hoog</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>OK / Warning / Fault</source>
         <translation>OK / Waarschuwing / Fout</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>Warning</source>
         <translation>Waarschuwing</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="66"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="68"/>
         <source>Fault</source>
         <translation>Fout</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="151"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="153"/>
         <source>Show words instead of numbers. For example, when this dataset reports 1, the dashboard can show "Running" instead. Plots, alarms, and exports still use the number.</source>
         <translation>Woorden weergeven in plaats van nummers. Bijvoorbeeld, wanneer deze dataset 1 rapporteert, kan het dashboard "Actief" weergeven in plaats daarvan. Plots, alarmen en exports gebruiken nog steeds het getal.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="166"/>
         <source>Start From a Preset</source>
         <translation>Beginnen met een Voorinstelling</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="186"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="188"/>
         <source>Preset</source>
         <translation>Voorinstelling</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="202"/>
-        <source>Choose a preset…</source>
-        <translation>Kies een voorinstelling…</translation>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="204"/>
+        <source>Choose preset…</source>
+        <translation>Kies voorinstelling…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="217"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="219"/>
         <source>Replaces the labels below.</source>
         <translation>Vervangt de labels hieronder.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="236"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="238"/>
         <source>Labels</source>
         <translation>Labels</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="249"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="251"/>
         <source>Add Label</source>
         <translation>Label Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="255"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="257"/>
         <source>Add a row for the next number.</source>
         <translation>Een rij toevoegen voor het volgende getal.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="282"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="284"/>
         <source>Number</source>
         <translation>Getal</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="289"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="291"/>
         <source>Shown As</source>
         <translation>Weergegeven Als</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="354"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="356"/>
         <source>For example, Running</source>
         <translation>Bijvoorbeeld: Actief</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="367"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="369"/>
         <source>Remove this label.</source>
         <translation>Verwijder dit label.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="385"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="387"/>
         <source>No labels yet. Choose a preset or click Add Label.</source>
         <translation>Nog geen labels. Kies een voorinstelling of klik op Label toevoegen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="398"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="400"/>
         <source>A number appears more than once. Only its first row is kept when you click Apply.</source>
         <translation>Een getal komt meer dan eenmaal voor. Alleen de eerste rij ervan wordt behouden wanneer u op Toepassen klikt.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="400"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="402"/>
         <source>Numbers with decimals are rounded to the nearest whole number before they are matched.</source>
         <translation>Getallen met decimalen worden afgerond naar het dichtstbijzijnde gehele getal voordat ze worden vergeleken.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="413"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="415"/>
         <source>Other Numbers</source>
         <translation>Overige Getallen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="437"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="439"/>
         <source>Any number not listed</source>
         <translation>Elk getal dat niet wordt vermeld</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="447"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="449"/>
         <source>Leave empty to show the number</source>
         <translation>Laat leeg om het getal weer te geven</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="468"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="469"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="472"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="473"/>
         <source>Discard changes.</source>
         <translation>Wijzigingen verwerpen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="480"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="482"/>
         <source>Apply</source>
         <translation>Toepassen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="484"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/ValueLabelsEditor.qml" line="486"/>
         <source>Save the labels to this dataset.</source>
         <translation>De labels voor deze dataset opslaan.</translation>
     </message>
@@ -31667,32 +31969,32 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
     <name>Waterfall</name>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="226"/>
-        <source>Show Colorbar</source>
-        <translation>Toon Kleurenbalk</translation>
+        <source>Show colorbar</source>
+        <translation>Kleurenbalk Weergeven</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="233"/>
-        <source>Show Axes &amp; Grid</source>
-        <translation>Toon Assen &amp; Raster</translation>
+        <source>Show axes &amp; grid</source>
+        <translation>Assen en Raster Weergeven</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="246"/>
-        <source>Show Crosshair</source>
-        <translation>Toon Kruisdraad</translation>
+        <source>Show crosshair</source>
+        <translation>Kruisdraad Weergeven</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="253"/>
-        <source>Show Frequency Markers</source>
+        <source>Show frequency markers</source>
         <translation>Frequentiemarkeringen Weergeven</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="271"/>
-        <source>Record Audio</source>
+        <source>Record audio</source>
         <translation>Audio Opnemen</translation>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Waterfall.qml" line="285"/>
-        <source>Open Recordings Folder</source>
+        <source>Open recordings folder</source>
         <translation>Opnamemap Openen</translation>
     </message>
     <message>
@@ -31727,157 +32029,157 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>Welcome</name>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="458"/>
         <source>Demo data</source>
         <translation>Demogegevens</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="458"/>
         <source>Not connected</source>
         <translation>Niet verbonden</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="474"/>
-        <source>Motor Speed (rpm)</source>
-        <translation>Motorsnelheid (rpm)</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="493"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="494"/>
         <source>Setpoint</source>
         <translation>Setpoint</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="505"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="506"/>
         <source>Measured</source>
         <translation>Gemeten</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="626"/>
-        <source>rpm</source>
-        <translation>rpm</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="475"/>
+        <source>Motor Speed (RPM)</source>
+        <translation>Motorsnelheid (RPM)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="628"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="627"/>
+        <source>RPM</source>
+        <translation>RPM</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="629"/>
         <source>Speed</source>
         <translation>Snelheid</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="633"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
         <source>A</source>
         <translation>A</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="635"/>
         <source>Phase Current</source>
         <translation>Fasestroom</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="686"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="687"/>
         <source>Checking your trial…</source>
         <translation>Proefperiode controleren…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="689"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="690"/>
         <source>Your trial has ended</source>
         <translation>Uw proefperiode is verlopen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="692"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="693"/>
         <source>Welcome to %1</source>
         <translation>Welkom bij %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="694"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
         <source>Last day of your trial</source>
         <translation>Laatste dag van uw proefperiode</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="696"/>
         <source>%1 days left in your trial</source>
         <translation>%1 dagen resterend in uw proefperiode</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="708"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="709"/>
         <source>One moment while %1 confirms this version's trial.</source>
         <translation>Moment geduld terwijl %1 de proefversie van deze versie bevestigt.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="711"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="712"/>
         <source>%1 still opens, but it no longer connects to a device.</source>
         <translation>%1 wordt nog geopend, maar maakt geen verbinding meer met een apparaat.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="714"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="715"/>
         <source>Every feature stays unlocked until the trial ends. A license keeps it that way.</source>
         <translation>Alle functies blijven ontgrendeld tot het einde van de proefperiode. Een licentie houdt het zo.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="717"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="718"/>
         <source>See what your device is sending, live. Try every feature free for %1 days.</source>
         <translation>Zie wat uw apparaat verzendt, live. Probeer elke functie %1 dagen gratis.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="731"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
         <source>Everything is unlocked</source>
         <translation>Alles is ontgrendeld</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="733"/>
         <source>Every driver, widget and export, with nothing held back.</source>
         <translation>Elk stuurprogramma, widget en export, zonder iets achter te houden.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="736"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
         <source>No account, no card</source>
         <translation>Geen account, geen kaart</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="738"/>
         <source>The trial starts on this computer with one click.</source>
         <translation>De proefperiode begint op deze computer met één klik.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="741"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
         <source>Open source at the core</source>
         <translation>Open source in de kern</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="743"/>
         <source>The GPLv3 edition is always free to build from source.</source>
         <translation>De GPLv3-editie is altijd gratis om uit broncode te bouwen.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="783"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="784"/>
         <source>Day %1 of %2</source>
         <translation>Dag %1 van %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="792"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="793"/>
         <source>Personal, non-commercial use</source>
         <translation>Persoonlijk, niet-commercieel gebruik</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="803"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="804"/>
         <source>When the trial ends</source>
         <translation>Wanneer de proefperiode eindigt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="813"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="814"/>
         <source>Play back recorded files</source>
         <translation>Opgenomen bestanden afspelen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="817"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="818"/>
         <source>Open and edit projects</source>
         <translation>Projecten openen en bewerken</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="822"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
         <source>Connect to a device</source>
         <translation>Verbinden met een apparaat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="824"/>
         <source>Needs a license, or the GPLv3 edition built from source.</source>
         <translation>Vereist een licentie of de GPLv3-editie gebouwd uit broncode.</translation>
     </message>
@@ -32270,42 +32572,42 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>WorkspaceDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="52"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="54"/>
         <source>Edit Workspace</source>
         <translation>Werkruimte Bewerken</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="53"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="55"/>
         <source>New Workspace</source>
         <translation>Nieuwe Werkruimte</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="177"/>
-        <source>Name:</source>
-        <translation>Naam:</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="186"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="190"/>
         <source>My Workspace</source>
         <translation>Mijn Werkruimte</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="201"/>
-        <source>Select widgets to include:</source>
-        <translation>Selecteer widgets om op te nemen:</translation>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="179"/>
+        <source>Name</source>
+        <translation>Naam</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="209"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="204"/>
+        <source>Select widgets to include</source>
+        <translation>Widgets Selecteren om op te nemen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="215"/>
         <source>Filter widgets…</source>
         <translation>Widgets filteren…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="319"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="329"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="326"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="340"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
@@ -32326,6 +32628,11 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="41"/>
         <source>Add a sub-folder inside this folder</source>
         <translation>Een submap toevoegen in deze map</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="42"/>
+        <source>This folder is empty. Use the buttons above to add a workspace or sub-folder.</source>
+        <translation>Deze map is leeg. Gebruik de knoppen hierboven om een werkruimte of submap toe te voegen.</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="36"/>
@@ -32367,11 +32674,6 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <source>Contents</source>
         <translation>Inhoud</translation>
     </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceFolderView.qml" line="42"/>
-        <source>This folder is empty. Use the toolbar to add a workspace or sub-folder.</source>
-        <translation>Deze map is leeg. Gebruik de werkbalk om een werkruimte of submap toe te voegen.</translation>
-    </message>
 </context>
 <context>
     <name>WorkspaceView</name>
@@ -32381,133 +32683,133 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Werkruimte</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="125"/>
-        <source>Add Widget</source>
-        <translation>Widget Toevoegen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="126"/>
         <source>Add widget to workspace</source>
         <translation>Widget toevoegen aan werkruimte</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="136"/>
         <source>Move Up</source>
         <translation>Omhoog Verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="140"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="137"/>
         <source>Move workspace up</source>
         <translation>Werkruimte omhoog verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="150"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="146"/>
         <source>Move Down</source>
         <translation>Omlaag Verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="152"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="147"/>
         <source>Move workspace down</source>
         <translation>Werkruimte omlaag verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="162"/>
-        <source>Change Icon</source>
-        <translation>Pictogram Wijzigen</translation>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="125"/>
+        <source>Add Widget…</source>
+        <translation>Widget Toevoegen…</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="164"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="156"/>
+        <source>Change Icon…</source>
+        <translation>Pictogram Wijzigen…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="157"/>
         <source>Change workspace icon</source>
         <translation>Werkruimtepictogram wijzigen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="179"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="171"/>
         <source>Rename</source>
         <translation>Hernoemen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="181"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="172"/>
         <source>Rename workspace</source>
         <translation>Werkruimte hernoemen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="190"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="180"/>
         <source>Delete</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="192"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="181"/>
         <source>Delete workspace</source>
         <translation>Werkruimte verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="214"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="222"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="203"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="211"/>
         <source>Group</source>
         <translation>Groep</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="215"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="223"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="204"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="212"/>
         <source>Widget</source>
         <translation>Widget</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="216"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="205"/>
         <source>Display Title</source>
         <translation>Titel Weergeven</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="217"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="206"/>
         <source>Freeze Title</source>
         <translation>Titel Bevriezen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="218"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="224"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="207"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="213"/>
         <source>Type</source>
         <translation>Type</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="268"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="384"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="257"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="373"/>
         <source>(unknown)</source>
         <translation>(onbekend)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="286"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="275"/>
         <source>(group widget)</source>
         <translation>(groepswidget)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="346"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="335"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="337"/>
         <source>Title Bar</source>
         <translation>Titelbalk</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="346"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="335"/>
         <source>Painted Title</source>
         <translation>Geschilderde Titel</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="347"/>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="348"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="336"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="337"/>
         <source>Hidden</source>
         <translation>Verborgen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="347"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="336"/>
         <source>Title Bar + Painted</source>
         <translation>Titelbalk + Geschilderde Titel</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="414"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="403"/>
         <source>Remove widget from workspace</source>
         <translation>Widget uit werkruimte verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="434"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspaceView.qml" line="423"/>
         <source>No widgets in this workspace.</source>
         <translation>Geen widgets in deze werkruimte.</translation>
     </message>
@@ -32520,102 +32822,102 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Werkruimten</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="125"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="124"/>
         <source>Add Folder</source>
         <translation>Map Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="125"/>
         <source>Add a top-level folder</source>
         <translation>Voeg een map op hoofdniveau toe</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="163"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="157"/>
         <source>Customize</source>
         <translation>Aanpassen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="165"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="158"/>
         <source>Edit workspaces manually</source>
         <translation>Werkruimten handmatig bewerken</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="136"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="133"/>
         <source>Add Workspace</source>
         <translation>Werkruimte Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="138"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="134"/>
         <source>Add workspace</source>
         <translation>Werkruimte toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="179"/>
-        <source>Cleanup</source>
-        <translation>Opschonen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="182"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="172"/>
         <source>Remove %1 widget reference(s) whose target group or dataset no longer exists</source>
         <translation>%1 widgetreferentie(s) verwijderen waarvan de doelgroep of dataset niet meer bestaat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="175"/>
         <source>No stale widget references in any workspace</source>
         <translation>Geen verouderde widgetreferenties in werkruimten</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="228"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="218"/>
         <source>Profiles</source>
         <translation>Profielen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="241"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="231"/>
         <source>A profile lists the folders an operator sees; a project with two or more asks which one to show when it opens.</source>
         <translation>Een profiel toont de mappen die een operator ziet; een project met twee of meer vraagt welke te tonen bij het openen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="147"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="142"/>
         <source>Add Profile</source>
         <translation>Profiel Toevoegen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="149"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="143"/>
         <source>Add a workspace profile</source>
         <translation>Voeg een werkruimteprofiel toe</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="288"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="170"/>
+        <source>Clean Up</source>
+        <translation>Opschonen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="277"/>
         <source>Rename</source>
         <translation>Hernoemen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="297"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="284"/>
         <source>Delete</source>
         <translation>Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="313"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="299"/>
         <source>Title</source>
         <translation>Titel</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="314"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="300"/>
         <source>Contents</source>
         <translation>Inhoud</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="409"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="395"/>
         <source>This project has no groups to show yet. Add a group with widgets to fill the workspaces.</source>
         <translation>Dit project heeft nog geen groepen om weer te geven. Voeg een groep met widgets toe om de werkruimten te vullen.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="407"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="393"/>
         <source>No workspaces. Add one with the toolbar above, or reset to the auto layout.</source>
         <translation>Geen werkruimten. Voeg er een toe met de werkbalk hierboven, of herstel naar de automatische indeling.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="415"/>
+        <location filename="../../qml/ProjectEditor/Views/WorkspacesView.qml" line="401"/>
         <source>Reset to Auto Layout</source>
         <translation>Herstel naar Automatische Indeling</translation>
     </message>

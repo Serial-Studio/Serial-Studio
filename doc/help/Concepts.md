@@ -4,7 +4,7 @@
 
 Your Arduino prints `Serial.println("21.5,48");` once a second. Serial Studio reads each line as a frame, the frame parser splits it into the values 21.5 and 48, and a dataset picks each value by position and shows it as a plot, a gauge, or whatever widget you choose.
 
-If your device prints numbers separated by commas (name:value pairs and one-line JSON also work), set Operation Mode to **Quick Plot (Auto-Detected Format)** in the Device Setup panel and you're done. With **Parse via Project File** you can change each step below; see [Operation Modes](Operation-Modes.md).
+If your device prints numbers separated by commas (name:value pairs and one-line JSON also work), set Operation Mode to **Quick Plot (Auto-Detected Format)** in the Setup panel and you're done. With **Parse via Project File** you can change each step below; see [Operation Modes](Operation-Modes.md).
 
 ## A worked example
 
@@ -40,11 +40,11 @@ flowchart LR
 
 ## The chain, step by step
 
-The **Operation Mode** selector in the Device Setup panel decides how much of this chain runs: **Console Only (No Parsing)** shows raw bytes, **Quick Plot (Auto-Detected Format)** plots lines of numbers, and **Parse via Project File** runs every row below. In Quick Plot the Frame, Decoder and Frame parser rows run with fixed settings; you edit them only in Project File mode.
+The **Operation Mode** selector in the Setup panel decides how much of this chain runs: **Console Only (No Parsing)** shows raw bytes, **Quick Plot (Auto-Detected Format)** plots lines of numbers, and **Parse via Project File** runs every row below. In Quick Plot the Frame, Decoder and Frame parser rows run with fixed settings; you edit them only in Project File mode.
 
 | Step | What it is | Where you set it |
 |------|------------|------------------|
-| **Device** | Where the bytes come from: a serial port, a network socket, Bluetooth LE, or a Pro connection such as Modbus or CAN Bus. The **Connection** selector picks the kind; [Devices](Devices.md) lists which are free. | Device Setup panel |
+| **Device** | Where the bytes come from: a serial port, a network socket, Bluetooth LE, or a Pro connection such as Modbus or CAN Bus. The **Connection** selector picks the kind; [Devices](Devices.md) lists which are free. | Setup panel |
 | **Frame** | One complete message from the device. Frame detection decides where a frame ends. The default, End Delimiter Only, cuts at the newline, which matches `println`. In Quick Plot a frame is one line. Other modes are covered in [Project Editor](Project-Editor.md). | Project Editor, device page |
 | **Decoder** | How the frame's bytes become text before parsing: Plain Text (UTF8), Hexadecimal, Base64, or Binary (Direct) for binary parsers. Plain Text (UTF8) is the default and what `println` sends. | Project Editor, device page |
 | **Frame parser** | Turns a frame into an ordered list of values. It is the Built-In parser (configured, no code), a JavaScript `parse(frame)` function, or a Lua one. See [Frame Parser Reference](Frame-Parser.md). | Project Editor, frame parser page |

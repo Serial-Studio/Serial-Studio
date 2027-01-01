@@ -106,7 +106,8 @@ Widgets.Pane {
 
         z: 2
         Layout.fillWidth: true
-        height: toolbarLayout.implicitHeight + 12
+        height: 48
+        Layout.topMargin: -1
         color: Cpp_ThemeManager.colors["groupbox_background"]
 
         Rectangle {
@@ -148,44 +149,36 @@ Widgets.Pane {
             anchors.verticalCenter: parent.verticalCenter
             width: Math.max(implicitWidth, toolbarFlick.width)
 
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
+            EditorButton {
+              flat: true
               text: qsTr("Add Variable")
-              Layout.alignment: Qt.AlignVCenter
               onClicked: Cpp_JSON_ProjectModel.promptAddRegister(root.tableName)
+              iconName: "add-register"
               ToolTip.text: qsTr("Add variable")
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "add-register", 24)
             }
 
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("Insert Constant")
-              Layout.alignment: Qt.AlignVCenter
+            EditorButton {
+              flat: true
+              text: qsTr("Insert Constant…")
               onClicked: constantsLibraryDialog.open(root.tableName)
+              iconName: "insert-constant"
               ToolTip.text: qsTr("Insert constant")
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "insert-constant", 24)
             }
 
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("Import")
-              Layout.alignment: Qt.AlignVCenter
+            EditorButton {
+              flat: true
+              text: qsTr("Import…")
               onClicked: Cpp_JSON_ProjectModel.importTableFromCsv(root.tableName)
+              iconName: "import-table"
               ToolTip.text: qsTr("Import variables from CSV")
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "import-table", 24)
             }
 
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("Export")
-              Layout.alignment: Qt.AlignVCenter
+            EditorButton {
+              flat: true
+              text: qsTr("Export…")
               onClicked: Cpp_JSON_ProjectModel.exportTableToCsv(root.tableName)
+              iconName: "export-table"
               ToolTip.text: qsTr("Export variables to CSV")
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "export-table", 24)
             }
 
             Item {
@@ -193,41 +186,36 @@ Widgets.Pane {
               Layout.minimumWidth: 16
             }
 
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
+            EditorButton {
+              flat: true
               text: qsTr("Rename")
-              Layout.alignment: Qt.AlignVCenter
               onClicked: Cpp_JSON_ProjectModel.promptRenameTable(root.tableName)
+              iconName: "rename-table"
               ToolTip.text: qsTr("Rename table")
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "rename-table", 24)
             }
 
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
+            EditorButton {
+              flat: true
               text: qsTr("Delete")
-              Layout.alignment: Qt.AlignVCenter
               onClicked: Cpp_JSON_ProjectModel.confirmDeleteTable(root.tableName)
+              iconName: "delete-table"
               ToolTip.text: qsTr("Delete table")
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "delete-table", 24)
             }
 
             Rectangle {
               implicitWidth: 1
               Layout.fillHeight: true
-              Layout.maximumHeight: 48
+              Layout.maximumHeight: 16
               Layout.alignment: Qt.AlignVCenter
               color: Cpp_ThemeManager.colors["groupbox_border"]
             }
 
-            Widgets.ToolbarButton {
-              iconSize: 24
+            EditorButton {
+              flat: true
               text: qsTr("Help")
-              toolbarButton: false
-              Layout.alignment: Qt.AlignVCenter
               onClicked: app.showHelpCenter("data-tables")
-              icon.source: Cpp_Misc_IconRegistry.icon("code", "help", 24)
+              iconName: "help"
+              iconCategory: "code"
               ToolTip.text: qsTr("Open help documentation for variables")
             }
           }
@@ -460,7 +448,7 @@ Widgets.Pane {
                 icon.width: 16
                 icon.height: 16
                 hoverEnabled: true
-                ToolTip.delay: 400
+                ToolTip.delay: 700
                 ToolTip.visible: hovered
                 icon.color: Cpp_ThemeManager.colors["text"]
                 Layout.preferredHeight: 26
@@ -497,7 +485,7 @@ Widgets.Pane {
                   color: "transparent"
                 }
 
-                ToolTip.delay: 400
+                ToolTip.delay: 700
                 ToolTip.visible: hovered
                 ToolTip.text: qsTr("Delete variable")
 

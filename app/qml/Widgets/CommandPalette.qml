@@ -464,7 +464,7 @@ FocusScope {
       }
 
       Rectangle {
-        radius: 4
+        radius: 5
         anchors.fill: parent
         anchors.rightMargin: 2
         opacity: _row.itemEnabled ? 1.0 : 0.4

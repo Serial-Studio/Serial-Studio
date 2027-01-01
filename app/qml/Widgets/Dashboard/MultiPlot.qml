@@ -407,7 +407,7 @@ Item {
       }
       glyph: "commands/x"
       checked: root.userShowXLabel
-      ToolTip.text: qsTr("Show X Axis Label")
+      ToolTip.text: qsTr("Show X axis label")
     }
 
     DashboardToolButton {
@@ -418,7 +418,7 @@ Item {
       }
       glyph: "commands/y"
       checked: root.userShowYLabel
-      ToolTip.text: qsTr("Show Y Axis Label")
+      ToolTip.text: qsTr("Show Y axis label")
     }
 
     Rectangle {
@@ -429,7 +429,7 @@ Item {
 
     DashboardToolButton {
       checked: plot.showCrosshairs
-      ToolTip.text: qsTr("Show Crosshair")
+      ToolTip.text: qsTr("Show crosshair")
       onClicked: plot.showCrosshairs = !plot.showCrosshairs
       glyph: "commands/crosshair"
     }
@@ -457,7 +457,7 @@ Item {
       glyph: "commands/sweep"
       visible: root.sweepAllowed
       checked: root.model.sweepEnabled
-      ToolTip.text: qsTr("Sweep / Trigger Mode")
+      ToolTip.text: qsTr("Sweep / trigger mode")
       onClicked: {
         root.model.sweepEnabled = !root.model.sweepEnabled
         root.resetSweepSettings()
@@ -468,7 +468,7 @@ Item {
       glyph: "commands/trigger"
       visible: root.sweepAllowed
       opacity: enabled ? 1 : 0.5
-      ToolTip.text: qsTr("Trigger Settings")
+      ToolTip.text: qsTr("Trigger settings")
       enabled: root.model.sweepEnabled && !root.laneMode
       onClicked: triggerDialog.openDialog(root.model, true)
     }
@@ -493,13 +493,13 @@ Item {
       }
       glyph: "commands/return"
       opacity: enabled ? 1 : 0.5
-      ToolTip.text: qsTr("Reset View")
+      ToolTip.text: qsTr("Reset view")
       enabled: plot.xAxis.zoom !== 1 || plot.yAxis.zoom !== 1
     }
 
     DashboardToolButton {
       glyph: "commands/settings"
-      ToolTip.text: qsTr("Axis Range Settings")
+      ToolTip.text: qsTr("Axis range settings")
       onClicked: axisRangeDialog.openDialog(plot, root.model)
     }
 
@@ -729,7 +729,7 @@ Item {
                   font: (Cpp_Misc_CommonFonts.widgetFontRevision,
                          Cpp_Misc_CommonFonts.widgetFont(0.8 * root.uiScale))
 
-                  ToolTip.delay: 600
+                  ToolTip.delay: 700
                   ToolTip.text: legendSwitch.text
                   ToolTip.visible: legendSwitch.hovered && legendSwitch.text.length > 0
                 }

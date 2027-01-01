@@ -86,9 +86,9 @@ Widgets.SmartDialog {
   title: qsTr("Axis Range Configuration")
 
   //
-  // Direct CSD size hints (bypasses Page implicit-size propagation)
+  // Fixed width; the height follows the layout
   //
-  preferredWidth: layout.implicitWidth
+  preferredWidth: 360
   preferredHeight: layout.implicitHeight
 
   //
@@ -191,187 +191,160 @@ Widgets.SmartDialog {
   //
   // Dialog controls
   //
-  dialogContent: ColumnLayout {
-    id: layout
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: layout.implicitHeight
 
-    spacing: 4
+    ColumnLayout {
+      id: layout
 
-    Label {
-      opacity: 0.7
-      Layout.fillWidth: true
-      wrapMode: Text.WordWrap
-      Layout.minimumWidth: 356
-      color: Cpp_ThemeManager.colors["text"]
-      font: Cpp_Misc_CommonFonts.customUiFont(0.9)
-      text: qsTr("Configure the visible range for the plot axes. Values update in real-time as you type.")
-    }
+      spacing: 12
+      anchors.fill: parent
 
-    Item {
-      implicitHeight: 4
-    }
-
-    Label {
-      text: qsTr("X Axis")
-      visible: !root.timeAxis
-      font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-      color: Cpp_ThemeManager.colors["pane_section_label"]
-      Component.onCompleted: font.capitalization = Font.AllUppercase
-    }
-
-    GroupBox {
-      Layout.fillWidth: true
-      visible: !root.timeAxis
-
-      background: Rectangle {
-        radius: 2
-        border.width: 1
-        border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-      }
-
-      GridLayout {
-        columns: 2
-        rowSpacing: 4
-        columnSpacing: 8
-        anchors.fill: parent
-
-        Label {
-          text: qsTr("Minimum:")
-          color: Cpp_ThemeManager.colors["text"]
-        }
-
-        Widgets.LineField {
-          id: xMinField
-
-          selectByMouse: true
-          Layout.fillWidth: true
-          Layout.minimumWidth: 140
-          validator: DoubleValidator {}
-          font: Cpp_Misc_CommonFonts.monoFont
-          placeholderText: qsTr("Enter min value")
-          onTextChanged: {
-            if (activeFocus && acceptableInput) {
-              Qt.callLater(root.applyChanges)
-            }
-          }
-        }
-
-        Label {
-          text: qsTr("Maximum:")
-          color: Cpp_ThemeManager.colors["text"]
-        }
-
-        Widgets.LineField {
-          id: xMaxField
-
-          selectByMouse: true
-          Layout.fillWidth: true
-          Layout.minimumWidth: 140
-          validator: DoubleValidator {}
-          font: Cpp_Misc_CommonFonts.monoFont
-          placeholderText: qsTr("Enter max value")
-          onTextChanged: {
-            if (activeFocus && acceptableInput) {
-              Qt.callLater(root.applyChanges)
-            }
-          }
-        }
-      }
-    }
-
-    Item {
-      implicitHeight: 4
-    }
-
-    Label {
-      text: qsTr("Y Axis")
-      font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-      color: Cpp_ThemeManager.colors["pane_section_label"]
-      Component.onCompleted: font.capitalization = Font.AllUppercase
-    }
-
-    GroupBox {
-      Layout.fillWidth: true
-
-      background: Rectangle {
-        radius: 2
-        border.width: 1
-        border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-      }
-
-      GridLayout {
-        columns: 2
-        rowSpacing: 4
-        columnSpacing: 8
-        anchors.fill: parent
-
-        Label {
-          text: qsTr("Minimum:")
-          color: Cpp_ThemeManager.colors["text"]
-        }
-
-        Widgets.LineField {
-          id: yMinField
-
-          selectByMouse: true
-          Layout.fillWidth: true
-          Layout.minimumWidth: 140
-          validator: DoubleValidator {}
-          font: Cpp_Misc_CommonFonts.monoFont
-          placeholderText: qsTr("Enter min value")
-          onTextChanged: {
-            if (activeFocus && acceptableInput) {
-              Qt.callLater(root.applyChanges)
-            }
-          }
-        }
-
-        Label {
-          text: qsTr("Maximum:")
-          color: Cpp_ThemeManager.colors["text"]
-        }
-
-        Widgets.LineField {
-          id: yMaxField
-
-          selectByMouse: true
-          Layout.fillWidth: true
-          Layout.minimumWidth: 140
-          validator: DoubleValidator {}
-          font: Cpp_Misc_CommonFonts.monoFont
-          placeholderText: qsTr("Enter max value")
-          onTextChanged: {
-            if (activeFocus && acceptableInput) {
-              Qt.callLater(root.applyChanges)
-            }
-          }
-        }
-      }
-    }
-
-    Item {
-      implicitHeight: 8
-    }
-
-    RowLayout {
-      spacing: 8
-      Layout.alignment: Qt.AlignRight
-
-      Widgets.IconButton {
-        text: qsTr("Reset")
-        onClicked: root.resetToAuto()
-        icon.source: "qrc:/icons/buttons/refresh.svg"
-      }
-
-      Item {
+      Label {
         Layout.fillWidth: true
+        wrapMode: Text.WordWrap
+        color: Cpp_ThemeManager.colors["placeholder_text"]
+        text: qsTr("Configure the visible range for the plot axes. Values update in real-time as you type.")
       }
 
-      Widgets.IconButton {
-        text: qsTr("Close")
-        onClicked: root.close()
-        icon.source: "qrc:/icons/buttons/close.svg"
+      GroupBox {
+        title: qsTr("X Axis")
+        Layout.fillWidth: true
+        visible: !root.timeAxis
+
+        GridLayout {
+          columns: 2
+          rowSpacing: 8
+          columnSpacing: 12
+          anchors.fill: parent
+
+          Label {
+            text: qsTr("Minimum")
+            color: Cpp_ThemeManager.colors["text"]
+          }
+
+          Widgets.LineField {
+            id: xMinField
+
+            objectName: "axisRangeDialog.xMin"
+
+            selectByMouse: true
+            Layout.fillWidth: true
+            validator: DoubleValidator {}
+            font: Cpp_Misc_CommonFonts.monoFont
+            placeholderText: qsTr("Enter min value")
+            onTextChanged: {
+              if (activeFocus && acceptableInput) {
+                Qt.callLater(root.applyChanges)
+              }
+            }
+          }
+
+          Label {
+            text: qsTr("Maximum")
+            color: Cpp_ThemeManager.colors["text"]
+          }
+
+          Widgets.LineField {
+            id: xMaxField
+
+            objectName: "axisRangeDialog.xMax"
+
+            selectByMouse: true
+            Layout.fillWidth: true
+            validator: DoubleValidator {}
+            font: Cpp_Misc_CommonFonts.monoFont
+            placeholderText: qsTr("Enter max value")
+            onTextChanged: {
+              if (activeFocus && acceptableInput) {
+                Qt.callLater(root.applyChanges)
+              }
+            }
+          }
+        }
+      }
+
+      GroupBox {
+        title: qsTr("Y Axis")
+        Layout.fillWidth: true
+
+        GridLayout {
+          columns: 2
+          rowSpacing: 8
+          columnSpacing: 12
+          anchors.fill: parent
+
+          Label {
+            text: qsTr("Minimum")
+            color: Cpp_ThemeManager.colors["text"]
+          }
+
+          Widgets.LineField {
+            id: yMinField
+
+            objectName: "axisRangeDialog.yMin"
+
+            selectByMouse: true
+            Layout.fillWidth: true
+            validator: DoubleValidator {}
+            font: Cpp_Misc_CommonFonts.monoFont
+            placeholderText: qsTr("Enter min value")
+            onTextChanged: {
+              if (activeFocus && acceptableInput) {
+                Qt.callLater(root.applyChanges)
+              }
+            }
+          }
+
+          Label {
+            text: qsTr("Maximum")
+            color: Cpp_ThemeManager.colors["text"]
+          }
+
+          Widgets.LineField {
+            id: yMaxField
+
+            objectName: "axisRangeDialog.yMax"
+
+            selectByMouse: true
+            Layout.fillWidth: true
+            validator: DoubleValidator {}
+            font: Cpp_Misc_CommonFonts.monoFont
+            placeholderText: qsTr("Enter max value")
+            onTextChanged: {
+              if (activeFocus && acceptableInput) {
+                Qt.callLater(root.applyChanges)
+              }
+            }
+          }
+        }
+      }
+
+      RowLayout {
+        spacing: 8
+        Layout.topMargin: 8
+        Layout.fillWidth: true
+
+        Widgets.IconButton {
+          objectName: "axisRangeDialog.reset"
+
+          text: qsTr("Reset")
+          onClicked: root.resetToAuto()
+          icon.source: "qrc:/icons/buttons/refresh.svg"
+        }
+
+        Item {
+          Layout.fillWidth: true
+        }
+
+        Widgets.IconButton {
+          objectName: "axisRangeDialog.close"
+
+          text: qsTr("Close")
+          onClicked: root.close()
+          icon.source: "qrc:/icons/buttons/close.svg"
+        }
       }
     }
   }

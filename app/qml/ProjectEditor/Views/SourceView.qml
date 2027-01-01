@@ -88,109 +88,40 @@ Widgets.Pane {
       // Search band: above the secondary toolbar, aligned with the tree search
       //
       EditorSearchBand {
-        tableDelegate: delegate
+        tableDelegate: view.tableDelegate
       }
 
       //
-      // Source actions panel (commercial builds only)
+      // Device editor: headline with the device's own commands (commercial builds), then its form
       //
-      Rectangle {
-        id: header
+      EditorFormPage {
+        id: view
 
-        z: 2
-        visible: Cpp_CommercialBuild
-        Layout.fillWidth: true
-        height: headerLayout.implicitHeight + 12
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-
-        RowLayout {
-          id: headerLayout
-
-          spacing: 4
-
-          anchors {
-            margins: 8
-            left: parent.left
-            right: parent.right
-            verticalCenter: parent.verticalCenter
-          }
-
-          Item {
-            Layout.fillWidth: true
-          }
-
-          //
-          // Duplicate source
-          //
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
+        formModel: Cpp_JSON_ProjectEditor.sourceModel
+        actions: [
+          EditorButton {
+            iconName: "duplicate"
             text: qsTr("Duplicate")
-            Layout.alignment: Qt.AlignVCenter
+            visible: Cpp_CommercialBuild
+            objectName: "sourceView.duplicate"
             ToolTip.text: qsTr("Create a copy of this device")
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "duplicate", 24)
             onClicked: Cpp_JSON_ProjectModel.duplicateSource(
                          Cpp_JSON_ProjectEditor.selectedSourceId)
-          }
-
-          //
-          // Delete source (disabled for source 0)
-          //
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
+          },
+          EditorButton {
+            iconName: "delete"
+            danger: true
             text: qsTr("Delete")
-            Layout.alignment: Qt.AlignVCenter
+            visible: Cpp_CommercialBuild
+            objectName: "sourceView.delete"
             enabled: Cpp_JSON_ProjectEditor.selectedSourceId > 0
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "delete", 24)
             ToolTip.text: Cpp_JSON_ProjectEditor.selectedSourceId > 0
                           ? qsTr("Remove this device")
                           : qsTr("The primary device cannot be removed")
             onClicked: Cpp_JSON_ProjectModel.deleteSource(
                          Cpp_JSON_ProjectEditor.selectedSourceId)
           }
-        }
-
-        //
-        // Bottom border
-        //
-        Rectangle {
-          height: 1
-          anchors.left: parent.left
-          anchors.right: parent.right
-          anchors.bottom: parent.bottom
-          color: Cpp_ThemeManager.colors["groupbox_border"]
-        }
-      }
-
-      //
-      // Source settings form
-      //
-      ScrollView {
-        id: view
-
-        contentWidth: width
-        Layout.fillWidth: true
-        Layout.fillHeight: true
-        contentHeight: delegate.implicitHeight
-        ScrollBar.vertical.policy: delegate.implicitHeight > view.height
-                                   ? ScrollBar.AlwaysOn
-                                   : ScrollBar.AsNeeded
-
-        TableDelegate {
-          id: delegate
-
-          searchable: true
-          width: parent.width
-          headerVisible: false
-          parameterWidth: Math.min(delegate.width * 0.3, 256)
-
-          Binding {
-            target: delegate
-            property: "modelPointer"
-            value: Cpp_JSON_ProjectEditor.sourceModel
-          }
-        }
+        ]
       }
     }
   }

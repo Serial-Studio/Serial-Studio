@@ -46,7 +46,7 @@ Item {
   }
 
   Rectangle {
-    radius: 2
+    radius: 8
     border.width: 1
     anchors.fill: parent
     color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -110,7 +110,7 @@ Item {
               Label {
                 text: Cpp_ExtensionManager.friendlyTypeName(modelData)
                 color: Cpp_ThemeManager.colors["pane_section_label"]
-                font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
+                font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
                 Component.onCompleted: font.capitalization = Font.AllUppercase
               }
 
@@ -135,7 +135,7 @@ Item {
                 var exts = Cpp_ExtensionManager.extensions
                 for (var i = 0; i < exts.length; ++i) {
                   if ((exts[i].type || "") === modelData) {
-                    var item = exts[i]
+                    var item = Object.assign({}, exts[i])
                     item._flatIndex = i
                     items.push(item)
                   }
@@ -149,11 +149,11 @@ Item {
                 width: 200
                 height: 186
         radius: 6
-        color: cardMouse.containsMouse ? Cpp_ThemeManager.colors["highlight"]
+        color: cardMouse.containsMouse ? Cpp_ThemeManager.colors["alternate_base"]
                                        : Cpp_ThemeManager.colors["base"]
         border.width: 1
-        border.color: cardMouse.containsMouse ? Cpp_ThemeManager.colors["accent"]
-                                              : Cpp_ThemeManager.colors["mid"]
+        border.color: cardMouse.containsMouse ? Cpp_ThemeManager.colors["placeholder_text"]
+                                              : Cpp_ThemeManager.colors["groupbox_border"]
 
         Behavior on color {
           ColorAnimation { duration: 150 }
@@ -247,7 +247,7 @@ Item {
               anchors.right: parent.right
 
               Rectangle {
-                radius: 3
+                radius: height / 2
                 color: Cpp_ThemeManager.colors["alarm_ok"]
                 width: runLabel.implicitWidth + 8
                 height: runLabel.implicitHeight + 4
@@ -268,7 +268,7 @@ Item {
                          && !(modelData.pluginRunning || false)
                 width: installedLabel.implicitWidth + 8
                 height: installedLabel.implicitHeight + 4
-                radius: 3
+                radius: height / 2
                 color: modelData.updateAvailable
                        ? Cpp_ThemeManager.colors["alarm"]
                        : Cpp_ThemeManager.colors["accent"]
@@ -288,7 +288,7 @@ Item {
                          && !(modelData.installed || false)
                 width: unavailLabel.implicitWidth + 8
                 height: unavailLabel.implicitHeight + 4
-                radius: 3
+                radius: height / 2
                 color: Cpp_ThemeManager.colors["placeholder_text"]
 
                 Label {
@@ -370,9 +370,7 @@ Item {
             elide: Text.ElideRight
             Layout.fillWidth: true
             font: Cpp_Misc_CommonFonts.boldUiFont
-            color: cardMouse.containsMouse
-                   ? Cpp_ThemeManager.colors["highlighted_text"]
-                   : Cpp_ThemeManager.colors["text"]
+            color: Cpp_ThemeManager.colors["text"]
           }
 
           //

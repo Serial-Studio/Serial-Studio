@@ -46,7 +46,7 @@ Menu {
   signal addMarkerRequested(real worldX)
 
   MenuItem {
-    text: qsTr("Add marker here...")
+    text: qsTr("Add Marker Here…")
     onTriggered: root.addMarkerRequested(root.pressWorldX)
   }
 
@@ -59,7 +59,7 @@ Menu {
   }
 
   MenuItem {
-    text: qsTr("Clear all markers")
+    text: qsTr("Clear All Markers")
     enabled: root.plot.xMarkers.length > 0
     onTriggered: root.plot.clearMarkers()
   }
@@ -68,13 +68,13 @@ Menu {
 
   MenuItem {
     enabled: !root.plot.logX
-    text: root.plot.timeAxis ? qsTr("Set time zero here") : qsTr("Set zero here")
+    text: root.plot.timeAxis ? qsTr("Set Time Zero Here") : qsTr("Set zero here")
     onTriggered: root.plot.setZeroAt(root.pressWorldX)
   }
 
   MenuItem {
     enabled: root.plot.xZeroSet
-    text: root.plot.timeAxis ? qsTr("Reset time zero") : qsTr("Reset zero")
+    text: root.plot.timeAxis ? qsTr("Reset Time Zero") : qsTr("Reset zero")
     onTriggered: root.plot.resetZero()
   }
 
@@ -82,7 +82,7 @@ Menu {
 
   MenuItem {
     checkable: true
-    text: qsTr("Hover marker")
+    text: qsTr("Hover Marker")
     checked: root.plot.hoverMarkerEnabled
     onTriggered: root.plot.setHoverMarker(checked)
   }

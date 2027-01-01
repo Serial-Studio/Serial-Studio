@@ -74,7 +74,7 @@ Widgets.SmartDialog {
   }
 
   component Card: Rectangle {
-    radius: 2
+    radius: 8
     border.width: 1
     Layout.fillWidth: true
     color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -83,6 +83,7 @@ Widgets.SmartDialog {
 
   component Hint: Label {
     Layout.fillWidth: true
+    Layout.preferredWidth: 1
     wrapMode: Text.WordWrap
     font: Cpp_Misc_CommonFonts.uiFont
     color: Cpp_ThemeManager.colors["placeholder_text"]
@@ -92,10 +93,10 @@ Widgets.SmartDialog {
     id: layout
 
     spacing: 12
-    implicitWidth: 520
 
     Label {
       Layout.fillWidth: true
+      Layout.preferredWidth: 520
       wrapMode: Text.WordWrap
       font: Cpp_Misc_CommonFonts.uiFont
       color: Cpp_ThemeManager.colors["text"]
@@ -269,12 +270,13 @@ Widgets.SmartDialog {
     //
     RowLayout {
       spacing: 8
-      Layout.topMargin: 4
+      Layout.topMargin: 8
       Layout.fillWidth: true
 
-      Widgets.PushButton {
+      Widgets.IconButton {
         enabled: root.comparing
         text: qsTr("Stop Comparing")
+        icon.source: "qrc:/icons/buttons/media-stop.svg"
         onClicked: root.model.stopComparing()
         objectName: "sessionExplorer.compare.stop"
       }
@@ -283,9 +285,9 @@ Widgets.SmartDialog {
         Layout.fillWidth: true
       }
 
-      Widgets.PushButton {
+      Widgets.IconButton {
         text: qsTr("Close")
-        Layout.minimumWidth: 112
+        icon.source: "qrc:/icons/buttons/close.svg"
         onClicked: root.close()
         objectName: "sessionExplorer.compare.close"
       }

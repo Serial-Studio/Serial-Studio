@@ -57,7 +57,7 @@ Row {
           root.windowRoot.externalWidgetRequested(modelData.windowId)
       }
 
-      ToolTip.delay: 600
+      ToolTip.delay: 700
       ToolTip.visible: hovered
       ToolTip.text: qsTr("Open %1 in a separate window").arg(modelData.title)
     }

@@ -127,7 +127,7 @@ These switches arm recording for the session. Each one writes to a separate file
 | **MDF4 Recording** **(Pro)** | An ASAM MDF4 measurement file. | [MDF4](MDF4.md) |
 | **Console Log** **(Pro)** | A transcript of the raw console stream. | [Console Log file location](#console-log-file-location) |
 
-The Start menu's Export submenu mirrors these switches. There the Console Log switch is called **Console Transcript**, but it is the same recorder.
+The Start menu's Export submenu mirrors these switches under the same names.
 
 ### Console Log file location
 
@@ -185,7 +185,7 @@ To open the Start menu, click the leftmost **Menu** button on the dashboard task
 | **Full Screen** | <img src="cmd:app.fullScreen" alt="Full Screen" width="16" height="16"> | Toggles the main window between full-screen and windowed. | Toggle. |
 | **Add External Window** | <img src="cmd:window.external" alt="Add External Window" width="16" height="16"> | Opens a second dashboard window (for a multi-monitor layout). | |
 | **Close Window** | <img src="cmd:window.close" alt="Close Window" width="16" height="16"> | Closes the external dashboard window the menu belongs to. | Only in an external window; the way to close one that fills its screen in a kiosk. |
-| **Export** | <img src="icon:commands/export" alt="export" width="16" height="16"> | Submenu of recording toggles: CSV File, MDF4 File **(Pro)**, Console Transcript **(Pro)**, and Historian **(Pro)**. | Mirrors the Setup panel's [export switches](#data-export). Console Transcript is the Setup panel's Console Log. |
+| **Export** | <img src="icon:commands/export" alt="export" width="16" height="16"> | Submenu of recording toggles: CSV Spreadsheet, MDF4 Recording **(Pro)**, Console Log **(Pro)**, and Historian Database **(Pro)**. | Mirrors the Setup panel's [export switches](#data-export). |
 | **Mark** **(Pro)** | <img src="cmd:session.mark" alt="Mark" width="16" height="16"> | Places a [mark](Historian.md#marks) at the current time in the Historian session being recorded. | Disabled until a session is recording. Shortcut: Ctrl+Shift+B. |
 | **Tools** | <img src="cmd:dashboard.startMenu" alt="Tools" width="16" height="16"> | Submenu of utilities. Toggles (show or hide the utility widget): Console, Notifications **(Pro)**, Clock, Stopwatch. Opens a window: Preferences, Historian **(Pro)**, File Transmission **(Pro)**, AI Assistant **(Pro)**. | The taskbar's pinned **Settings** shortcut opens the same Preferences dialog. |
 | **Help Center** | <img src="cmd:app.helpCenter" alt="Help Center" width="16" height="16"> | Opens this documentation. | |

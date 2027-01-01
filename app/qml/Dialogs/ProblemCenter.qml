@@ -36,10 +36,10 @@ Widgets.SmartWindow {
   //
   width: 720
   height: 480
-  minimumWidth: 640
   minimumHeight: 420
   category: "ProblemCenter"
   title: qsTr("Problem Center")
+  minimumWidth: Math.max(640, header.implicitWidth + 32)
 
   //
   // Titlebar height reported by the native window integration
@@ -176,13 +176,15 @@ Widgets.SmartWindow {
     anchors.topMargin: 8 + root.titlebarHeight
 
     ColumnLayout {
-      spacing: 8
+      spacing: 12
       anchors.fill: parent
 
       //
       // Header: severity counts, filter and manual re-run
       //
       RowLayout {
+        id: header
+
         spacing: 8
         Layout.fillWidth: true
 
@@ -199,8 +201,10 @@ Widgets.SmartWindow {
           Layout.fillWidth: true
         }
 
-        ComboBox {
+        Widgets.Combo {
           id: filterBox
+
+          objectName: "problemCenter.filter"
 
           currentIndex: 0
           font: Cpp_Misc_CommonFonts.uiFont
@@ -209,7 +213,6 @@ Widgets.SmartWindow {
                   root.labelForSeverity(2),
                   root.labelForSeverity(1),
                   root.labelForSeverity(0)]
-          onActivated: Cpp_UI_Alarms.playEvent("toggle")
           onCurrentIndexChanged: {
             if (count <= 0)
               return
@@ -219,6 +222,8 @@ Widgets.SmartWindow {
         }
 
         Widgets.IconButton {
+          objectName: "problemCenter.runDiagnostics"
+
           iconSize: 16
           horizontalPadding: 8
           opacity: enabled ? 1 : 0.5
@@ -226,12 +231,13 @@ Widgets.SmartWindow {
           enabled: !Cpp_Misc_ConnectionDiagnostics.running
           onClicked: Cpp_Misc_ConnectionDiagnostics.runAll()
           text: Cpp_Misc_ConnectionDiagnostics.running ?
-                  qsTr("Running Diagnostics") + "..." :
+                  qsTr("Running Diagnostics…") :
                   qsTr("Run Diagnostics")
         }
 
         Widgets.IconButton {
-          iconSize: 16
+          objectName: "problemCenter.refresh"
+
           horizontalPadding: 8
           text: qsTr("Refresh")
           onClicked: Cpp_Misc_ProblemCenter.runNow()
@@ -239,7 +245,8 @@ Widgets.SmartWindow {
         }
 
         Widgets.IconButton {
-          iconSize: 16
+          objectName: "problemCenter.clear"
+
           text: qsTr("Clear")
           horizontalPadding: 8
           opacity: enabled ? 1 : 0.5
@@ -253,8 +260,7 @@ Widgets.SmartWindow {
       // Findings list
       //
       Rectangle {
-        clip: true
-        radius: 2
+        radius: 8
         border.width: 1
         Layout.fillWidth: true
         Layout.fillHeight: true
@@ -266,7 +272,7 @@ Widgets.SmartWindow {
 
           clip: true
           spacing: 0
-          anchors.margins: 2
+          anchors.margins: 5
           anchors.fill: parent
           model: Cpp_Misc_ProblemCenter
           boundsBehavior: Flickable.StopAtBounds
@@ -289,6 +295,7 @@ Widgets.SmartWindow {
             readonly property bool filtered: root.severityFilter >= 0
                                              && root.severityFilter !== findingRow.severity
 
+            radius: 5
             width: listView.width
             visible: !findingRow.filtered
             height: findingRow.filtered ? 0 : rowContent.implicitHeight + 16
@@ -334,7 +341,7 @@ Widgets.SmartWindow {
                     color: Cpp_ThemeManager.colors["placeholder_text"]
                     font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
                     background: Rectangle {
-                      radius: 3
+                      radius: 5
                       border.width: 1
                       color: "transparent"
                       border.color: Cpp_ThemeManager.colors["groupbox_border"]
@@ -362,7 +369,6 @@ Widgets.SmartWindow {
               }
 
               Widgets.IconButton {
-                iconSize: 16
                 text: qsTr("Go To")
                 horizontalPadding: 8
                 Layout.alignment: Qt.AlignVCenter
@@ -421,6 +427,7 @@ Widgets.SmartWindow {
       //
       RowLayout {
         spacing: 8
+        Layout.topMargin: 8
         Layout.fillWidth: true
 
         Label {
@@ -435,7 +442,8 @@ Widgets.SmartWindow {
         }
 
         Widgets.IconButton {
-          iconSize: 16
+          objectName: "problemCenter.close"
+
           text: qsTr("Close")
           horizontalPadding: 8
           onClicked: root.close()

@@ -144,9 +144,9 @@ Item {
     Widgets.IconButton {
       objectName: "settings.sounds.row." + slotRow.slotName + ".browse"
 
-      iconSize: 16
       ToolTip.delay: 700
       ToolTip.visible: hovered
+      Layout.preferredWidth: 28
       icon.source: "qrc:/icons/buttons/open.svg"
       ToolTip.text: qsTr("Browse for a WAV file")
       onClicked: {
@@ -158,9 +158,9 @@ Item {
     Widgets.IconButton {
       objectName: "settings.sounds.row." + slotRow.slotName + ".play"
 
-      iconSize: 16
       ToolTip.delay: 700
       ToolTip.visible: hovered
+      Layout.preferredWidth: 28
       ToolTip.text: qsTr("Play this sound")
       icon.source: "qrc:/icons/buttons/play.svg"
       onClicked: Cpp_UI_Alarms.playSlot(slotRow.slotName)
@@ -169,43 +169,19 @@ Item {
     Widgets.IconButton {
       objectName: "settings.sounds.row." + slotRow.slotName + ".clear"
 
-      iconSize: 16
       ToolTip.delay: 700
       ToolTip.visible: hovered
+      Layout.preferredWidth: 28
       ToolTip.text: qsTr("Use the bundled sound")
       icon.source: "qrc:/icons/buttons/clear.svg"
       onClicked: _error.text = Cpp_UI_Alarms.setSlotFile(slotRow.slotName, "")
     }
   }
 
-  component SectionLabel: Label {
-    Layout.columnSpan: 2
-    Layout.topMargin: 6
-    font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
-    color: Cpp_ThemeManager.colors["pane_section_label"]
-    Component.onCompleted: font.capitalization = Font.AllUppercase
-  }
-
-  component SectionRule: Rectangle {
-    implicitHeight: 1
-    Layout.columnSpan: 2
-    Layout.fillWidth: true
-    color: Cpp_ThemeManager.colors["groupbox_border"]
-  }
-
-  Rectangle {
-    radius: 2
-    border.width: 1
-    anchors.fill: parent
-    color: Cpp_ThemeManager.colors["groupbox_background"]
-    border.color: Cpp_ThemeManager.colors["groupbox_border"]
-  }
-
   Flickable {
     id: _scroll
 
     clip: true
-    anchors.margins: 8
     contentWidth: width
     anchors.fill: parent
     boundsBehavior: Flickable.StopAtBounds
@@ -218,204 +194,223 @@ Item {
     ColumnLayout {
       id: soundsLayout
 
-      spacing: 4
+      spacing: 12
       width: _scroll.width - (_scroll.ScrollBar.vertical.visible ? 14 : 0)
 
-      GridLayout {
-        columns: 2
-        rowSpacing: 4
-        columnSpacing: 8
+      //
+      // Output: the master switch, then volume and device, which only matter while it is on
+      //
+      GroupBox {
+        title: qsTr("Output")
         Layout.fillWidth: true
 
-        Item {
-          implicitHeight: 2
-          Layout.columnSpan: 2
-        }
+        GridLayout {
+          columns: 2
+          rowSpacing: 4
+          columnSpacing: 8
+          anchors.fill: parent
 
-        SectionLabel { text: qsTr("Output") }
-        SectionRule {}
+          Label {
+            text: qsTr("Enable Sounds")
+            color: Cpp_ThemeManager.colors["text"]
+          } Item {
+            Layout.fillWidth: true
+            implicitHeight: enableToggle.implicitHeight
 
-        Label {
-          text: qsTr("Enable Sounds")
-          color: Cpp_ThemeManager.colors["text"]
-        } Item {
-          Layout.fillWidth: true
-          implicitHeight: enableToggle.implicitHeight
+            Widgets.Toggle {
+              id: enableToggle
 
-          Widgets.Toggle {
-            id: enableToggle
+              objectName: "settings.sounds.enabled"
 
-            objectName: "settings.sounds.enabled"
+              anchors.rightMargin: -8
+              anchors.right: parent.right
+              checked: Cpp_UI_Alarms.enabled
+              anchors.verticalCenter: parent.verticalCenter
+              onCheckedChanged: if (checked !== Cpp_UI_Alarms.enabled) Cpp_UI_Alarms.enabled = checked
+            }
+          }
 
-            anchors.rightMargin: -8
-            anchors.right: parent.right
-            checked: Cpp_UI_Alarms.enabled
-            anchors.verticalCenter: parent.verticalCenter
-            onCheckedChanged: if (checked !== Cpp_UI_Alarms.enabled) Cpp_UI_Alarms.enabled = checked
+          Label {
+            text: qsTr("Volume")
+            opacity: enabled ? 1 : 0.5
+            enabled: Cpp_UI_Alarms.enabled
+            color: Cpp_ThemeManager.colors["text"]
+          } Widgets.SpinBox {
+            objectName: "settings.sounds.volume"
+
+            from: 0
+            to: 100
+            stepSize: 5
+            editable: true
+            Layout.fillWidth: true
+            opacity: enabled ? 1 : 0.5
+            value: Cpp_UI_Alarms.volume
+            enabled: Cpp_UI_Alarms.enabled
+            onValueModified: Cpp_UI_Alarms.volume = value
+          }
+
+          Label {
+            text: qsTr("Output Device")
+            opacity: enabled ? 1 : 0.5
+            enabled: Cpp_UI_Alarms.enabled
+            color: Cpp_ThemeManager.colors["text"]
+          } Widgets.Combo {
+            objectName: "settings.sounds.outputDevice"
+
+            Layout.fillWidth: true
+            opacity: enabled ? 1 : 0.5
+            enabled: Cpp_UI_Alarms.enabled
+            model: Cpp_UI_Alarms.outputDevices
+            currentIndex: Cpp_UI_Alarms.outputDeviceIndex
+            onActivated: Cpp_UI_Alarms.setOutputDeviceIndex(currentIndex)
+          }
+
+          Label {
+            visible: Cpp_UI_Alarms.deviceLost
+            Layout.columnSpan: 2
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+            color: Cpp_ThemeManager.colors["alarm"]
+            font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
+            text: qsTr("The selected device is not available; sounds play on the system default.")
           }
         }
       }
 
       //
-      // Everything below only matters while sounds are enabled
+      // Alarms: the annunciator sequence, its four sounds and the repeat intervals
       //
-      GridLayout {
-        id: bodyGrid
-
-        columns: 2
-        rowSpacing: 4
-        columnSpacing: 8
+      GroupBox {
+        title: qsTr("Alarms")
         Layout.fillWidth: true
         opacity: enabled ? 1 : 0.5
         enabled: Cpp_UI_Alarms.enabled
 
-        Label {
-          text: qsTr("Volume")
-          color: Cpp_ThemeManager.colors["text"]
-        } Widgets.SpinBox {
-          objectName: "settings.sounds.volume"
+        GridLayout {
+          columns: 2
+          rowSpacing: 4
+          columnSpacing: 8
+          anchors.fill: parent
 
-          from: 0
-          to: 100
-          stepSize: 5
-          editable: true
-          Layout.fillWidth: true
-          value: Cpp_UI_Alarms.volume
-          onValueModified: Cpp_UI_Alarms.volume = value
-        }
+          Label {
+            text: qsTr("Sequence (ISA-18.1)")
+            color: Cpp_ThemeManager.colors["text"]
+          } Widgets.Combo {
+            objectName: "settings.sounds.sequence"
 
-        Label {
-          text: qsTr("Output Device")
-          color: Cpp_ThemeManager.colors["text"]
-        } Widgets.Combo {
-          objectName: "settings.sounds.outputDevice"
-
-          Layout.fillWidth: true
-          model: Cpp_UI_Alarms.outputDevices
-          currentIndex: Cpp_UI_Alarms.outputDeviceIndex
-          onActivated: Cpp_UI_Alarms.setOutputDeviceIndex(currentIndex)
-        }
-
-        Label {
-          visible: Cpp_UI_Alarms.deviceLost
-          Layout.columnSpan: 2
-          Layout.fillWidth: true
-          wrapMode: Text.WordWrap
-          color: Cpp_ThemeManager.colors["alarm"]
-          font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
-          text: qsTr("The selected device is not available; sounds play on the system default.")
-        }
-
-        SectionLabel { text: qsTr("Alarms") }
-        SectionRule {}
-
-        Label {
-          text: qsTr("Sequence (ISA-18.1)")
-          color: Cpp_ThemeManager.colors["text"]
-        } Widgets.Combo {
-          objectName: "settings.sounds.sequence"
-
-          Layout.fillWidth: true
-          model: [qsTr("A-4 - Automatic reset, no lock-in"),
-                  qsTr("A - Automatic reset, lock-in until acknowledged"),
-                  qsTr("M-4 - Manual reset, no lock-in"),
-                  qsTr("M - Manual reset, lock-in until acknowledged"),
-                  qsTr("R-4 - Ringback, no lock-in"),
-                  qsTr("R - Ringback, lock-in until acknowledged")]
-          currentIndex: Math.max(0, root.sequenceCodes.indexOf(Cpp_UI_Alarms.sequence))
-          onActivated: Cpp_UI_Alarms.sequence = root.sequenceCodes[currentIndex]
-        }
-
-        Repeater {
-          model: root.alarmSlots
-          delegate: SlotRow {
-            required property string modelData
-            slotName: modelData
-          }
-        }
-
-        Label {
-          text: qsTr("Warning Repeat (ms)")
-          color: Cpp_ThemeManager.colors["text"]
-        } Widgets.SpinBox {
-          objectName: "settings.sounds.warningIntervalMs"
-
-          to: 15000
-          from: 2500
-          stepSize: 500
-          editable: true
-          Layout.fillWidth: true
-          value: Cpp_UI_Alarms.warningIntervalMs
-          onValueModified: Cpp_UI_Alarms.setIntervalMs("warning", value)
-        }
-
-        Label {
-          text: qsTr("Caution Repeat (ms)")
-          color: Cpp_ThemeManager.colors["text"]
-        } Widgets.SpinBox {
-          objectName: "settings.sounds.cautionIntervalMs"
-
-          to: 30000
-          from: 2500
-          stepSize: 500
-          editable: true
-          Layout.fillWidth: true
-          value: Cpp_UI_Alarms.cautionIntervalMs
-          onValueModified: Cpp_UI_Alarms.setIntervalMs("caution", value)
-        }
-
-        SectionLabel { text: qsTr("Events") }
-        SectionRule {}
-
-        Repeater {
-          model: root.eventSlots
-          delegate: SlotRow {
-            required property string modelData
-            switchable: true
-            slotName: modelData
-          }
-        }
-
-        Label {
-          id: _error
-
-          visible: text.length > 0
-          Layout.columnSpan: 2
-          Layout.fillWidth: true
-          wrapMode: Text.WordWrap
-          color: Cpp_ThemeManager.colors["alarm"]
-          font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
-        }
-
-        RowLayout {
-          spacing: 4
-          Layout.topMargin: 4
-          Layout.columnSpan: 2
-
-          Widgets.IconButton {
-            objectName: "settings.sounds.test"
-
-            iconSize: 16
-            text: qsTr("Test")
-            enabled: !Cpp_UI_Alarms.testing
-            icon.source: "qrc:/icons/buttons/test.svg"
-            onClicked: Cpp_UI_Alarms.test()
+            Layout.fillWidth: true
+            model: [qsTr("A-4 - Automatic reset, no lock-in"),
+                    qsTr("A - Automatic reset, lock-in until acknowledged"),
+                    qsTr("M-4 - Manual reset, no lock-in"),
+                    qsTr("M - Manual reset, lock-in until acknowledged"),
+                    qsTr("R-4 - Ringback, no lock-in"),
+                    qsTr("R - Ringback, lock-in until acknowledged")]
+            currentIndex: Math.max(0, root.sequenceCodes.indexOf(Cpp_UI_Alarms.sequence))
+            onActivated: Cpp_UI_Alarms.sequence = root.sequenceCodes[currentIndex]
           }
 
-          Widgets.IconButton {
-            objectName: "settings.sounds.reset"
-
-            iconSize: 16
-            text: qsTr("Reset to Bundled Sounds")
-            icon.source: "qrc:/icons/buttons/refresh.svg"
-            onClicked: {
-              Cpp_UI_Alarms.resetToDefaults()
-              _error.text = ""
+          Repeater {
+            model: root.alarmSlots
+            delegate: SlotRow {
+              required property string modelData
+              slotName: modelData
             }
           }
 
-          Item { Layout.fillWidth: true }
+          Label {
+            text: qsTr("Warning Repeat (ms)")
+            color: Cpp_ThemeManager.colors["text"]
+          } Widgets.SpinBox {
+            objectName: "settings.sounds.warningIntervalMs"
+
+            to: 15000
+            from: 2500
+            stepSize: 500
+            editable: true
+            Layout.fillWidth: true
+            value: Cpp_UI_Alarms.warningIntervalMs
+            onValueModified: Cpp_UI_Alarms.setIntervalMs("warning", value)
+          }
+
+          Label {
+            text: qsTr("Caution Repeat (ms)")
+            color: Cpp_ThemeManager.colors["text"]
+          } Widgets.SpinBox {
+            objectName: "settings.sounds.cautionIntervalMs"
+
+            to: 30000
+            from: 2500
+            stepSize: 500
+            editable: true
+            Layout.fillWidth: true
+            value: Cpp_UI_Alarms.cautionIntervalMs
+            onValueModified: Cpp_UI_Alarms.setIntervalMs("caution", value)
+          }
         }
+      }
+
+      //
+      // Events: one optional sound per application event
+      //
+      GroupBox {
+        title: qsTr("Events")
+        Layout.fillWidth: true
+        opacity: enabled ? 1 : 0.5
+        enabled: Cpp_UI_Alarms.enabled
+
+        GridLayout {
+          columns: 2
+          rowSpacing: 4
+          columnSpacing: 8
+          anchors.fill: parent
+
+          Repeater {
+            model: root.eventSlots
+            delegate: SlotRow {
+              required property string modelData
+              switchable: true
+              slotName: modelData
+            }
+          }
+        }
+      }
+
+      Label {
+        id: _error
+
+        visible: text.length > 0
+        Layout.fillWidth: true
+        wrapMode: Text.WordWrap
+        color: Cpp_ThemeManager.colors["alarm"]
+        font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
+      }
+
+      RowLayout {
+        spacing: 4
+        opacity: enabled ? 1 : 0.5
+        enabled: Cpp_UI_Alarms.enabled
+
+        Widgets.IconButton {
+          objectName: "settings.sounds.test"
+
+          text: qsTr("Test")
+          enabled: !Cpp_UI_Alarms.testing
+          icon.source: "qrc:/icons/buttons/test.svg"
+          onClicked: Cpp_UI_Alarms.test()
+        }
+
+        Widgets.IconButton {
+          objectName: "settings.sounds.reset"
+
+          text: qsTr("Reset to Bundled Sounds")
+          icon.source: "qrc:/icons/buttons/refresh.svg"
+          onClicked: {
+            Cpp_UI_Alarms.resetToDefaults()
+            _error.text = ""
+          }
+        }
+
+        Item { Layout.fillWidth: true }
       }
     }
   }

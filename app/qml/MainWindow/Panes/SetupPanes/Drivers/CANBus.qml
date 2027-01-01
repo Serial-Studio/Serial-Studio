@@ -94,7 +94,7 @@ Item {
       // CAN Driver selector
       //
       Label {
-        text: qsTr("CAN Driver") + ":"
+        text: qsTr("CAN Driver")
       } Widgets.Combo {
         id: _pluginCombo
 
@@ -139,7 +139,7 @@ Item {
       // CAN Interface selector
       //
       Label {
-        text: qsTr("Interface") + ":"
+        text: qsTr("Interface")
         visible: Cpp_IO_CANBus.interfaceList.length > 0
       } Widgets.Combo {
         id: _interfaceCombo
@@ -170,7 +170,7 @@ Item {
       // Bitrate selector
       //
       Label {
-        text: qsTr("Bitrate") + ":"
+        text: qsTr("Bitrate")
         visible: Cpp_IO_CANBus.interfaceList.length > 0
       } ComboBox {
         id: _bitrateCombo
@@ -220,7 +220,7 @@ Item {
       // CAN FD checkbox
       //
       Label {
-        text: qsTr("Flexible Data-Rate") + ":"
+        text: qsTr("Flexible Data-Rate")
         visible: Cpp_IO_CANBus.interfaceList.length > 0
         opacity: Cpp_IO_CANBus.interfaceSupportsFD ? 1 : 0.5
       } CheckBox {
@@ -237,7 +237,7 @@ Item {
             Cpp_IO_CANBus.canFD = checked
         }
 
-        ToolTip.delay: 500
+        ToolTip.delay: 700
         ToolTip.visible: hovered && !Cpp_IO_CANBus.interfaceSupportsFD
         ToolTip.text: qsTr("The selected adapter does not support CAN FD")
       }
@@ -246,7 +246,7 @@ Item {
       // Data bitrate selector (FD data phase)
       //
       Label {
-        text: qsTr("Data Bitrate") + ":"
+        text: qsTr("Data Bitrate")
         visible: _dataBitrateCombo.visible
       } ComboBox {
         id: _dataBitrateCombo
@@ -297,7 +297,7 @@ Item {
       // Loopback checkbox
       //
       Label {
-        text: qsTr("Loopback") + ":"
+        text: qsTr("Loopback")
         visible: Cpp_IO_CANBus.interfaceList.length > 0
       } CheckBox {
         objectName: "setup.canbus.loopback"
@@ -317,7 +317,7 @@ Item {
       // Listen-Only checkbox
       //
       Label {
-        text: qsTr("Listen-Only") + ":"
+        text: qsTr("Listen-Only")
         visible: Cpp_IO_CANBus.interfaceList.length > 0
       } CheckBox {
         objectName: "setup.canbus.listenOnly"
@@ -337,7 +337,7 @@ Item {
       // Multi-frame reassembly checkbox
       //
       Label {
-        text: qsTr("Multi-Frame Reassembly") + ":"
+        text: qsTr("Multi-Frame Reassembly")
         visible: Cpp_IO_CANBus.interfaceList.length > 0
       } CheckBox {
         objectName: "setup.canbus.tpReassembly"
@@ -352,7 +352,7 @@ Item {
             Cpp_IO_CANBus.tpReassembly = checked
         }
 
-        ToolTip.delay: 500
+        ToolTip.delay: 700
         ToolTip.visible: hovered
         ToolTip.text: qsTr("Reassemble J1939 transport-protocol and ISO-TP multi-frame messages")
       }
@@ -361,7 +361,7 @@ Item {
       // Import DBC button
       //
       Label {
-        text: qsTr("DBC Database") + ":"
+        text: qsTr("DBC Database")
         visible: Cpp_IO_CANBus.interfaceList.length > 0
       } Widgets.PushButton {
         objectName: "setup.canbus.importDbc"

@@ -302,7 +302,7 @@ void MDF4::Player::openFile(const QString& filePath)
   if (!Replay::ensureLinkReleased(
         m_bus,
         tr("Disconnect from device?"),
-        tr("You must disconnect from the current device before opening a MDF4 file."),
+        tr("You must disconnect from the current device before opening an MDF4 file."),
         Core::Prompt::Question,
         QString()))
     return;

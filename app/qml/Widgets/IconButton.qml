@@ -21,11 +21,14 @@ PushButton {
   icon.color: root.color
   opacity: enabled ? 1 : 0.5
 
-  ToolTip.delay: 500
+  Accessible.name: text.length > 0 ? text : ToolTip.text
+
+  ToolTip.delay: 700
   ToolTip.visible: root.hovered && root.ToolTip.text !== ""
 
   property int iconSize: 18
-  property string color: palette.buttonText
+  property string color: highlighted ? Cpp_ThemeManager.colors["highlighted_text"]
+                                     : palette.buttonText
   property bool mirrorIconInRtl: icon.source.toString() !== "qrc:/icons/buttons/apply.svg"
 
   readonly property bool hasText: text.length > 0

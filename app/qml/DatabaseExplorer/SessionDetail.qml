@@ -199,6 +199,47 @@ Widgets.Pane {
   }
 
   //
+  // Caption above one section of the detail column
+  //
+  component SectionLabel: Label {
+    Layout.topMargin: 4
+    Layout.fillWidth: true
+    color: Cpp_ThemeManager.colors["pane_section_label"]
+    font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
+    Component.onCompleted: font.capitalization = Font.AllUppercase
+  }
+
+  //
+  // One figure of the recording: a dim caption over its value
+  //
+  component Stat: ColumnLayout {
+    id: _stat
+
+    property string label: ""
+    property string value: ""
+
+    spacing: 2
+    Layout.fillWidth: true
+    Layout.preferredWidth: 150
+
+    Label {
+      text: _stat.label
+      Layout.fillWidth: true
+      elide: Text.ElideRight
+      color: Cpp_ThemeManager.colors["placeholder_text"]
+      font: Cpp_Misc_CommonFonts.customUiFont(0.88, false)
+    }
+
+    Label {
+      text: _stat.value
+      Layout.fillWidth: true
+      elide: Text.ElideRight
+      font: Cpp_Misc_CommonFonts.boldUiFont
+      color: Cpp_ThemeManager.colors["text"]
+    }
+  }
+
+  //
   // Refresh when selected session changes
   //
   Connections {
@@ -290,8 +331,9 @@ Widgets.Pane {
       id: commandBand
 
       z: 2
+      Layout.topMargin: -1
       Layout.fillWidth: true
-      Layout.preferredHeight: 80
+      Layout.preferredHeight: 48
       visible: root.sessionId >= 0
       color: Cpp_ThemeManager.colors["groupbox_background"]
 
@@ -317,6 +359,7 @@ Widgets.Pane {
       }
 
       Widgets.CommandToolbar {
+        compact: true
         model: _detailModel
         secondaryToolbar: true
         surface: "database-detail-toolbar"
@@ -337,7 +380,7 @@ Widgets.Pane {
       Layout.fillHeight: true
       visible: root.sessionId >= 0
       boundsBehavior: Flickable.StopAtBounds
-      contentHeight: detailColumn.implicitHeight + 32
+      contentHeight: detailColumn.implicitHeight + 40
 
       ScrollBar.vertical: ScrollBar {
         policy: ScrollBar.AsNeeded
@@ -350,115 +393,125 @@ Widgets.Pane {
         width: parent.width
 
         anchors {
-          margins: 16
+          margins: 20
           top: parent.top
           left: parent.left
           right: parent.right
         }
 
         //
-        // Metadata grid
+        // Headline: when the session was recorded, and for which project
         //
-        GridLayout {
-          columns: 2
-          rowSpacing: 6
-          columnSpacing: 16
+        ColumnLayout {
+          spacing: 2
           Layout.fillWidth: true
 
           Label {
-            opacity: 0.6
-            text: qsTr("Project:")
-            color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.boldUiFont
-          }
-          Label {
             Layout.fillWidth: true
-            color: Cpp_ThemeManager.colors["text"]
             elide: Text.ElideRight
-            text: root.metadata.project_title || "--.--"
-          }
-
-          Label {
-            opacity: 0.6
-            text: qsTr("Started:")
             color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.boldUiFont
-          }
-          Label {
-            Layout.fillWidth: true
-            color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.monoFont
             text: root.metadata.started_at || "--.--"
+            font: Cpp_Misc_CommonFonts.customUiFont(1.5, true)
           }
 
-          Label {
-            opacity: 0.6
-            text: qsTr("Ended:")
-            color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.boldUiFont
-          }
           Label {
             Layout.fillWidth: true
-            text: root.metadata.ended_at || qsTr("(in progress)")
-            color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.monoFont
+            elide: Text.ElideRight
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+            text: qsTr("%1  \u00b7  Session %2").arg(root.metadata.project_title || "--.--")
+                                                .arg(root.sessionId)
           }
+        }
 
-          Label {
-            opacity: 0.6
-            text: qsTr("Size:")
-            color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.boldUiFont
-          }
-          Label {
-            Layout.fillWidth: true
-            text: root.formatSize(root.metadata.size_bytes)
-            color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.monoFont
-          }
+        //
+        // What the session lost while recording (spec 0144)
+        //
+        Rectangle {
+          radius: 8
+          border.width: 1
+          Layout.fillWidth: true
+          visible: lossLabel.text.length > 0
+          implicitHeight: lossLabel.implicitHeight + 20
+          border.color: Cpp_ThemeManager.colors["alarm"]
+          color: Cpp_ThemeManager.colors["groupbox_background"]
 
-          Label {
-            opacity: 0.6
-            visible: root.streamStats.length > 0
-            text: qsTr("Stream data:")
-            color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.boldUiFont
-          }
-          Label {
-            Layout.fillWidth: true
-            visible: root.streamStats.length > 0
-            text: root.streamSummary()
-            color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.monoFont
-          }
-
-          Label {
-            opacity: 0.6
-            visible: lossLabel.visible
-            text: qsTr("Data lost:")
-            Layout.alignment: Qt.AlignTop
-            color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.boldUiFont
-          }
           Label {
             id: lossLabel
 
-            Layout.fillWidth: true
             wrapMode: Text.WordWrap
-            text: root.lossSummary()
-            visible: text.length > 0
-            color: Cpp_ThemeManager.colors["alarm"]
+            color: Cpp_ThemeManager.colors["text"]
+            text: {
+              const summary = root.lossSummary()
+              return summary.length > 0 ? qsTr("Data lost while recording: %1.").arg(summary) : ""
+            }
+            anchors {
+              margins: 10
+              left: parent.left
+              right: parent.right
+              verticalCenter: parent.verticalCenter
+            }
+          }
+        }
+
+        //
+        // Figures of the recording
+        //
+        Rectangle {
+          radius: 8
+          border.width: 1
+          Layout.fillWidth: true
+          implicitHeight: _figures.implicitHeight + 24
+          color: Cpp_ThemeManager.colors["groupbox_background"]
+          border.color: Cpp_ThemeManager.colors["groupbox_border"]
+
+          ColumnLayout {
+            id: _figures
+
+            spacing: 10
+            anchors {
+              margins: 12
+              left: parent.left
+              right: parent.right
+              verticalCenter: parent.verticalCenter
+            }
+
+            RowLayout {
+              spacing: 12
+              Layout.fillWidth: true
+
+              Stat {
+                label: qsTr("Started")
+                value: root.metadata.started_at || "--.--"
+              }
+
+              Stat {
+                label: qsTr("Ended")
+                value: root.metadata.ended_at || qsTr("In progress")
+              }
+
+              Stat {
+                label: qsTr("Size")
+                Layout.preferredWidth: 80
+                value: root.formatSize(root.metadata.size_bytes)
+              }
+            }
+
+            Label {
+              Layout.fillWidth: true
+              wrapMode: Text.WordWrap
+              text: root.streamSummary()
+              visible: root.streamStats.length > 0
+              color: Cpp_ThemeManager.colors["placeholder_text"]
+              font: Cpp_Misc_CommonFonts.customUiFont(0.9, false)
+            }
           }
         }
 
         //
         // Notes section
         //
-        Label {
+        SectionLabel {
           text: qsTr("Notes")
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-          Component.onCompleted: font.capitalization = Font.AllUppercase
         }
 
         TextArea {
@@ -476,12 +529,6 @@ Widgets.Pane {
           color: Cpp_ThemeManager.colors["text"]
           font: Cpp_Misc_CommonFonts.uiFont
 
-          background: Rectangle {
-            color: Cpp_ThemeManager.colors["base"]
-            border.width: 1
-            border.color: Cpp_ThemeManager.colors["groupbox_border"]
-          }
-
           function commitNotes() {
             if (root.editsAllowed)
               Cpp_Sessions_Manager.selectedSessionNotes = text
@@ -497,12 +544,8 @@ Widgets.Pane {
           spacing: 8
           Layout.fillWidth: true
 
-          Label {
-            Layout.fillWidth: true
+          SectionLabel {
             text: qsTr("Marks")
-            color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-            Component.onCompleted: font.capitalization = Font.AllUppercase
           }
 
           Widgets.PushButton {
@@ -545,10 +588,11 @@ Widgets.Pane {
             required property var modelData
             readonly property bool editing: root.editingMarkId === modelData.markId
 
+            radius: 5
             border.width: 1
             width: ListView.view.width
             implicitHeight: _markLayout.implicitHeight + 8
-            color: Cpp_ThemeManager.colors["base"]
+            color: Cpp_ThemeManager.colors["groupbox_background"]
             border.color: Cpp_ThemeManager.colors["groupbox_border"]
 
             function commit() {
@@ -627,7 +671,9 @@ Widgets.Pane {
               }
 
               Widgets.IconButton {
+                flat: true
                 iconSize: 14
+                Layout.preferredWidth: 26
                 objectName: "sessions.mark.replay"
                 icon.source: "qrc:/icons/buttons/play.svg"
                 ToolTip.text: qsTr("Replay from this mark")
@@ -636,7 +682,9 @@ Widgets.Pane {
               }
 
               Widgets.IconButton {
+                flat: true
                 iconSize: 14
+                Layout.preferredWidth: 26
                 objectName: "sessions.mark.edit"
                 ToolTip.text: qsTr("Rename or annotate")
                 icon.source: "qrc:/icons/buttons/rename.svg"
@@ -650,17 +698,26 @@ Widgets.Pane {
               }
 
               Widgets.IconButton {
+                flat: true
                 iconSize: 14
+                Layout.preferredWidth: 26
                 objectName: "sessions.mark.delete"
                 enabled: !Cpp_Sessions_Manager.locked
                 ToolTip.text: qsTr("Delete this mark")
                 icon.source: "qrc:/icons/buttons/trash.svg"
                 visible: root.markEditsAllowed && !_markRow.editing
-                onClicked: Cpp_Sessions_Manager.deleteMark(_markRow.modelData.markId)
+                onClicked: {
+                  if (Cpp_Misc_Utilities.confirmDestructive(qsTr("Delete this mark?"),
+                                                            qsTr("The mark is removed from the session."),
+                                                            qsTr("Delete Mark")))
+                    Cpp_Sessions_Manager.deleteMark(_markRow.modelData.markId)
+                }
               }
 
               Widgets.IconButton {
+                flat: true
                 iconSize: 14
+                Layout.preferredWidth: 26
                 visible: _markRow.editing
                 ToolTip.text: qsTr("Save")
                 onClicked: _markRow.commit()
@@ -670,7 +727,9 @@ Widgets.Pane {
               }
 
               Widgets.IconButton {
+                flat: true
                 iconSize: 14
+                Layout.preferredWidth: 26
                 visible: _markRow.editing
                 ToolTip.text: qsTr("Cancel")
                 onClicked: root.editingMarkId = -1
@@ -684,11 +743,8 @@ Widgets.Pane {
         //
         // Tags section
         //
-        Label {
+        SectionLabel {
           text: qsTr("Tags")
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-          Component.onCompleted: font.capitalization = Font.AllUppercase
         }
 
         //
@@ -702,10 +758,10 @@ Widgets.Pane {
             model: Cpp_Sessions_Manager.selectedSessionTags
 
             delegate: Rectangle {
-              width: chipRow.implicitWidth + 16
-              height: 28
-              radius: 4
-              color: Cpp_ThemeManager.colors["highlight"]
+              height: 24
+              radius: 12
+              width: chipRow.implicitWidth + 20
+              color: Qt.alpha(Cpp_ThemeManager.colors["text"], 0.12)
 
               Row {
                 id: chipRow
@@ -717,7 +773,7 @@ Widgets.Pane {
                   text: modelData.label
                   font: Cpp_Misc_CommonFonts.uiFont
                   anchors.verticalCenter: parent.verticalCenter
-                  color: Cpp_ThemeManager.colors["highlighted_text"]
+                  color: Cpp_ThemeManager.colors["text"]
                 }
 
                 ToolButton {
@@ -728,8 +784,11 @@ Widgets.Pane {
                   visible: root.editsAllowed
                   anchors.verticalCenter: parent.verticalCenter
                   icon.source: "qrc:/icons/buttons/close.svg"
-                  icon.color: Cpp_ThemeManager.colors["highlighted_text"]
+                  icon.color: Cpp_ThemeManager.colors["text"]
                   onClicked: Cpp_Sessions_Manager.removeTagFromSession(root.sessionId, modelData.tag_id)
+                  ToolTip.delay: 700
+                  ToolTip.visible: hovered
+                  ToolTip.text: qsTr("Remove this tag")
                 }
               }
             }
@@ -772,23 +831,21 @@ Widgets.Pane {
         //
         // Project comparison (spec 0047; ephemeral, never stored with the session)
         //
-        Label {
+        SectionLabel {
           visible: !root.operatorMode
           text: qsTr("Project Comparison")
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-          Component.onCompleted: font.capitalization = Font.AllUppercase
         }
 
         //
         // Regression drift report
         //
         Rectangle {
+          radius: 8
+          border.width: 1
           Layout.fillWidth: true
           Layout.preferredHeight: 180
           visible: !root.operatorMode
-          border.width: 1
-          color: Cpp_ThemeManager.colors["base"]
+          color: Cpp_ThemeManager.colors["groupbox_background"]
           border.color: Cpp_ThemeManager.colors["groupbox_border"]
 
           ScrollView {

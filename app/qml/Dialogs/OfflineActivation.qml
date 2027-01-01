@@ -1,7 +1,7 @@
 /*
  * Serial Studio - https://serial-studio.com/
  *
- * Copyright (C) 2020-2025 Alex Spataru <https://aspatru.com>
+ * Copyright (C) 2020–2025 Alex Spataru <https://aspatru.com>
  *
  * This file is part of the proprietary feature set of Serial Studio
  * and is licensed under the Serial Studio Commercial License.
@@ -36,180 +36,192 @@ Widgets.SmartDialog {
   //
   // Window options
   //
+  preferredWidth: 500
   title: qsTr("Activate Offline")
-  preferredWidth: column.implicitWidth
   preferredHeight: column.implicitHeight
-  minimumWidth: 580 + (contentPadding * 2)
+
+  //
+  // One numbered step: the rail joins it to the next one
+  //
+  component Step: RowLayout {
+    id: _step
+
+    property int number
+    property string title
+    property string detail
+    property bool last: false
+    default property alias actions: _actions.data
+
+    spacing: 14
+    Layout.fillWidth: true
+
+    ColumnLayout {
+      spacing: 0
+      Layout.fillHeight: true
+      Layout.alignment: Qt.AlignTop
+
+      Rectangle {
+        radius: 13
+        implicitWidth: 26
+        implicitHeight: 26
+        color: Cpp_ThemeManager.colors["highlight"]
+
+        Label {
+          text: _step.number
+          anchors.centerIn: parent
+          font: Cpp_Misc_CommonFonts.boldUiFont
+          color: Cpp_ThemeManager.colors["highlighted_text"]
+        }
+      }
+
+      Rectangle {
+        implicitWidth: 2
+        visible: !_step.last
+        Layout.fillHeight: true
+        Layout.alignment: Qt.AlignHCenter
+        color: Cpp_ThemeManager.colors["groupbox_border"]
+      }
+    }
+
+    ColumnLayout {
+      spacing: 4
+      Layout.fillWidth: true
+      Layout.bottomMargin: _step.last ? 0 : 22
+
+      Label {
+        text: _step.title
+        Layout.topMargin: 3
+        Layout.fillWidth: true
+        wrapMode: Label.WordWrap
+        color: Cpp_ThemeManager.colors["text"]
+        font: Cpp_Misc_CommonFonts.customUiFont(1.08, true)
+      }
+
+      Label {
+        text: _step.detail
+        Layout.fillWidth: true
+        wrapMode: Label.WordWrap
+        color: Cpp_ThemeManager.colors["placeholder_text"]
+      }
+
+      RowLayout {
+        id: _actions
+
+        spacing: 8
+        Layout.topMargin: 8
+        Layout.fillWidth: true
+      }
+    }
+  }
 
   //
   // Wizard body: three steps to trade a device file for a license file
   //
-  dialogContent: ColumnLayout {
-    id: column
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: column.implicitHeight
 
-    spacing: 24
-    anchors.centerIn: parent
+    ColumnLayout {
+      id: column
 
-    Label {
-      Layout.fillWidth: true
-      Layout.maximumWidth: 560
-      wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-      text: qsTr("Activate Serial Studio Pro on a machine with no internet access. No account or connection is needed on this computer.")
-    }
+      spacing: 0
+      anchors.fill: parent
 
-    //
-    // Step 1: export the device file
-    //
-    RowLayout {
-      spacing: 16
-      Layout.fillWidth: true
-
-      Rectangle {
-        radius: width / 2
-        implicitWidth: 30
-        implicitHeight: 30
-        color: palette.highlight
-        Layout.alignment: Qt.AlignTop
-
-        Label {
-          text: "1"
-          anchors.centerIn: parent
-          color: palette.highlightedText
-          font: Cpp_Misc_CommonFonts.boldUiFont
-        }
+      Label {
+        Layout.topMargin: 4
+        Layout.fillWidth: true
+        wrapMode: Label.WordWrap
+        text: qsTr("Activate without internet")
+        color: Cpp_ThemeManager.colors["text"]
+        font: Cpp_Misc_CommonFonts.customUiFont(1.7, true)
       }
 
-      ColumnLayout {
-        spacing: 6
+      Label {
+        lineHeight: 1.15
+        Layout.topMargin: 8
         Layout.fillWidth: true
+        Layout.bottomMargin: 24
+        wrapMode: Label.WordWrap
+        color: Cpp_ThemeManager.colors["placeholder_text"]
+        font: Cpp_Misc_CommonFonts.customUiFont(1.08, false)
+        text: qsTr("Three steps. This computer never needs a connection or an account.")
+      }
 
-        Label {
-          Layout.fillWidth: true
-          text: qsTr("Save your device file")
-          font: Cpp_Misc_CommonFonts.boldUiFont
-        }
+      //
+      // Step 1: export the device file
+      //
+      Step {
+        number: 1
+        title: qsTr("Save your device file")
+        detail: qsTr("Save this computer's device file. It identifies this machine and contains no personal information.")
 
-        Label {
-          opacity: 0.75
-          Layout.fillWidth: true
-          Layout.maximumWidth: 520
-          wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-          text: qsTr("Save this computer's device file. It identifies this machine and contains no personal information.")
-        }
+        Widgets.SecondaryButton {
+          objectName: "offlineActivation.saveDevice"
 
-        Widgets.IconButton {
-          horizontalPadding: 8
-          onClicked: _saveDialog.open()
-          Layout.alignment: Qt.AlignLeft
-          text: qsTr("Save Device File…")
           icon.source: "qrc:/icons/buttons/save.svg"
+          onClicked: _saveDialog.open()
+          text: qsTr("Save Device File…")
         }
-      }
-    }
 
-    //
-    // Step 2: obtain the license file from the portal (URL shown for another machine)
-    //
-    RowLayout {
-      spacing: 16
-      Layout.fillWidth: true
-
-      Rectangle {
-        radius: width / 2
-        implicitWidth: 30
-        implicitHeight: 30
-        color: palette.highlight
-        Layout.alignment: Qt.AlignTop
-
-        Label {
-          text: "2"
-          anchors.centerIn: parent
-          color: palette.highlightedText
-          font: Cpp_Misc_CommonFonts.boldUiFont
+        Item {
+          Layout.fillWidth: true
         }
       }
 
-      ColumnLayout {
-        spacing: 6
-        Layout.fillWidth: true
-
-        Label {
-          Layout.fillWidth: true
-          text: qsTr("Get your license file")
-          font: Cpp_Misc_CommonFonts.boldUiFont
-        }
-
-        Label {
-          opacity: 0.75
-          Layout.fillWidth: true
-          Layout.maximumWidth: 520
-          wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-          text: qsTr("On another computer with internet access, go to the address below, upload the device file, and enter your email and license key.")
-        }
+      //
+      // Step 2: obtain the license file from the portal (URL shown for another machine)
+      //
+      Step {
+        number: 2
+        title: qsTr("Get your license file")
+        detail: qsTr("On another computer with internet access, go to the address below, upload the device file, and enter your email and license key.")
 
         Widgets.LineField {
+          objectName: "offlineActivation.url"
+
           readOnly: true
           Layout.fillWidth: true
           onTextChanged: cursorPosition = 0
           text: Cpp_Licensing_OfflineLicense.activationUrl
         }
 
-        Widgets.IconButton {
-          horizontalPadding: 8
+        Widgets.SecondaryButton {
+          objectName: "offlineActivation.copyUrl"
+
+          text: qsTr("Copy")
+          icon.source: "qrc:/icons/buttons/copy.svg"
+          onClicked: Cpp_Misc_Utilities.copyText(Cpp_Licensing_OfflineLicense.activationUrl)
+        }
+
+        Widgets.SecondaryButton {
+          objectName: "offlineActivation.openPortal"
+
           text: qsTr("Open in Browser")
-          Layout.alignment: Qt.AlignLeft
           icon.source: "qrc:/icons/buttons/website.svg"
           onClicked: Cpp_Licensing_OfflineLicense.openActivationPortal()
         }
       }
-    }
 
-    //
-    // Step 3: import the signed license file
-    //
-    RowLayout {
-      spacing: 16
-      Layout.fillWidth: true
+      //
+      // Step 3: import the signed license file
+      //
+      Step {
+        number: 3
+        last: true
+        title: qsTr("Import your license")
+        detail: qsTr("Copy the license file to this computer and import it. Pro features unlock immediately.")
 
-      Rectangle {
-        radius: width / 2
-        implicitWidth: 30
-        implicitHeight: 30
-        color: palette.highlight
-        Layout.alignment: Qt.AlignTop
+        Widgets.PrimaryButton {
+          objectName: "offlineActivation.import"
 
-        Label {
-          text: "3"
-          anchors.centerIn: parent
-          color: palette.highlightedText
-          font: Cpp_Misc_CommonFonts.boldUiFont
-        }
-      }
-
-      ColumnLayout {
-        spacing: 6
-        Layout.fillWidth: true
-
-        Label {
-          Layout.fillWidth: true
-          text: qsTr("Import your license")
-          font: Cpp_Misc_CommonFonts.boldUiFont
-        }
-
-        Label {
-          opacity: 0.75
-          Layout.fillWidth: true
-          Layout.maximumWidth: 520
-          wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-          text: qsTr("Copy the license file to this computer and import it. Pro features unlock immediately.")
-        }
-
-        Widgets.IconButton {
-          horizontalPadding: 8
-          Layout.alignment: Qt.AlignLeft
+          implicitHeight: 34
+          icon.source: "qrc:/icons/buttons/activate.svg"
           onClicked: _importDialog.open()
           text: qsTr("Import License File…")
-          icon.source: "qrc:/icons/buttons/activate.svg"
+        }
+
+        Item {
+          Layout.fillWidth: true
         }
       }
     }

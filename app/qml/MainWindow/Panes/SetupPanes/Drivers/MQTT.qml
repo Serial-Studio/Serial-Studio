@@ -99,8 +99,8 @@ Item {
       //
       Label {
         enabled: app.ioEnabled
+        text: qsTr("Hostname")
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Hostname") + ":"
       } Widgets.BoundField {
         objectName: "setup.mqtt.hostname"
 
@@ -116,8 +116,8 @@ Item {
       // Port
       //
       Label {
+        text: qsTr("Port")
         enabled: app.ioEnabled
-        text: qsTr("Port") + ":"
         opacity: enabled ? 1 : 0.5
       } Widgets.BoundField {
         objectName: "setup.mqtt.port"
@@ -140,7 +140,7 @@ Item {
       Label {
         enabled: app.ioEnabled
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Topic Filter") + ":"
+        text: qsTr("Topic Filter")
       } Widgets.BoundField {
         objectName: "setup.mqtt.topicFilter"
 
@@ -157,8 +157,8 @@ Item {
       //
       Label {
         enabled: app.ioEnabled
+        text: qsTr("Client ID")
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Client ID") + ":"
       } RowLayout {
         spacing: 4
         Layout.fillWidth: true
@@ -188,8 +188,8 @@ Item {
       //
       Label {
         enabled: app.ioEnabled
+        text: qsTr("Username")
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Username") + ":"
       } Widgets.BoundField {
         objectName: "setup.mqtt.username"
 
@@ -205,8 +205,8 @@ Item {
       //
       Label {
         enabled: app.ioEnabled
+        text: qsTr("Password")
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Password") + ":"
       } Widgets.BoundField {
         objectName: "setup.mqtt.password"
 
@@ -222,9 +222,9 @@ Item {
       // MQTT version
       //
       Label {
+        text: qsTr("Version")
         enabled: app.ioEnabled
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Version") + ":"
       } Widgets.Combo {
         id: _version
 
@@ -252,7 +252,7 @@ Item {
       Label {
         enabled: app.ioEnabled
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Keep Alive (s)") + ":"
+        text: qsTr("Keep Alive (s)")
       } Widgets.BoundField {
         objectName: "setup.mqtt.keepAlive"
 
@@ -272,7 +272,7 @@ Item {
       //
       Label {
         enabled: app.ioEnabled
-        text: qsTr("Clean Session") + ":"
+        text: qsTr("Clean Session")
         opacity: _clean.enabled ? 1 : 0.5
       } CheckBox {
         id: _clean
@@ -300,7 +300,7 @@ Item {
       //
       Label {
         enabled: app.ioEnabled
-        text: qsTr("Sparkplug") + ":"
+        text: qsTr("Sparkplug")
         opacity: _sparkplug.enabled ? 1 : 0.5
       } CheckBox {
         id: _sparkplug
@@ -327,8 +327,8 @@ Item {
       // Sparkplug group ID
       //
       Label {
+        text: qsTr("Group ID")
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Group ID") + ":"
         visible: Cpp_IO_Mqtt.sparkplugEnabled
         enabled: app.ioEnabled && Cpp_IO_Mqtt.sparkplugEnabled
       } Widgets.BoundField {
@@ -348,7 +348,7 @@ Item {
       //
       Label {
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Sparkplug Project") + ":"
+        text: qsTr("Sparkplug Project")
         visible: Cpp_IO_Mqtt.sparkplugEnabled
         enabled: app.ioEnabled && Cpp_IO_Mqtt.sparkplugEnabled
       } Widgets.PushButton {
@@ -369,7 +369,7 @@ Item {
       //
       Label {
         enabled: app.ioEnabled
-        text: qsTr("Use SSL/TLS") + ":"
+        text: qsTr("Use SSL/TLS")
         opacity: _ssl.enabled ? 1 : 0.5
       } CheckBox {
         id: _ssl
@@ -397,8 +397,8 @@ Item {
       //
       Label {
         opacity: enabled ? 1 : 0.5
+        text: qsTr("SSL Protocol")
         visible: Cpp_IO_Mqtt.sslEnabled
-        text: qsTr("SSL Protocol") + ":"
         enabled: app.ioEnabled && Cpp_IO_Mqtt.sslEnabled
       } Widgets.Combo {
         id: _sslProtocol
@@ -429,8 +429,8 @@ Item {
       // Peer verify mode
       //
       Label {
+        text: qsTr("Peer Verify")
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Peer Verify") + ":"
         visible: Cpp_IO_Mqtt.sslEnabled
         enabled: app.ioEnabled && Cpp_IO_Mqtt.sslEnabled
       } Widgets.Combo {
@@ -463,8 +463,8 @@ Item {
       //
       Label {
         opacity: enabled ? 1 : 0.5
+        text: qsTr("Verify Depth")
         visible: Cpp_IO_Mqtt.sslEnabled
-        text: qsTr("Verify Depth") + ":"
         enabled: app.ioEnabled && Cpp_IO_Mqtt.sslEnabled
       } Widgets.BoundField {
         objectName: "setup.mqtt.peerVerifyDepth"
@@ -486,8 +486,8 @@ Item {
       //
       Label {
         opacity: enabled ? 1 : 0.5
+        text: qsTr("CA Certificates")
         visible: Cpp_IO_Mqtt.sslEnabled
-        text: qsTr("CA Certificates") + ":"
         enabled: app.ioEnabled && Cpp_IO_Mqtt.sslEnabled
       } Widgets.PushButton {
         objectName: "setup.mqtt.addCaCertificates"
@@ -506,7 +506,7 @@ Item {
       Label {
         opacity: enabled ? 1 : 0.5
         visible: Cpp_IO_Mqtt.sslEnabled
-        text: qsTr("Client Certificate") + ":"
+        text: qsTr("Client Certificate")
         enabled: app.ioEnabled && Cpp_IO_Mqtt.sslEnabled
       } RowLayout {
         spacing: 4
@@ -538,8 +538,8 @@ Item {
       // Private key (mutual TLS)
       //
       Label {
+        text: qsTr("Private Key")
         opacity: enabled ? 1 : 0.5
-        text: qsTr("Private Key") + ":"
         visible: Cpp_IO_Mqtt.sslEnabled
         enabled: app.ioEnabled && Cpp_IO_Mqtt.sslEnabled
       } RowLayout {
@@ -573,8 +573,8 @@ Item {
       //
       Label {
         opacity: enabled ? 1 : 0.5
+        text: qsTr("Key Passphrase")
         visible: Cpp_IO_Mqtt.sslEnabled
-        text: qsTr("Key Passphrase") + ":"
         enabled: app.ioEnabled && Cpp_IO_Mqtt.sslEnabled
       } Widgets.BoundField {
         objectName: "setup.mqtt.keyPassphrase"
@@ -592,7 +592,7 @@ Item {
       // ALPN (MQTT over port 443)
       //
       Label {
-        text: qsTr("ALPN") + ":"
+        text: qsTr("ALPN")
         visible: Cpp_IO_Mqtt.sslEnabled
         opacity: _alpn.enabled ? 1 : 0.5
         enabled: app.ioEnabled && Cpp_IO_Mqtt.sslEnabled
@@ -623,7 +623,7 @@ Item {
       //
       Label {
         opacity: enabled ? 1 : 0.5
-        text: qsTr("ALPN Protocol") + ":"
+        text: qsTr("ALPN Protocol")
         visible: Cpp_IO_Mqtt.sslEnabled && Cpp_IO_Mqtt.alpnEnabled
         enabled: app.ioEnabled && Cpp_IO_Mqtt.sslEnabled && Cpp_IO_Mqtt.alpnEnabled
       } Widgets.BoundField {

@@ -49,8 +49,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Endpoint")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Endpoint") + ":"
     } RowLayout {
       spacing: 4
       Layout.fillWidth: true
@@ -91,7 +91,7 @@ Item {
     Label {
       enabled: app.ioEnabled
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Poll Interval (ms)") + ":"
+      text: qsTr("Poll Interval (ms)")
     } Widgets.LineField {
       objectName: "setup.opcua.publishingInterval"
 
@@ -113,8 +113,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Security")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Security") + ":"
       visible: Cpp_IO_OpcUa.endpointList.length > 0
     } ComboBox {
       id: _endpointCombo
@@ -165,8 +165,8 @@ Item {
     // Security policy and message mode
     //
     Label {
+      text: qsTr("Policy")
       enabled: app.ioEnabled
-      text: qsTr("Policy") + ":"
       opacity: enabled ? 1 : 0.5
     } Widgets.Combo {
       objectName: "setup.opcua.securityPolicyIndex"
@@ -183,8 +183,8 @@ Item {
     }
 
     Label {
+      text: qsTr("Mode")
       enabled: app.ioEnabled
-      text: qsTr("Mode") + ":"
       opacity: enabled ? 1 : 0.5
       visible: Cpp_IO_OpcUa.securityPolicyIndex > 0
     } Widgets.Combo {
@@ -221,7 +221,7 @@ Item {
     Label {
       enabled: app.ioEnabled
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Authentication") + ":"
+      text: qsTr("Authentication")
     } Widgets.Combo {
       objectName: "setup.opcua.authMode"
 
@@ -238,8 +238,8 @@ Item {
 
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Username")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Username") + ":"
       visible: Cpp_IO_OpcUa.authMode === 1
     } Widgets.LineField {
       objectName: "setup.opcua.username"
@@ -257,8 +257,8 @@ Item {
 
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Password")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Password") + ":"
       visible: Cpp_IO_OpcUa.authMode === 1
     } Widgets.LineField {
       objectName: "setup.opcua.password"
@@ -277,8 +277,8 @@ Item {
 
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Certificate")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Certificate") + ":"
       visible: Cpp_IO_OpcUa.authMode === 2
     } RowLayout {
       spacing: 4
@@ -306,8 +306,8 @@ Item {
 
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Private Key")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Private Key") + ":"
       visible: Cpp_IO_OpcUa.authMode === 2
     } RowLayout {
       spacing: 4
@@ -367,8 +367,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Identity")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Identity") + ":"
       visible: Cpp_IO_OpcUa.securityPolicyIndex > 0
     } ColumnLayout {
       spacing: 4

@@ -80,7 +80,7 @@ Each frame carries five values, matching the datasets in `LTE Modem.ssproj`: cel
 ### Serial Studio configuration for the virtual serial port
 
 1. Run Serial Studio.
-2. In **Device Setup**, set Connection to UART/COM.
+2. In **Setup**, set Connection to UART/COM.
 3. Set **Operation Mode** to Project File.
 4. Pick **Project file** → `LTE Modem.ssproj`.
 5. Manually enter **Serial Port** → `/tmp/ttyV0` and press Enter.
@@ -132,7 +132,7 @@ After the first frame of data arrives, Serial Studio opens the dashboard with pl
 ### Serial Studio configuration for MQTT
 
 1. Run Serial Studio.
-2. In **Device Setup**, set Connection to MQTT Subscriber.
+2. In **Setup**, set Connection to MQTT Subscriber.
 3. Set **Operation Mode** to Project File.
 4. Pick **Project file** → `LTE Modem.ssproj`.
 5. Set **Hostname** → 127.0.0.1.
@@ -160,7 +160,7 @@ python lte_udp.py
 ### Serial Studio configuration for UDP socket
 
 1. Run Serial Studio.
-2. In **Device Setup**, set Connection to Network Socket.
+2. In **Setup**, set Connection to Network Socket.
 3. Set **Operation Mode** to Project File.
 4. Pick **Project file** → `LTE Modem.ssproj`.
 5. Pick **Socket Type** → UDP.

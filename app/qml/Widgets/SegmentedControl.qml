@@ -26,6 +26,27 @@ Rectangle {
   property var model: []
   property int iconSize: 18
   property int currentIndex: 0
+  property bool stretch: false
+  property real labelWidth: 0
+
+  //
+  // A stretched control drops its icons before its labels have to shorten
+  //
+  readonly property bool iconsFit: !stretch
+                                   || width >= model.length * (labelWidth + iconSize + 6 + 12)
+
+  //
+  // Width at which every segment shows its icon and whole label with room to spare; a host sizes
+  // its own minimum from it, so a longer translation widens the pane instead of being cut
+  //
+  readonly property real fullWidth: model.length * (labelWidth + iconSize + 6 + 12 + 14)
+
+  onModelChanged: labelWidth = 0
+
+  function noteLabelWidth(w) {
+    if (w > root.labelWidth)
+      root.labelWidth = w
+  }
   property color iconColor: "transparent"
 
   //
@@ -46,8 +67,12 @@ Rectangle {
   Rectangle {
     id: _pill
 
+    property int revision: 0
+    readonly property bool even: root.stretch && root.currentIndex >= 0
+                                 && root.currentIndex < root.model.length
     property bool armed: false
     readonly property Item segment: {
+      void _pill.revision
       void _segments.count
       return _segments.itemAt(root.currentIndex)
     }
@@ -60,11 +85,21 @@ Rectangle {
     border.width: 1
     radius: root.radius - 2
     height: root.height - 4
-    x: _pill.segment !== null ? _pill.segment.x + 2 : 0
-    width: _pill.segment !== null ? _pill.segment.width - 4 : 0
-    color: Cpp_ThemeManager.colors["toolbar_checked_button_background"]
-    border.color: Cpp_ThemeManager.colors["toolbar_checked_button_border"]
-    opacity: _pill.segment !== null ? Cpp_ThemeManager.colors["toolbar_checked_button_opacity"] : 0
+    x: {
+      if (_pill.even)
+        return root.currentIndex * root.width / root.model.length + 2
+
+      return _pill.segment !== null ? _pill.segment.x + 2 : 0
+    }
+    width: {
+      if (_pill.even)
+        return root.width / root.model.length - 4
+
+      return _pill.segment !== null ? _pill.segment.width - 4 : 0
+    }
+    opacity: _pill.even || _pill.segment !== null ? 1 : 0
+    color: Qt.alpha(Cpp_ThemeManager.colors["text"], 0.18)
+    border.color: Qt.alpha(Cpp_ThemeManager.colors["text"], 0.28)
 
     Component.onCompleted: Qt.callLater(_pill.arm)
 
@@ -88,6 +123,8 @@ Rectangle {
       id: _segments
 
       model: root.model
+      onItemAdded: _pill.revision += 1
+      onItemRemoved: _pill.revision += 1
 
       delegate: AbstractButton {
         id: _segment
@@ -95,17 +132,19 @@ Rectangle {
         required property var modelData
         required property int index
 
-        leftPadding: 10
-        rightPadding: 10
         height: root.height
+        leftPadding: root.stretch ? 6 : 10
+        rightPadding: root.stretch ? 6 : 10
         checked: root.currentIndex === index
+        objectName: modelData.objectName ?? ""
+        width: root.stretch ? root.width / _segments.count : implicitWidth
 
         onClicked: {
           if (root.currentIndex !== index)
             root.activated(index)
         }
 
-        ToolTip.delay: 500
+        ToolTip.delay: 700
         ToolTip.text: modelData.tooltip ?? ""
         ToolTip.visible: hovered && ToolTip.text !== ""
 
@@ -130,21 +169,38 @@ Rectangle {
         contentItem: RowLayout {
           spacing: 6
 
+          Item {
+            visible: root.stretch
+            Layout.fillWidth: true
+          }
+
           IconImage {
             color: root.iconColor
             Layout.alignment: Qt.AlignVCenter
             Layout.preferredWidth: root.iconSize
             source: _segment.modelData.icon ?? ""
             Layout.preferredHeight: root.iconSize
-            visible: (_segment.modelData.icon ?? "") !== ""
             sourceSize: Qt.size(root.iconSize, root.iconSize)
+            opacity: _segment.checked || _segment.hovered ? 1 : 0.7
+            visible: root.iconsFit && (_segment.modelData.icon ?? "") !== ""
           }
 
           Label {
             font: _segment.font
+            Layout.minimumWidth: 0
+            elide: Label.ElideRight
+            Layout.maximumWidth: _segment.availableWidth
+            onImplicitWidthChanged: root.noteLabelWidth(implicitWidth)
+            Component.onCompleted: root.noteLabelWidth(implicitWidth)
             text: _segment.modelData.text ?? ""
             Layout.alignment: Qt.AlignVCenter
             color: Cpp_ThemeManager.colors["button_text"]
+            opacity: _segment.checked || _segment.hovered ? 1 : 0.7
+          }
+
+          Item {
+            visible: root.stretch
+            Layout.fillWidth: true
           }
         }
       }

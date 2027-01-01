@@ -46,8 +46,8 @@ Item {
     // Station address
     //
     Label {
+      text: qsTr("Host")
       enabled: app.ioEnabled
-      text: qsTr("Host") + ":"
       opacity: enabled ? 1 : 0.5
     } Widgets.LineField {
       objectName: "setup.iec104.host"
@@ -72,8 +72,8 @@ Item {
     // TCP port (2404 is the port the specification assigns)
     //
     Label {
+      text: qsTr("Port")
       enabled: app.ioEnabled
-      text: qsTr("Port") + ":"
       opacity: enabled ? 1 : 0.5
     } Widgets.LineField {
       objectName: "setup.iec104.port"
@@ -103,7 +103,7 @@ Item {
     Label {
       enabled: app.ioEnabled
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Common Address") + ":"
+      text: qsTr("Common Address")
     } Widgets.LineField {
       objectName: "setup.iec104.commonAddress"
 
@@ -130,7 +130,7 @@ Item {
     // Send window (k)
     //
     Label {
-      text: qsTr("Send Window (k)") + ":"
+      text: qsTr("Send Window (k)")
     } Widgets.LineField {
       objectName: "setup.iec104.windowK"
 
@@ -152,7 +152,7 @@ Item {
     // Acknowledgement window (w)
     //
     Label {
-      text: qsTr("Ack Window (w)") + ":"
+      text: qsTr("Ack Window (w)")
     } Widgets.LineField {
       objectName: "setup.iec104.windowW"
 
@@ -174,7 +174,7 @@ Item {
     // Send/confirm timeout
     //
     Label {
-      text: qsTr("Timeout t1 (ms)") + ":"
+      text: qsTr("Timeout t1 (ms)")
     } Widgets.LineField {
       objectName: "setup.iec104.timeoutT1"
 
@@ -196,7 +196,7 @@ Item {
     // Acknowledgement timeout
     //
     Label {
-      text: qsTr("Timeout t2 (ms)") + ":"
+      text: qsTr("Timeout t2 (ms)")
     } Widgets.LineField {
       objectName: "setup.iec104.timeoutT2"
 
@@ -218,7 +218,7 @@ Item {
     // Idle-test timeout
     //
     Label {
-      text: qsTr("Timeout t3 (ms)") + ":"
+      text: qsTr("Timeout t3 (ms)")
     } Widgets.LineField {
       objectName: "setup.iec104.timeoutT3"
 

@@ -31,6 +31,8 @@ import "../../Widgets" as Widgets
 Widgets.SmartDialog {
   id: root
 
+  defaultButton: _defaultButton
+
   objectName: "valueLabelsEditor"
 
   fixedSize: false
@@ -168,7 +170,7 @@ Widgets.SmartDialog {
       }
 
       Rectangle {
-        radius: 2
+        radius: 8
         border.width: 1
         Layout.fillWidth: true
         implicitHeight: presetLayout.implicitHeight + 16
@@ -188,7 +190,7 @@ Widgets.SmartDialog {
             color: Cpp_ThemeManager.colors["text"]
           }
 
-          ComboBox {
+          Widgets.Combo {
             id: presetCombo
 
             objectName: "valueLabelsEditor.preset"
@@ -199,7 +201,7 @@ Widgets.SmartDialog {
             Layout.minimumWidth: 240
             font: Cpp_Misc_CommonFonts.uiFont
             Layout.alignment: Qt.AlignVCenter
-            displayText: currentIndex < 0 ? qsTr("Choose a preset…")
+            displayText: currentIndex < 0 ? qsTr("Choose preset…")
                                           : root.presets[currentIndex].label
             onActivated: {
               root.applyPreset(presetCombo.currentIndex)
@@ -257,7 +259,7 @@ Widgets.SmartDialog {
       }
 
       Rectangle {
-        radius: 2
+        radius: 8
         border.width: 1
         Layout.fillWidth: true
         Layout.fillHeight: true
@@ -417,7 +419,7 @@ Widgets.SmartDialog {
       }
 
       Rectangle {
-        radius: 2
+        radius: 8
         border.width: 1
         Layout.fillWidth: true
         implicitHeight: otherLayout.implicitHeight + 16
@@ -455,7 +457,7 @@ Widgets.SmartDialog {
     //
     RowLayout {
       spacing: 8
-      Layout.topMargin: 4
+      Layout.topMargin: 8
       Layout.fillWidth: true
 
       Item {
@@ -463,7 +465,6 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
-        iconSize: 16
         ToolTip.delay: 700
         text: qsTr("Cancel")
         ToolTip.visible: hovered
@@ -474,7 +475,8 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
-        iconSize: 16
+        id: _defaultButton
+
         highlighted: true
         ToolTip.delay: 700
         text: qsTr("Apply")

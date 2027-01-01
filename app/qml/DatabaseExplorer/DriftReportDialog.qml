@@ -94,7 +94,7 @@ Widgets.SmartDialog {
   }
 
   component Card: Rectangle {
-    radius: 2
+    radius: 8
     border.width: 1
     Layout.fillWidth: true
     color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -305,15 +305,16 @@ Widgets.SmartDialog {
     //
     RowLayout {
       spacing: 8
+      Layout.topMargin: 8
       Layout.fillWidth: true
 
       Item {
         Layout.fillWidth: true
       }
 
-      Widgets.PushButton {
+      Widgets.IconButton {
         text: qsTr("Close")
-        Layout.minimumWidth: 96
+        icon.source: "qrc:/icons/buttons/close.svg"
         onClicked: root.close()
       }
     }

@@ -135,7 +135,7 @@ Widgets.SmartDialog {
           }
 
           Rectangle {
-            radius: 2
+            radius: 8
             border.width: 1
             Layout.fillWidth: true
             Layout.minimumWidth: root.minWidth
@@ -188,7 +188,7 @@ Widgets.SmartDialog {
                 }
               }
 
-              Switch {
+              Widgets.Toggle {
                 id: armSwitch
 
                 padding: 0
@@ -223,7 +223,7 @@ Widgets.SmartDialog {
           }
 
           Rectangle {
-            radius: 2
+            radius: 8
             border.width: 1
             Layout.fillWidth: true
             Layout.minimumWidth: root.minWidth
@@ -256,12 +256,16 @@ Widgets.SmartDialog {
 
                 required property var modelData
 
-                radius: 2
+                readonly property bool current: deviceRow.modelData.index
+                                                === Cpp_Joysticks.selectedDevice
+
+                radius: 5
                 height: 32
                 width: deviceList.width
-                color: deviceRow.modelData.index === Cpp_Joysticks.selectedDevice
-                       ? Cpp_ThemeManager.colors["highlight"]
-                       : "transparent"
+                border.width: deviceRow.current ? 1 : 0
+                border.color: Qt.alpha(Cpp_ThemeManager.colors["text"], 0.25)
+                color: deviceRow.current ? Qt.alpha(Cpp_ThemeManager.colors["text"], 0.12)
+                                         : "transparent"
 
                 MouseArea {
                   anchors.fill: parent
@@ -289,12 +293,10 @@ Widgets.SmartDialog {
                     Layout.fillWidth: true
                     text: deviceRow.modelData.name
                     font: Cpp_Misc_CommonFonts.uiFont
-                    color: deviceRow.modelData.index === Cpp_Joysticks.selectedDevice
-                           ? Cpp_ThemeManager.colors["highlighted_text"]
-                           : Cpp_ThemeManager.colors["text"]
+                    color: Cpp_ThemeManager.colors["text"]
                   }
 
-                  ComboBox {
+                  Widgets.Combo {
                     model: root.slotChoices()
                     font: Cpp_Misc_CommonFonts.uiFont
                     objectName: "joysticks.deviceSlot"
@@ -327,7 +329,7 @@ Widgets.SmartDialog {
           }
 
           Rectangle {
-            radius: 2
+            radius: 8
             border.width: 1
             Layout.fillWidth: true
             Layout.minimumWidth: root.minWidth
@@ -361,7 +363,7 @@ Widgets.SmartDialog {
           }
 
           Rectangle {
-            radius: 2
+            radius: 8
             border.width: 1
             Layout.fillWidth: true
             Layout.minimumWidth: root.minWidth
@@ -457,7 +459,7 @@ Widgets.SmartDialog {
                 Repeater {
                   model: Cpp_Joysticks.bindings
 
-                  delegate: Button {
+                  delegate: Widgets.PushButton {
                     required property int index
                     required property var modelData
 
@@ -526,7 +528,7 @@ Widgets.SmartDialog {
     //
     RowLayout {
       spacing: 8
-      Layout.topMargin: 4
+      Layout.topMargin: 8
       Layout.fillWidth: true
 
       Item {
@@ -534,7 +536,6 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
-        iconSize: 16
         text: qsTr("Close")
         objectName: "joysticks.close"
         icon.source: "qrc:/icons/buttons/close.svg"

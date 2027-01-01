@@ -191,7 +191,7 @@ Item {
       DashboardToolButton {
         checked: root.showCrosshair
         glyph: "commands/crosshair"
-        ToolTip.text: qsTr("Show Crosshair")
+        ToolTip.text: qsTr("Show crosshair")
         onClicked: {
           root.showCrosshair = !root.showCrosshair
           if (!root.showCrosshair) {
@@ -209,7 +209,7 @@ Item {
 
       DashboardToolButton {
         glyph: "commands/zoom-in"
-        ToolTip.text: qsTr("Zoom In")
+        ToolTip.text: qsTr("Zoom in")
         onClicked: {
           const oldZoom = root.zoom
           const newZoom = Math.min(root.maxZoom, oldZoom * 1.5)
@@ -222,7 +222,7 @@ Item {
 
       DashboardToolButton {
         glyph: "commands/zoom-out"
-        ToolTip.text: qsTr("Zoom Out")
+        ToolTip.text: qsTr("Zoom out")
         onClicked: {
           const oldZoom = root.zoom
           const newZoom = Math.max(root.minZoom, oldZoom / 1.5)
@@ -241,7 +241,7 @@ Item {
 
       DashboardToolButton {
         glyph: "commands/camcoder"
-        ToolTip.text: qsTr("Export Images")
+        ToolTip.text: qsTr("Export images")
         checked: model && model.exportEnabled
         onClicked: {
           if (model)
@@ -251,7 +251,7 @@ Item {
 
       DashboardToolButton {
         glyph: "commands/pictures-folder"
-        ToolTip.text: qsTr("Open Export Folder")
+        ToolTip.text: qsTr("Open export folder")
         onClicked: {
           if (model)
             Cpp_Misc_Utilities.revealFile(

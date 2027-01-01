@@ -321,8 +321,10 @@ Widgets.SmartDialog {
             }
 
             Widgets.SearchField {
+              objectName: "macros.search"
+
               implicitHeight: 28
-              placeholderText: qsTr("Search commands...")
+              placeholderText: qsTr("Search commands…")
               color: Cpp_ThemeManager.colors["base"]
               onTextChanged: discoveryPane.searchText = text
 
@@ -511,20 +513,23 @@ Widgets.SmartDialog {
           TabBar {
             id: rightTabBar
 
-            Layout.leftMargin: -1
-            Layout.bottomMargin: -1
-
             implicitHeight: 24
+            Layout.topMargin: 4
+            Layout.leftMargin: 8
             Layout.fillWidth: true
             Layout.maximumHeight: 24
 
             Widgets.PanelTab {
+              objectName: "macros.terminalTab"
+
               text: qsTr("Terminal")
               width: implicitWidth + 2 * 8
               height: rightTabBar.height + 3
             }
 
             Widgets.PanelTab {
+              objectName: "macros.scriptTab"
+
               text: qsTr("Script")
               width: implicitWidth + 2 * 8
               height: rightTabBar.height + 3
@@ -611,6 +616,8 @@ Widgets.SmartDialog {
                   TextArea {
                     id: scrollback
 
+                    objectName: "macros.scrollback"
+
                     readOnly: true
                     selectByMouse: true
                     font: Cpp_Misc_CommonFonts.monoFont
@@ -690,6 +697,8 @@ Widgets.SmartDialog {
                     Widgets.LineField {
                       id: commandInput
 
+                      objectName: "macros.commandInput"
+
                       implicitHeight: 24
                       Layout.fillWidth: true
                       Layout.alignment: Qt.AlignVCenter
@@ -702,6 +711,7 @@ Widgets.SmartDialog {
                       palette.placeholderText: Cpp_ThemeManager.colors["placeholder_text"]
 
                       background: Rectangle {
+                        radius: 5
                         border.width: 1
                         color: Cpp_ThemeManager.colors["console_base"]
                         border.color: Cpp_ThemeManager.colors["console_border"]
@@ -802,6 +812,7 @@ Widgets.SmartDialog {
                                  && commandInput.completions.length > 0
 
                         background: Rectangle {
+                          radius: 6
                           color: Cpp_ThemeManager.colors["base"]
                           border.color: Cpp_ThemeManager.colors["groupbox_border"]
                         }
@@ -843,6 +854,8 @@ Widgets.SmartDialog {
                     }
 
                     TinyButton {
+                      objectName: "macros.runCommand"
+
                       opacity: enabled ? 1 : 0.5
                       ToolTip.text: qsTr("Run command")
                       onClicked: terminalPane.runLine()
@@ -851,6 +864,8 @@ Widgets.SmartDialog {
                     }
 
                     TinyButton {
+                      objectName: "macros.clearOutput"
+
                       opacity: enabled ? 1 : 0.5
                       onClicked: scrollback.clear()
                       enabled: scrollback.length > 0
@@ -924,6 +939,8 @@ Widgets.SmartDialog {
                     Widgets.Combo {
                       id: languageCombo
 
+                      objectName: "macros.language"
+
                       implicitHeight: 24
                       Layout.preferredWidth: 120
                       Layout.alignment: Qt.AlignVCenter
@@ -943,6 +960,8 @@ Widgets.SmartDialog {
                     }
 
                     TinyButton {
+                      objectName: "macros.load"
+
                       ToolTip.text: qsTr("Load macro")
                       icon.source: "qrc:/icons/buttons/open.svg"
                       onClicked: {
@@ -952,18 +971,24 @@ Widgets.SmartDialog {
                     }
 
                     TinyButton {
+                      objectName: "macros.save"
+
                       ToolTip.text: qsTr("Save macro")
                       icon.source: "qrc:/icons/buttons/save.svg"
                       onClicked: macroRunner.saveMacro(macroEditor.text, macroEditor.language)
                     }
 
                     TinyButton {
+                      objectName: "macros.verify"
+
                       ToolTip.text: qsTr("Verify macro")
                       onClicked: scriptPane.verifyMacro()
                       icon.source: "qrc:/icons/buttons/apply.svg"
                     }
 
                     TinyButton {
+                      objectName: "macros.run"
+
                       enabled: !macroRunner.busy
                       opacity: enabled ? 1 : 0.5
                       ToolTip.text: qsTr("Run macro")
@@ -972,6 +997,8 @@ Widgets.SmartDialog {
                     }
 
                     TinyButton {
+                      objectName: "macros.stop"
+
                       opacity: enabled ? 1 : 0.5
                       enabled: macroRunner.canStop
                       onClicked: macroRunner.stop()
@@ -980,6 +1007,8 @@ Widgets.SmartDialog {
                     }
 
                     TinyButton {
+                      objectName: "macros.clearEditor"
+
                       ToolTip.text: qsTr("Clear editor")
                       icon.source: "qrc:/icons/buttons/clear.svg"
                       onClicked: {

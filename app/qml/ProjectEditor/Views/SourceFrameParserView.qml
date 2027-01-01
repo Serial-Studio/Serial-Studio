@@ -98,10 +98,11 @@ Widgets.Pane {
       // Template selector
       //
       Rectangle {
-        implicitHeight: 32
+        implicitHeight: 48
+        Layout.topMargin: -1
         Layout.fillWidth: true
+        Layout.minimumHeight: 48
         color: Cpp_ThemeManager.colors["groupbox_background"]
-        Layout.minimumHeight: templateLayout.implicitHeight + 12
 
         RowLayout {
           id: templateLayout
@@ -118,7 +119,7 @@ Widgets.Pane {
           Label {
             id: languageLabel
 
-            text: qsTr("Platform:")
+            text: qsTr("Platform")
             Layout.alignment: Qt.AlignVCenter
             font: Cpp_Misc_CommonFonts.uiFont
           }
@@ -203,7 +204,7 @@ Widgets.Pane {
             Layout.fillWidth: true
             Layout.maximumHeight: Layout.minimumHeight
             color: Cpp_ThemeManager.colors["groupbox_background"]
-            Layout.minimumHeight: toolbarLayout.implicitHeight + 12
+            Layout.minimumHeight: 48
 
             RowLayout {
               id: toolbarLayout
@@ -217,97 +218,89 @@ Widgets.Pane {
                 verticalCenter: parent.verticalCenter
               }
 
-              Widgets.ToolbarButton {
-                iconSize: 24
+              EditorButton {
+                flat: true
                 text: qsTr("Reset")
-                toolbarButton: false
-                Layout.alignment: Qt.AlignVCenter
                 onClicked: frameParser.reload(true)
+                iconName: "reload"
+                iconCategory: "code"
                 ToolTip.text: qsTr("Reset to the default parsing script")
-                icon.source: Cpp_Misc_IconRegistry.icon("code", "reload", 24)
               }
 
-              Widgets.ToolbarButton {
-                iconSize: 24
+              EditorButton {
+                flat: true
                 text: qsTr("Open")
-                toolbarButton: false
                 onClicked: frameParser.importFile()
-                Layout.alignment: Qt.AlignVCenter
-                icon.source: Cpp_Misc_IconRegistry.icon("code", "open", 24)
+                iconName: "open"
+                iconCategory: "code"
                 ToolTip.text: qsTr("Import a script file for data parsing")
               }
 
-              Widgets.ToolbarButton {
-                iconSize: 24
+              EditorButton {
+                flat: true
                 text: qsTr("Undo")
-                toolbarButton: false
                 onClicked: frameParser.undo()
-                Layout.alignment: Qt.AlignVCenter
+                iconName: "undo"
+                iconCategory: "code"
                 enabled: frameParser.undoAvailable
                 ToolTip.text: qsTr("Undo the last code edit")
-                icon.source: Cpp_Misc_IconRegistry.icon("code", "undo", 24)
               }
 
-              Widgets.ToolbarButton {
-                iconSize: 24
+              EditorButton {
+                flat: true
                 text: qsTr("Redo")
-                toolbarButton: false
                 onClicked: frameParser.redo()
-                Layout.alignment: Qt.AlignVCenter
+                iconName: "redo"
+                iconCategory: "code"
                 enabled: frameParser.redoAvailable
                 ToolTip.text: qsTr("Redo the previously undone edit")
-                icon.source: Cpp_Misc_IconRegistry.icon("code", "redo", 24)
               }
 
               Rectangle {
                 implicitWidth: 1
                 Layout.fillHeight: true
-                Layout.maximumHeight: 48
+                Layout.maximumHeight: 16
                 Layout.alignment: Qt.AlignVCenter
                 color: Cpp_ThemeManager.colors["groupbox_border"]
               }
 
-              Widgets.ToolbarButton {
-                iconSize: 24
+              EditorButton {
+                flat: true
                 text: qsTr("Cut")
-                toolbarButton: false
                 onClicked: frameParser.cut()
-                Layout.alignment: Qt.AlignVCenter
+                iconName: "cut"
+                iconCategory: "code"
                 ToolTip.text: qsTr("Cut selected code to clipboard")
-                icon.source: Cpp_Misc_IconRegistry.icon("code", "cut", 24)
               }
 
-              Widgets.ToolbarButton {
-                iconSize: 24
+              EditorButton {
+                flat: true
                 text: qsTr("Copy")
-                toolbarButton: false
                 onClicked: frameParser.copy()
-                Layout.alignment: Qt.AlignVCenter
+                iconName: "copy"
+                iconCategory: "code"
                 ToolTip.text: qsTr("Copy selected code to clipboard")
-                icon.source: Cpp_Misc_IconRegistry.icon("code", "copy", 24)
               }
 
-              Widgets.ToolbarButton {
-                iconSize: 24
+              EditorButton {
+                flat: true
                 text: qsTr("Paste")
-                toolbarButton: false
                 onClicked: frameParser.paste()
-                Layout.alignment: Qt.AlignVCenter
+                iconName: "paste"
+                iconCategory: "code"
                 ToolTip.text: qsTr("Paste code from clipboard")
-                icon.source: Cpp_Misc_IconRegistry.icon("code", "paste", 24)
               }
 
               Item {
                 Layout.fillWidth: true
               }
 
-              Widgets.ToolbarButton {
-                iconSize: 24
-                toolbarButton: false
+              EditorButton {
+                flat: true
                 text: qsTr("Validate")
-                Layout.alignment: Qt.AlignVCenter
                 onClicked: frameParser.evaluate()
-                icon.source: Cpp_Misc_IconRegistry.icon("code", "test", 24)
+                iconName: "test"
+                iconCategory: "code"
                 ToolTip.text: qsTr("Verify that the script compiles correctly")
               }
             }

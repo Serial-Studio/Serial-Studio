@@ -192,7 +192,7 @@ Item {
       glyph: "commands/area"
       opacity: enabled ? 1 : 0.5
       checked: root.showAreaUnderPlot
-      ToolTip.text: qsTr("Show Area Under Plot")
+      ToolTip.text: qsTr("Show area under plot")
 
       onClicked: {
         root.showAreaUnderPlot = !root.showAreaUnderPlot
@@ -210,7 +210,7 @@ Item {
     DashboardToolButton {
       glyph: "commands/x"
       checked: root.userShowXLabel
-      ToolTip.text: qsTr("Show X Axis Label")
+      ToolTip.text: qsTr("Show X axis label")
 
       onClicked: {
         root.userShowXLabel = !root.userShowXLabel
@@ -222,7 +222,7 @@ Item {
     DashboardToolButton {
       glyph: "commands/y"
       checked: root.userShowYLabel
-      ToolTip.text: qsTr("Show Y Axis Label")
+      ToolTip.text: qsTr("Show Y axis label")
 
       onClicked: {
         root.userShowYLabel = !root.userShowYLabel
@@ -239,7 +239,7 @@ Item {
 
     DashboardToolButton {
       checked: plot.showCrosshairs
-      ToolTip.text: qsTr("Show Crosshair")
+      ToolTip.text: qsTr("Show crosshair")
       onClicked: plot.showCrosshairs = !plot.showCrosshairs
       glyph: "commands/crosshair"
     }
@@ -247,7 +247,7 @@ Item {
     DashboardToolButton {
       glyph: "commands/labels"
       checked: root.showFrequencyMarkers
-      ToolTip.text: qsTr("Show Frequency Markers")
+      ToolTip.text: qsTr("Show frequency markers")
       visible: root.model && root.model.markers.length > 0
       onClicked: {
         root.showFrequencyMarkers = !root.showFrequencyMarkers
@@ -276,13 +276,13 @@ Item {
       }
       glyph: "commands/return"
       opacity: enabled ? 1 : 0.5
-      ToolTip.text: qsTr("Reset View")
+      ToolTip.text: qsTr("Reset view")
       enabled: plot.xAxis.zoom !== 1 || plot.yAxis.zoom !== 1
     }
 
     DashboardToolButton {
       glyph: "commands/settings"
-      ToolTip.text: qsTr("Axis Range Settings")
+      ToolTip.text: qsTr("Axis range settings")
       onClicked: axisRangeDialog.openDialog(plot, root.model)
     }
 
@@ -299,7 +299,7 @@ Item {
     DashboardToolButton {
       visible: Cpp_CommercialBuild
       glyph: "commands/audio-file"
-      ToolTip.text: qsTr("Record Audio")
+      ToolTip.text: qsTr("Record audio")
       checked: Cpp_CommercialBuild && root.model && root.model.audioRecordingEnabled
       onClicked: {
         if (root.model)
@@ -313,7 +313,7 @@ Item {
     DashboardToolButton {
       visible: Cpp_CommercialBuild
       glyph: "commands/sound-folder"
-      ToolTip.text: qsTr("Open Recordings Folder")
+      ToolTip.text: qsTr("Open recordings folder")
       onClicked: {
         if (root.model)
           Cpp_Misc_Utilities.revealFile(root.model.recordingsFolder())

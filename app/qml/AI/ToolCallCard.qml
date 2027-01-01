@@ -91,7 +91,7 @@ Rectangle {
   //
   // Geometry / appearance
   //
-  radius: 4
+  radius: 8
   border.width: 1
   implicitWidth: column.implicitWidth + 16
   implicitHeight: column.implicitHeight + 16
@@ -302,7 +302,7 @@ Rectangle {
       }
 
       Rectangle {
-        radius: 2
+        radius: 5
         Layout.fillWidth: true
         implicitHeight: argsView.implicitHeight + 8
         color: Cpp_ThemeManager.colors["base"]
@@ -361,7 +361,7 @@ Rectangle {
       }
 
       Rectangle {
-        radius: 2
+        radius: 5
         Layout.fillWidth: true
         implicitHeight: resultView.implicitHeight + 8
         visible: root.resultJson.length > 0

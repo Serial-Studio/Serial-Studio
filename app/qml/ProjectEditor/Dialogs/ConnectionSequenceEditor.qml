@@ -30,6 +30,8 @@ import "../../Widgets" as Widgets
 Widgets.SmartDialog {
   id: root
 
+  defaultButton: _defaultButton
+
   objectName: "connectionSequenceEditor"
 
   fixedSize: false
@@ -329,7 +331,7 @@ Widgets.SmartDialog {
       }
 
       Rectangle {
-        radius: 2
+        radius: 8
         border.width: 1
         Layout.fillWidth: true
         Layout.fillHeight: true
@@ -609,7 +611,7 @@ Widgets.SmartDialog {
 
                   Layout.fillWidth: true
                   modelValue: stepRow.patterns
-                  ToolTip.delay: 500
+                  ToolTip.delay: 700
                   ToolTip.visible: hovered
                   placeholderText: qsTr("Reply in hex, for example 06")
                   ToolTip.text: qsTr("The bytes the device should send back, in hex. Write ?? "
@@ -642,7 +644,7 @@ Widgets.SmartDialog {
                 CheckBox {
                   objectName: "connectionSequenceEditor.optional"
 
-                  ToolTip.delay: 500
+                  ToolTip.delay: 700
                   ToolTip.visible: hovered
                   checked: stepRow.optional
                   text: qsTr("Continue If No Reply")
@@ -754,12 +756,12 @@ Widgets.SmartDialog {
     //
     RowLayout {
       spacing: 8
-      Layout.topMargin: 4
+      Layout.topMargin: 8
       Layout.fillWidth: true
 
       Label {
-        ToolTip.delay: 500
-        text: qsTr("Time Limit") + ":"
+        ToolTip.delay: 700
+        text: qsTr("Time Limit")
         Layout.alignment: Qt.AlignVCenter
         ToolTip.visible: _limitArea.containsMouse
         ToolTip.text: qsTr("All steps must finish within this time, or the connection stops.")
@@ -797,7 +799,6 @@ Widgets.SmartDialog {
       Widgets.IconButton {
         objectName: "connectionSequenceEditor.cancel"
 
-        iconSize: 16
         ToolTip.delay: 700
         text: qsTr("Cancel")
         ToolTip.visible: hovered
@@ -807,9 +808,10 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
+        id: _defaultButton
+
         objectName: "connectionSequenceEditor.apply"
 
-        iconSize: 16
         highlighted: true
         ToolTip.delay: 700
         text: qsTr("Apply")

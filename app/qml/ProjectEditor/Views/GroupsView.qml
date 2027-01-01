@@ -85,62 +85,30 @@ Widgets.Pane {
       //
       // Secondary toolbar: Add Folder, Add Group
       //
-      Rectangle {
-        id: toolbar
-
-        z: 2
-        Layout.fillWidth: true
-        height: toolbarLayout.implicitHeight + 12
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-
-        Rectangle {
-          height: 1
-          width: parent.width
-          anchors.bottom: parent.bottom
-          color: Cpp_ThemeManager.colors["groupbox_border"]
-        }
-
+      EditorToolStrip {
         GroupTemplateMenu {
           id: addGroupMenu
 
           parentFolderId: -1
         }
 
-        RowLayout {
-          id: toolbarLayout
-
-          spacing: 8
-          anchors {
-            margins: 8
-            topMargin: 0
-            bottomMargin: 0
-            left: parent.left
-            right: parent.right
-            verticalCenter: parent.verticalCenter
-          }
-
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Add Folder")
-            Layout.alignment: Qt.AlignVCenter
-            ToolTip.text: qsTr("Add a top-level folder")
-            onClicked: Cpp_JSON_ProjectModel.promptAddGroupFolder(-1)
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "add-folder", 24)
-          }
-
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Add Group")
-            Layout.alignment: Qt.AlignVCenter
-            ToolTip.text: qsTr("Add a group from a template")
-            onClicked: addGroupMenu.popup()
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "group", 24)
-          }
-
-          Item { Layout.fillWidth: true }
+        EditorButton {
+          flat: true
+          text: qsTr("Add Folder")
+          ToolTip.text: qsTr("Add a top-level folder")
+          onClicked: Cpp_JSON_ProjectModel.promptAddGroupFolder(-1)
+          iconName: "add-folder"
         }
+
+        EditorButton {
+          flat: true
+          text: qsTr("Add Group")
+          ToolTip.text: qsTr("Add a group from a template")
+          onClicked: addGroupMenu.popup()
+          iconName: "group"
+        }
+
+        Item { Layout.fillWidth: true }
       }
 
       //
@@ -240,7 +208,7 @@ Widgets.Pane {
           color: Cpp_ThemeManager.colors["text"]
           font: Cpp_Misc_CommonFonts.uiFont
           horizontalAlignment: Text.AlignHCenter
-          text: qsTr("No groups yet. Use the toolbar to add a group or a folder.")
+          text: qsTr("No groups yet. Use the buttons above to add a group or a folder.")
         }
       }
     }

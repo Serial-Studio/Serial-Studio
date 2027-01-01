@@ -91,7 +91,7 @@ Rectangle {
           hoverEnabled: true
           anchors.fill: parent
 
-          ToolTip.delay: 500
+          ToolTip.delay: 700
           ToolTip.visible: containsMouse
           ToolTip.text: button.modelData.title
 

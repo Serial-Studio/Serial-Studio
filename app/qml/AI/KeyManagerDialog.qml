@@ -118,7 +118,7 @@ Widgets.SmartDialog {
       Rectangle {
         id: providerCard
 
-        radius: 4
+        radius: 8
         border.width: 1
         width: cardScroll.availableWidth
         implicitHeight: providerColumn.implicitHeight + 24
@@ -213,7 +213,7 @@ Widgets.SmartDialog {
                             ? qsTr("Hide key")
                             : qsTr("Show key while typing")
               ToolTip.visible: hovered
-              ToolTip.delay: 400
+              ToolTip.delay: 700
               icon.color: Cpp_ThemeManager.colors["text"]
               icon.source: providerCard.revealed
                            ? "qrc:/icons/buttons/invisible.svg"
@@ -225,7 +225,7 @@ Widgets.SmartDialog {
               text: qsTr("Get key")
               ToolTip.text: qsTr("Open the provider's console to create a new key")
               ToolTip.visible: hovered
-              ToolTip.delay: 400
+              ToolTip.delay: 700
               display: AbstractButton.TextBesideIcon
               font: Cpp_Misc_CommonFonts.uiFont
               icon.color: Cpp_ThemeManager.colors["text"]
@@ -255,10 +255,15 @@ Widgets.SmartDialog {
               ToolTip.text: qsTr("Remove the stored key for %1").arg(
                               Cpp_AI_Assistant.providerNames[root.providerIdx] || "")
               ToolTip.visible: hovered
-              ToolTip.delay: 400
+              ToolTip.delay: 700
               icon.color: Cpp_ThemeManager.colors["alarm"]
               icon.source: "qrc:/icons/buttons/trash.svg"
-              onClicked: Cpp_AI_Assistant.clearKey(root.providerIdx)
+              onClicked: {
+                if (Cpp_Misc_Utilities.confirmDestructive(qsTr("Remove the stored key?"),
+                                                          qsTr("The assistant cannot use this provider until you enter a key again."),
+                                                          qsTr("Remove API Key")))
+                  Cpp_AI_Assistant.clearKey(root.providerIdx)
+              }
             }
           }
 
@@ -283,7 +288,7 @@ Widgets.SmartDialog {
               text: qsTr("Install Ollama")
               ToolTip.text: qsTr("Open the Ollama download page")
               ToolTip.visible: hovered
-              ToolTip.delay: 400
+              ToolTip.delay: 700
               display: AbstractButton.TextBesideIcon
               font: Cpp_Misc_CommonFonts.uiFont
               icon.color: Cpp_ThemeManager.colors["text"]
@@ -309,7 +314,7 @@ Widgets.SmartDialog {
               display: AbstractButton.IconOnly
               ToolTip.text: qsTr("Re-query the model list")
               ToolTip.visible: hovered
-              ToolTip.delay: 400
+              ToolTip.delay: 700
               icon.color: Cpp_ThemeManager.colors["text"]
               icon.source: "qrc:/icons/buttons/refresh.svg"
               onClicked: Cpp_AI_Assistant.refreshLocalModels()
@@ -328,7 +333,7 @@ Widgets.SmartDialog {
             Label {
               font: Cpp_Misc_CommonFonts.uiFont
               color: Cpp_ThemeManager.colors["text"]
-              text: qsTr("Context window") + ":"
+              text: qsTr("Context window")
             }
 
             Widgets.LineField {
@@ -354,7 +359,7 @@ Widgets.SmartDialog {
     //
     RowLayout {
       spacing: 8
-      Layout.topMargin: 4
+      Layout.topMargin: 6
       Layout.fillWidth: true
 
       Label {

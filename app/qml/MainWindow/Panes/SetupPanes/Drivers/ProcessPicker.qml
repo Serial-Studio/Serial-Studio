@@ -52,31 +52,15 @@ DriverTagPickerDialog {
   minimumHeight: 400 + titlebarHeight
   title: qsTr("Select Running Process")
 
-  Component.onCompleted: {
-    root.flags = Qt.Dialog
-        | Qt.CustomizeWindowHint
-        | Qt.WindowTitleHint
-        | Qt.WindowCloseButtonHint
-  }
-
   //
-  // Native window integration
+  // Start every visit with an empty filter, ready for typing
   //
   onVisibleChanged: {
-    if (visible) {
-      Cpp_NativeWindow.addWindow(root, Cpp_ThemeManager.colors["window"])
-      filterField.text = ""
-      filterField.forceActiveFocus()
-    } else {
-      Cpp_NativeWindow.removeWindow(root)
-    }
+    if (!visible)
+      return
 
-    root.titlebarHeight = Cpp_NativeWindow.titlebarHeight(root)
-  }
-
-  Shortcut {
-    sequences: [StandardKey.Close]
-    onActivated: root.close()
+    filterField.text = ""
+    filterField.forceActiveFocus()
   }
 
   //
@@ -114,85 +98,127 @@ DriverTagPickerDialog {
     processList.currentIndex = -1
   }
 
-  Widgets.ThemedPage {
-    anchors.fill: parent
-    anchors.topMargin: root.titlebarHeight
+  dialogContent: ColumnLayout {
+    spacing: 4
 
-    ColumnLayout {
-      spacing: 4
-      anchors.margins: 16
-      anchors.fill: parent
+    Label {
+      opacity: 0.7
+      color: palette.text
+      Layout.fillWidth: true
+      wrapMode: Text.WordWrap
+      text: qsTr("Select a running process to derive a named-pipe path suggestion.")
+    }
 
-      Label {
-        opacity: 0.7
-        color: palette.text
+    Item { implicitHeight: 4 }
+
+    Label {
+      text: qsTr("Filter Processes")
+      font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
+      color: Cpp_ThemeManager.colors["pane_section_label"]
+      Component.onCompleted: font.capitalization = Font.AllUppercase
+    }
+
+    RowLayout {
+      spacing: 8
+      Layout.fillWidth: true
+
+      Widgets.LineField {
+        id: filterField
+
+        objectName: "setup.process.picker.filter"
+
         Layout.fillWidth: true
-        wrapMode: Text.WordWrap
-        text: qsTr("Select a running process to derive a named-pipe path suggestion.")
+        placeholderText: qsTr("Type to filter by name…")
       }
 
-      Item { implicitHeight: 4 }
+      Widgets.PushButton {
+        objectName: "setup.process.picker.refresh"
 
-      Label {
-        text: qsTr("Filter Processes")
-        font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-        color: Cpp_ThemeManager.colors["pane_section_label"]
-        Component.onCompleted: font.capitalization = Font.AllUppercase
+        text: qsTr("Refresh")
+        onClicked: Cpp_IO_Process.refreshProcessList()
+      }
+    }
+
+    Item { implicitHeight: 4 }
+
+    Label {
+      text: qsTr("Running Processes")
+      font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
+      color: Cpp_ThemeManager.colors["pane_section_label"]
+      Component.onCompleted: font.capitalization = Font.AllUppercase
+    }
+
+    GroupBox {
+      Layout.fillWidth: true
+      Layout.fillHeight: true
+
+      background: Rectangle {
+        radius: 8
+        border.width: 1
+        color: Cpp_ThemeManager.colors["groupbox_background"]
+        border.color: Cpp_ThemeManager.colors["groupbox_border"]
       }
 
-      RowLayout {
-        spacing: 8
-        Layout.fillWidth: true
+      ColumnLayout {
+        spacing: 0
+        anchors.margins: -7
+        anchors.fill: parent
 
-        Widgets.LineField {
-          id: filterField
-
-          objectName: "setup.process.picker.filter"
-
+        //
+        // Header row
+        //
+        Rectangle {
+          height: 32
           Layout.fillWidth: true
-          placeholderText: qsTr("Type to filter by name…")
+          color: palette.alternateBase
+
+          RowLayout {
+            spacing: 8
+            anchors.fill: parent
+            anchors.leftMargin: 8
+            anchors.rightMargin: 8
+
+            Label {
+              color: palette.text
+              text: qsTr("Process")
+              Layout.fillWidth: true
+              font: Cpp_Misc_CommonFonts.boldUiFont
+              horizontalAlignment: root.rtl ? Text.AlignRight : Text.AlignLeft
+            }
+
+            Label {
+              text: qsTr("PID")
+              color: palette.text
+              Layout.preferredWidth: 60
+              font: Cpp_Misc_CommonFonts.boldUiFont
+              horizontalAlignment: root.rtl ? Text.AlignLeft : Text.AlignRight
+            }
+          }
         }
 
-        Widgets.PushButton {
-          objectName: "setup.process.picker.refresh"
-
-          text: qsTr("Refresh")
-          onClicked: Cpp_IO_Process.refreshProcessList()
-        }
-      }
-
-      Item { implicitHeight: 4 }
-
-      Label {
-        text: qsTr("Running Processes")
-        font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-        color: Cpp_ThemeManager.colors["pane_section_label"]
-        Component.onCompleted: font.capitalization = Font.AllUppercase
-      }
-
-      GroupBox {
-        Layout.fillWidth: true
-        Layout.fillHeight: true
-
-        background: Rectangle {
-          radius: 2
-          border.width: 1
-          color: Cpp_ThemeManager.colors["groupbox_background"]
-          border.color: Cpp_ThemeManager.colors["groupbox_border"]
+        Rectangle {
+          height: 1
+          color: palette.mid
+          Layout.fillWidth: true
         }
 
-        ColumnLayout {
-          spacing: 0
-          anchors.margins: -7
-          anchors.fill: parent
+        ListView {
+          id: processList
 
-          //
-          // Header row
-          //
-          Rectangle {
+          clip: true
+          currentIndex: -1
+          model: filteredModel
+          Layout.fillWidth: true
+          Layout.fillHeight: true
+
+          ScrollBar.vertical: ScrollBar {}
+
+          delegate: Rectangle {
             height: 32
-            Layout.fillWidth: true
-            color: palette.alternateBase
+            width: ListView.view.width
+            color: processList.currentIndex === index
+                   ? palette.highlight
+                   : (index % 2 === 0 ? "transparent" : palette.alternateBase)
 
             RowLayout {
               spacing: 8
@@ -201,143 +227,95 @@ DriverTagPickerDialog {
               anchors.rightMargin: 8
 
               Label {
-                color: palette.text
-                text: qsTr("Process")
                 Layout.fillWidth: true
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                elide: Text.ElideRight
+                color: processList.currentIndex === index
+                       ? palette.highlightedText
+                       : palette.text
+                font: Cpp_Misc_CommonFonts.monoFont
                 horizontalAlignment: root.rtl ? Text.AlignRight : Text.AlignLeft
+
+                //
+                // Show only the name part before " ["
+                //
+                text: {
+                  const s = model.name
+                  const bracket = s.lastIndexOf(" [")
+                  return bracket >= 0 ? s.substring(0, bracket) : s
+                }
               }
 
               Label {
-                text: qsTr("PID")
-                color: palette.text
                 Layout.preferredWidth: 60
-                font: Cpp_Misc_CommonFonts.boldUiFont
                 horizontalAlignment: root.rtl ? Text.AlignLeft : Text.AlignRight
+                color: processList.currentIndex === index
+                       ? palette.highlightedText
+                       : palette.text
+                opacity: 0.7
+                font: Cpp_Misc_CommonFonts.monoFont
+
+                //
+                // Show only the PID part inside "[ ]"
+                //
+                text: {
+                  const s = model.name
+                  const m = s.match(/\[(\d+)\]$/)
+                  return m ? m[1] : ""
+                }
+              }
+            }
+
+            MouseArea {
+              anchors.fill: parent
+              onClicked: processList.currentIndex = index
+              onDoubleClicked: {
+                processList.currentIndex = index
+                root.confirmSelection()
               }
             }
           }
 
-          Rectangle {
-            height: 1
-            color: palette.mid
-            Layout.fillWidth: true
-          }
-
-          ListView {
-            id: processList
-
-            clip: true
-            currentIndex: -1
-            model: filteredModel
-            Layout.fillWidth: true
-            Layout.fillHeight: true
-
-            ScrollBar.vertical: ScrollBar {}
-
-            delegate: Rectangle {
-              height: 32
-              width: ListView.view.width
-              color: processList.currentIndex === index
-                     ? palette.highlight
-                     : (index % 2 === 0 ? "transparent" : palette.alternateBase)
-
-              RowLayout {
-                spacing: 8
-                anchors.fill: parent
-                anchors.leftMargin: 8
-                anchors.rightMargin: 8
-
-                Label {
-                  Layout.fillWidth: true
-                  elide: Text.ElideRight
-                  color: processList.currentIndex === index
-                         ? palette.highlightedText
-                         : palette.text
-                  font: Cpp_Misc_CommonFonts.monoFont
-                  horizontalAlignment: root.rtl ? Text.AlignRight : Text.AlignLeft
-
-                  //
-                  // Show only the name part before " ["
-                  //
-                  text: {
-                    const s = model.name
-                    const bracket = s.lastIndexOf(" [")
-                    return bracket >= 0 ? s.substring(0, bracket) : s
-                  }
-                }
-
-                Label {
-                  Layout.preferredWidth: 60
-                  horizontalAlignment: root.rtl ? Text.AlignLeft : Text.AlignRight
-                  color: processList.currentIndex === index
-                         ? palette.highlightedText
-                         : palette.text
-                  opacity: 0.7
-                  font: Cpp_Misc_CommonFonts.monoFont
-
-                  //
-                  // Show only the PID part inside "[ ]"
-                  //
-                  text: {
-                    const s = model.name
-                    const m = s.match(/\[(\d+)\]$/)
-                    return m ? m[1] : ""
-                  }
-                }
-              }
-
-              MouseArea {
-                anchors.fill: parent
-                onClicked: processList.currentIndex = index
-                onDoubleClicked: {
-                  processList.currentIndex = index
-                  root.confirmSelection()
-                }
-              }
-            }
-
-            Label {
-              opacity: 0.5
-              color: palette.text
-              anchors.centerIn: parent
-              visible: filteredModel.count === 0
-              horizontalAlignment: Text.AlignHCenter
-              text: filterField.text.length > 0
-                    ? qsTr("No processes match the filter.")
-                    : qsTr("No running processes found.\nClick Refresh to update the list.")
-            }
+          Label {
+            opacity: 0.5
+            color: palette.text
+            anchors.centerIn: parent
+            visible: filteredModel.count === 0
+            horizontalAlignment: Text.AlignHCenter
+            text: filterField.text.length > 0
+                  ? qsTr("No processes match the filter.")
+                  : qsTr("No running processes found.\nClick Refresh to update the list.")
           }
         }
       }
+    }
 
-      Item { implicitHeight: 4 }
+    Item { implicitHeight: 4 }
 
-      RowLayout {
-        spacing: 8
+    RowLayout {
+      spacing: 8
+      Layout.topMargin: 8
+      Layout.fillWidth: true
+
+      Label {
+        opacity: 0.7
+        color: palette.text
         Layout.fillWidth: true
+        text: qsTr("%1 process(es)").arg(filteredModel.count)
+      }
 
-        Label {
-          opacity: 0.7
-          color: palette.text
-          Layout.fillWidth: true
-          text: qsTr("%1 process(es)").arg(filteredModel.count)
-        }
+      Widgets.PushButton {
+        objectName: "setup.process.picker.select"
 
-        Widgets.PushButton {
-          objectName: "setup.process.picker.select"
+        text: qsTr("Select")
+        onClicked: root.confirmSelection()
+        enabled: processList.currentIndex >= 0
+      }
 
-          text: qsTr("Select")
-          onClicked: root.confirmSelection()
-          enabled: processList.currentIndex >= 0
-        }
+      Widgets.PushButton {
+        objectName: "setup.process.picker.close"
 
-        Widgets.PushButton {
-          objectName: "setup.process.picker.close"
-
-          text: qsTr("Close")
-          onClicked: root.close()
-        }
+        text: qsTr("Close")
+        onClicked: root.close()
       }
     }
   }

@@ -127,10 +127,11 @@ void DataModel::ProjectSources::deleteSource(int sourceId, bool confirm)
     const auto ret = Core::Prompt::showMessageBox(
       ProjectModel::tr("Do you want to delete device \"%1\"?").arg(sources[sourceId].title),
       ProjectModel::tr("Groups using this device will move to the first device. "
-                       "This action cannot be undone."),
-      Core::Prompt::Question,
+                       "You can undo this afterwards."),
+      Core::Prompt::Warning,
       APP_NAME,
-      Core::Prompt::Yes | Core::Prompt::No);
+      Core::Prompt::Yes | Core::Prompt::Cancel,
+      Core::Prompt::Cancel);
     if (ret != Core::Prompt::Yes)
       return;
   }

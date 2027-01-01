@@ -284,6 +284,18 @@ void DataModel::ProjectWorkspaces::clearSessionWorkspaces()
 }
 
 /**
+ * @brief Hands the dashboard back to the project's own list and re-derives an auto layout: one
+ *        built while Quick Plot was active came from the quick-plot frame, not the project's
+ *        groups, and would otherwise stay empty until the customize switch was toggled.
+ */
+void DataModel::ProjectWorkspaces::enterProjectMode()
+{
+  m_sessionWorkspaces.clear();
+  regenerateAutoWorkspacesUnnotified();
+  (void)rebindWidgetRefs();
+}
+
+/**
  * @brief Clears hidden groups and the workspace list for a session with no backing project file;
  *        returns whether the workspace list actually changed so the caller can emit once.
  */
@@ -1192,7 +1204,7 @@ void DataModel::ProjectWorkspaces::confirmResetWorkspacesToAuto()
   }
 
   const int choice = Core::Prompt::showMessageBox(
-    ProjectModel::tr("Discard workspace customisations?"),
+    ProjectModel::tr("Discard workspace customizations?"),
     ProjectModel::tr("Switching off Customize discards your edits and rebuilds the "
                      "workspace list from the project's groups."),
     Core::Prompt::Warning,

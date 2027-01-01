@@ -49,7 +49,7 @@ The frame builder turns each complete frame into a structured record of groups a
 
 ### Quick Plot mode
 
-Set **Operation Mode** to "Quick Plot (Auto-Detected Format)" in the **Device Setup** panel. You don't need a project file. If you have an Arduino printing comma-separated values, start here: select this mode, connect, and the values appear as plots. The frame builder does this:
+Set **Operation Mode** to "Quick Plot (Auto-Detected Format)" in the **Setup** panel. You don't need a project file. If you have an Arduino printing comma-separated values, start here: select this mode, connect, and the values appear as plots. The frame builder does this:
 
 1. Split the line under the detected format (comma, semicolon, tab, space, name:value or JSON).
 2. If the first row is all text and has the same number of fields as the data rows, use it as column titles.
@@ -58,7 +58,7 @@ Set **Operation Mode** to "Quick Plot (Auto-Detected Format)" in the **Device Se
 
 ### Project File mode
 
-Set **Operation Mode** to "Parse via Project File" in the **Device Setup** panel. A parser that splits a comma-separated line is one line of JavaScript, which you enter in the source's frame parser in the [Project Editor](Project-Editor.md):
+Set **Operation Mode** to "Parse via Project File" in the **Setup** panel. A parser that splits a comma-separated line is one line of JavaScript, which you enter in the source's frame parser in the [Project Editor](Project-Editor.md):
 
 ```javascript
 function parse(frame) { return frame.split(","); }
@@ -105,7 +105,7 @@ The API Server is a separate path. It's off by default, and you enable it with *
 | No data in the console | Check the driver settings in the Setup panel: port, baud rate, IP address or BLE characteristic. |
 | Garbled data | Wrong baud rate, wrong decoder (set in the Project Editor) or mismatched delimiters. Open the Console and compare the raw output with the format you expect. |
 | Partial frames | Delimiter mismatch. If your device sends `\r\n` while only `\n` is configured, or the reverse, the frames come out cut or padded. Compare the raw console output with the configured delimiters. |
-| Data in the console, dashboard empty or not updating | Check **Operation Mode** in the Device Setup panel and that the delimiters match what your device sends. In Project File mode, check that each dataset's Frame Index matches a position in the array `parse()` returns (index 1 is the first element) and that the parser returns a valid array. |
+| Data in the console, dashboard empty or not updating | Check **Operation Mode** in the Setup panel and that the delimiters match what your device sends. In Project File mode, check that each dataset's Frame Index matches a position in the array `parse()` returns (index 1 is the first element) and that the parser returns a valid array. |
 | A widget is frozen, not blank | A dataset keeps its last value when a frame returns fewer elements than its index needs. The parser is returning a shorter array on some frames. |
 | High CPU with no dashboard | Short or noisy delimiters (for example a single `\n`) can match inside payload bytes and produce many tiny frames. Use a longer start/end marker or enable a checksum. |
 | Choppy animation or high CPU from the dashboard | Set **UI Refresh Rate (Hz)** under **Preferences → Plotting**: raise it for smoother motion, lower it to cut redraw work. No incoming data is lost either way. |

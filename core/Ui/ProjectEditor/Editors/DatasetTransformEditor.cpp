@@ -780,7 +780,7 @@ QString DataModel::DatasetTransformEditor::defaultPlaceholder(int language)
               "#    v * {12}                     by dataset id\n"
               "#    v - sample(shunt_current, 1) one sample ago\n"
               "#\n"
-              "# Data-table registers are readable (never writable):\n"
+              "# Variables are readable (never writable):\n"
               "#    v * table(calibration, scale)\n"
               "#\n"
               "# Operators: + - * / % ^ < <= > >= == != && || ! and a ? b : c\n"

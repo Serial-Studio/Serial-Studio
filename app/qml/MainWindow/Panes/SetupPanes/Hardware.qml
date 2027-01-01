@@ -29,7 +29,7 @@ import "Drivers" as Drivers
 Rectangle {
   id: root
 
-  radius: 2
+  radius: 8
   border.width: 1
   color: Cpp_ThemeManager.colors["groupbox_background"]
   border.color: Cpp_ThemeManager.colors["groupbox_border"]
@@ -185,8 +185,8 @@ Rectangle {
     opacity: scroll.contentY > 0.5 ? 1 : 0
     anchors {
       topMargin: 1
-      leftMargin: 1
-      rightMargin: 1
+      leftMargin: 8
+      rightMargin: 8
       top: parent.top
       left: parent.left
       right: parent.right
@@ -210,8 +210,8 @@ Rectangle {
     opacity: (scroll.contentHeight - scroll.contentY - scroll.height) > 0.5
              ? 1 : 0
     anchors {
-      leftMargin: 1
-      rightMargin: 1
+      leftMargin: 8
+      rightMargin: 8
       bottomMargin: 1
       left: parent.left
       right: parent.right

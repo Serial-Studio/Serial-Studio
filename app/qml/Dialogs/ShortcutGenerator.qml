@@ -20,13 +20,18 @@ import "../Widgets" as Widgets
 Widgets.SmartDialog {
   id: root
 
+  defaultButton: _defaultButton
+
   objectName: "shortcutGenerator"
 
-  title: qsTr("New Deployment")
+  title: qsTr("Deploy Operator App")
 
   //
   // Direct CSD size hints (bypasses Page implicit-size propagation)
   //
+  contentPadding: 0
+  captionOverlay: true
+  titleColor: "transparent"
   preferredWidth: layout.implicitWidth
   preferredHeight: layout.implicitHeight
 
@@ -39,6 +44,7 @@ Widgets.SmartDialog {
   property string taskbarMode: "shown"
   property string savedPackagePath: ""
 
+  property int pageIndex: 0
   readonly property bool packageMode: outputMode === 0
   readonly property var packager: Cpp_ShortcutGenerator.packager
   readonly property string projectTitle: Cpp_JSON_ProjectModel.title
@@ -95,8 +101,8 @@ Widgets.SmartDialog {
     savedPackagePath = ""
     if (packageMode)
       packager.refresh()
-    else if (_tab.currentIndex === 3)
-      _tab.currentIndex = 0
+    else if (root.pageIndex === 3)
+      root.pageIndex = 0
   }
 
   onVisibleChanged: {
@@ -297,7 +303,7 @@ Widgets.SmartDialog {
   component ListFrame: Rectangle {
     default property alias rows: _rows.data
 
-    radius: 2
+    radius: 5
     clip: true
     border.width: 1
     Layout.fillWidth: true
@@ -320,6 +326,7 @@ Widgets.SmartDialog {
     required property int index
     default property alias cells: _cells.data
 
+    radius: 4
     Layout.fillWidth: true
     implicitHeight: Math.max(24, _cells.implicitHeight + 4)
     color: index % 2 === 1 ? Cpp_ThemeManager.colors["alternate_base"] : "transparent"
@@ -334,58 +341,140 @@ Widgets.SmartDialog {
     }
   }
 
-  dialogContent: ColumnLayout {
+  //
+  // One sidebar row: selects the page at `page` in the stack, as in Preferences
+  //
+  component SectionRow: ItemDelegate {
+    property int page: 0
+    property string iconName: ""
+
+    topPadding: 6
+    icon.width: 20
+    icon.height: 20
+    bottomPadding: 6
+    Layout.fillWidth: true
+    icon.color: "transparent"
+    focusPolicy: Qt.StrongFocus
+    icon.source: Cpp_Misc_IconRegistry.icon("commands", iconName, 24)
+    onClicked: root.pageIndex = page
+    highlighted: root.pageIndex === page
+    Keys.onUpPressed: root.stepSection(page, -1)
+    Keys.onDownPressed: root.stepSection(page, 1)
+
+    Rectangle {
+      radius: 5
+      border.width: 2
+      color: "transparent"
+      anchors.fill: parent
+      visible: parent.visualFocus
+      border.color: Cpp_ThemeManager.colors["text"]
+    }
+  }
+
+  //
+  // Keyboard navigation: moves to the nearest visible section from `page` in direction `step`
+  //
+  function stepSection(page, step) {
+    for (let target = page + step; target >= 0 && target < sidebar.children.length; target += step) {
+      const row = sidebar.children[target]
+      if (row.visible && row.page === target) {
+        root.pageIndex = target
+        row.forceActiveFocus(Qt.TabFocusReason)
+        return
+      }
+    }
+  }
+
+  dialogContent: GridLayout {
     id: layout
 
-    spacing: 12
+    columns: 2
+    rowSpacing: 12
+    columnSpacing: 0
     anchors.centerIn: parent
 
     //
-    // Tab bar
+    // Sidebar: one row per section
     //
-    TabBar {
-      id: _tab
+    Rectangle {
+      Layout.rowSpan: 3
+      Layout.fillHeight: true
+      color: root.sidebarColor
+      Layout.preferredWidth: 200
 
-      implicitHeight: 24
-      Layout.fillWidth: true
-
-      Widgets.PanelTab {
-        text: qsTr("General")
-        height: _tab.height + 3
-        width: implicitWidth + 2 * 8
+      Rectangle {
+        color: parent.color
+        y: -root.titlebarHeight
+        width: parent.width - 1
+        height: root.titlebarHeight
       }
 
-      Widgets.PanelTab {
-        text: qsTr("Taskbar")
-        height: _tab.height + 3
-        width: implicitWidth + 2 * 8
+      Rectangle {
+        width: 1
+        y: -root.titlebarHeight
+        anchors.right: parent.right
+        height: parent.height + root.titlebarHeight
+        color: Cpp_ThemeManager.colors["groupbox_border"]
       }
 
-      Widgets.PanelTab {
-        text: qsTr("Logging")
-        height: _tab.height + 3
-        width: implicitWidth + 2 * 8
+      ColumnLayout {
+        id: sidebar
+
+        spacing: 2
+        anchors.margins: 10
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.right: parent.right
+
+        SectionRow {
+          objectName: "shortcutGenerator.page.general"
+
+          page: 0
+          iconName: "settings"
+          text: qsTr("General")
+        }
+
+        SectionRow {
+          objectName: "shortcutGenerator.page.taskbar"
+
+          page: 1
+          iconName: "taskbar"
+          text: qsTr("Taskbar")
+        }
+
+        SectionRow {
+          objectName: "shortcutGenerator.page.logging"
+
+          page: 2
+          text: qsTr("Logging")
+          iconName: "console-log"
+        }
+
+        SectionRow {
+          objectName: "shortcutGenerator.page.contents"
+
+          page: 3
+          text: qsTr("Contents")
+          iconName: "open-project"
+          visible: root.packageMode
+        }
       }
 
-      Widgets.PanelTab {
-        text: qsTr("Contents")
-        height: _tab.height + 3
-        visible: root.packageMode
-        width: visible ? implicitWidth + 2 * 8 : 0
-      }
     }
 
     //
-    // Tab contents
+    // Section contents
     //
     StackLayout {
       id: stack
 
       clip: true
+      Layout.topMargin: 8
+      Layout.leftMargin: 16
       Layout.fillWidth: true
+      Layout.rightMargin: 16
       Layout.minimumWidth: 520
-      currentIndex: _tab.currentIndex
-      Layout.topMargin: -parent.spacing - 1
+      currentIndex: root.pageIndex
       implicitHeight: Math.max(generalTab.implicitHeight,
                                taskbarTab.implicitHeight,
                                loggingTab.implicitHeight,
@@ -399,289 +488,250 @@ Widgets.SmartDialog {
 
         Layout.fillWidth: true
         Layout.fillHeight: true
-        implicitHeight: generalLayout.implicitHeight + 16
+        implicitHeight: generalLayout.implicitHeight
 
-        Rectangle {
-          radius: 2
-          border.width: 1
-          anchors.fill: parent
-          color: Cpp_ThemeManager.colors["groupbox_background"]
-          border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        }
-
-        GridLayout {
+        ColumnLayout {
           id: generalLayout
 
-          columns: 2
-          rowSpacing: 4
-          columnSpacing: 8
-          anchors.margins: 8
+          spacing: 12
           anchors.fill: parent
 
-          //
-          // Section: Output
-          //
-          Item {
-            implicitHeight: 2
-            Layout.columnSpan: 2
-          } Label {
-            Layout.columnSpan: 2
-            Layout.topMargin: 2
-            text: qsTr("Output")
-            font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
-            color: Cpp_ThemeManager.colors["pane_section_label"]
-            Component.onCompleted: font.capitalization = Font.AllUppercase
-          } Rectangle {
-            implicitHeight: 1
-            Layout.columnSpan: 2
-            Layout.fillWidth: true
-            color: Cpp_ThemeManager.colors["groupbox_border"]
-          } Item {
-            implicitHeight: 2
-            Layout.columnSpan: 2
-          }
-
-          Label {
-            text: qsTr("Format")
-            color: Cpp_ThemeManager.colors["text"]
-            Layout.minimumWidth: desktopShortcutLabel.implicitWidth
-          } Widgets.Combo {
-            id: outputCombo
-
-            currentIndex: 0
-            Layout.fillWidth: true
-            model: [
-              { value: 0, label: qsTr("Deployment package (.ssdeploy)") },
-              { value: 1, label: qsTr("Shortcut to the project file") }
-            ]
-            textRole: "label"
-            onActivated: root.outputMode = model[currentIndex].value
-          }
-
-          Label {
-            text: qsTr("Project")
-            color: Cpp_ThemeManager.colors["text"]
-          } RowLayout {
-            spacing: 2
+          GroupBox {
+            title: qsTr("Output")
             Layout.fillWidth: true
 
-            Widgets.LineField {
-              readOnly: true
-              Layout.fillWidth: true
-              Layout.alignment: Qt.AlignVCenter
-              placeholderText: qsTr("Choose a project file to begin")
-              text: root.packageMode ? Cpp_JSON_ProjectModel.jsonFileName
-                                     : Cpp_AppState.projectFileName
-            }
+            GridLayout {
+              columns: 2
+              rowSpacing: 6
+              columnSpacing: 8
+              anchors.fill: parent
 
-            Widgets.IconButton {
-              Layout.fillWidth: false
-              Layout.maximumWidth: 24
-              Layout.maximumHeight: 24
-              visible: !root.packageMode
-              Layout.alignment: Qt.AlignVCenter
-              onClicked: Cpp_JSON_ProjectModel.openJsonFile()
-              icon.source: "qrc:/icons/buttons/open.svg"
-            }
-          }
+              Label {
+                text: qsTr("Format")
+                color: Cpp_ThemeManager.colors["text"]
+                Layout.minimumWidth: desktopShortcutLabel.implicitWidth
+              } Widgets.Combo {
+                id: outputCombo
 
-          Label {
-            id: desktopShortcutLabel
-
-            visible: root.packageMode
-            text: qsTr("Desktop Shortcut")
-            color: Cpp_ThemeManager.colors["text"]
-          } Widgets.Toggle {
-            id: desktopShortcut
-
-            visible: root.packageMode
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          //
-          // Section: Identity
-          //
-          Item {
-            implicitHeight: 2
-            Layout.columnSpan: 2
-          } Label {
-            Layout.columnSpan: 2
-            Layout.topMargin: 6
-            text: qsTr("Identity")
-            font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
-            color: Cpp_ThemeManager.colors["pane_section_label"]
-            Component.onCompleted: font.capitalization = Font.AllUppercase
-          } Rectangle {
-            implicitHeight: 1
-            Layout.columnSpan: 2
-            Layout.fillWidth: true
-            color: Cpp_ThemeManager.colors["groupbox_border"]
-          } Item {
-            implicitHeight: 2
-            Layout.columnSpan: 2
-          }
-
-          Label {
-            text: qsTr("Name")
-            color: Cpp_ThemeManager.colors["text"]
-          } Widgets.LineField {
-            id: titleField
-
-            Layout.fillWidth: true
-            text: root.shortcutTitle
-            placeholderText: qsTr("Deployment Name")
-            onTextEdited: root.shortcutTitle = text
-          }
-
-          Label {
-            text: qsTr("Icon")
-            color: Cpp_ThemeManager.colors["text"]
-          } RowLayout {
-            spacing: 8
-            Layout.fillWidth: true
-
-            Item {
-              Layout.alignment: Qt.AlignVCenter
-              implicitWidth: changeIcon.implicitHeight
-              implicitHeight: changeIcon.implicitHeight
-
-              Image {
-                smooth: true
-                mipmap: true
-                cache: false
-                asynchronous: true
-                anchors.fill: parent
-                sourceSize: Qt.size(64, 64)
-                fillMode: Image.PreserveAspectFit
-                source: root.userPickedIcon
-                        ? root.iconPathValue
-                        : "qrc:/images/shortcut.svg"
+                currentIndex: 0
+                Layout.fillWidth: true
+                model: [
+                  { value: 0, label: qsTr("Deployment package (.ssdeploy)") },
+                  { value: 1, label: qsTr("Shortcut to the project file") }
+                ]
+                textRole: "label"
+                onActivated: root.outputMode = model[currentIndex].value
               }
 
-              HoverHandler {
-                id: iconHover
+              Label {
+                text: qsTr("Project")
+                color: Cpp_ThemeManager.colors["text"]
+              } RowLayout {
+                spacing: 2
+                Layout.fillWidth: true
 
-                cursorShape: Qt.PointingHandCursor
+                Widgets.LineField {
+                  readOnly: true
+                  Layout.fillWidth: true
+                  Layout.alignment: Qt.AlignVCenter
+                  placeholderText: qsTr("Choose a project file to begin")
+                  text: root.packageMode ? Cpp_JSON_ProjectModel.jsonFileName
+                                         : Cpp_AppState.projectFileName
+                }
+
+                Widgets.IconButton {
+                  Layout.fillWidth: false
+                  Layout.maximumWidth: 24
+                  Layout.maximumHeight: 24
+                  visible: !root.packageMode
+                  Layout.alignment: Qt.AlignVCenter
+                  onClicked: Cpp_JSON_ProjectModel.openJsonFile()
+                  icon.source: "qrc:/icons/buttons/open.svg"
+                  ToolTip.text: qsTr("Choose another project")
+                }
               }
 
-              TapHandler {
-                onTapped: iconPicker.open()
+              Label {
+                id: desktopShortcutLabel
+
+                visible: root.packageMode
+                text: qsTr("Desktop Shortcut")
+                color: Cpp_ThemeManager.colors["text"]
+              } Widgets.Toggle {
+                id: desktopShortcut
+
+                visible: root.packageMode
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
               }
-
-              ToolTip.delay: 600
-              ToolTip.visible: iconHover.hovered
-              ToolTip.text: qsTr("Click to choose an icon")
-            }
-
-            Widgets.PushButton {
-              id: changeIcon
-
-              text: qsTr("Change Icon…")
-              font: Cpp_Misc_CommonFonts.uiFont
-              onClicked: iconPicker.open()
-              Layout.alignment: Qt.AlignVCenter
-            }
-
-            Item {
-              Layout.fillWidth: true
             }
           }
 
-          //
-          // Section: Behavior
-          //
+          GroupBox {
+            Layout.fillWidth: true
+            title: qsTr("Identity")
+
+            GridLayout {
+              columns: 2
+              rowSpacing: 6
+              columnSpacing: 8
+              anchors.fill: parent
+
+              Label {
+                text: qsTr("Name")
+                color: Cpp_ThemeManager.colors["text"]
+                Layout.minimumWidth: desktopShortcutLabel.implicitWidth
+              } Widgets.LineField {
+                id: titleField
+
+                Layout.fillWidth: true
+                text: root.shortcutTitle
+                placeholderText: qsTr("Deployment Name")
+                onTextEdited: root.shortcutTitle = text
+              }
+
+              Label {
+                text: qsTr("Icon")
+                color: Cpp_ThemeManager.colors["text"]
+              } RowLayout {
+                spacing: 8
+                Layout.fillWidth: true
+
+                Item {
+                  Layout.alignment: Qt.AlignVCenter
+                  implicitWidth: changeIcon.implicitHeight
+                  implicitHeight: changeIcon.implicitHeight
+
+                  Image {
+                    smooth: true
+                    mipmap: true
+                    cache: false
+                    asynchronous: true
+                    anchors.fill: parent
+                    sourceSize: Qt.size(64, 64)
+                    fillMode: Image.PreserveAspectFit
+                    source: root.userPickedIcon
+                            ? root.iconPathValue
+                            : "qrc:/images/shortcut.svg"
+                  }
+
+                  HoverHandler {
+                    id: iconHover
+
+                    cursorShape: Qt.PointingHandCursor
+                  }
+
+                  TapHandler {
+                    onTapped: iconPicker.open()
+                  }
+
+                  ToolTip.delay: 700
+                  ToolTip.visible: iconHover.hovered
+                  ToolTip.text: qsTr("Click to choose an icon")
+                }
+
+                Widgets.PushButton {
+                  id: changeIcon
+
+                  text: qsTr("Change Icon…")
+                  font: Cpp_Misc_CommonFonts.uiFont
+                  onClicked: iconPicker.open()
+                  Layout.alignment: Qt.AlignVCenter
+                }
+
+                Item {
+                  Layout.fillWidth: true
+                }
+              }
+            }
+          }
+
+          GroupBox {
+            Layout.fillWidth: true
+            title: qsTr("Behavior")
+
+            GridLayout {
+              columns: 2
+              rowSpacing: 6
+              columnSpacing: 8
+              anchors.fill: parent
+
+              Label {
+                text: qsTr("Theme")
+                color: Cpp_ThemeManager.colors["text"]
+                Layout.minimumWidth: desktopShortcutLabel.implicitWidth
+              } Widgets.Combo {
+                id: themeCombo
+
+                currentIndex: 0
+                Layout.fillWidth: true
+                model: {
+                  const items = [{ value: "", label: qsTr("Same as Serial Studio") }]
+                  const themes = Cpp_ThemeManager.availableThemes
+                  for (let i = 0; i < themes.length; ++i)
+                    items.push({ value: themes[i], label: themes[i] })
+
+                  return items
+                }
+                textRole: "label"
+                onActivated: root.themeName = model[currentIndex].value
+              }
+
+              Label {
+                text: qsTr("Full Screen")
+                color: Cpp_ThemeManager.colors["text"]
+              } Widgets.Toggle {
+                id: fullscreen
+
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+
+              Label {
+                text: qsTr("Actions Panel")
+                color: Cpp_ThemeManager.colors["text"]
+              } Widgets.Toggle {
+                id: actionsPanel
+
+                checked: true
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+
+              Label {
+                text: qsTr("File Transmission")
+                color: Cpp_ThemeManager.colors["text"]
+              } Widgets.Toggle {
+                id: fileTransmission
+
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+
+              Label {
+                Layout.columnSpan: 2
+                Layout.topMargin: 4
+                Layout.fillWidth: true
+                wrapMode: Label.Wrap
+                font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
+                color: Cpp_ThemeManager.colors["placeholder_text"]
+                text: root.packageMode
+                      ? qsTr("Opens straight to the live dashboard, with no toolbar, no setup "
+                             + "pane, and no way to view or export the project. Serial Studio "
+                             + "quits when the device disconnects.")
+                      : qsTr("Opens the project straight to the live dashboard, with no toolbar "
+                             + "or setup pane. Serial Studio quits when the device disconnects.")
+              }
+            }
+          }
+
           Item {
-            implicitHeight: 2
-            Layout.columnSpan: 2
-          } Label {
-            Layout.columnSpan: 2
-            Layout.topMargin: 6
-            text: qsTr("Behavior")
-            font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
-            color: Cpp_ThemeManager.colors["pane_section_label"]
-            Component.onCompleted: font.capitalization = Font.AllUppercase
-          } Rectangle {
-            implicitHeight: 1
-            Layout.columnSpan: 2
-            Layout.fillWidth: true
-            color: Cpp_ThemeManager.colors["groupbox_border"]
-          } Item {
-            implicitHeight: 2
-            Layout.columnSpan: 2
+            Layout.fillHeight: true
           }
-
-          Label {
-            text: qsTr("Theme")
-            color: Cpp_ThemeManager.colors["text"]
-          } Widgets.Combo {
-            id: themeCombo
-
-            currentIndex: 0
-            Layout.fillWidth: true
-            model: {
-              const items = [{ value: "", label: qsTr("Same as Serial Studio") }]
-              const themes = Cpp_ThemeManager.availableThemes
-              for (let i = 0; i < themes.length; ++i)
-                items.push({ value: themes[i], label: themes[i] })
-
-              return items
-            }
-            textRole: "label"
-            onActivated: root.themeName = model[currentIndex].value
-          }
-
-          Label {
-            text: qsTr("Fullscreen")
-            color: Cpp_ThemeManager.colors["text"]
-          } Widgets.Toggle {
-            id: fullscreen
-
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Label {
-            text: qsTr("Actions Panel")
-            color: Cpp_ThemeManager.colors["text"]
-          } Widgets.Toggle {
-            id: actionsPanel
-
-            checked: true
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Label {
-            text: qsTr("File Transmission")
-            color: Cpp_ThemeManager.colors["text"]
-          } Widgets.Toggle {
-            id: fileTransmission
-
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Label {
-            Layout.columnSpan: 2
-            Layout.topMargin: 4
-            Layout.fillWidth: true
-            wrapMode: Label.Wrap
-            font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
-            color: Cpp_ThemeManager.colors["placeholder_text"]
-            text: root.packageMode
-                  ? qsTr("Opens straight to the live dashboard, with no toolbar, no setup "
-                         + "pane, and no way to view or export the project. Serial Studio "
-                         + "quits when the device disconnects.")
-                  : qsTr("Opens the project straight to the live dashboard, with no toolbar "
-                         + "or setup pane. Serial Studio quits when the device disconnects.")
-          }
-
-          Item { Layout.fillHeight: true }
         }
       }
 
@@ -693,214 +743,181 @@ Widgets.SmartDialog {
 
         Layout.fillWidth: true
         Layout.fillHeight: true
-        implicitHeight: taskbarLayout.implicitHeight + 16
+        implicitHeight: taskbarLayout.implicitHeight
 
-        Rectangle {
-          radius: 2
-          border.width: 1
-          anchors.fill: parent
-          color: Cpp_ThemeManager.colors["groupbox_background"]
-          border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        }
-
-        GridLayout {
+        ColumnLayout {
           id: taskbarLayout
 
-          columns: 2
-          rowSpacing: 4
-          columnSpacing: 8
-          anchors.margins: 8
+          spacing: 12
           anchors.fill: parent
 
-          //
-          // Section: Visibility
-          //
+          GroupBox {
+            Layout.fillWidth: true
+            title: qsTr("Visibility")
+
+            GridLayout {
+              columns: 2
+              rowSpacing: 6
+              columnSpacing: 8
+              anchors.fill: parent
+
+              Label {
+                text: qsTr("Mode")
+                color: Cpp_ThemeManager.colors["text"]
+              } Widgets.Combo {
+                id: taskbarModeCombo
+
+                Layout.fillWidth: true
+                model: [
+                  { value: "shown",    label: qsTr("Always shown") },
+                  { value: "autohide", label: qsTr("Auto-Hide") },
+                  { value: "hidden",   label: qsTr("Hidden") }
+                ]
+                textRole: "label"
+                currentIndex: 0
+                onActivated: root.taskbarMode = model[currentIndex].value
+              }
+
+              Label {
+                text: qsTr("Search Bar")
+                color: Cpp_ThemeManager.colors["text"]
+                enabled: root.taskbarMode !== "hidden"
+                opacity: enabled ? 1 : 0.5
+              } Widgets.Toggle {
+                id: searchBar
+
+                checked: true
+                enabled: root.taskbarMode !== "hidden"
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+
+              Label {
+                Layout.columnSpan: 2
+                Layout.topMargin: 4
+                Layout.fillWidth: true
+                wrapMode: Label.Wrap
+                font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
+                color: Cpp_ThemeManager.colors["placeholder_text"]
+                text: root.taskbarMode === "hidden"
+                      ? qsTr("Hiding the taskbar removes window minimize/maximize/close "
+                           + "buttons and forces auto-layout, so the dashboard always "
+                           + "fills the available area.")
+                      : root.taskbarMode === "autohide"
+                        ? qsTr("The taskbar slides in when the user moves the cursor "
+                             + "near the bottom edge.")
+                        : qsTr("The taskbar is permanently visible at the bottom of "
+                             + "the dashboard.")
+              }
+            }
+          }
+
+          GroupBox {
+            Layout.fillWidth: true
+            title: qsTr("Pinned Buttons")
+
+            GridLayout {
+              columns: 2
+              rowSpacing: 6
+              columnSpacing: 8
+              anchors.fill: parent
+
+              Label {
+                text: qsTr("Console")
+                color: Cpp_ThemeManager.colors["text"]
+                enabled: root.taskbarMode !== "hidden"
+                opacity: enabled ? 1 : 0.5
+              } Widgets.Toggle {
+                id: pinConsole
+
+                checked: false
+                enabled: root.taskbarMode !== "hidden"
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+
+              Label {
+                text: qsTr("Notifications")
+                color: Cpp_ThemeManager.colors["text"]
+                enabled: root.taskbarMode !== "hidden"
+                opacity: enabled ? 1 : 0.5
+              } Widgets.Toggle {
+                id: pinNotifications
+
+                checked: true
+                enabled: root.taskbarMode !== "hidden"
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+
+              Label {
+                text: qsTr("Clock")
+                color: Cpp_ThemeManager.colors["text"]
+                enabled: root.taskbarMode !== "hidden"
+                opacity: enabled ? 1 : 0.5
+              } Widgets.Toggle {
+                id: pinClock
+
+                checked: false
+                enabled: root.taskbarMode !== "hidden"
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+
+              Label {
+                text: qsTr("Stopwatch")
+                color: Cpp_ThemeManager.colors["text"]
+                enabled: root.taskbarMode !== "hidden"
+                opacity: enabled ? 1 : 0.5
+              } Widgets.Toggle {
+                id: pinStopwatch
+
+                checked: false
+                enabled: root.taskbarMode !== "hidden"
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+
+              Label {
+                text: qsTr("Pause")
+                color: Cpp_ThemeManager.colors["text"]
+                enabled: root.taskbarMode !== "hidden"
+                opacity: enabled ? 1 : 0.5
+              } Widgets.Toggle {
+                id: pinPause
+
+                checked: true
+                enabled: root.taskbarMode !== "hidden"
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+
+              Label {
+                text: qsTr("File Transmission")
+                color: Cpp_ThemeManager.colors["text"]
+                enabled: root.taskbarMode !== "hidden" && fileTransmission.checked
+                opacity: enabled ? 1 : 0.5
+              } Widgets.Toggle {
+                id: pinFileTransmission
+
+                checked: false
+                enabled: root.taskbarMode !== "hidden" && fileTransmission.checked
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+            }
+          }
+
           Item {
-            implicitHeight: 2
-            Layout.columnSpan: 2
-          } Label {
-            Layout.columnSpan: 2
-            Layout.topMargin: 2
-            text: qsTr("Visibility")
-            font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
-            color: Cpp_ThemeManager.colors["pane_section_label"]
-            Component.onCompleted: font.capitalization = Font.AllUppercase
-          } Rectangle {
-            implicitHeight: 1
-            Layout.columnSpan: 2
-            Layout.fillWidth: true
-            color: Cpp_ThemeManager.colors["groupbox_border"]
-          } Item {
-            implicitHeight: 2
-            Layout.columnSpan: 2
+            Layout.fillHeight: true
           }
-
-          Label {
-            text: qsTr("Mode")
-            color: Cpp_ThemeManager.colors["text"]
-          } Widgets.Combo {
-            id: taskbarModeCombo
-
-            Layout.fillWidth: true
-            model: [
-              { value: "shown",    label: qsTr("Always shown") },
-              { value: "autohide", label: qsTr("Auto-hide") },
-              { value: "hidden",   label: qsTr("Hidden") }
-            ]
-            textRole: "label"
-            currentIndex: 0
-            onActivated: root.taskbarMode = model[currentIndex].value
-          }
-
-          Label {
-            text: qsTr("Search Bar")
-            color: Cpp_ThemeManager.colors["text"]
-            enabled: root.taskbarMode !== "hidden"
-            opacity: enabled ? 1 : 0.5
-          } Widgets.Toggle {
-            id: searchBar
-
-            checked: true
-            enabled: root.taskbarMode !== "hidden"
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Label {
-            Layout.columnSpan: 2
-            Layout.topMargin: 4
-            Layout.fillWidth: true
-            wrapMode: Label.Wrap
-            font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
-            color: Cpp_ThemeManager.colors["placeholder_text"]
-            text: root.taskbarMode === "hidden"
-                  ? qsTr("Hiding the taskbar removes window minimize/maximize/close "
-                       + "buttons and forces auto-layout, so the dashboard always "
-                       + "fills the available area.")
-                  : root.taskbarMode === "autohide"
-                    ? qsTr("The taskbar slides in when the user moves the cursor "
-                         + "near the bottom edge.")
-                    : qsTr("The taskbar is permanently visible at the bottom of "
-                         + "the dashboard.")
-          }
-
-          //
-          // Section: Buttons
-          //
-          Item {
-            implicitHeight: 2
-            Layout.columnSpan: 2
-          } Label {
-            Layout.columnSpan: 2
-            Layout.topMargin: 6
-            text: qsTr("Pinned Buttons")
-            font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
-            color: Cpp_ThemeManager.colors["pane_section_label"]
-            enabled: root.taskbarMode !== "hidden"
-            opacity: enabled ? 1 : 0.5
-            Component.onCompleted: font.capitalization = Font.AllUppercase
-          } Rectangle {
-            implicitHeight: 1
-            Layout.columnSpan: 2
-            Layout.fillWidth: true
-            color: Cpp_ThemeManager.colors["groupbox_border"]
-          } Item {
-            implicitHeight: 2
-            Layout.columnSpan: 2
-          }
-
-          Label {
-            text: qsTr("Console")
-            color: Cpp_ThemeManager.colors["text"]
-            enabled: root.taskbarMode !== "hidden"
-            opacity: enabled ? 1 : 0.5
-          } Widgets.Toggle {
-            id: pinConsole
-
-            checked: false
-            enabled: root.taskbarMode !== "hidden"
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Label {
-            text: qsTr("Notifications")
-            color: Cpp_ThemeManager.colors["text"]
-            enabled: root.taskbarMode !== "hidden"
-            opacity: enabled ? 1 : 0.5
-          } Widgets.Toggle {
-            id: pinNotifications
-
-            checked: true
-            enabled: root.taskbarMode !== "hidden"
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Label {
-            text: qsTr("Clock")
-            color: Cpp_ThemeManager.colors["text"]
-            enabled: root.taskbarMode !== "hidden"
-            opacity: enabled ? 1 : 0.5
-          } Widgets.Toggle {
-            id: pinClock
-
-            checked: false
-            enabled: root.taskbarMode !== "hidden"
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Label {
-            text: qsTr("Stopwatch")
-            color: Cpp_ThemeManager.colors["text"]
-            enabled: root.taskbarMode !== "hidden"
-            opacity: enabled ? 1 : 0.5
-          } Widgets.Toggle {
-            id: pinStopwatch
-
-            checked: false
-            enabled: root.taskbarMode !== "hidden"
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Label {
-            text: qsTr("Pause")
-            color: Cpp_ThemeManager.colors["text"]
-            enabled: root.taskbarMode !== "hidden"
-            opacity: enabled ? 1 : 0.5
-          } Widgets.Toggle {
-            id: pinPause
-
-            checked: true
-            enabled: root.taskbarMode !== "hidden"
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Label {
-            text: qsTr("File Transmission")
-            color: Cpp_ThemeManager.colors["text"]
-            enabled: root.taskbarMode !== "hidden" && fileTransmission.checked
-            opacity: enabled ? 1 : 0.5
-          } Widgets.Toggle {
-            id: pinFileTransmission
-
-            checked: false
-            enabled: root.taskbarMode !== "hidden" && fileTransmission.checked
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Item { Layout.fillHeight: true }
         }
       }
 
@@ -912,100 +929,83 @@ Widgets.SmartDialog {
 
         Layout.fillWidth: true
         Layout.fillHeight: true
-        implicitHeight: loggingLayout.implicitHeight + 16
+        implicitHeight: loggingLayout.implicitHeight
 
-        Rectangle {
-          radius: 2
-          border.width: 1
-          anchors.fill: parent
-          color: Cpp_ThemeManager.colors["groupbox_background"]
-          border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        }
-
-        GridLayout {
+        ColumnLayout {
           id: loggingLayout
 
-          columns: 2
-          rowSpacing: 4
-          columnSpacing: 8
-          anchors.margins: 8
+          spacing: 12
           anchors.fill: parent
 
+          GroupBox {
+            Layout.fillWidth: true
+            title: qsTr("Recorders")
+
+            GridLayout {
+              columns: 2
+              rowSpacing: 6
+              columnSpacing: 8
+              anchors.fill: parent
+
+              Label {
+                text: qsTr("CSV Spreadsheet")
+                color: Cpp_ThemeManager.colors["text"]
+              } Widgets.Toggle {
+                id: csvExport
+
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+
+              Label {
+                text: qsTr("MDF4 Recording")
+                color: Cpp_ThemeManager.colors["text"]
+              } Widgets.Toggle {
+                id: mdfExport
+
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+
+              Label {
+                text: qsTr("Historian Database")
+                color: Cpp_ThemeManager.colors["text"]
+              } Widgets.Toggle {
+                id: sessionExport
+
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+
+              Label {
+                text: qsTr("Console Log")
+                color: Cpp_ThemeManager.colors["text"]
+              } Widgets.Toggle {
+                id: consoleExport
+
+                Layout.rightMargin: -8
+                Layout.alignment: Qt.AlignRight
+                palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+              }
+
+              Label {
+                Layout.columnSpan: 2
+                Layout.topMargin: 8
+                Layout.fillWidth: true
+                wrapMode: Label.Wrap
+                font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
+                color: Cpp_ThemeManager.colors["placeholder_text"]
+                text: qsTr("Recordings are saved in the Serial Studio workspace folder")
+              }
+            }
+          }
+
           Item {
-            implicitHeight: 2
-            Layout.columnSpan: 2
-          } Label {
-            Layout.columnSpan: 2
-            Layout.topMargin: 2
-            text: qsTr("Recorders")
-            font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
-            color: Cpp_ThemeManager.colors["pane_section_label"]
-            Component.onCompleted: font.capitalization = Font.AllUppercase
-          } Rectangle {
-            implicitHeight: 1
-            Layout.columnSpan: 2
-            Layout.fillWidth: true
-            color: Cpp_ThemeManager.colors["groupbox_border"]
-          } Item {
-            implicitHeight: 2
-            Layout.columnSpan: 2
+            Layout.fillHeight: true
           }
-
-          Label {
-            text: qsTr("CSV File")
-            color: Cpp_ThemeManager.colors["text"]
-          } Widgets.Toggle {
-            id: csvExport
-
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Label {
-            text: qsTr("MDF4 File")
-            color: Cpp_ThemeManager.colors["text"]
-          } Widgets.Toggle {
-            id: mdfExport
-
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Label {
-            text: qsTr("Historian")
-            color: Cpp_ThemeManager.colors["text"]
-          } Widgets.Toggle {
-            id: sessionExport
-
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Label {
-            text: qsTr("Console Log")
-            color: Cpp_ThemeManager.colors["text"]
-          } Widgets.Toggle {
-            id: consoleExport
-
-            Layout.rightMargin: -8
-            Layout.alignment: Qt.AlignRight
-            palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-          }
-
-          Label {
-            Layout.columnSpan: 2
-            Layout.topMargin: 8
-            Layout.fillWidth: true
-            wrapMode: Label.Wrap
-            font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
-            color: Cpp_ThemeManager.colors["placeholder_text"]
-            text: qsTr("Recordings are saved in the Serial Studio workspace folder")
-          }
-
-          Item { Layout.fillHeight: true }
         }
       }
 
@@ -1020,7 +1020,7 @@ Widgets.SmartDialog {
         Layout.fillHeight: true
 
         Rectangle {
-          radius: 2
+          radius: 8
           border.width: 1
           anchors.fill: parent
           color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -1089,7 +1089,6 @@ Widgets.SmartDialog {
                     flat: true
                     iconSize: 12
                     implicitWidth: 20
-                    background: Item {}
                     ToolTip.text: qsTr("Remove")
                     enabled: modelData.extra === true
                     Layout.alignment: Qt.AlignVCenter
@@ -1200,7 +1199,6 @@ Widgets.SmartDialog {
                     flat: true
                     iconSize: 12
                     implicitWidth: 20
-                    background: Item {}
                     ToolTip.text: qsTr("Remove")
                     Layout.alignment: Qt.AlignVCenter
                     icon.source: "qrc:/icons/buttons/close.svg"
@@ -1382,7 +1380,9 @@ Widgets.SmartDialog {
     // Inline error banner
     //
     Label {
+      Layout.leftMargin: 16
       Layout.fillWidth: true
+      Layout.rightMargin: 16
       visible: root.lastErrorText.length > 0
       color: Cpp_ThemeManager.colors["alarm"]
       wrapMode: Label.Wrap
@@ -1394,7 +1394,11 @@ Widgets.SmartDialog {
     //
     RowLayout {
       spacing: 8
+      Layout.topMargin: 8
+      Layout.leftMargin: 16
       Layout.fillWidth: true
+      Layout.rightMargin: 16
+      Layout.bottomMargin: 16
 
       Label {
         id: savedLabel
@@ -1430,6 +1434,8 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
+        id: _defaultButton
+
         highlighted: true
         text: qsTr("Save")
         horizontalPadding: 8

@@ -298,7 +298,7 @@ Item {
 
                 enabled: titleLabel.truncated
               }
-              ToolTip.delay: 600
+              ToolTip.delay: 700
               ToolTip.text: rowItem.title
               ToolTip.visible: titleHover.hovered && titleLabel.truncated
             }
@@ -342,7 +342,7 @@ Item {
 
                 enabled: valueLabel.truncated && rowItem.value.length > 0
               }
-              ToolTip.delay: 600
+              ToolTip.delay: 700
               ToolTip.text: rowItem.value
               ToolTip.visible: valueHover.hovered && valueLabel.truncated
                                && rowItem.value.length > 0

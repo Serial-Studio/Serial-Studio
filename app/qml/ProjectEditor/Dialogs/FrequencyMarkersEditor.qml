@@ -31,6 +31,8 @@ import "../../Widgets" as Widgets
 Widgets.SmartDialog {
   id: root
 
+  defaultButton: _defaultButton
+
   objectName: "frequencyMarkersEditor"
 
   fixedSize: false
@@ -279,7 +281,7 @@ Widgets.SmartDialog {
       }
 
       Rectangle {
-        radius: 2
+        radius: 8
         border.width: 1
         Layout.fillWidth: true
         Layout.minimumWidth: 840
@@ -300,7 +302,7 @@ Widgets.SmartDialog {
             Layout.alignment: Qt.AlignVCenter
           }
 
-          ComboBox {
+          Widgets.Combo {
             id: presetCombo
 
             currentIndex: -1
@@ -313,7 +315,6 @@ Widgets.SmartDialog {
                          ? qsTr("Choose preset…")
                          : root.presets[currentIndex].label
             onActivated: {
-              Cpp_UI_Alarms.playEvent("toggle")
               root.applyPreset(presetCombo.currentIndex)
               presetCombo.currentIndex = -1
             }
@@ -371,7 +372,7 @@ Widgets.SmartDialog {
       }
 
       Rectangle {
-        radius: 2
+        radius: 8
         border.width: 1
         Layout.fillWidth: true
         Layout.fillHeight: true
@@ -564,7 +565,7 @@ Widgets.SmartDialog {
 
                       MenuItem {
                         enabled: markerRow.colorHex.length > 0
-                        text: qsTr("Reset to automatic color")
+                        text: qsTr("Reset to Automatic Color")
                         onTriggered: markersModel.setProperty(markerRow.index, "colorHex", "")
                       }
                     }
@@ -687,7 +688,7 @@ Widgets.SmartDialog {
       }
 
       Rectangle {
-        radius: 2
+        radius: 8
         border.width: 1
         Layout.fillWidth: true
         Layout.minimumWidth: 840
@@ -703,7 +704,7 @@ Widgets.SmartDialog {
           anchors.fill: parent
 
           Rectangle {
-            radius: 3
+            radius: 5
             border.width: 1
             Layout.fillWidth: true
             Layout.preferredHeight: 36
@@ -776,13 +777,12 @@ Widgets.SmartDialog {
     //
     RowLayout {
       spacing: 8
-      Layout.topMargin: 4
+      Layout.topMargin: 8
       Layout.fillWidth: true
 
       Item { Layout.fillWidth: true }
 
       Widgets.IconButton {
-        iconSize: 16
         ToolTip.delay: 700
         text: qsTr("Cancel")
         ToolTip.visible: hovered
@@ -792,7 +792,8 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
-        iconSize: 16
+        id: _defaultButton
+
         highlighted: true
         ToolTip.delay: 700
         text: qsTr("Apply")

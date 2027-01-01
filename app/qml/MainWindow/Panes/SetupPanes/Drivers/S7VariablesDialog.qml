@@ -44,153 +44,190 @@ DriverTagPickerDialog {
     }
   }
 
-  Shortcut {
-    sequences: [StandardKey.Close]
-    onActivated: root.close()
-  }
+  dialogContent: ColumnLayout {
+    spacing: 4
 
-  Widgets.ThemedPage {
-    anchors.fill: parent
-    anchors.topMargin: root.titlebarHeight
+    Label {
+      opacity: 0.7
+      color: palette.text
+      Layout.fillWidth: true
+      wrapMode: Text.WordWrap
+      text: qsTr("Address absolute memory directly: DB5.DBD20:REAL, DB1.DBX0.3, MW10:INT, IB0, QW4.")
+    }
 
-    ColumnLayout {
-      spacing: 4
-      anchors.margins: 16
-      anchors.fill: parent
+    Item {
+      implicitHeight: 4
+    }
 
-      Label {
-        opacity: 0.7
-        color: palette.text
-        Layout.fillWidth: true
-        wrapMode: Text.WordWrap
-        text: qsTr("Address absolute memory directly: DB5.DBD20:REAL, DB1.DBX0.3, MW10:INT, IB0, QW4.")
+    Label {
+      text: qsTr("Add New Variable")
+      font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
+      color: Cpp_ThemeManager.colors["pane_section_label"]
+      Component.onCompleted: font.capitalization = Font.AllUppercase
+    }
+
+    GroupBox {
+      Layout.fillWidth: true
+
+      background: Rectangle {
+        radius: 8
+        border.width: 1
+        color: Cpp_ThemeManager.colors["groupbox_background"]
+        border.color: Cpp_ThemeManager.colors["groupbox_border"]
       }
 
-      Item {
-        implicitHeight: 4
-      }
+      GridLayout {
+        columns: 2
+        rowSpacing: 4
+        columnSpacing: 8
+        anchors.fill: parent
 
-      Label {
-        text: qsTr("Add New Variable")
-        font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-        color: Cpp_ThemeManager.colors["pane_section_label"]
-        Component.onCompleted: font.capitalization = Font.AllUppercase
-      }
-
-      GroupBox {
-        Layout.fillWidth: true
-
-        background: Rectangle {
-          radius: 2
-          border.width: 1
-          color: Cpp_ThemeManager.colors["groupbox_background"]
-          border.color: Cpp_ThemeManager.colors["groupbox_border"]
+        Label {
+          text: qsTr("Name")
+          color: palette.text
         }
 
-        GridLayout {
-          columns: 2
-          rowSpacing: 4
-          columnSpacing: 8
-          anchors.fill: parent
+        Widgets.LineField {
+          id: _nameField
 
-          Label {
-            color: palette.text
-            text: qsTr("Name:")
-          }
+          objectName: "setup.s7.variables.name"
+
+          Layout.fillWidth: true
+          enabled: !Cpp_IO_S7.variablesLocked
+          placeholderText: qsTr("Channel name")
+        }
+
+        Label {
+          color: palette.text
+          text: qsTr("Address")
+        }
+
+        RowLayout {
+          spacing: 8
+          Layout.fillWidth: true
 
           Widgets.LineField {
-            id: _nameField
+            id: _addressField
 
-            objectName: "setup.s7.variables.name"
+            objectName: "setup.s7.variables.address"
 
             Layout.fillWidth: true
             enabled: !Cpp_IO_S7.variablesLocked
-            placeholderText: qsTr("Channel name")
+            placeholderText: qsTr("DB5.DBD20:REAL")
           }
 
-          Label {
-            color: palette.text
-            text: qsTr("Address:")
+          Widgets.PushButton {
+            objectName: "setup.s7.variables.add"
+
+            text: qsTr("Add Variable")
+            enabled: !Cpp_IO_S7.variablesLocked && _addressField.text.length > 0
+                     && _addressError.text.length === 0
+            onClicked: {
+              Cpp_IO_S7.addVariable(_nameField.text, _addressField.text)
+              _nameField.text = ""
+              _addressField.text = ""
+            }
           }
+        }
+
+        Item {
+          implicitWidth: 1
+        }
+
+        Label {
+          id: _addressError
+
+          opacity: 0.8
+          Layout.fillWidth: true
+          wrapMode: Text.WordWrap
+          color: Cpp_ThemeManager.colors["alarm"]
+          font: Cpp_Misc_CommonFonts.customUiFont(0.85)
+          text: _addressField.text.length > 0
+                ? Cpp_IO_S7.validateAddress(_addressField.text)
+                : ""
+        }
+      }
+    }
+
+    Item {
+      implicitHeight: 4
+    }
+
+    Label {
+      text: qsTr("Configured Variables")
+      font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
+      color: Cpp_ThemeManager.colors["pane_section_label"]
+      Component.onCompleted: font.capitalization = Font.AllUppercase
+    }
+
+    GroupBox {
+      Layout.fillWidth: true
+      Layout.fillHeight: true
+
+      background: Rectangle {
+        radius: 8
+        border.width: 1
+        color: Cpp_ThemeManager.colors["groupbox_background"]
+        border.color: Cpp_ThemeManager.colors["groupbox_border"]
+      }
+
+      ColumnLayout {
+        spacing: 0
+        anchors.margins: -7
+        anchors.fill: parent
+
+        Rectangle {
+          height: 32
+          Layout.fillWidth: true
+          color: palette.alternateBase
 
           RowLayout {
             spacing: 8
-            Layout.fillWidth: true
+            anchors.fill: parent
+            anchors.leftMargin: 8
+            anchors.rightMargin: 8
 
-            Widgets.LineField {
-              id: _addressField
+            Label {
+              text: qsTr("#")
+              color: palette.text
+              Layout.preferredWidth: 30
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
 
-              objectName: "setup.s7.variables.address"
-
+            Label {
+              color: palette.text
+              text: qsTr("Variable")
               Layout.fillWidth: true
-              enabled: !Cpp_IO_S7.variablesLocked
-              placeholderText: qsTr("DB5.DBD20:REAL")
+              font: Cpp_Misc_CommonFonts.boldUiFont
             }
 
-            Widgets.PushButton {
-              objectName: "setup.s7.variables.add"
-
-              text: qsTr("Add Variable")
-              enabled: !Cpp_IO_S7.variablesLocked && _addressField.text.length > 0
-                       && _addressError.text.length === 0
-              onClicked: {
-                Cpp_IO_S7.addVariable(_nameField.text, _addressField.text)
-                _nameField.text = ""
-                _addressField.text = ""
-              }
+            Label {
+              color: palette.text
+              text: qsTr("Action")
+              Layout.preferredWidth: 90
+              font: Cpp_Misc_CommonFonts.boldUiFont
             }
           }
-
-          Item {
-            implicitWidth: 1
-          }
-
-          Label {
-            id: _addressError
-
-            opacity: 0.8
-            Layout.fillWidth: true
-            wrapMode: Text.WordWrap
-            color: Cpp_ThemeManager.colors["alarm"]
-            font: Cpp_Misc_CommonFonts.customUiFont(0.85)
-            text: _addressField.text.length > 0
-                  ? Cpp_IO_S7.validateAddress(_addressField.text)
-                  : ""
-          }
-        }
-      }
-
-      Item {
-        implicitHeight: 4
-      }
-
-      Label {
-        text: qsTr("Configured Variables")
-        font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-        color: Cpp_ThemeManager.colors["pane_section_label"]
-        Component.onCompleted: font.capitalization = Font.AllUppercase
-      }
-
-      GroupBox {
-        Layout.fillWidth: true
-        Layout.fillHeight: true
-
-        background: Rectangle {
-          radius: 2
-          border.width: 1
-          color: Cpp_ThemeManager.colors["groupbox_background"]
-          border.color: Cpp_ThemeManager.colors["groupbox_border"]
         }
 
-        ColumnLayout {
-          spacing: 0
-          anchors.margins: -7
-          anchors.fill: parent
+        Rectangle {
+          height: 1
+          color: palette.mid
+          Layout.fillWidth: true
+        }
 
-          Rectangle {
-            height: 32
-            Layout.fillWidth: true
-            color: palette.alternateBase
+        ListView {
+          id: _variablesTable
+
+          clip: true
+          Layout.fillWidth: true
+          Layout.fillHeight: true
+          model: Cpp_IO_S7.variableCount
+
+          delegate: Rectangle {
+            height: 36
+            width: ListView.view.width
+            color: index % 2 === 0 ? "transparent" : palette.alternateBase
 
             RowLayout {
               spacing: 8
@@ -199,128 +236,80 @@ DriverTagPickerDialog {
               anchors.rightMargin: 8
 
               Label {
-                text: qsTr("#")
-                color: palette.text
                 Layout.preferredWidth: 30
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                text: (index + 1).toString()
+                font: Cpp_Misc_CommonFonts.monoFont
               }
 
               Label {
-                color: palette.text
-                text: qsTr("Variable")
                 Layout.fillWidth: true
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                elide: Text.ElideRight
+                font: Cpp_Misc_CommonFonts.monoFont
+                text: Cpp_IO_S7.variableInfo(index)
               }
 
-              Label {
-                color: palette.text
-                text: qsTr("Action")
+              Widgets.PushButton {
+                objectName: "setup.s7.variables.row." + index + ".remove"
+
+                implicitHeight: 28
+                text: qsTr("Remove")
                 Layout.preferredWidth: 90
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                enabled: !Cpp_IO_S7.variablesLocked
+                onClicked: Cpp_IO_S7.removeVariable(index)
               }
             }
           }
 
-          Rectangle {
-            height: 1
-            color: palette.mid
-            Layout.fillWidth: true
-          }
-
-          ListView {
-            id: _variablesTable
-
-            clip: true
-            Layout.fillWidth: true
-            Layout.fillHeight: true
-            model: Cpp_IO_S7.variableCount
-
-            delegate: Rectangle {
-              height: 36
-              width: ListView.view.width
-              color: index % 2 === 0 ? "transparent" : palette.alternateBase
-
-              RowLayout {
-                spacing: 8
-                anchors.fill: parent
-                anchors.leftMargin: 8
-                anchors.rightMargin: 8
-
-                Label {
-                  Layout.preferredWidth: 30
-                  text: (index + 1).toString()
-                  font: Cpp_Misc_CommonFonts.monoFont
-                }
-
-                Label {
-                  Layout.fillWidth: true
-                  elide: Text.ElideRight
-                  font: Cpp_Misc_CommonFonts.monoFont
-                  text: Cpp_IO_S7.variableInfo(index)
-                }
-
-                Widgets.PushButton {
-                  objectName: "setup.s7.variables.row." + index + ".remove"
-
-                  implicitHeight: 28
-                  text: qsTr("Remove")
-                  Layout.preferredWidth: 90
-                  enabled: !Cpp_IO_S7.variablesLocked
-                  onClicked: Cpp_IO_S7.removeVariable(index)
-                }
-              }
-            }
-
-            Label {
-              opacity: 0.5
-              color: palette.text
-              anchors.centerIn: parent
-              visible: _variablesTable.count === 0
-              horizontalAlignment: Text.AlignHCenter
-              text: qsTr("No variables configured.\nAdd absolute addresses above to poll the controller.")
-            }
+          Label {
+            opacity: 0.5
+            color: palette.text
+            anchors.centerIn: parent
+            visible: _variablesTable.count === 0
+            horizontalAlignment: Text.AlignHCenter
+            text: qsTr("No variables configured.\nAdd absolute addresses above to poll the controller.")
           }
         }
       }
+    }
 
-      Item {
-        implicitHeight: 4
-      }
+    Item {
+      implicitHeight: 4
+    }
 
-      RowLayout {
-        spacing: 8
+    RowLayout {
+      spacing: 8
+      Layout.topMargin: 8
+      Layout.fillWidth: true
+
+      Label {
+        opacity: 0.7
+        color: palette.text
         Layout.fillWidth: true
+        text: qsTr("Total variables: %1").arg(Cpp_IO_S7.variableCount)
+      }
 
-        Label {
-          opacity: 0.7
-          color: palette.text
-          Layout.fillWidth: true
-          text: qsTr("Total variables: %1").arg(Cpp_IO_S7.variableCount)
-        }
+      Widgets.PushButton {
+        objectName: "setup.s7.variables.generate"
 
-        Widgets.PushButton {
-          objectName: "setup.s7.variables.generate"
+        text: qsTr("Generate Project")
+        visible: Cpp_IO_S7.variableCount > 0
+        onClicked: Cpp_IO_S7.generateProject()
+      }
 
-          text: qsTr("Generate Project")
-          visible: Cpp_IO_S7.variableCount > 0
-          onClicked: Cpp_IO_S7.generateProject()
-        }
+      Widgets.PushButton {
+        objectName: "setup.s7.variables.clear"
 
-        Widgets.PushButton {
-          objectName: "setup.s7.variables.clear"
+        text: qsTr("Clear All")
+        enabled: !Cpp_IO_S7.variablesLocked
+        visible: Cpp_IO_S7.variableCount > 0
+        onClicked: Cpp_IO_S7.clearVariables()
+      }
 
-          text: qsTr("Clear All")
-          enabled: !Cpp_IO_S7.variablesLocked
-          visible: Cpp_IO_S7.variableCount > 0
-          onClicked: Cpp_IO_S7.clearVariables()
-        }
+      Widgets.PushButton {
+        objectName: "setup.s7.variables.close"
 
-        Widgets.PushButton {
-          objectName: "setup.s7.variables.close"
-
-          text: qsTr("Close")
-          onClicked: root.close()
-        }
+        text: qsTr("Close")
+        onClicked: root.close()
       }
     }
   }

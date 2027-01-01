@@ -25,13 +25,15 @@ import "AssistantPanel" as AssistantPanel
 Widgets.SmartDialog {
   id: root
 
+  closeOnEscape: false
+
   objectName: "assistantPanel"
 
   //
   // Window options
   //
   fixedSize: false
-  title: qsTr("Assistant")
+  title: qsTr("AI Assistant")
 
   //
   // Direct CSD size hints (bypasses Page implicit-size propagation)
@@ -365,7 +367,7 @@ Widgets.SmartDialog {
                   padding: 0
                   icon.width: 8
                   icon.height: 8
-                  ToolTip.delay: 400
+                  ToolTip.delay: 700
                   ToolTip.visible: hovered
                   ToolTip.text: qsTr("Remove attachment")
                   display: AbstractButton.IconOnly

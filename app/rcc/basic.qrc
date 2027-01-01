@@ -378,12 +378,16 @@
         <file>iconpacks/basic/commands/32/mf4-log@2x.png</file>
         <file>iconpacks/basic/commands/32/mf4.png</file>
         <file>iconpacks/basic/commands/32/mf4@2x.png</file>
+        <file>iconpacks/basic/commands/32/notifications.png</file>
+        <file>iconpacks/basic/commands/32/notifications@2x.png</file>
         <file>iconpacks/basic/commands/32/open-project.png</file>
         <file>iconpacks/basic/commands/32/open-project@2x.png</file>
         <file>iconpacks/basic/commands/32/pause.png</file>
         <file>iconpacks/basic/commands/32/pause@2x.png</file>
         <file>iconpacks/basic/commands/32/pictures-folder.png</file>
         <file>iconpacks/basic/commands/32/pictures-folder@2x.png</file>
+        <file>iconpacks/basic/commands/32/plotting.png</file>
+        <file>iconpacks/basic/commands/32/plotting@2x.png</file>
         <file>iconpacks/basic/commands/32/project-setup.png</file>
         <file>iconpacks/basic/commands/32/project-setup@2x.png</file>
         <file>iconpacks/basic/commands/32/quit.png</file>
@@ -406,6 +410,10 @@
         <file>iconpacks/basic/commands/32/sound-mute@2x.png</file>
         <file>iconpacks/basic/commands/32/sound-unmute.png</file>
         <file>iconpacks/basic/commands/32/sound-unmute@2x.png</file>
+        <file>iconpacks/basic/commands/32/startup.png</file>
+        <file>iconpacks/basic/commands/32/startup@2x.png</file>
+        <file>iconpacks/basic/commands/32/taskbar.png</file>
+        <file>iconpacks/basic/commands/32/taskbar@2x.png</file>
         <file>iconpacks/basic/commands/32/tools.png</file>
         <file>iconpacks/basic/commands/32/tools@2x.png</file>
         <file>iconpacks/basic/commands/32/window-close.png</file>

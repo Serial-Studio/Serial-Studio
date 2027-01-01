@@ -41,6 +41,11 @@ Item {
   property bool secondaryToolbar: false
 
   //
+  // Compact band: icon beside the label at 18 px, for a 48 px strip level with a search box
+  //
+  property bool compact: false
+
+  //
   // Layout tree re-pulled when the registry retranslates (revision dependency).
   //
   readonly property var tree: {
@@ -71,10 +76,10 @@ Item {
 
     checked: isChecked
     toolbarButton: !root.secondaryToolbar
-    horizontalLayout: hints.horizontalLayout === true
+    horizontalLayout: root.compact || hints.horizontalLayout === true
     visible: behavior !== null && behavior.visible !== false
     enabled: behavior !== null && behavior.enabled !== false
-    iconSize: hints.iconSize !== undefined ? hints.iconSize : 32
+    iconSize: root.compact ? 18 : (hints.iconSize !== undefined ? hints.iconSize : 32)
     text: (isChecked && node.titleChecked !== undefined && node.titleChecked.length > 0)
             ? node.titleChecked : node.title
     icon.source: iconRef.length > 0

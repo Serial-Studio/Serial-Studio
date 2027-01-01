@@ -74,6 +74,7 @@ public:
 
   void paint(QPainter* painter) override;
 
+  [[nodiscard]] bool overlay() const;
   [[nodiscard]] QString title() const;
   [[nodiscard]] qreal contentLeft() const;
   [[nodiscard]] qreal contentRight() const;
@@ -81,6 +82,7 @@ public:
   [[nodiscard]] QRectF maximizeButtonRect() const;
 
 public slots:
+  void setOverlay(bool overlay);
   void setTitle(const QString& title);
   void setWindowActive(bool active);
   void setLeadingInset(qreal inset);
@@ -123,6 +125,7 @@ private:
   void drawButton(QPainter* painter, Button button, const QString& svgPath);
 
   [[nodiscard]] QColor buttonIconColor(Button button, bool hovered, bool pressed) const;
+  void paintCaption(QPainter* painter);
   void drawButtonHoverBackground(QPainter* painter, Button button, bool hovered, bool pressed);
   [[nodiscard]] QPixmap renderColorizedSvg(const QString& svgPath,
                                            const QSize& pixelSize,
@@ -133,6 +136,7 @@ private:
 private:
   QString m_title;
   QPixmap m_icon;
+  bool m_overlay;
   bool m_dragging;
   bool m_windowActive;
   bool m_nativeMaxHovered;
@@ -161,6 +165,7 @@ public:
   ~Window() override;
 
   [[nodiscard]] int titleBarHeight() const;
+  [[nodiscard]] bool captionOverlay() const;
   [[nodiscard]] Titlebar* titleBar() const;
 
 public slots:
@@ -205,6 +210,7 @@ protected:
   bool eventFilter(QObject* watched, QEvent* event) override;
 
 private:
+  bool m_overlay;
   bool m_resizing;
   QQuickItem* m_border;
   QString m_color;

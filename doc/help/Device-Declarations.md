@@ -26,7 +26,7 @@ The first pass through `loop()` sends the declaration, and every later pass send
 
 Then, in Serial Studio:
 
-1. In the **Device Setup** panel, set **Operation Mode** to **Quick Plot (Auto-Detected Format)** (see [Operation Modes](Operation-Modes.md)).
+1. In the **Setup** panel, set **Operation Mode** to **Quick Plot (Auto-Detected Format)** (see [Operation Modes](Operation-Modes.md)).
 2. Select the serial port.
 3. Set the baud rate to 115200 to match `Serial.begin`.
 4. Press **Connect**.

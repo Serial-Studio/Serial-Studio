@@ -69,6 +69,7 @@ public:
   void refreshAutoSnapshot();
   void rebuildSessionWorkspaces();
   void clearSessionWorkspaces();
+  void enterProjectMode();
   [[nodiscard]] bool clearTransientState();
 
   void setCustomizeWorkspaces(const bool enabled);

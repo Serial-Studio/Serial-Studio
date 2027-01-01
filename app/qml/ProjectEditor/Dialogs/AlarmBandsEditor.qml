@@ -31,6 +31,8 @@ import "../../Widgets" as Widgets
 Widgets.SmartDialog {
   id: root
 
+  defaultButton: _defaultButton
+
   objectName: "alarmBandsEditor"
 
   fixedSize: false
@@ -353,7 +355,7 @@ Widgets.SmartDialog {
       }
 
       Rectangle {
-        radius: 2
+        radius: 8
         border.width: 1
         Layout.fillWidth: true
         Layout.minimumWidth: 810
@@ -374,7 +376,7 @@ Widgets.SmartDialog {
             Layout.alignment: Qt.AlignVCenter
           }
 
-          ComboBox {
+          Widgets.Combo {
             id: presetCombo
 
             currentIndex: -1
@@ -387,7 +389,6 @@ Widgets.SmartDialog {
                          ? qsTr("Choose preset…")
                          : root.presets[currentIndex].label
             onActivated: {
-              Cpp_UI_Alarms.playEvent("toggle")
               root.applyPreset(presetCombo.currentIndex)
               presetCombo.currentIndex = -1
             }
@@ -445,7 +446,7 @@ Widgets.SmartDialog {
       }
 
       Rectangle {
-        radius: 2
+        radius: 8
         border.width: 1
         Layout.fillWidth: true
         Layout.fillHeight: true
@@ -623,7 +624,7 @@ Widgets.SmartDialog {
 
                       MenuItem {
                         enabled: bandRow.colorHex.length > 0
-                        text: qsTr("Reset to severity default")
+                        text: qsTr("Reset to Severity Default")
                         onTriggered: bandsModel.setProperty(bandRow.index, "colorHex", "")
                       }
                     }
@@ -810,7 +811,7 @@ Widgets.SmartDialog {
       }
 
       Rectangle {
-        radius: 2
+        radius: 8
         border.width: 1
         Layout.fillWidth: true
         Layout.minimumWidth: 810
@@ -826,7 +827,7 @@ Widgets.SmartDialog {
           anchors.fill: parent
 
           Rectangle {
-            radius: 3
+            radius: 5
             border.width: 1
             Layout.fillWidth: true
             Layout.preferredHeight: 36
@@ -891,13 +892,12 @@ Widgets.SmartDialog {
     //
     RowLayout {
       spacing: 8
-      Layout.topMargin: 4
+      Layout.topMargin: 8
       Layout.fillWidth: true
 
       Item { Layout.fillWidth: true }
 
       Widgets.IconButton {
-        iconSize: 16
         ToolTip.delay: 700
         text: qsTr("Cancel")
         ToolTip.visible: hovered
@@ -907,7 +907,8 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
-        iconSize: 16
+        id: _defaultButton
+
         highlighted: true
         ToolTip.delay: 700
         text: qsTr("Apply")

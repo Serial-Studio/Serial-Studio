@@ -33,69 +33,130 @@ DriverTagPickerDialog {
     }
   }
 
-  Shortcut {
-    sequences: [StandardKey.Close]
-    onActivated: {
-      Cpp_JSON_ModbusMapImporter.cancelImport()
-      root.close()
-    }
+  function dismiss() {
+    Cpp_JSON_ModbusMapImporter.cancelImport()
+    root.close()
   }
 
-  Widgets.ThemedPage {
-    anchors.fill: parent
-    anchors.topMargin: root.titlebarHeight
+  dialogContent: ColumnLayout {
+    spacing: 4
 
-    ColumnLayout {
-      spacing: 4
-      anchors.margins: 16
-      anchors.fill: parent
+    Label {
+      color: palette.text
+      Layout.fillWidth: true
+      font: Cpp_Misc_CommonFonts.customUiFont(1.1, true)
+      text: qsTr("File: %1").arg(Cpp_JSON_ModbusMapImporter.fileName)
+    }
 
-      Label {
-        color: palette.text
-        Layout.fillWidth: true
-        font: Cpp_Misc_CommonFonts.customUiFont(1.1, true)
-        text: qsTr("File: %1").arg(Cpp_JSON_ModbusMapImporter.fileName)
+    Label {
+      opacity: 0.7
+      color: palette.text
+      Layout.fillWidth: true
+      wrapMode: Text.WordWrap
+      text: qsTr("Review the registers to import into a new Serial Studio project.")
+    }
+
+    Item {
+      implicitHeight: 4
+    }
+
+    Label {
+      text: qsTr("Registers")
+      font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
+      color: Cpp_ThemeManager.colors["pane_section_label"]
+      Component.onCompleted: font.capitalization = Font.AllUppercase
+    }
+
+    GroupBox {
+      Layout.fillWidth: true
+      Layout.fillHeight: true
+
+      background: Rectangle {
+        radius: 8
+        border.width: 1
+        border.color: Cpp_ThemeManager.colors["groupbox_border"]
+        color: Cpp_ThemeManager.colors["groupbox_background"]
       }
 
-      Label {
-        opacity: 0.7
-        color: palette.text
-        Layout.fillWidth: true
-        wrapMode: Text.WordWrap
-        text: qsTr("Review the registers to import into a new Serial Studio project.")
-      }
+      ColumnLayout {
+        spacing: 0
+        anchors.margins: -7
+        anchors.fill: parent
 
-      Item {
-        implicitHeight: 4
-      }
+        Rectangle {
+          height: 32
+          Layout.fillWidth: true
+          color: palette.alternateBase
 
-      Label {
-        text: qsTr("Registers")
-        font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-        color: Cpp_ThemeManager.colors["pane_section_label"]
-        Component.onCompleted: font.capitalization = Font.AllUppercase
-      }
+          RowLayout {
+            spacing: 8
+            anchors.fill: parent
+            anchors.leftMargin: 8
+            anchors.rightMargin: 8
 
-      GroupBox {
-        Layout.fillWidth: true
-        Layout.fillHeight: true
+            Label {
+              text: qsTr("#")
+              color: palette.text
+              Layout.preferredWidth: 40
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
 
-        background: Rectangle {
-          radius: 2
-          border.width: 1
-          border.color: Cpp_ThemeManager.colors["groupbox_border"]
-          color: Cpp_ThemeManager.colors["groupbox_background"]
+            Label {
+              text: qsTr("Name")
+              color: palette.text
+              Layout.fillWidth: true
+              Layout.minimumWidth: 120
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+
+            Label {
+              color: palette.text
+              text: qsTr("Address")
+              Layout.preferredWidth: 60
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+
+            Label {
+              text: qsTr("Type")
+              color: palette.text
+              Layout.preferredWidth: 120
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+
+            Label {
+              color: palette.text
+              text: qsTr("Data Type")
+              Layout.preferredWidth: 70
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+
+            Label {
+              color: palette.text
+              text: qsTr("Units")
+              Layout.preferredWidth: 50
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+          }
         }
 
-        ColumnLayout {
-          spacing: 0
-          anchors.margins: -7
-          anchors.fill: parent
+        Rectangle {
+          height: 1
+          color: palette.mid
+          Layout.fillWidth: true
+        }
 
-          Rectangle {
-            height: 32
-            Layout.fillWidth: true
-            color: palette.alternateBase
+        ListView {
+          id: _registersTable
+
+          clip: true
+          Layout.fillWidth: true
+          Layout.fillHeight: true
+          model: Cpp_JSON_ModbusMapImporter.registerCount
+
+          delegate: Rectangle {
+            height: 36
+            width: ListView.view.width
+            color: index % 2 === 0 ? "transparent" : palette.alternateBase
 
             RowLayout {
               spacing: 8
@@ -104,208 +165,138 @@ DriverTagPickerDialog {
               anchors.rightMargin: 8
 
               Label {
-                text: qsTr("#")
                 color: palette.text
                 Layout.preferredWidth: 40
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                text: (index + 1).toString()
+                font: Cpp_Misc_CommonFonts.monoFont
               }
 
               Label {
-                text: qsTr("Name")
                 color: palette.text
                 Layout.fillWidth: true
+                elide: Text.ElideRight
                 Layout.minimumWidth: 120
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                text: {
+                  var info = Cpp_JSON_ModbusMapImporter.registerInfo(index)
+                  var match = info.match(/:\s*(.+?)\s*@/)
+                  return match ? match[1].trim() : ""
+                }
               }
 
               Label {
                 color: palette.text
-                text: qsTr("Address")
                 Layout.preferredWidth: 60
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                font: Cpp_Misc_CommonFonts.monoFont
+                text: {
+                  var info = Cpp_JSON_ModbusMapImporter.registerInfo(index)
+                  var match = info.match(/@\s*(\d+)/)
+                  return match ? match[1] : ""
+                }
               }
 
               Label {
-                text: qsTr("Type")
                 color: palette.text
                 Layout.preferredWidth: 120
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                text: {
+                  var info = Cpp_JSON_ModbusMapImporter.registerInfo(index)
+                  var match = info.match(/\(([^,]+),/)
+                  return match ? match[1].trim() : ""
+                }
               }
 
               Label {
                 color: palette.text
-                text: qsTr("Data Type")
                 Layout.preferredWidth: 70
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                font: Cpp_Misc_CommonFonts.monoFont
+                text: {
+                  var info = Cpp_JSON_ModbusMapImporter.registerInfo(index)
+                  var match = info.match(/,\s*([^)]+)\)/)
+                  return match ? match[1].trim() : ""
+                }
               }
 
               Label {
                 color: palette.text
-                text: qsTr("Units")
                 Layout.preferredWidth: 50
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                text: {
+                  var info = Cpp_JSON_ModbusMapImporter.registerInfo(index)
+                  var match = info.match(/\[([^\]]+)\]/)
+                  return match ? match[1] : ""
+                }
               }
             }
           }
 
-          Rectangle {
-            height: 1
-            color: palette.mid
-            Layout.fillWidth: true
-          }
-
-          ListView {
-            id: _registersTable
-
-            clip: true
-            Layout.fillWidth: true
-            Layout.fillHeight: true
-            model: Cpp_JSON_ModbusMapImporter.registerCount
-
-            delegate: Rectangle {
-              height: 36
-              width: ListView.view.width
-              color: index % 2 === 0 ? "transparent" : palette.alternateBase
-
-              RowLayout {
-                spacing: 8
-                anchors.fill: parent
-                anchors.leftMargin: 8
-                anchors.rightMargin: 8
-
-                Label {
-                  color: palette.text
-                  Layout.preferredWidth: 40
-                  text: (index + 1).toString()
-                  font: Cpp_Misc_CommonFonts.monoFont
-                }
-
-                Label {
-                  color: palette.text
-                  Layout.fillWidth: true
-                  elide: Text.ElideRight
-                  Layout.minimumWidth: 120
-                  text: {
-                    var info = Cpp_JSON_ModbusMapImporter.registerInfo(index)
-                    var match = info.match(/:\s*(.+?)\s*@/)
-                    return match ? match[1].trim() : ""
-                  }
-                }
-
-                Label {
-                  color: palette.text
-                  Layout.preferredWidth: 60
-                  font: Cpp_Misc_CommonFonts.monoFont
-                  text: {
-                    var info = Cpp_JSON_ModbusMapImporter.registerInfo(index)
-                    var match = info.match(/@\s*(\d+)/)
-                    return match ? match[1] : ""
-                  }
-                }
-
-                Label {
-                  color: palette.text
-                  Layout.preferredWidth: 120
-                  text: {
-                    var info = Cpp_JSON_ModbusMapImporter.registerInfo(index)
-                    var match = info.match(/\(([^,]+),/)
-                    return match ? match[1].trim() : ""
-                  }
-                }
-
-                Label {
-                  color: palette.text
-                  Layout.preferredWidth: 70
-                  font: Cpp_Misc_CommonFonts.monoFont
-                  text: {
-                    var info = Cpp_JSON_ModbusMapImporter.registerInfo(index)
-                    var match = info.match(/,\s*([^)]+)\)/)
-                    return match ? match[1].trim() : ""
-                  }
-                }
-
-                Label {
-                  color: palette.text
-                  Layout.preferredWidth: 50
-                  text: {
-                    var info = Cpp_JSON_ModbusMapImporter.registerInfo(index)
-                    var match = info.match(/\[([^\]]+)\]/)
-                    return match ? match[1] : ""
-                  }
-                }
-              }
-            }
-
-            Label {
-              opacity: 0.5
-              color: palette.text
-              anchors.centerIn: parent
-              visible: _registersTable.count === 0
-              horizontalAlignment: Text.AlignHCenter
-              text: qsTr("No registers found in file.")
-            }
+          Label {
+            opacity: 0.5
+            color: palette.text
+            anchors.centerIn: parent
+            visible: _registersTable.count === 0
+            horizontalAlignment: Text.AlignHCenter
+            text: qsTr("No registers found in file.")
           }
         }
       }
+    }
 
-      Item {
-        implicitHeight: 4
-      }
+    Item {
+      implicitHeight: 4
+    }
 
-      RowLayout {
-        spacing: 8
+    RowLayout {
+      spacing: 8
+      Layout.topMargin: 8
+      Layout.fillWidth: true
+
+      Label {
+        opacity: 0.7
+        color: palette.text
         Layout.fillWidth: true
+        text: qsTr("Total: %1 registers in %2 groups")
+          .arg(Cpp_JSON_ModbusMapImporter.registerCount)
+          .arg(Cpp_JSON_ModbusMapImporter.groupCount)
+      }
 
-        Label {
-          opacity: 0.7
-          color: palette.text
-          Layout.fillWidth: true
-          text: qsTr("Total: %1 registers in %2 groups")
-            .arg(Cpp_JSON_ModbusMapImporter.registerCount)
-            .arg(Cpp_JSON_ModbusMapImporter.groupCount)
+      Widgets.IconButton {
+        objectName: "setup.modbus.preview.cancel"
+
+        text: qsTr("Cancel")
+        horizontalPadding: 8
+        icon.source: "qrc:/icons/buttons/close.svg"
+        onClicked: {
+          Cpp_JSON_ModbusMapImporter.cancelImport()
+          root.close()
         }
+      }
 
-        Widgets.IconButton {
-          objectName: "setup.modbus.preview.cancel"
+      Widgets.IconButton {
+        objectName: "setup.modbus.preview.add"
 
-          text: qsTr("Cancel")
-          horizontalPadding: 8
-          icon.source: "qrc:/icons/buttons/close.svg"
-          onClicked: {
-            Cpp_JSON_ModbusMapImporter.cancelImport()
-            root.close()
-          }
+        horizontalPadding: 8
+        text: qsTr("Add to Project")
+        icon.source: "qrc:/icons/buttons/plus.svg"
+        enabled: Cpp_JSON_ModbusMapImporter.registerCount > 0 && Cpp_JSON_ProjectModel.groupCount > 0
+        ToolTip.visible: hovered
+        ToolTip.delay: 700
+        ToolTip.text: qsTr("Add the generated source, groups, tables and workspaces to the "
+                           + "project that is open, instead of creating a new file")
+        onClicked: {
+          Cpp_JSON_ModbusMapImporter.confirmMerge()
+          root.close()
         }
+      }
 
-        Widgets.IconButton {
-          objectName: "setup.modbus.preview.add"
+      Widgets.IconButton {
+        objectName: "setup.modbus.preview.create"
 
-          horizontalPadding: 8
-          text: qsTr("Add to Project")
-          icon.source: "qrc:/icons/buttons/plus.svg"
-          enabled: Cpp_JSON_ModbusMapImporter.registerCount > 0 && Cpp_JSON_ProjectModel.groupCount > 0
-          ToolTip.visible: hovered
-          ToolTip.delay: 700
-          ToolTip.text: qsTr("Add the generated source, groups, tables and workspaces to the "
-                             + "project that is open, instead of creating a new file")
-          onClicked: {
-            Cpp_JSON_ModbusMapImporter.confirmMerge()
-            root.close()
-          }
-        }
-
-        Widgets.IconButton {
-          objectName: "setup.modbus.preview.create"
-
-          highlighted: true
-          horizontalPadding: 8
-          text: qsTr("Create Project")
-          icon.source: "qrc:/icons/buttons/apply.svg"
-          enabled: Cpp_JSON_ModbusMapImporter.registerCount > 0
-          onClicked: {
-            Cpp_JSON_ModbusMapImporter.confirmImport()
-            root.close()
-          }
+        highlighted: true
+        horizontalPadding: 8
+        text: qsTr("Create Project")
+        icon.source: "qrc:/icons/buttons/apply.svg"
+        enabled: Cpp_JSON_ModbusMapImporter.registerCount > 0
+        onClicked: {
+          Cpp_JSON_ModbusMapImporter.confirmImport()
+          root.close()
         }
       }
     }

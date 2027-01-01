@@ -91,103 +91,65 @@ Widgets.Pane {
       //
       // Secondary toolbar
       //
-      Rectangle {
-        id: toolbar
-
-        z: 2
-        Layout.fillWidth: true
-        height: toolbarLayout.implicitHeight + 12
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-
-        Rectangle {
-          height: 1
-          width: parent.width
-          anchors.bottom: parent.bottom
-          color: Cpp_ThemeManager.colors["groupbox_border"]
+      EditorToolStrip {
+        EditorButton {
+          flat: true
+          text: qsTr("Add Folder")
+          ToolTip.text: qsTr("Add a top-level folder")
+          enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
+          onClicked: Cpp_JSON_ProjectModel.promptAddWorkspaceFolder(-1)
+          iconName: "add-folder"
         }
 
-        RowLayout {
-          id: toolbarLayout
+        EditorButton {
+          flat: true
+          text: qsTr("Add Workspace")
+          ToolTip.text: qsTr("Add workspace")
+          enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
+          onClicked: Cpp_JSON_ProjectModel.promptAddWorkspace()
+          iconName: "group"
+        }
 
-          spacing: 8
-          anchors {
-            margins: 8
-            topMargin: 0
-            bottomMargin: 0
-            left: parent.left
-            right: parent.right
-            verticalCenter: parent.verticalCenter
+        EditorButton {
+          flat: true
+          text: qsTr("Add Profile")
+          ToolTip.text: qsTr("Add a workspace profile")
+          enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
+          onClicked: Cpp_JSON_ProjectModel.promptAddWorkspaceProfile()
+          iconName: "add-profile"
+        }
+
+        Item { Layout.fillWidth: true }
+
+        //
+        // Off: synthetic layout read-only. On: editable, persisted workspaces.
+        //
+        EditorButton {
+          flat: true
+          iconName: "customize"
+          text: qsTr("Customize")
+          ToolTip.text: qsTr("Edit workspaces manually")
+          checked: Cpp_JSON_ProjectModel.customizeWorkspaces
+          onClicked: {
+            if (Cpp_JSON_ProjectModel.customizeWorkspaces)
+              Cpp_JSON_ProjectModel.confirmResetWorkspacesToAuto()
+            else
+              Cpp_JSON_ProjectModel.customizeWorkspaces = true
           }
+        }
 
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Add Folder")
-            Layout.alignment: Qt.AlignVCenter
-            ToolTip.text: qsTr("Add a top-level folder")
-            enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
-            onClicked: Cpp_JSON_ProjectModel.promptAddWorkspaceFolder(-1)
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "add-folder", 24)
-          }
-
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Add Workspace")
-            Layout.alignment: Qt.AlignVCenter
-            ToolTip.text: qsTr("Add workspace")
-            enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
-            onClicked: Cpp_JSON_ProjectModel.promptAddWorkspace()
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "group", 24)
-          }
-
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Add Profile")
-            Layout.alignment: Qt.AlignVCenter
-            ToolTip.text: qsTr("Add a workspace profile")
-            enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
-            onClicked: Cpp_JSON_ProjectModel.promptAddWorkspaceProfile()
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "add-profile", 24)
-          }
-
-          Item { Layout.fillWidth: true }
-
-          //
-          // Off: synthetic layout read-only. On: editable, persisted workspaces.
-          //
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Customize")
-            Layout.alignment: Qt.AlignVCenter
-            ToolTip.text: qsTr("Edit workspaces manually")
-            checked: Cpp_JSON_ProjectModel.customizeWorkspaces
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "customize", 24)
-            onClicked: {
-              if (Cpp_JSON_ProjectModel.customizeWorkspaces)
-                Cpp_JSON_ProjectModel.confirmResetWorkspacesToAuto()
-              else
-                Cpp_JSON_ProjectModel.customizeWorkspaces = true
-            }
-          }
-
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Cleanup")
-            Layout.alignment: Qt.AlignVCenter
-            ToolTip.text: root.unresolvedCount > 0
-                          ? qsTr("Remove %1 widget reference(s) whose target "
-                                 + "group or dataset no longer exists")
-                            .arg(root.unresolvedCount)
-                          : qsTr("No stale widget references in any workspace")
-            enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
-                     && root.unresolvedCount > 0
-            onClicked: Cpp_JSON_ProjectEditor.confirmCleanupUnresolvedWorkspaceWidgets()
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "clear", 24)
-          }
+        EditorButton {
+          flat: true
+          text: qsTr("Clean Up")
+          ToolTip.text: root.unresolvedCount > 0
+                        ? qsTr("Remove %1 widget reference(s) whose target "
+                               + "group or dataset no longer exists")
+                          .arg(root.unresolvedCount)
+                        : qsTr("No stale widget references in any workspace")
+          enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
+                   && root.unresolvedCount > 0
+          onClicked: Cpp_JSON_ProjectEditor.confirmCleanupUnresolvedWorkspaceWidgets()
+          iconName: "clear"
         }
       }
 
@@ -282,22 +244,18 @@ Widgets.Pane {
                 }
               }
 
-              Widgets.ToolbarButton {
-                iconSize: 24
-                toolbarButton: false
+              EditorButton {
+                flat: true
                 text: qsTr("Rename")
-                Layout.alignment: Qt.AlignVCenter
                 onClicked: Cpp_JSON_ProjectModel.promptRenameWorkspaceProfile(profileRow.modelData.id)
-                icon.source: Cpp_Misc_IconRegistry.icon("editor", "customize", 24)
+                iconName: "customize"
               }
 
-              Widgets.ToolbarButton {
-                iconSize: 24
-                toolbarButton: false
+              EditorButton {
+                flat: true
                 text: qsTr("Delete")
-                Layout.alignment: Qt.AlignVCenter
                 onClicked: Cpp_JSON_ProjectModel.confirmDeleteWorkspaceProfile(profileRow.modelData.id)
-                icon.source: Cpp_Misc_IconRegistry.icon("editor", "delete", 24)
+                iconName: "delete"
               }
             }
           }

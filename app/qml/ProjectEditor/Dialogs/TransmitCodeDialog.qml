@@ -21,6 +21,8 @@ import "../../Widgets/Dashboard/Output" as OutputControls
 Widgets.SmartDialog {
   id: root
 
+  closeOnEscape: false
+
   objectName: "transmitCodeDialog"
 
   //
@@ -152,7 +154,7 @@ Widgets.SmartDialog {
           Layout.fillWidth: true
           Layout.fillHeight: false
 
-          ComboBox {
+          Widgets.Combo {
             id: templateCombo
 
             Layout.fillWidth: true
@@ -161,7 +163,6 @@ Widgets.SmartDialog {
             displayText: currentIndex < 0 ? qsTr("Select Template") : currentText
 
             onActivated: (index) => {
-              Cpp_UI_Alarms.playEvent("toggle")
               root.applyingTemplate = true
               editor.applyTemplate(index)
               root.applyingTemplate = false
@@ -170,8 +171,8 @@ Widgets.SmartDialog {
 
           Widgets.ToolbarButton {
             iconSize: 16
-            text: qsTr("Import")
             toolbarButton: false
+            text: qsTr("Import…")
             horizontalLayout: true
             onClicked: editor.importFile()
             Layout.alignment: Qt.AlignVCenter
@@ -290,15 +291,23 @@ Widgets.SmartDialog {
     }
 
     RowLayout {
-      spacing: 4
+      spacing: 8
       Layout.margins: 8
       Layout.fillWidth: true
 
       Item { Layout.fillWidth: true }
 
       Widgets.IconButton {
+        text: qsTr("Close")
+        horizontalPadding: 8
+        icon.source: "qrc:/icons/buttons/close.svg"
+        ToolTip.text: qsTr("Close without storing this edit")
+        onClicked: root.close()
+      }
+
+      Widgets.IconButton {
         highlighted: true
-        text: qsTr("Save")
+        text: qsTr("Apply")
         horizontalPadding: 8
         icon.source: "qrc:/icons/buttons/apply.svg"
         ToolTip.text: qsTr("Validate and store the transmit function")
@@ -307,14 +316,6 @@ Widgets.SmartDialog {
           if (editor.save())
             root.close()
         }
-      }
-
-      Widgets.IconButton {
-        text: qsTr("Close")
-        horizontalPadding: 8
-        icon.source: "qrc:/icons/buttons/close.svg"
-        ToolTip.text: qsTr("Close without storing this edit")
-        onClicked: root.close()
       }
     }
   }

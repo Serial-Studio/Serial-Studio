@@ -19,7 +19,6 @@
  * SPDX-License-Identifier: GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial
  */
 
-import QtCore
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls
@@ -34,125 +33,136 @@ Widgets.SmartDialog {
   //
   // Window options
   //
+  preferredWidth: 560
+  preferredHeight: row.implicitHeight
   title: qsTr("Support Serial Studio")
 
   //
-  // Direct CSD size hints (bypasses Page implicit-size propagation)
+  // One way to help: a check mark, a title and a line of detail
   //
-  preferredWidth: column.implicitWidth
-  preferredHeight: column.implicitHeight
+  component Way: RowLayout {
+    id: _way
+
+    property string title
+    property string detail
+
+    spacing: 12
+    Layout.fillWidth: true
+
+    Widgets.StatusMark {
+      Layout.alignment: Qt.AlignTop
+    }
+
+    ColumnLayout {
+      spacing: 1
+      Layout.fillWidth: true
+
+      Label {
+        text: _way.title
+        Layout.fillWidth: true
+        wrapMode: Label.WordWrap
+        font: Cpp_Misc_CommonFonts.boldUiFont
+        color: Cpp_ThemeManager.colors["text"]
+      }
+
+      Label {
+        text: _way.detail
+        Layout.fillWidth: true
+        wrapMode: Label.WordWrap
+        color: Cpp_ThemeManager.colors["placeholder_text"]
+      }
+    }
+  }
 
   //
   // Window controls
   //
-  dialogContent: ColumnLayout {
-    id: column
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: row.implicitHeight
 
-    spacing: 16
-    anchors.centerIn: parent
+    RowLayout {
+      id: row
 
-      RowLayout {
-        spacing: 16
-        Layout.fillWidth: true
-        Layout.fillHeight: true
+      spacing: 26
+      anchors.fill: parent
+
+      //
+      // The QR code keeps a white card on every theme so it stays scannable
+      //
+
+      // code-verify off
+      Rectangle {
+        radius: 10
+        color: "#ffffff"
+        border.width: 1
+        implicitWidth: 172
+        implicitHeight: 172
+        Layout.topMargin: 4
+        Layout.alignment: Qt.AlignTop
+        border.color: Cpp_ThemeManager.colors["groupbox_border"]
 
         Image {
-          sourceSize: Qt.size(120, 120)
+          width: 144
+          height: 144
+          anchors.centerIn: parent
+          sourceSize: Qt.size(288, 288)
           source: "qrc:/images/buy-qr.svg"
-          Layout.alignment: Qt.AlignVCenter
+        }
+      }
+      // code-verify on
 
-          //
-          // Frame matches the QR code's own black modules; the SVG has opaque white backing.
-          //
+      ColumnLayout {
+        spacing: 0
+        Layout.fillWidth: true
 
-          // code-verify off
-          Rectangle {
-            border.width: 2
-            color: "transparent"
-            border.color: "#000"
-            anchors.fill: parent
-          }
-          // code-verify on
+        Label {
+          Layout.topMargin: 4
+          Layout.fillWidth: true
+          wrapMode: Label.WordWrap
+          color: Cpp_ThemeManager.colors["text"]
+          text: qsTr("Keep Serial Studio moving")
+          font: Cpp_Misc_CommonFonts.customUiFont(1.7, true)
+        }
+
+        Label {
+          lineHeight: 1.15
+          Layout.topMargin: 8
+          Layout.fillWidth: true
+          Layout.bottomMargin: 20
+          wrapMode: Label.WordWrap
+          color: Cpp_ThemeManager.colors["placeholder_text"]
+          font: Cpp_Misc_CommonFonts.customUiFont(1.08, false)
+          text: qsTr("Serial Studio is free and open source. These are the ways to help it along.")
         }
 
         ColumnLayout {
-          spacing: 4
+          spacing: 12
           Layout.fillWidth: true
-          Layout.fillHeight: true
 
-          Item {
-            Layout.fillHeight: true
+          Way {
+            title: qsTr("Get Serial Studio Pro")
+            detail: qsTr("Funds development and unlocks every feature.")
           }
 
-          Label {
-            id: title
-
-            Layout.fillWidth: true
-            font: Cpp_Misc_CommonFonts.customUiFont(1.33, true)
-            text: qsTr("Support the development of %1!").arg("Serial Studio")
+          Way {
+            title: qsTr("Donate")
+            detail: qsTr("Any amount, through PayPal.")
           }
 
-          Item {
-            Layout.fillHeight: true
-          }
-
-          Label {
-            Layout.fillWidth: true
-            Layout.maximumWidth: title.implicitWidth
-            wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-            text: qsTr("Serial Studio is free and open-source software supported by volunteers. "
-                       + "Consider donating or getting a Pro license to support its development.")
-          }
-
-          Item {
-            Layout.fillHeight: true
-          }
-
-          Label {
-            opacity: 0.8
-            Layout.fillWidth: true
-            Layout.maximumWidth: title.implicitWidth
-            wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-            text: qsTr("You can also support this project by sharing it, reporting bugs and proposing new features!")
-          }
-
-          Item {
-            Layout.fillHeight: true
+          Way {
+            title: qsTr("Spread the word")
+            detail: qsTr("Share the project, report bugs and propose features.")
           }
         }
-      }
 
-      RowLayout {
-        spacing: 4
-        Layout.fillWidth: true
+        Widgets.PrimaryButton {
+          objectName: "donate.getPro"
 
-        Widgets.IconButton {
-          text: qsTr("Close")
-          onClicked: root.close()
-          Layout.alignment: Qt.AlignVCenter
-          icon.source: "qrc:/icons/buttons/close.svg"
-        }
-
-        Item {
+          Layout.topMargin: 24
           Layout.fillWidth: true
-        }
-
-        Widgets.IconButton {
-          text: qsTr("Donate")
-          Layout.alignment: Qt.AlignVCenter
-          icon.source: "qrc:/icons/buttons/paypal.svg"
-          onClicked: {
-            root.close()
-            Qt.openUrlExternally("https://www.paypal.com/donate?hosted_button_id=XN68J47QJKYDE")
-          }
-        }
-
-        Widgets.IconButton {
-          highlighted: true
-          horizontalPadding: 8
           Keys.onEnterPressed: clicked()
           Keys.onReturnPressed: clicked()
-          Layout.alignment: Qt.AlignVCenter
           text: qsTr("Get Serial Studio Pro")
           icon.source: "qrc:/icons/buttons/buy.svg"
           Component.onCompleted: Qt.callLater(forceActiveFocus)
@@ -161,6 +171,36 @@ Widgets.SmartDialog {
             Qt.openUrlExternally("https://serial-studio.com/buy")
           }
         }
+
+        RowLayout {
+          spacing: 8
+          Layout.topMargin: 8
+          Layout.fillWidth: true
+
+          Widgets.SecondaryButton {
+            objectName: "donate.paypal"
+
+            Layout.fillWidth: true
+            Layout.preferredWidth: 1
+            text: qsTr("Donate with PayPal")
+            icon.source: "qrc:/icons/buttons/paypal.svg"
+            onClicked: {
+              root.close()
+              Qt.openUrlExternally("https://www.paypal.com/donate?hosted_button_id=XN68J47QJKYDE")
+            }
+          }
+
+          Widgets.SecondaryButton {
+            objectName: "donate.close"
+
+            text: qsTr("Not Now")
+            Layout.fillWidth: true
+            icon.source: "qrc:/icons/buttons/close.svg"
+            onClicked: root.close()
+            Layout.preferredWidth: 1
+          }
+        }
       }
     }
+  }
 }

@@ -48,9 +48,9 @@ Widgets.SmartDialog {
   staysOnTop: true
 
   //
-  // Direct CSD size hints (bypasses Page implicit-size propagation)
+  // Fixed width; the height follows the layout
   //
-  preferredWidth: column.implicitWidth
+  preferredWidth: 320
   preferredHeight: column.implicitHeight
 
   //
@@ -88,146 +88,156 @@ Widgets.SmartDialog {
   //
   // Window controls
   //
-  dialogContent: ColumnLayout {
-    id: column
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: column.implicitHeight
 
-    spacing: 4
-    anchors.centerIn: parent
-
-    //
-    // Loading placeholder: shown while a worker thread loads the file,
-    // swapped for the playback controls once isOpen flips true
-    //
     ColumnLayout {
-      spacing: 12
-      Layout.fillWidth: true
-      Layout.preferredWidth: 280
-      Layout.alignment: Qt.AlignHCenter
-      visible: root.loadingUi && root.busy && !root.player.isOpen
+      id: column
 
-      BusyIndicator {
-        running: parent.visible
-        Layout.preferredWidth: 48
-        Layout.preferredHeight: 48
-        Layout.alignment: Qt.AlignHCenter
-      }
-
-      Label {
-        text: root.loadingText
-        Layout.alignment: Qt.AlignHCenter
-        font: Cpp_Misc_CommonFonts.uiFont
-        color: Cpp_ThemeManager.colors["text"]
-      }
-    }
-
-    //
-    // Timestamp display
-    //
-    Label {
-      text: root.player.timestamp
-      Layout.alignment: Qt.AlignLeft
-      font: Cpp_Misc_CommonFonts.monoFont
-      visible: !root.loadingUi || root.player.isOpen
-    }
-
-    //
-    // Progress display
-    //
-    Slider {
-      Layout.fillWidth: true
-      value: root.player.progress
-      visible: !root.loadingUi || root.player.isOpen
-      onMoved: {
-        if (!isNaN(value) && value !== root.player.progress)
-          root.player.setProgress(value)
-      }
-    }
-
-    //
-    // Background indexing progress stripe
-    //
-    Item {
-      clip: true
-      visible: root.indexing
-      Layout.fillWidth: true
-      Layout.preferredHeight: 2
-
-      Rectangle {
-        opacity: 0.4
-        anchors.fill: parent
-        color: Cpp_ThemeManager.colors["groupbox_border"]
-      }
-
-      Rectangle {
-        height: parent.height
-        radius: height / 2
-        color: Cpp_ThemeManager.colors["highlight"]
-        width: parent.width * Math.max(0, Math.min(1, root.indexProgress))
-      }
-    }
-
-    //
-    // Spacer
-    //
-    Item {
-      implicitHeight: 4
-      visible: !root.loadingUi || root.player.isOpen
-    }
-
-    //
-    // Play/pause buttons
-    //
-    RowLayout {
       spacing: 8
-      Layout.fillWidth: true
-      Layout.fillHeight: true
-      Layout.alignment: Qt.AlignHCenter
-      visible: !root.loadingUi || root.player.isOpen
+      anchors.fill: parent
 
-      Widgets.IconButton {
-        Layout.alignment: Qt.AlignVCenter
-        objectName: "player.previousMark"
-        ToolTip.text: qsTr("Previous mark")
-        onClicked: root.player.previousMark()
-        icon.source: "qrc:/icons/buttons/backward.svg"
-        visible: root.marksUi && root.player.markCount > 0
+      //
+      // Loading placeholder: shown while a worker thread loads the file,
+      // swapped for the playback controls once isOpen flips true
+      //
+      ColumnLayout {
+        spacing: 12
+        Layout.fillWidth: true
+        visible: root.loadingUi && root.busy && !root.player.isOpen
+
+        BusyIndicator {
+          running: parent.visible
+          Layout.preferredWidth: 48
+          Layout.preferredHeight: 48
+          Layout.alignment: Qt.AlignHCenter
+        }
+
+        Label {
+          text: root.loadingText
+          Layout.alignment: Qt.AlignHCenter
+          font: Cpp_Misc_CommonFonts.uiFont
+          color: Cpp_ThemeManager.colors["text"]
+        }
       }
 
-      Widgets.IconButton {
-        opacity: enabled ? 1 : 0.5
-        Layout.alignment: Qt.AlignVCenter
-        onClicked: root.player.previousFrame()
-        icon.source: "qrc:/icons/buttons/media-prev.svg"
-        enabled: root.player.framePosition > 0 && !root.player.isPlaying
+      //
+      // Timestamp display
+      //
+      Label {
+        text: root.player.timestamp
+        Layout.alignment: Qt.AlignHCenter
+        color: Cpp_ThemeManager.colors["text"]
+        font: Cpp_Misc_CommonFonts.customMonoFont(1.15, false)
+        visible: !root.loadingUi || root.player.isOpen
       }
 
-      Widgets.IconButton {
-        iconSize: 32
-        onClicked: root.player.toggle()
-        Layout.alignment: Qt.AlignVCenter
-        icon.source: (root.player.framePosition >= root.player.frameCount - 1)
-                     ? "qrc:/icons/buttons/media-stop.svg"
-                     : (root.player.isPlaying
-                        ? "qrc:/icons/buttons/media-pause.svg"
-                        : "qrc:/icons/buttons/media-play.svg")
+      //
+      // Progress display
+      //
+      Slider {
+        objectName: "player.progress"
+
+        Layout.fillWidth: true
+        value: root.player.progress
+        visible: !root.loadingUi || root.player.isOpen
+        onMoved: {
+          if (!isNaN(value) && value !== root.player.progress)
+            root.player.setProgress(value)
+        }
       }
 
-      Widgets.IconButton {
-        opacity: enabled ? 1 : 0.5
-        Layout.alignment: Qt.AlignVCenter
-        onClicked: root.player.nextFrame()
-        icon.source: "qrc:/icons/buttons/media-next.svg"
-        enabled: (root.player.framePosition < root.player.frameCount - 1)
-                 && !root.player.isPlaying
+      //
+      // Background indexing progress stripe
+      //
+      Item {
+        clip: true
+        visible: root.indexing
+        Layout.fillWidth: true
+        Layout.preferredHeight: 2
+
+        Rectangle {
+          opacity: 0.4
+          anchors.fill: parent
+          color: Cpp_ThemeManager.colors["groupbox_border"]
+        }
+
+        Rectangle {
+          height: parent.height
+          radius: height / 2
+          color: Cpp_ThemeManager.colors["highlight"]
+          width: parent.width * Math.max(0, Math.min(1, root.indexProgress))
+        }
       }
 
-      Widgets.IconButton {
-        objectName: "player.nextMark"
-        ToolTip.text: qsTr("Next mark")
-        Layout.alignment: Qt.AlignVCenter
-        onClicked: root.player.nextMark()
-        icon.source: "qrc:/icons/buttons/forward.svg"
-        visible: root.marksUi && root.player.markCount > 0
+      //
+      // Play/pause buttons
+      //
+      RowLayout {
+        spacing: 8
+        Layout.alignment: Qt.AlignHCenter
+        visible: !root.loadingUi || root.player.isOpen
+
+        Widgets.IconButton {
+          Layout.alignment: Qt.AlignVCenter
+          objectName: "player.previousMark"
+          ToolTip.text: qsTr("Previous mark")
+          onClicked: root.player.previousMark()
+          Layout.preferredWidth: 40
+          icon.source: "qrc:/icons/buttons/backward.svg"
+          visible: root.marksUi && root.player.markCount > 0
+        }
+
+        Widgets.IconButton {
+          objectName: "player.previousFrame"
+          ToolTip.text: qsTr("Previous frame")
+
+          opacity: enabled ? 1 : 0.5
+          Layout.alignment: Qt.AlignVCenter
+          onClicked: root.player.previousFrame()
+          Layout.preferredWidth: 40
+          icon.source: "qrc:/icons/buttons/media-prev.svg"
+          enabled: root.player.framePosition > 0 && !root.player.isPlaying
+        }
+
+        Widgets.IconButton {
+          objectName: "player.toggle"
+          ToolTip.text: root.player.isPlaying ? qsTr("Pause") : qsTr("Play")
+
+          iconSize: 32
+          onClicked: root.player.toggle()
+          Layout.alignment: Qt.AlignVCenter
+          icon.source: (root.player.framePosition >= root.player.frameCount - 1)
+                       ? "qrc:/icons/buttons/media-stop.svg"
+                       : (root.player.isPlaying
+                          ? "qrc:/icons/buttons/media-pause.svg"
+                          : "qrc:/icons/buttons/media-play.svg")
+          Layout.preferredWidth: 56
+        }
+
+        Widgets.IconButton {
+          objectName: "player.nextFrame"
+          ToolTip.text: qsTr("Next frame")
+
+          opacity: enabled ? 1 : 0.5
+          Layout.alignment: Qt.AlignVCenter
+          onClicked: root.player.nextFrame()
+          icon.source: "qrc:/icons/buttons/media-next.svg"
+          enabled: (root.player.framePosition < root.player.frameCount - 1)
+                   && !root.player.isPlaying
+          Layout.preferredWidth: 40
+        }
+
+        Widgets.IconButton {
+          objectName: "player.nextMark"
+          ToolTip.text: qsTr("Next mark")
+          Layout.alignment: Qt.AlignVCenter
+          onClicked: root.player.nextMark()
+          Layout.preferredWidth: 40
+          icon.source: "qrc:/icons/buttons/forward.svg"
+          visible: root.marksUi && root.player.markCount > 0
+        }
       }
     }
   }

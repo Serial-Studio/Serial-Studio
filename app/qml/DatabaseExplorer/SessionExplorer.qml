@@ -33,6 +33,9 @@ Widgets.SmartDialog {
   width: 960
   height: 640
   fixedSize: false
+  contentPadding: 0
+  titleColor: "transparent"
+  captionOverlay: true
   preferredWidth: 928
   preferredHeight: 544
   title: _model.sessionId < 0
@@ -210,7 +213,7 @@ Widgets.SmartDialog {
   }
 
   component Card: Rectangle {
-    radius: 2
+    radius: 8
     border.width: 1
     Layout.fillWidth: true
     color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -218,106 +221,25 @@ Widgets.SmartDialog {
   }
 
   dialogContent: RowLayout {
-    clip: true
-    spacing: 8
+    spacing: 0
 
     SessionExplorerTraces {
       model: _model
       Layout.fillHeight: true
       Layout.preferredWidth: 320
+      paneColor: root.sidebarColor
+      captionHeight: root.titlebarHeight
       axisUniqueId: root.axisTrace ? root.axisTrace.uniqueId : -1
       onAxisRequested: (uniqueId) => root.axisUniqueId = uniqueId
     }
 
     ColumnLayout {
+      clip: true
       spacing: 8
+      Layout.margins: 12
+      Layout.topMargin: 8
       Layout.fillWidth: true
       Layout.fillHeight: true
-
-      Label {
-        Layout.fillWidth: true
-        elide: Text.ElideRight
-        font: Cpp_Misc_CommonFonts.uiFont
-        visible: _model.startedAt.length > 0
-        color: Cpp_ThemeManager.colors["placeholder_text"]
-        text: qsTr("Run Started %1").arg(_model.startedAt)
-      }
-
-      //
-      // Controls
-      //
-      Card {
-        implicitHeight: _controls.implicitHeight + 16
-
-        RowLayout {
-          id: _controls
-
-          spacing: 8
-          anchors.margins: 8
-          anchors.fill: parent
-
-          Widgets.PushButton {
-            enabled: _model.ready
-            text: qsTr("Whole Run")
-            onClicked: root.showWholeRun()
-            objectName: "sessionExplorer.wholeRun"
-          }
-
-          Widgets.PushButton {
-            id: _cursorsButton
-
-            checkable: true
-            text: qsTr("Cursors")
-            enabled: _model.ready
-            onToggled: root.cursorsMoved()
-            objectName: "sessionExplorer.cursors"
-          }
-
-          Widgets.PushButton {
-            text: qsTr("Zoom to Cursors")
-            objectName: "sessionExplorer.zoomToCursors"
-            enabled: plot.showCrosshairs && plot.cursorAVisible && plot.cursorBVisible
-                     && plot.cursorAX !== plot.cursorBX
-            onClicked: {
-              const from = Math.min(plot.cursorAX, plot.cursorBX)
-              root.viewTo = Math.max(plot.cursorAX, plot.cursorBX)
-              root.viewFrom = from
-            }
-          }
-
-          Widgets.PushButton {
-            enabled: _model.ready
-            text: qsTr("Compare With…")
-            onClicked: _compareDialog.openDialog()
-            objectName: "sessionExplorer.compare"
-          }
-
-          CheckBox {
-            text: qsTr("Difference")
-            visible: _model.comparing
-            checked: _model.differenceMode
-            objectName: "sessionExplorer.difference"
-            onToggled: _model.differenceMode = checked
-          }
-
-          Item {
-            Layout.fillWidth: true
-          }
-
-          BusyIndicator {
-            implicitWidth: 22
-            implicitHeight: 22
-            running: _model.busy
-            visible: _model.busy
-          }
-
-          Label {
-            font: Cpp_Misc_CommonFonts.uiFont
-            color: Cpp_ThemeManager.colors["placeholder_text"]
-            text: qsTr("Scroll to zoom, Shift+scroll to pan")
-          }
-        }
-      }
 
       //
       // Offset strip: dragging it sideways shifts the other session against the first
@@ -632,6 +554,90 @@ Widgets.SmartDialog {
                 visible: _model.comparing
                 text: root.formatValue(_readout.modelData.meanDifference)
               }
+            }
+          }
+        }
+      }
+
+      //
+      // Controls, along the bottom edge
+      //
+      Card {
+        implicitHeight: _controls.implicitHeight + 16
+
+        RowLayout {
+          id: _controls
+
+          spacing: 8
+          anchors.margins: 8
+          anchors.fill: parent
+
+          Widgets.PushButton {
+            enabled: _model.ready
+            text: qsTr("Whole Run")
+            onClicked: root.showWholeRun()
+            objectName: "sessionExplorer.wholeRun"
+          }
+
+          Widgets.PushButton {
+            id: _cursorsButton
+
+            checkable: true
+            text: qsTr("Cursors")
+            enabled: _model.ready
+            onToggled: root.cursorsMoved()
+            objectName: "sessionExplorer.cursors"
+          }
+
+          Widgets.PushButton {
+            text: qsTr("Zoom to Cursors")
+            objectName: "sessionExplorer.zoomToCursors"
+            enabled: plot.showCrosshairs && plot.cursorAVisible && plot.cursorBVisible
+                     && plot.cursorAX !== plot.cursorBX
+            onClicked: {
+              const from = Math.min(plot.cursorAX, plot.cursorBX)
+              root.viewTo = Math.max(plot.cursorAX, plot.cursorBX)
+              root.viewFrom = from
+            }
+          }
+
+          Widgets.PushButton {
+            enabled: _model.ready
+            text: qsTr("Compare With…")
+            onClicked: _compareDialog.openDialog()
+            objectName: "sessionExplorer.compare"
+          }
+
+          CheckBox {
+            text: qsTr("Difference")
+            visible: _model.comparing
+            checked: _model.differenceMode
+            objectName: "sessionExplorer.difference"
+            onToggled: _model.differenceMode = checked
+          }
+
+          BusyIndicator {
+            implicitWidth: 22
+            implicitHeight: 22
+            running: _model.busy
+            visible: _model.busy
+          }
+
+          Label {
+            Layout.fillWidth: true
+            Layout.minimumWidth: 0
+            elide: Label.ElideRight
+            font: Cpp_Misc_CommonFonts.uiFont
+            horizontalAlignment: Label.AlignRight
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+            text: qsTr("Scroll to zoom, Shift+scroll to pan")
+
+            ToolTip.text: text
+            ToolTip.delay: 700
+            ToolTip.visible: truncated && _hintHover.hovered
+
+            HoverHandler {
+              id: _hintHover
             }
           }
         }

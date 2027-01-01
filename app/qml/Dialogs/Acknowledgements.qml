@@ -36,48 +36,47 @@ Widgets.SmartDialog {
   title: qsTr("Acknowledgements")
 
   //
-  // Direct CSD size hints (bypasses Page implicit-size propagation)
+  // Fixed width; the height follows the layout
   //
-  preferredWidth: layout.implicitWidth
+  preferredWidth: 640
   preferredHeight: layout.implicitHeight
 
   //
   // Window controls
   //
-  dialogContent: ColumnLayout {
-    id: layout
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: layout.implicitHeight
 
-    spacing: 8
-    anchors.centerIn: parent
+    ColumnLayout {
+      id: layout
+
+      spacing: 12
+      anchors.fill: parent
 
       ScrollView {
         Layout.fillWidth: true
-        Layout.fillHeight: true
-        Layout.minimumWidth: 640
-        Layout.maximumWidth: 640
-        Layout.minimumHeight: 480
-        Layout.maximumHeight: 480
+        Layout.preferredHeight: 480
 
         TextArea {
           readOnly: true
           textFormat: TextArea.MarkdownText
           text: Cpp_Misc_Translator.acknowledgementsText
           wrapMode: TextArea.WrapAtWordBoundaryOrAnywhere
-
-          background: Widgets.LineField {
-            enabled: false
-          }
         }
       }
 
       RowLayout {
+        spacing: 8
+        Layout.topMargin: 8
         Layout.fillWidth: true
 
         Widgets.IconButton {
-          text: qsTr("Close")
-          onClicked: root.close()
-          Layout.alignment: Qt.AlignVCenter
-          icon.source: "qrc:/icons/buttons/close.svg"
+          objectName: "acknowledgements.aboutQt"
+
+          text: qsTr("About Qt…")
+          onClicked: Cpp_Misc_Utilities.aboutQt()
+          icon.source: "qrc:/icons/buttons/info.svg"
         }
 
         Item {
@@ -85,10 +84,13 @@ Widgets.SmartDialog {
         }
 
         Widgets.IconButton {
-          text: qsTr("About Qt…")
-          onClicked: Cpp_Misc_Utilities.aboutQt()
-          icon.source: "qrc:/icons/buttons/info.svg"
+          objectName: "acknowledgements.close"
+
+          text: qsTr("Close")
+          onClicked: root.close()
+          icon.source: "qrc:/icons/buttons/close.svg"
         }
       }
     }
+  }
 }

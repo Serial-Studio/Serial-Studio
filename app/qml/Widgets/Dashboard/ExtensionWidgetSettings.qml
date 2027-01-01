@@ -258,8 +258,8 @@ Widgets.SmartDialog {
     // Actions
     //
     RowLayout {
-      spacing: 12
-      Layout.topMargin: 4
+      spacing: 8
+      Layout.topMargin: 12
       Layout.fillWidth: true
 
       Widgets.IconButton {
@@ -280,7 +280,7 @@ Widgets.SmartDialog {
         horizontalPadding: 8
         onClicked: root.close()
         font: Cpp_Misc_CommonFonts.uiFont
-        icon.source: "qrc:/icons/buttons/apply.svg"
+        icon.source: "qrc:/icons/buttons/close.svg"
       }
     }
   }

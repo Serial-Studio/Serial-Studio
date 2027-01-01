@@ -36,6 +36,14 @@ Widgets.Pane {
 
   actionComponent: EditorNavActions {}
 
+  readonly property bool datasets:
+    Cpp_JSON_ProjectEditor.multiSelectionKind === ProjectEditor.KindDataset
+
+  function toggleOption(option) {
+    const value = Cpp_JSON_ProjectEditor.datasetOptions & option
+    Cpp_JSON_ProjectEditor.changeDatasetOptionForSelection(option, !value)
+  }
+
   //
   // Picks the aggregate form model for the current multi-selection kind.
   //
@@ -76,274 +84,144 @@ Widgets.Pane {
       // Search band: above the secondary toolbar, aligned with the tree search
       //
       EditorSearchBand {
-        tableDelegate: delegate
+        tableDelegate: view.tableDelegate
       }
 
       //
-      // Dataset visualization toolbar: toggles fan out to every selected dataset. Datasets only.
+      // Aggregate editor: shared fields fan out to the selection, per-item fields are locked.
+      // The widget tiles and alarm bands apply to datasets only.
       //
-      Rectangle {
-        z: 3
-        Layout.fillWidth: true
-        Layout.preferredHeight: 80
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-        visible: Cpp_JSON_ProjectEditor.multiSelectionKind === ProjectEditor.KindDataset
+      EditorFormPage {
+        id: view
 
-        Widgets.RibbonToolbar {
-          anchors.fill: parent
-          anchors.leftMargin: 4
-          anchors.rightMargin: 4
-          secondaryToolbar: true
-          showScrollFades: false
+        parameterFraction: 0.5
+        parameterMaximum: 420
+        formModel: root.batchModel()
+        actions: [
+          EditorButton {
+            iconName: "duplicate"
+            text: qsTr("Duplicate")
+            visible: root.datasets
+            objectName: "multiSelectionView.duplicate"
+            ToolTip.text: qsTr("Duplicate every selected dataset")
+            onClicked: Cpp_JSON_ProjectModel.duplicateSelectedItems(
+                         Cpp_JSON_ProjectEditor.selectedTreeItems())
+          },
+          EditorButton {
+            iconName: "delete"
+            danger: true
+            text: qsTr("Delete")
+            visible: root.datasets
+            objectName: "multiSelectionView.delete"
+            ToolTip.text: qsTr("Delete every selected dataset")
+            onClicked: Cpp_JSON_ProjectModel.confirmDeleteSelectedItems(
+                         Cpp_JSON_ProjectEditor.selectedTreeItems())
+          }
+        ]
+        banner: [
+          Label {
+            Layout.fillWidth: true
+            wrapMode: Label.WordWrap
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+            text: qsTr("Editing %1 items. Shared fields apply to all; per-item fields are locked.")
+                    .arg(Cpp_JSON_ProjectEditor.multiSelectionCount)
+          }
+        ]
+        leading: [
+          EditorSectionLabel {
+            visible: root.datasets
+            text: qsTr("Show on the Dashboard As")
+          },
+          GridLayout {
+            rowSpacing: 8
+            columnSpacing: 8
+            visible: root.datasets
+            Layout.fillWidth: true
+            columns: Math.max(2, Math.min(4, Math.floor(view.width / 170)))
 
-          //
-          // Visualisations: time/freq plots
-          //
-          Widgets.RibbonSection {
-            collapsible: true
-            collapsePriority: 30
-            collapsedText: qsTr("Plots")
-            collapsedIcon: Cpp_Misc_IconRegistry.icon("editor", "plot", 24)
-
-            Widgets.ToolbarButton {
-              iconSize: 24
+            Widgets.OptionTile {
               text: qsTr("Plot")
-              toolbarButton: false
-              Layout.alignment: Qt.AlignVCenter
+              objectName: "multiSelectionView.plot"
               icon.source: Cpp_Misc_IconRegistry.icon("editor", "plot", 24)
               ToolTip.text: qsTr("Toggle 2D plot for every selected dataset")
               checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetPlot
-              onClicked: {
-                const option = SerialStudio.DatasetPlot
-                const value = Cpp_JSON_ProjectEditor.datasetOptions & option
-                Cpp_JSON_ProjectEditor.changeDatasetOptionForSelection(option, !value)
-              }
+              onClicked: root.toggleOption(SerialStudio.DatasetPlot)
             }
 
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
+            Widgets.OptionTile {
               text: qsTr("FFT Plot")
-              Layout.alignment: Qt.AlignVCenter
+              objectName: "multiSelectionView.fft"
               icon.source: Cpp_Misc_IconRegistry.icon("editor", "fft", 24)
               ToolTip.text: qsTr("Toggle FFT plot for every selected dataset")
               checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetFFT
-              onClicked: {
-                const option = SerialStudio.DatasetFFT
-                const value = Cpp_JSON_ProjectEditor.datasetOptions & option
-                Cpp_JSON_ProjectEditor.changeDatasetOptionForSelection(option, !value)
-              }
+              onClicked: root.toggleOption(SerialStudio.DatasetFFT)
             }
 
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
+            Widgets.OptionTile {
               text: qsTr("Waterfall")
-              Layout.alignment: Qt.AlignVCenter
+              objectName: "multiSelectionView.waterfall"
               ToolTip.text: qsTr("Toggle waterfall for every selected dataset")
               icon.source: Cpp_Misc_IconRegistry.icon("editor", "waterfall", 24)
               checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetWaterfall
-              onClicked: {
-                const option = SerialStudio.DatasetWaterfall
-                const value = Cpp_JSON_ProjectEditor.datasetOptions & option
-                Cpp_JSON_ProjectEditor.changeDatasetOptionForSelection(option, !value)
-              }
+              onClicked: root.toggleOption(SerialStudio.DatasetWaterfall)
             }
-          }
 
-          //
-          // Instantaneous-value widgets
-          //
-          Widgets.RibbonSection {
-            collapsible: true
-            collapsePriority: 20
-            collapsedText: qsTr("Widgets")
-            collapsedIcon: Cpp_Misc_IconRegistry.icon("widgets", "gauge", 32)
-
-            Widgets.ToolbarButton {
-              iconSize: 24
+            Widgets.OptionTile {
               text: qsTr("Bar")
-              toolbarButton: false
-              Layout.alignment: Qt.AlignVCenter
+              objectName: "multiSelectionView.bar"
               icon.source: Cpp_Misc_IconRegistry.icon("editor", "bar", 24)
               ToolTip.text: qsTr("Set bar/level for every selected dataset")
               checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetBar
-              onClicked: {
-                const option = SerialStudio.DatasetBar
-                const value = Cpp_JSON_ProjectEditor.datasetOptions & option
-                Cpp_JSON_ProjectEditor.changeDatasetOptionForSelection(option, !value)
-              }
+              onClicked: root.toggleOption(SerialStudio.DatasetBar)
             }
 
-            Widgets.ToolbarButton {
-              iconSize: 24
+            Widgets.OptionTile {
               text: qsTr("Gauge")
-              toolbarButton: false
-              Layout.alignment: Qt.AlignVCenter
+              objectName: "multiSelectionView.gauge"
               ToolTip.text: qsTr("Set gauge for every selected dataset")
               icon.source: Cpp_Misc_IconRegistry.icon("widgets", "gauge", 24)
               checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetGauge
-              onClicked: {
-                const option = SerialStudio.DatasetGauge
-                const value = Cpp_JSON_ProjectEditor.datasetOptions & option
-                Cpp_JSON_ProjectEditor.changeDatasetOptionForSelection(option, !value)
-              }
+              onClicked: root.toggleOption(SerialStudio.DatasetGauge)
             }
 
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
+            Widgets.OptionTile {
               text: qsTr("Compass")
-              Layout.alignment: Qt.AlignVCenter
+              objectName: "multiSelectionView.compass"
               ToolTip.text: qsTr("Set compass for every selected dataset")
               icon.source: Cpp_Misc_IconRegistry.icon("editor", "compass", 24)
               checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetCompass
-              onClicked: {
-                const option = SerialStudio.DatasetCompass
-                const value = Cpp_JSON_ProjectEditor.datasetOptions & option
-                Cpp_JSON_ProjectEditor.changeDatasetOptionForSelection(option, !value)
-              }
+              onClicked: root.toggleOption(SerialStudio.DatasetCompass)
             }
 
-            Widgets.ToolbarButton {
-              iconSize: 24
+            Widgets.OptionTile {
               text: qsTr("Meter")
-              toolbarButton: false
-              Layout.alignment: Qt.AlignVCenter
+              objectName: "multiSelectionView.meter"
               ToolTip.text: qsTr("Set meter for every selected dataset")
               icon.source: Cpp_Misc_IconRegistry.icon("editor", "meter", 24)
               checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetMeter
-              onClicked: {
-                const option = SerialStudio.DatasetMeter
-                const value = Cpp_JSON_ProjectEditor.datasetOptions & option
-                Cpp_JSON_ProjectEditor.changeDatasetOptionForSelection(option, !value)
-              }
+              onClicked: root.toggleOption(SerialStudio.DatasetMeter)
             }
           }
+        ]
 
-          //
-          // Behavior: alarm thresholds shared across the whole selection
-          //
-          Widgets.RibbonSection {
-            collapsible: true
-            collapsePriority: 10
-            collapsedText: qsTr("Behavior")
-            collapsedIcon: Cpp_Misc_IconRegistry.icon("editor", "alarm-bands", 24)
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("Alarm Bands")
-              Layout.alignment: Qt.AlignVCenter
-              enabled: Cpp_JSON_ProjectEditor.alarmBandsApplicable
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "alarm-bands", 24)
-              ToolTip.text: qsTr("Define colored value ranges and apply them to the selected Bar, Gauge, Meter, LED, and Bar Panel datasets.")
-              onClicked: Cpp_JSON_ProjectEditor.openAlarmBandsEditorForSelection()
-            }
-          }
-
-          //
-          // Spacer
-          //
-          Widgets.RibbonSpacer {}
-
-          //
-          // Lifecycle: duplicate / delete the whole selection
-          //
-          Widgets.RibbonSection {
-            showSeparator: false
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("Duplicate")
-              Layout.alignment: Qt.AlignVCenter
-              ToolTip.text: qsTr("Duplicate every selected dataset")
-              onClicked: Cpp_JSON_ProjectModel.duplicateSelectedItems(
-                           Cpp_JSON_ProjectEditor.selectedTreeItems())
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "duplicate", 24)
-            }
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              text: qsTr("Delete")
-              toolbarButton: false
-              Layout.alignment: Qt.AlignVCenter
-              ToolTip.text: qsTr("Delete every selected dataset")
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "delete", 24)
-              onClicked: Cpp_JSON_ProjectModel.confirmDeleteSelectedItems(
-                           Cpp_JSON_ProjectEditor.selectedTreeItems())
-            }
-          }
+        EditorSectionLabel {
+          visible: root.datasets
+          text: qsTr("Behavior")
         }
 
-        Rectangle {
-          height: 1
-          color: Cpp_ThemeManager.colors["groupbox_border"]
-          anchors { left: parent.left; right: parent.right; bottom: parent.bottom }
-        }
-      }
+        Widgets.ActionGroup {
+          visible: root.datasets
 
-      //
-      // Explanatory banner: shared fields fan out, per-item fields are locked.
-      //
-      Rectangle {
-        z: 2
-        Layout.fillWidth: true
-        Layout.preferredHeight: 40
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-
-        RowLayout {
-          spacing: 8
-          anchors.fill: parent
-          anchors.leftMargin: 12
-          anchors.rightMargin: 12
-
-          Image {
-            sourceSize: Qt.size(18, 18)
-            Layout.alignment: Qt.AlignVCenter
-            source: Cpp_Misc_IconRegistry.icon("editor", "dataset", 24)
-          }
-
-          Label {
-            Layout.fillWidth: true
-            elide: Label.ElideRight
-            color: Cpp_ThemeManager.colors["text"]
-            text: qsTr("Editing %1 items. Shared fields apply to all; per-item fields are locked.").arg(Cpp_JSON_ProjectEditor.multiSelectionCount)
-          }
-        }
-
-        Rectangle {
-          height: 1
-          color: Cpp_ThemeManager.colors["groupbox_border"]
-          anchors { left: parent.left; right: parent.right; bottom: parent.bottom }
-        }
-      }
-
-      //
-      // Aggregate form
-      //
-      ScrollView {
-        id: view
-
-        contentWidth: width
-        Layout.fillWidth: true
-        Layout.fillHeight: true
-        contentHeight: delegate.implicitHeight
-        ScrollBar.vertical.policy: delegate.implicitHeight > view.height ? ScrollBar.AlwaysOn
-                                                                         : ScrollBar.AsNeeded
-
-        TableDelegate {
-          id: delegate
-
-          searchable: true
-          width: parent.width
-          headerVisible: false
-
-          Binding {
-            target: delegate
-            property: "modelPointer"
-            value: root.batchModel()
+          Widgets.ActionRow {
+            last: true
+            nativeIconColors: true
+            text: qsTr("Alarm Bands")
+            objectName: "multiSelectionView.alarmBands"
+            enabled: Cpp_JSON_ProjectEditor.alarmBandsApplicable
+            onClicked: Cpp_JSON_ProjectEditor.openAlarmBandsEditorForSelection()
+            icon.source: Cpp_Misc_IconRegistry.icon("editor", "alarm-bands", 24)
+            detail: qsTr("Define colored value ranges and apply them to the selected Bar, Gauge, "
+                         + "Meter, LED, and Bar Panel datasets.")
           }
         }
       }

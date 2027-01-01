@@ -44,172 +44,223 @@ DriverTagPickerDialog {
     }
   }
 
-  Shortcut {
-    sequences: [StandardKey.Close]
-    onActivated: root.close()
-  }
+  dialogContent: ColumnLayout {
+    spacing: 4
 
-  Widgets.ThemedPage {
-    anchors.fill: parent
-    anchors.topMargin: root.titlebarHeight
+    Label {
+      opacity: 0.7
+      color: palette.text
+      Layout.fillWidth: true
+      wrapMode: Text.WordWrap
+      text: qsTr("Configure multiple register groups to poll different register types in sequence.")
+    }
 
-    ColumnLayout {
-      spacing: 4
-      anchors.margins: 16
-      anchors.fill: parent
+    Item {
+      implicitHeight: 4
+    }
 
-      Label {
-        opacity: 0.7
-        color: palette.text
-        Layout.fillWidth: true
-        wrapMode: Text.WordWrap
-        text: qsTr("Configure multiple register groups to poll different register types in sequence.")
+    Label {
+      text: qsTr("Add New Group")
+      font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
+      color: Cpp_ThemeManager.colors["pane_section_label"]
+      Component.onCompleted: font.capitalization = Font.AllUppercase
+    }
+
+    GroupBox {
+      Layout.fillWidth: true
+
+      background: Rectangle {
+        radius: 8
+        border.width: 1
+        color: Cpp_ThemeManager.colors["groupbox_background"]
+        border.color: Cpp_ThemeManager.colors["groupbox_border"]
       }
 
-      Item {
-        implicitHeight: 4
-      }
+      GridLayout {
+        columns: 2
+        rowSpacing: 4
+        columnSpacing: 8
+        anchors.fill: parent
 
-      Label {
-        text: qsTr("Add New Group")
-        font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-        color: Cpp_ThemeManager.colors["pane_section_label"]
-        Component.onCompleted: font.capitalization = Font.AllUppercase
-      }
-
-      GroupBox {
-        Layout.fillWidth: true
-
-        background: Rectangle {
-          radius: 2
-          border.width: 1
-          color: Cpp_ThemeManager.colors["groupbox_background"]
-          border.color: Cpp_ThemeManager.colors["groupbox_border"]
+        Label {
+          color: palette.text
+          text: qsTr("Register Type")
         }
 
-        GridLayout {
-          columns: 2
-          rowSpacing: 4
-          columnSpacing: 8
-          anchors.fill: parent
+        Widgets.Combo {
+          id: _typeCombo
 
-          Label {
-            color: palette.text
-            text: qsTr("Register Type:")
-          }
+          objectName: "setup.modbus.groups.type"
 
-          Widgets.Combo {
-            id: _typeCombo
+          Layout.fillWidth: true
+          model: Cpp_IO_Modbus.registerTypeList
+        }
 
-            objectName: "setup.modbus.groups.type"
+        Label {
+          color: palette.text
+          text: qsTr("Start Address")
+        }
 
-            Layout.fillWidth: true
-            model: Cpp_IO_Modbus.registerTypeList
-          }
+        Widgets.LineField {
+          id: _startField
 
-          Label {
-            color: palette.text
-            text: qsTr("Start Address:")
-          }
+          objectName: "setup.modbus.groups.start"
+
+          Layout.fillWidth: true
+          placeholderText: qsTr("0-65535")
+          validator: IntValidator { bottom: 0; top: 65535 }
+        }
+
+        Label {
+          color: palette.text
+          text: qsTr("Register Count")
+        }
+
+        Widgets.LineField {
+          id: _countField
+
+          objectName: "setup.modbus.groups.count"
+
+          Layout.fillWidth: true
+          placeholderText: qsTr("1-125")
+          validator: IntValidator { bottom: 1; top: 125 }
+        }
+
+        Label {
+          color: palette.text
+          text: qsTr("Slave Address")
+        }
+
+        RowLayout {
+          spacing: 8
+          Layout.fillWidth: true
 
           Widgets.LineField {
-            id: _startField
+            id: _slaveField
 
-            objectName: "setup.modbus.groups.start"
-
-            Layout.fillWidth: true
-            placeholderText: qsTr("0-65535")
-            validator: IntValidator { bottom: 0; top: 65535 }
-          }
-
-          Label {
-            color: palette.text
-            text: qsTr("Register Count:")
-          }
-
-          Widgets.LineField {
-            id: _countField
-
-            objectName: "setup.modbus.groups.count"
+            objectName: "setup.modbus.groups.slave"
 
             Layout.fillWidth: true
-            placeholderText: qsTr("1-125")
-            validator: IntValidator { bottom: 1; top: 125 }
+            placeholderText: qsTr("Leave empty to use the device address")
+            validator: IntValidator { bottom: 1; top: 247 }
           }
 
-          Label {
-            color: palette.text
-            text: qsTr("Slave Address:")
-          }
+          Widgets.PushButton {
+            objectName: "setup.modbus.groups.add"
 
-          RowLayout {
-            spacing: 8
-            Layout.fillWidth: true
+            text: qsTr("Add Group")
+            enabled: _startField.text.length > 0 && _countField.text.length > 0
+            onClicked: {
+              const type = _typeCombo.currentIndex
+              const start = parseInt(_startField.text)
+              const count = parseInt(_countField.text)
+              const slave = _slaveField.text.length > 0 ? parseInt(_slaveField.text) : 0
 
-            Widgets.LineField {
-              id: _slaveField
-
-              objectName: "setup.modbus.groups.slave"
-
-              Layout.fillWidth: true
-              placeholderText: qsTr("Leave empty to use the device address")
-              validator: IntValidator { bottom: 1; top: 247 }
-            }
-
-            Widgets.PushButton {
-              objectName: "setup.modbus.groups.add"
-
-              text: qsTr("Add Group")
-              enabled: _startField.text.length > 0 && _countField.text.length > 0
-              onClicked: {
-                const type = _typeCombo.currentIndex
-                const start = parseInt(_startField.text)
-                const count = parseInt(_countField.text)
-                const slave = _slaveField.text.length > 0 ? parseInt(_slaveField.text) : 0
-
-                if (!isNaN(start) && !isNaN(count) && count > 0 && count <= 125) {
-                  Cpp_IO_Modbus.addRegisterGroup(type, start, count, isNaN(slave) ? 0 : slave)
-                  _startField.text = ""
-                  _countField.text = ""
-                  _slaveField.text = ""
-                }
+              if (!isNaN(start) && !isNaN(count) && count > 0 && count <= 125) {
+                Cpp_IO_Modbus.addRegisterGroup(type, start, count, isNaN(slave) ? 0 : slave)
+                _startField.text = ""
+                _countField.text = ""
+                _slaveField.text = ""
               }
             }
           }
         }
       }
+    }
 
-      Item {
-        implicitHeight: 4
+    Item {
+      implicitHeight: 4
+    }
+
+    Label {
+      text: qsTr("Configured Groups")
+      font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
+      color: Cpp_ThemeManager.colors["pane_section_label"]
+      Component.onCompleted: font.capitalization = Font.AllUppercase
+    }
+
+    GroupBox {
+      Layout.fillWidth: true
+      Layout.fillHeight: true
+
+      background: Rectangle {
+        radius: 8
+        border.width: 1
+        color: Cpp_ThemeManager.colors["groupbox_background"]
+        border.color: Cpp_ThemeManager.colors["groupbox_border"]
       }
 
-      Label {
-        text: qsTr("Configured Groups")
-        font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-        color: Cpp_ThemeManager.colors["pane_section_label"]
-        Component.onCompleted: font.capitalization = Font.AllUppercase
-      }
+      ColumnLayout {
+        spacing: 0
+        anchors.margins: -7
+        anchors.fill: parent
 
-      GroupBox {
-        Layout.fillWidth: true
-        Layout.fillHeight: true
+        Rectangle {
+          height: 32
+          Layout.fillWidth: true
+          color: palette.alternateBase
 
-        background: Rectangle {
-          radius: 2
-          border.width: 1
-          color: Cpp_ThemeManager.colors["groupbox_background"]
-          border.color: Cpp_ThemeManager.colors["groupbox_border"]
+          RowLayout {
+            spacing: 8
+            anchors.fill: parent
+            anchors.leftMargin: 8
+            anchors.rightMargin: 8
+
+            Label {
+              text: qsTr("#")
+              color: palette.text
+              Layout.preferredWidth: 30
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+
+            Label {
+              text: qsTr("Type")
+              color: palette.text
+              Layout.preferredWidth: 180
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+
+            Label {
+              color: palette.text
+              text: qsTr("Start")
+              Layout.preferredWidth: 60
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+
+            Label {
+              color: palette.text
+              text: qsTr("Count")
+              Layout.preferredWidth: 60
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+
+            Label {
+              color: palette.text
+              text: qsTr("Action")
+              Layout.fillWidth: true
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+          }
         }
 
-        ColumnLayout {
-          spacing: 0
-          anchors.margins: -7
-          anchors.fill: parent
+        Rectangle {
+          height: 1
+          color: palette.mid
+          Layout.fillWidth: true
+        }
 
-          Rectangle {
-            height: 32
-            Layout.fillWidth: true
-            color: palette.alternateBase
+        ListView {
+          id: _groupsTable
+
+          clip: true
+          Layout.fillWidth: true
+          Layout.fillHeight: true
+          model: Cpp_IO_Modbus.registerGroupCount
+
+          delegate: Rectangle {
+            height: 36
+            width: ListView.view.width
+            color: index % 2 === 0 ? "transparent" : palette.alternateBase
 
             RowLayout {
               spacing: 8
@@ -218,167 +269,105 @@ DriverTagPickerDialog {
               anchors.rightMargin: 8
 
               Label {
-                text: qsTr("#")
-                color: palette.text
                 Layout.preferredWidth: 30
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                text: (index + 1).toString()
+                font: Cpp_Misc_CommonFonts.monoFont
               }
 
               Label {
-                text: qsTr("Type")
-                color: palette.text
+                elide: Text.ElideRight
                 Layout.preferredWidth: 180
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                text: {
+                  const types = Cpp_IO_Modbus.registerTypeList
+                  const info = Cpp_IO_Modbus.registerGroupInfo(index)
+                  const match = info.match(/^[^:]+:\s*([^@]+)/)
+                  return match ? match[1].trim() : ""
+                }
               }
 
               Label {
-                color: palette.text
-                text: qsTr("Start")
                 Layout.preferredWidth: 60
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                font: Cpp_Misc_CommonFonts.monoFont
+                text: {
+                  const info = Cpp_IO_Modbus.registerGroupInfo(index)
+                  const match = info.match(/@\s*(\d+)/)
+                  return match ? match[1] : ""
+                }
               }
 
               Label {
-                color: palette.text
-                text: qsTr("Count")
                 Layout.preferredWidth: 60
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                font: Cpp_Misc_CommonFonts.monoFont
+                text: {
+                  const info = Cpp_IO_Modbus.registerGroupInfo(index)
+                  const match = info.match(/count:\s*(\d+)/)
+                  return match ? match[1] : ""
+                }
               }
 
-              Label {
-                color: palette.text
-                text: qsTr("Action")
+              Item {
                 Layout.fillWidth: true
-                font: Cpp_Misc_CommonFonts.boldUiFont
+              }
+
+              Widgets.PushButton {
+                objectName: "setup.modbus.groups.row." + index + ".remove"
+
+                implicitHeight: 28
+                text: qsTr("Remove")
+                onClicked: Cpp_IO_Modbus.removeRegisterGroup(index)
               }
             }
           }
 
-          Rectangle {
-            height: 1
-            color: palette.mid
-            Layout.fillWidth: true
-          }
-
-          ListView {
-            id: _groupsTable
-
-            clip: true
-            Layout.fillWidth: true
-            Layout.fillHeight: true
-            model: Cpp_IO_Modbus.registerGroupCount
-
-            delegate: Rectangle {
-              height: 36
-              width: ListView.view.width
-              color: index % 2 === 0 ? "transparent" : palette.alternateBase
-
-              RowLayout {
-                spacing: 8
-                anchors.fill: parent
-                anchors.leftMargin: 8
-                anchors.rightMargin: 8
-
-                Label {
-                  Layout.preferredWidth: 30
-                  text: (index + 1).toString()
-                  font: Cpp_Misc_CommonFonts.monoFont
-                }
-
-                Label {
-                  elide: Text.ElideRight
-                  Layout.preferredWidth: 180
-                  text: {
-                    const types = Cpp_IO_Modbus.registerTypeList
-                    const info = Cpp_IO_Modbus.registerGroupInfo(index)
-                    const match = info.match(/^[^:]+:\s*([^@]+)/)
-                    return match ? match[1].trim() : ""
-                  }
-                }
-
-                Label {
-                  Layout.preferredWidth: 60
-                  font: Cpp_Misc_CommonFonts.monoFont
-                  text: {
-                    const info = Cpp_IO_Modbus.registerGroupInfo(index)
-                    const match = info.match(/@\s*(\d+)/)
-                    return match ? match[1] : ""
-                  }
-                }
-
-                Label {
-                  Layout.preferredWidth: 60
-                  font: Cpp_Misc_CommonFonts.monoFont
-                  text: {
-                    const info = Cpp_IO_Modbus.registerGroupInfo(index)
-                    const match = info.match(/count:\s*(\d+)/)
-                    return match ? match[1] : ""
-                  }
-                }
-
-                Item {
-                  Layout.fillWidth: true
-                }
-
-                Widgets.PushButton {
-                  objectName: "setup.modbus.groups.row." + index + ".remove"
-
-                  implicitHeight: 28
-                  text: qsTr("Remove")
-                  onClicked: Cpp_IO_Modbus.removeRegisterGroup(index)
-                }
-              }
-            }
-
-            Label {
-              opacity: 0.5
-              color: palette.text
-              anchors.centerIn: parent
-              visible: _groupsTable.count === 0
-              horizontalAlignment: Text.AlignHCenter
-              text: qsTr("No groups configured.\nAdd groups above to poll multiple register types.")
-            }
+          Label {
+            opacity: 0.5
+            color: palette.text
+            anchors.centerIn: parent
+            visible: _groupsTable.count === 0
+            horizontalAlignment: Text.AlignHCenter
+            text: qsTr("No groups configured.\nAdd groups above to poll multiple register types.")
           }
         }
       }
+    }
 
-      Item {
-        implicitHeight: 4
-      }
+    Item {
+      implicitHeight: 4
+    }
 
-      RowLayout {
-        spacing: 8
+    RowLayout {
+      spacing: 8
+      Layout.topMargin: 8
+      Layout.fillWidth: true
+
+      Label {
+        opacity: 0.7
+        color: palette.text
         Layout.fillWidth: true
+        text: qsTr("Total groups: %1").arg(Cpp_IO_Modbus.registerGroupCount)
+      }
 
-        Label {
-          opacity: 0.7
-          color: palette.text
-          Layout.fillWidth: true
-          text: qsTr("Total groups: %1").arg(Cpp_IO_Modbus.registerGroupCount)
-        }
+      Widgets.PushButton {
+        objectName: "setup.modbus.groups.generate"
 
-        Widgets.PushButton {
-          objectName: "setup.modbus.groups.generate"
+        text: qsTr("Generate Project")
+        visible: Cpp_IO_Modbus.registerGroupCount > 0
+        onClicked: Cpp_IO_Modbus.generateProject()
+      }
 
-          text: qsTr("Generate Project")
-          visible: Cpp_IO_Modbus.registerGroupCount > 0
-          onClicked: Cpp_IO_Modbus.generateProject()
-        }
+      Widgets.PushButton {
+        objectName: "setup.modbus.groups.clear"
 
-        Widgets.PushButton {
-          objectName: "setup.modbus.groups.clear"
+        text: qsTr("Clear All")
+        visible: Cpp_IO_Modbus.registerGroupCount > 0
+        onClicked: Cpp_IO_Modbus.clearRegisterGroups()
+      }
 
-          text: qsTr("Clear All")
-          visible: Cpp_IO_Modbus.registerGroupCount > 0
-          onClicked: Cpp_IO_Modbus.clearRegisterGroups()
-        }
+      Widgets.PushButton {
+        objectName: "setup.modbus.groups.close"
 
-        Widgets.PushButton {
-          objectName: "setup.modbus.groups.close"
-
-          text: qsTr("Close")
-          onClicked: root.close()
-        }
+        text: qsTr("Close")
+        onClicked: root.close()
       }
     }
   }

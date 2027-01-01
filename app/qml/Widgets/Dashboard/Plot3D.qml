@@ -208,7 +208,7 @@ Item {
       }
       glyph: "commands/orbit"
       checked: model.orbitNavigation
-      ToolTip.text: qsTr("Orbit Navigation")
+      ToolTip.text: qsTr("Orbit navigation")
     }
 
     DashboardToolButton {
@@ -218,7 +218,7 @@ Item {
       }
       glyph: "commands/pan"
       checked: !model.orbitNavigation
-      ToolTip.text: qsTr("Pan Navigation")
+      ToolTip.text: qsTr("Pan navigation")
     }
 
     Rectangle {
@@ -228,25 +228,25 @@ Item {
     }
 
     DashboardToolButton {
-      ToolTip.text: qsTr("Orthogonal View")
+      ToolTip.text: qsTr("Orthogonal view")
       onClicked: animateToView(300, 0, 225, 0, 0)
       glyph: "commands/orthogonal-view"
     }
 
     DashboardToolButton {
-      ToolTip.text: qsTr("Top View")
+      ToolTip.text: qsTr("Top view")
       onClicked: animateToView(360, 0, 360, 0, 0)
       glyph: "commands/top-view"
     }
 
     DashboardToolButton {
-      ToolTip.text: qsTr("Left View")
+      ToolTip.text: qsTr("Left view")
       onClicked: animateToView(270, 0, 270, 0, 0)
       glyph: "commands/left-view"
     }
 
     DashboardToolButton {
-      ToolTip.text: qsTr("Front View")
+      ToolTip.text: qsTr("Front view")
       onClicked: animateToView(270, 0, 180, 0, 0)
       glyph: "commands/front-view"
     }
@@ -258,7 +258,7 @@ Item {
       }
       glyph: "commands/center"
       checked: model.autoCenter
-      ToolTip.text: qsTr("Auto Center")
+      ToolTip.text: qsTr("Auto center")
     }
 
     Rectangle {
@@ -286,7 +286,7 @@ Item {
       enabled: model.anaglyphEnabled
       checked: model.invertEyePositions
       opacity: model.anaglyphEnabled ? 1 : 0
-      ToolTip.text: qsTr("Invert Eye Positions")
+      ToolTip.text: qsTr("Invert eye positions")
     }
 
     Slider {

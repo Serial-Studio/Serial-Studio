@@ -71,7 +71,7 @@ Widgets.Pane {
       // Search band: above the secondary toolbar, aligned with the tree search
       //
       EditorSearchBand {
-        tableDelegate: delegate
+        tableDelegate: view.tableDelegate
       }
 
       //
@@ -88,162 +88,98 @@ Widgets.Pane {
       }
 
       //
-      // Type toggle buttons + actions toolbar
+      // Control editor: headline with its own commands, its form, then the kind of control
       //
-      Rectangle {
-        id: header
-
-        z: 2
-        Layout.fillWidth: true
-        height: headerLayout.implicitHeight + 12
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-
-        RowLayout {
-          id: headerLayout
-
-          spacing: 4
-
-          anchors {
-            margins: 8
-            left: parent.left
-            right: parent.right
-            verticalCenter: parent.verticalCenter
-          }
-
-          //
-          // Widget type toggles (radio-style)
-          //
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Button")
-            Layout.alignment: Qt.AlignVCenter
-            checked: Cpp_JSON_ProjectEditor.outputWidgetType === SerialStudio.OutputButton
-            onClicked: Cpp_JSON_ProjectModel.setOutputWidgetType(SerialStudio.OutputButton)
-            ToolTip.text: qsTr("Send a command on click")
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "output-button", 24)
-          } Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Slider")
-            Layout.alignment: Qt.AlignVCenter
-            checked: Cpp_JSON_ProjectEditor.outputWidgetType === SerialStudio.OutputSlider
-            onClicked: Cpp_JSON_ProjectModel.setOutputWidgetType(SerialStudio.OutputSlider)
-            ToolTip.text: qsTr("Send scaled numeric values")
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "output-slider", 24)
-          } Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Toggle")
-            Layout.alignment: Qt.AlignVCenter
-            checked: Cpp_JSON_ProjectEditor.outputWidgetType === SerialStudio.OutputToggle
-            onClicked: Cpp_JSON_ProjectModel.setOutputWidgetType(SerialStudio.OutputToggle)
-            ToolTip.text: qsTr("Send on/off commands")
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "output-toggle", 24)
-          } Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Text Field")
-            Layout.alignment: Qt.AlignVCenter
-            checked: Cpp_JSON_ProjectEditor.outputWidgetType === SerialStudio.OutputTextField
-            onClicked: Cpp_JSON_ProjectModel.setOutputWidgetType(SerialStudio.OutputTextField)
-            ToolTip.text: qsTr("Type and send arbitrary commands")
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "output-textfield", 24)
-          } Widgets.ToolbarButton {
-            iconSize: 24
-            text: qsTr("Knob")
-            toolbarButton: false
-            Layout.alignment: Qt.AlignVCenter
-            checked: Cpp_JSON_ProjectEditor.outputWidgetType === SerialStudio.OutputKnob
-            onClicked: Cpp_JSON_ProjectModel.setOutputWidgetType(SerialStudio.OutputKnob)
-            ToolTip.text: qsTr("Rotary input for setpoints")
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "output-knob", 24)
-          }
-
-          //
-          // Spacer
-          //
-          Item {
-            Layout.fillWidth: true
-          }
-
-          //
-          // Transmit function
-          //
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Edit Code")
-            Layout.alignment: Qt.AlignVCenter
-            onClicked: transmitCodeDialog.showDialog()
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "edit-code", 24)
-            ToolTip.text: qsTr("Edit the JavaScript that turns this control into bytes")
-          }
-
-          //
-          // Duplicate
-          //
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Duplicate")
-            Layout.alignment: Qt.AlignVCenter
-            onClicked: Cpp_JSON_ProjectModel.duplicateCurrentOutputWidget()
-            ToolTip.text: qsTr("Duplicate this output widget")
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "duplicate", 24)
-          }
-
-          //
-          // Delete
-          //
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Delete")
-            Layout.alignment: Qt.AlignVCenter
-            ToolTip.text: qsTr("Delete this output widget")
-            onClicked: Cpp_JSON_ProjectModel.deleteCurrentOutputWidget()
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "delete", 24)
-          }
-        }
-
-        Rectangle {
-          height: 1
-          anchors.left: parent.left
-          anchors.right: parent.right
-          anchors.bottom: parent.bottom
-          color: Cpp_ThemeManager.colors["groupbox_border"]
-        }
-      }
-
-      //
-      // Properties table, now the whole pane
-      //
-      ScrollView {
+      EditorFormPage {
         id: view
 
-        contentWidth: width
-        Layout.fillWidth: true
-        Layout.fillHeight: true
-        contentHeight: delegate.implicitHeight
-        ScrollBar.vertical.policy: delegate.implicitHeight > view.height ? ScrollBar.AlwaysOn
-                                                                        : ScrollBar.AsNeeded
-
-        TableDelegate {
-          id: delegate
-
-          searchable: true
-          width: parent.width
-          spacerVisible: false
-          headerVisible: false
-          parameterWidth: Math.min(delegate.width * 0.3, 200)
-
-          Binding {
-            target: delegate
-            property: "modelPointer"
-            value: Cpp_JSON_ProjectEditor.outputWidgetModel
+        parameterMaximum: 200
+        formModel: Cpp_JSON_ProjectEditor.outputWidgetModel
+        actions: [
+          EditorButton {
+            iconName: "edit-code"
+            text: qsTr("Edit Code")
+            objectName: "outputWidgetView.editCode"
+            onClicked: transmitCodeDialog.showDialog()
+            ToolTip.text: qsTr("Edit the JavaScript that turns this control into bytes")
+          },
+          EditorButton {
+            iconName: "duplicate"
+            text: qsTr("Duplicate")
+            objectName: "outputWidgetView.duplicate"
+            onClicked: Cpp_JSON_ProjectModel.duplicateCurrentOutputWidget()
+            ToolTip.text: qsTr("Duplicate this output widget")
+          },
+          EditorButton {
+            iconName: "delete"
+            danger: true
+            text: qsTr("Delete")
+            objectName: "outputWidgetView.delete"
+            onClicked: Cpp_JSON_ProjectModel.deleteCurrentOutputWidget()
+            ToolTip.text: qsTr("Delete this output widget")
           }
-        }
+        ]
+        leading: [
+          EditorSectionLabel {
+            text: qsTr("Control Type")
+          },
+          GridLayout {
+            rowSpacing: 8
+            columnSpacing: 8
+            Layout.fillWidth: true
+            columns: Math.max(2, Math.min(4, Math.floor(view.width / 170)))
+
+            Widgets.OptionTile {
+              showState: false
+              text: qsTr("Button")
+              objectName: "outputWidgetView.typeButton"
+              ToolTip.text: qsTr("Send a command on click")
+              icon.source: Cpp_Misc_IconRegistry.icon("editor", "output-button", 24)
+              checked: Cpp_JSON_ProjectEditor.outputWidgetType === SerialStudio.OutputButton
+              onClicked: Cpp_JSON_ProjectModel.setOutputWidgetType(SerialStudio.OutputButton)
+            }
+
+              Widgets.OptionTile {
+                showState: false
+                text: qsTr("Slider")
+                objectName: "outputWidgetView.typeSlider"
+                ToolTip.text: qsTr("Send scaled numeric values")
+                icon.source: Cpp_Misc_IconRegistry.icon("editor", "output-slider", 24)
+                checked: Cpp_JSON_ProjectEditor.outputWidgetType === SerialStudio.OutputSlider
+                onClicked: Cpp_JSON_ProjectModel.setOutputWidgetType(SerialStudio.OutputSlider)
+              }
+
+              Widgets.OptionTile {
+                showState: false
+                text: qsTr("Toggle")
+                objectName: "outputWidgetView.typeToggle"
+                ToolTip.text: qsTr("Send on/off commands")
+                icon.source: Cpp_Misc_IconRegistry.icon("editor", "output-toggle", 24)
+                checked: Cpp_JSON_ProjectEditor.outputWidgetType === SerialStudio.OutputToggle
+                onClicked: Cpp_JSON_ProjectModel.setOutputWidgetType(SerialStudio.OutputToggle)
+              }
+
+              Widgets.OptionTile {
+                showState: false
+                text: qsTr("Text Field")
+                objectName: "outputWidgetView.typeTextField"
+                ToolTip.text: qsTr("Type and send arbitrary commands")
+                icon.source: Cpp_Misc_IconRegistry.icon("editor", "output-textfield", 24)
+                checked: Cpp_JSON_ProjectEditor.outputWidgetType === SerialStudio.OutputTextField
+                onClicked: Cpp_JSON_ProjectModel.setOutputWidgetType(SerialStudio.OutputTextField)
+              }
+
+              Widgets.OptionTile {
+                showState: false
+                text: qsTr("Knob")
+                objectName: "outputWidgetView.typeKnob"
+                ToolTip.text: qsTr("Rotary input for setpoints")
+                icon.source: Cpp_Misc_IconRegistry.icon("editor", "output-knob", 24)
+                checked: Cpp_JSON_ProjectEditor.outputWidgetType === SerialStudio.OutputKnob
+                onClicked: Cpp_JSON_ProjectModel.setOutputWidgetType(SerialStudio.OutputKnob)
+            }
+          }
+        ]
       }
     }
   }

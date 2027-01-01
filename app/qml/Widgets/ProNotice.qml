@@ -35,7 +35,6 @@ Rectangle {
   property string subtitleText: qsTr("This build includes the free feature set, so these parts "
                                      + "are shown with simpler fallback widgets. The official "
                                      + "Serial Studio build runs them as designed.")
-  property bool expandSubtitle: true
   property bool activationFlag: false
   property bool closeButtonEnabled: true
 
@@ -43,8 +42,8 @@ Rectangle {
   // Geometry & color
   //
   border.width: 1
-  implicitWidth: showSomeSupport.implicitWidth + 16
-  implicitHeight: showSomeSupport.implicitHeight + 16
+  implicitWidth: _body.implicitWidth + 40
+  implicitHeight: _body.implicitHeight + 24
   color: Cpp_ThemeManager.colors["groupbox_background"]
   border.color: Cpp_ThemeManager.colors["groupbox_border"]
 
@@ -55,108 +54,125 @@ Rectangle {
   visible: root.activationFlag && !app.proVersion && !hidden
 
   //
+  // Accent bar
+  //
+  Rectangle {
+    width: 4
+    radius: 2
+    anchors.margins: 8
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.bottom: parent.bottom
+    color: Cpp_ThemeManager.colors["highlight"]
+  }
+
+  //
   // Main layout
   //
   RowLayout {
-    id: showSomeSupport
+    id: _body
 
-    spacing: 12
-    anchors.margins: 8
+    spacing: 16
+    anchors.margins: 12
     anchors.fill: parent
+    anchors.leftMargin: 24
 
     //
-    // Activate icon
-    //
-    Item {
-      Layout.minimumWidth: 96
-      Layout.maximumWidth: 96
-      Layout.minimumHeight: 96
-      Layout.maximumHeight: 96
-      Layout.alignment: Qt.AlignVCenter
-
-      Image {
-        sourceSize.width: 72
-        anchors.centerIn: parent
-        source: Cpp_Misc_IconRegistry.icon("commands", "activate", 48)
-      }
-    }
-
-    //
-    // Title, subtitle and buy/activate buttons
+    // Title, subtitle and the features that need Pro
     //
     ColumnLayout {
-      spacing: 0
+      spacing: 6
       Layout.fillWidth: true
       Layout.alignment: Qt.AlignVCenter
 
       Label {
-        id: title
-
         text: root.titleText
         Layout.fillWidth: true
         elide: Text.ElideRight
-        font: Cpp_Misc_CommonFonts.customUiFont(1.33, true)
-      }
-
-      Item {
-        implicitHeight: 4
+        color: Cpp_ThemeManager.colors["text"]
+        font: Cpp_Misc_CommonFonts.customUiFont(1.08, true)
       }
 
       Label {
         Layout.fillWidth: true
         text: root.subtitleText
+        Layout.preferredWidth: 320
         wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-        Layout.maximumWidth: Math.max(expandSubtitle ? root.width - 16 - 96 - 12 : 256,
-                                      title.implicitWidth)
+        color: Cpp_ThemeManager.colors["placeholder_text"]
       }
 
-      Label {
+      Flow {
+        spacing: 6
+        Layout.topMargin: 2
         Layout.fillWidth: true
-        wrapMode: Label.WordWrap
         visible: root.items.length > 0
-        font: Cpp_Misc_CommonFonts.customUiFont(1, true)
-        text: qsTr("Needs Pro: %1").arg(root.items.join(", "))
-      }
 
-      Item {
-        implicitHeight: 12
-      }
+        Repeater {
+          model: root.items
 
-      RowLayout {
-        Layout.fillWidth: true
+          Rectangle {
+            required property string modelData
 
-        IconButton {
-          horizontalPadding: 8
-          text: qsTr("Visit Website")
-          visible: !Cpp_CommercialBuild
-          icon.source: "qrc:/icons/buttons/website.svg"
-          onClicked: Qt.openUrlExternally("https://serial-studio.com/")
-        }
+            border.width: 1
+            color: "transparent"
+            radius: height / 2
+            implicitHeight: 22
+            implicitWidth: _item.implicitWidth + 18
+            border.color: Cpp_ThemeManager.colors["groupbox_border"]
 
-        IconButton {
-          horizontalPadding: 8
-          text: qsTr("Buy License")
-          icon.source: "qrc:/icons/buttons/buy.svg"
+            Label {
+              id: _item
 
-          onClicked: {
-            if (Cpp_CommercialBuild)
-              Cpp_Licensing_Polar.buy()
-            else
-              Qt.openUrlExternally("https://serial-studio.com/buy")
+              text: parent.modelData
+              anchors.centerIn: parent
+              color: Cpp_ThemeManager.colors["text"]
+              font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
+            }
           }
         }
+      }
+    }
 
-        IconButton {
-          horizontalPadding: 8
-          text: qsTr("Activate")
-          visible: Cpp_CommercialBuild
-          onClicked: app.showLicenseDialog()
-          icon.source: "qrc:/icons/buttons/activate.svg"
-        }
+    //
+    // Plans first, then the way to unlock this build
+    //
+    ColumnLayout {
+      spacing: 8
+      Layout.alignment: Qt.AlignVCenter
 
-        Item {
-          Layout.fillWidth: true
+      PrimaryButton {
+        objectName: "proNotice.plans"
+
+        implicitHeight: 34
+        Layout.fillWidth: true
+        text: qsTr("See Plans")
+        icon.source: "qrc:/icons/buttons/buy.svg"
+        onClicked: {
+          if (Cpp_CommercialBuild)
+            Cpp_Licensing_Polar.buy()
+          else
+            Qt.openUrlExternally("https://serial-studio.com/buy")
         }
+      }
+
+      SecondaryButton {
+        objectName: "proNotice.activate"
+
+        Layout.fillWidth: true
+        visible: Cpp_CommercialBuild
+        text: qsTr("Enter License Key")
+        icon.source: "qrc:/icons/buttons/activate.svg"
+        onClicked: app.showLicenseDialog()
+      }
+
+      SecondaryButton {
+        objectName: "proNotice.website"
+
+        Layout.fillWidth: true
+        text: qsTr("Visit Website")
+        visible: !Cpp_CommercialBuild
+        icon.source: "qrc:/icons/buttons/website.svg"
+        onClicked: Qt.openUrlExternally("https://serial-studio.com/")
       }
     }
 
@@ -164,7 +180,10 @@ Rectangle {
     // Close button
     //
     IconButton {
-      iconSize: 32
+      objectName: "proNotice.dismiss"
+      ToolTip.text: qsTr("Hide this notice")
+
+      iconSize: 24
       opacity: 0.8
       background: Item {}
       onClicked: root.hidden = true

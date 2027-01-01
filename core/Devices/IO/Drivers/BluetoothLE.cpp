@@ -1063,7 +1063,7 @@ void IO::Drivers::BluetoothLE::onDiscoveryError(QBluetoothDeviceDiscoveryAgent::
       message = QObject::tr("Invalid Bluetooth adapter!");
       break;
     case QBluetoothDeviceDiscoveryAgent::UnsupportedPlatformError:
-      message = QObject::tr("Unsuported platform or operating system");
+      message = QObject::tr("Unsupported platform or operating system");
       break;
     case QBluetoothDeviceDiscoveryAgent::UnsupportedDiscoveryMethod:
       message = QObject::tr("Unsupported discovery method");

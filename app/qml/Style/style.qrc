@@ -1,0 +1,29 @@
+<!--
+  SPDX-FileCopyrightText: 2026 Alex Spataru
+  SPDX-License-Identifier: GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial
+-->
+<RCC>
+    <qresource prefix="/qt/qml/SerialStudioStyle">
+        <file>qmldir</file>
+        <file>Button.qml</file>
+        <file>CheckBox.qml</file>
+        <file>ComboBox.qml</file>
+        <file>GroupBox.qml</file>
+        <file>ItemDelegate.qml</file>
+        <file>Menu.qml</file>
+        <file>MenuItem.qml</file>
+        <file>MenuSeparator.qml</file>
+        <file>ProgressBar.qml</file>
+        <file>RadioButton.qml</file>
+        <file>ScrollBar.qml</file>
+        <file>Slider.qml</file>
+        <file>SpinBox.qml</file>
+        <file>Switch.qml</file>
+        <file>TabBar.qml</file>
+        <file>TabButton.qml</file>
+        <file>TextArea.qml</file>
+        <file>TextField.qml</file>
+        <file>ToolButton.qml</file>
+        <file>ToolTip.qml</file>
+    </qresource>
+</RCC>

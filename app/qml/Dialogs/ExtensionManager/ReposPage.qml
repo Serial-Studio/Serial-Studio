@@ -45,7 +45,7 @@ Item {
   }
 
   Rectangle {
-    radius: 2
+    radius: 8
     border.width: 1
     anchors.fill: parent
     color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -98,7 +98,7 @@ Item {
       delegate: Rectangle {
         width: repoList.width
         height: repoRow.implicitHeight + 8
-        radius: 4
+        radius: 5
         color: Cpp_ThemeManager.colors["base"]
         border.width: 1
         border.color: Cpp_ThemeManager.colors["mid"]
@@ -117,7 +117,7 @@ Item {
             color: Cpp_ThemeManager.colors["highlighted_text"]
 
             background: Rectangle {
-              radius: 2
+              radius: height / 2
               color: Cpp_ThemeManager.colors["accent"]
               anchors.fill: parent
               anchors.margins: -2
@@ -135,10 +135,17 @@ Item {
           ToolButton {
             icon.width: 12
             icon.height: 12
-            background: Item {}
             icon.color: Cpp_ThemeManager.colors["text"]
             icon.source: "qrc:/icons/buttons/close.svg"
-            onClicked: Cpp_ExtensionManager.removeRepository(index)
+            ToolTip.delay: 700
+            ToolTip.visible: hovered
+            ToolTip.text: qsTr("Remove this repository")
+            onClicked: {
+              if (Cpp_Misc_Utilities.confirmDestructive(qsTr("Remove this repository?"),
+                                                        qsTr("Its extensions no longer appear in the list."),
+                                                        qsTr("Remove Repository")))
+                Cpp_ExtensionManager.removeRepository(index)
+            }
 
             HoverHandler {
               cursorShape: Qt.PointingHandCursor
@@ -149,7 +156,7 @@ Item {
     }
 
     Rectangle {
-      radius: 2
+      radius: 5
       border.width: 1
       Layout.fillWidth: true
       implicitHeight: 36
@@ -176,7 +183,6 @@ Item {
         ToolButton {
           id: addRepoButton
 
-          background: Item {}
           text: qsTr("Add")
           enabled: newRepoField.text.length > 0
           icon.color: Cpp_ThemeManager.colors["text"]
@@ -199,7 +205,6 @@ Item {
         }
 
         ToolButton {
-          background: Item {}
           text: qsTr("Browse…")
           icon.width: 12
           icon.height: 12

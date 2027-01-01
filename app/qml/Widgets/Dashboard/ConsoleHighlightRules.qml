@@ -132,7 +132,7 @@ Item {
       wrapMode: Text.WordWrap
       font: Cpp_Misc_CommonFonts.uiFont
       color: Cpp_ThemeManager.colors["placeholder_text"]
-      text: qsTr("Each rule colours a word wherever it appears in the console. Only the display "
+      text: qsTr("Each rule colors a word wherever it appears in the console. Only the display "
                  + "changes: copied text and the console log stay as received. Where two rules "
                  + "overlap, the one higher in the list wins.")
     }
@@ -364,7 +364,7 @@ Item {
         font: Cpp_Misc_CommonFonts.uiFont
         visible: root.rules.rules.length === 0
         color: Cpp_ThemeManager.colors["placeholder_text"]
-        text: qsTr("No rules yet. Add one and type the word to colour.")
+        text: qsTr("No rules yet. Add one and type the word to color.")
       }
     }
 

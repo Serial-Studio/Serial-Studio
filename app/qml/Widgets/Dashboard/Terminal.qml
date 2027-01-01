@@ -229,7 +229,7 @@ Item {
 
     MenuItem {
       enabled: !terminal.empty
-      text: qsTr("Select all")
+      text: qsTr("Select All")
       opacity: enabled ? 1 : 0.5
       onTriggered: terminal.selectAll()
     }
@@ -466,6 +466,10 @@ Item {
             Popup {
               id: settingsPopup
 
+              transformOrigin: Popup.Top
+              enter: Widgets.PopupEnter {}
+              exit: Widgets.PopupExit {}
+
               margins: 8
               padding: 12
               y: settingsButton.height + 4
@@ -492,7 +496,7 @@ Item {
                     if (Cpp_Console_Handler.showTimestamp !== checked)
                       Cpp_Console_Handler.showTimestamp = checked
                   }
-                  text: qsTr("Show Timestamp")
+                  text: qsTr("Show Timestamps")
                   checked: Cpp_Console_Handler.showTimestamp
                   onToggled: Cpp_UI_Alarms.playEvent("toggle")
                 }
@@ -670,7 +674,7 @@ Item {
 
             implicitWidth: 164
             implicitHeight: 24
-            placeholderText: qsTr("Find in console") + "..."
+            placeholderText: qsTr("Find in console…")
             palette.base: Cpp_ThemeManager.colors["console_base"]
             palette.text: Cpp_ThemeManager.colors["console_text"]
             palette.highlight: Cpp_ThemeManager.colors["console_highlight"]
@@ -720,7 +724,7 @@ Item {
             checkable: true
             implicitWidth: 32
             implicitHeight: 24
-            ToolTip.delay: 500
+            ToolTip.delay: 700
             ToolTip.visible: hovered
             ToolTip.text: qsTr("Match case")
             checked: Cpp_Console_Handler.searchCaseSensitive
@@ -889,7 +893,7 @@ Item {
         Layout.alignment: Qt.AlignVCenter
         font: Cpp_Misc_CommonFonts.monoFont
         property bool sendTextValid: true
-        placeholderText: qsTr("Send Data to Device") + "..."
+        placeholderText: qsTr("Send Data to Device…")
         palette.base: Cpp_ThemeManager.colors["console_base"]
         palette.text: (send.sendTextValid || !hexCheckbox.checked)
                       ? Cpp_ThemeManager.colors["console_text"]
@@ -899,6 +903,7 @@ Item {
         palette.placeholderText: Cpp_ThemeManager.colors["placeholder_text"]
 
         background: Rectangle {
+          radius: 5
           border.width: 1
           color: Cpp_ThemeManager.colors["console_base"]
           border.color: Cpp_ThemeManager.colors["console_border"]
@@ -1014,6 +1019,7 @@ Item {
       Widgets.Combo {
         objectName: "console.lineEnding"
 
+        palette.base: Cpp_ThemeManager.colors["groupbox_background"]
         Layout.minimumWidth: 96
         opacity: enabled ? 1 : 0.5
         enabled: Cpp_IO_Manager.readWrite
@@ -1030,6 +1036,7 @@ Item {
       Widgets.Combo {
         objectName: "console.checksum"
 
+        palette.base: Cpp_ThemeManager.colors["groupbox_background"]
         Layout.minimumWidth: 96
         opacity: enabled ? 1 : 0.5
         enabled: Cpp_IO_Manager.readWrite

@@ -105,7 +105,7 @@ Item {
     Label {
       enabled: app.ioEnabled
       opacity: enabled ? 1 : 0.5
-      text: (Qt.platform.os === "windows" ? qsTr("COM Port") : qsTr("Serial Port")) + ":"
+      text: (Qt.platform.os === "windows" ? qsTr("COM Port") : qsTr("Serial Port"))
     } ComboBox {
       id: _portCombo
 
@@ -130,7 +130,7 @@ Item {
 
         readonly property bool isCurrent: _portCombo.currentIndex === index
 
-        ToolTip.delay: 400
+        ToolTip.delay: 700
         ToolTip.text: modelData
         ToolTip.visible: hovered
       }
@@ -151,8 +151,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Baud Rate")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Baud Rate") + ":"
     } ComboBox {
       id: _baudCombo
 
@@ -238,8 +238,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Data Bits")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Data Bits") + ":"
     } Widgets.Combo {
       objectName: "setup.uart.dataBitsIndex"
 
@@ -258,8 +258,8 @@ Item {
     // Parity selector
     //
     Label {
+      text: qsTr("Parity")
       enabled: app.ioEnabled
-      text: qsTr("Parity") + ":"
       opacity: enabled ? 1 : 0.5
     } Widgets.Combo {
       objectName: "setup.uart.parityIndex"
@@ -280,8 +280,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Stop Bits")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Stop Bits") + ":"
     } Widgets.Combo {
       objectName: "setup.uart.stopBitsIndex"
 
@@ -302,7 +302,7 @@ Item {
     Label {
       enabled: app.ioEnabled
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Flow Control") + ":"
+      text: qsTr("Flow Control")
     } Widgets.Combo {
       objectName: "setup.uart.flowControlIndex"
 
@@ -332,7 +332,7 @@ Item {
     // Auto-reconnect
     //
     Label {
-      text: qsTr("Auto Reconnect") + ":"
+      text: qsTr("Auto Reconnect")
     } CheckBox {
       objectName: "setup.uart.autoReconnect"
 
@@ -350,7 +350,7 @@ Item {
     // DTR Signal
     //
     Label {
-      text: qsTr("Send DTR Signal") + ":"
+      text: qsTr("Send DTR Signal")
     } CheckBox {
       objectName: "setup.uart.dtrEnabled"
 
@@ -373,7 +373,7 @@ Item {
     //
     Label {
       ToolTip.delay: 700
-      text: qsTr("Hold RTS") + ":"
+      text: qsTr("Hold RTS")
       opacity: _rts.enabled ? 1 : 0.5
       ToolTip.visible: _rtsLabelHover.hovered && !_rts.enabled
       ToolTip.text: qsTr("Not applicable under RTS/CTS flow control: the port driver owns RTS.")
@@ -405,7 +405,7 @@ Item {
     // Input control lines of the open port (hidden while the port is closed)
     //
     Label {
-      text: qsTr("Line Status") + ":"
+      text: qsTr("Line Status")
       visible: root.lineWatch.available
     } RowLayout {
       spacing: 6

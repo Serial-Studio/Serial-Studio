@@ -51,7 +51,7 @@ Item {
       Label {
         id: devLabel
 
-        text: qsTr("Device") + ":"
+        text: qsTr("Device")
         opacity: enabled ? 1 : 0.5
         enabled: app.ioEnabled
         Layout.minimumWidth: Math.max(devLabel.implicitWidth,
@@ -91,6 +91,7 @@ Item {
 
       Widgets.IconButton {
         objectName: "setup.ble.scan"
+        ToolTip.text: qsTr("Scan for devices")
 
         iconSize: 16
         implicitWidth: 24
@@ -113,7 +114,7 @@ Item {
       Label {
         id: servLabel
 
-        text: qsTr("Service") + ":"
+        text: qsTr("Service")
         Layout.minimumWidth: Math.max(devLabel.implicitWidth,
                                       servLabel.implicitWidth,
                                       charLabel.implicitWidth)
@@ -151,7 +152,7 @@ Item {
       Label {
         id: charLabel
 
-        text: qsTr("Characteristic") + ":"
+        text: qsTr("Characteristic")
         Layout.minimumWidth: Math.max(devLabel.implicitWidth,
                                       servLabel.implicitWidth,
                                       charLabel.implicitWidth)
@@ -285,7 +286,7 @@ Item {
       Layout.alignment: Qt.AlignHCenter
       Layout.maximumWidth: root.width - 64
       horizontalAlignment: Label.AlignHCenter
-      text: qsTr("This OS is not Supported Yet.")
+      text: qsTr("This OS is not supported yet.")
       font: Cpp_Misc_CommonFonts.customUiFont(1.4, true)
     }
 

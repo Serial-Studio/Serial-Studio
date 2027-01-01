@@ -39,7 +39,7 @@ FolderView {
   addFolderText: qsTr("Add Sub-folder")
   addItemToolTip: qsTr("Add a workspace inside this folder")
   addFolderToolTip: qsTr("Add a sub-folder inside this folder")
-  emptyText: qsTr("This folder is empty. Use the toolbar to add a workspace or sub-folder.")
+  emptyText: qsTr("This folder is empty. Use the buttons above to add a workspace or sub-folder.")
 
   onRefreshRequested: {
     folderName = Cpp_JSON_ProjectModel.workspaceFolderTitle(folderId)

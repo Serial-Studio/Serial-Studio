@@ -318,7 +318,7 @@ Item {
               Layout.fillWidth: true
 
               Label {
-                text: qsTr("Window") + ":"
+                text: qsTr("Window")
                 color: Cpp_ThemeManager.colors["text"]
               }
 
@@ -333,7 +333,7 @@ Item {
                 implicitHeight: 24
                 implicitWidth: 128
                 onValueModified: _track.refresh()
-                ToolTip.delay: 500
+                ToolTip.delay: 700
                 ToolTip.visible: hovered
                 ToolTip.text: qsTr("Bytes of history drawn across the lanes")
               }
@@ -635,7 +635,7 @@ Item {
                                              hoverText = ""
                                            }
 
-                        ToolTip.delay: 300
+                        ToolTip.delay: 700
                         ToolTip.text: _laneHover.hoverText
                         ToolTip.visible: _laneHover.containsMouse && _laneHover.hoverText.length > 0
                       }
@@ -687,7 +687,7 @@ Item {
             Layout.fillWidth: true
 
             Label {
-              text: qsTr("Row") + ":"
+              text: qsTr("Row")
               color: Cpp_ThemeManager.colors["text"]
             }
 
@@ -700,7 +700,7 @@ Item {
             }
 
             Label {
-              text: qsTr("Class") + ":"
+              text: qsTr("Class")
               Layout.leftMargin: 6
               color: Cpp_ThemeManager.colors["text"]
             }
@@ -875,7 +875,7 @@ Item {
             Layout.fillWidth: true
 
             Label {
-              text: qsTr("Class") + ":"
+              text: qsTr("Class")
               color: Cpp_ThemeManager.colors["text"]
             }
 

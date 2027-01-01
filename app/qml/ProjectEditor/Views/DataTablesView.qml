@@ -117,7 +117,7 @@ Widgets.Pane {
 
         z: 2
         Layout.fillWidth: true
-        height: toolbarLayout.implicitHeight + 12
+        height: 48
         color: Cpp_ThemeManager.colors["groupbox_background"]
 
         Rectangle {
@@ -159,35 +159,30 @@ Widgets.Pane {
             anchors.verticalCenter: parent.verticalCenter
             width: Math.max(implicitWidth, toolbarFlick.width)
 
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
+            EditorButton {
+              flat: true
               text: qsTr("Add Folder")
-              Layout.alignment: Qt.AlignVCenter
               ToolTip.text: qsTr("Add a top-level folder")
               onClicked: Cpp_JSON_ProjectModel.promptAddTableFolder(-1)
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "add-folder", 24)
+              iconName: "add-folder"
             }
 
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
+            EditorButton {
+              flat: true
               text: qsTr("Add Variables Table")
-              Layout.alignment: Qt.AlignVCenter
               ToolTip.text: qsTr("Add Variables Table")
               onClicked: Cpp_JSON_ProjectModel.promptAddTable()
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "add-table", 24)
+              iconName: "add-table"
             }
 
             Item { Layout.fillWidth: true }
 
-            Widgets.ToolbarButton {
-              iconSize: 24
+            EditorButton {
+              flat: true
               text: qsTr("Help")
-              toolbarButton: false
-              Layout.alignment: Qt.AlignVCenter
               onClicked: app.showHelpCenter("data-tables")
-              icon.source: Cpp_Misc_IconRegistry.icon("code", "help", 24)
+              iconName: "help"
+              iconCategory: "code"
               ToolTip.text: qsTr("Open help documentation for variables")
             }
           }

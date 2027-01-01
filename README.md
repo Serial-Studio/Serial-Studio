@@ -33,7 +33,7 @@ void loop() {
 Then:
 
 1. [Download](#download) and start Serial Studio.
-2. In the Device Setup panel, set **Operation Mode** to **Quick Plot (Auto-Detected Format)**.
+2. In the Setup panel, set **Operation Mode** to **Quick Plot (Auto-Detected Format)**.
 3. Choose your serial port, set the baud rate to `9600` (the value in `Serial.begin`), and click **Connect**.
 
 Two traces appear in the dashboard, one per column, with no project file needed. Touch a sensor and watch a trace move. If the console shows garbled text, nothing is broken: it almost always means the baud rate does not match the sketch. If your port is not listed, unplug and replug the board and close the Arduino IDE Serial Monitor, which holds the port open. Named values work too: `temp:21.5,hum:40` plots two traces called `temp` and `hum`.
@@ -42,9 +42,9 @@ To keep what you see, click **Menu** in the dashboard taskbar and choose **Save 
 
 ### Operation modes
 
-The Device Setup panel has three modes, and all three are free ([Operation Modes](./doc/help/Operation-Modes.md) has the details).
+The Setup panel has three modes, and all three are free ([Operation Modes](./doc/help/Operation-Modes.md) has the details).
 
-| Mode (Device Setup) | Use it when |
+| Mode (Setup) | Use it when |
 |---------------------|-------------|
 | **Quick Plot (Auto-Detected Format)** | Your device prints one line of values per sample (comma, semicolon, tab, or space separated, or `name:value` pairs). |
 | **Parse via Project File** | You want a custom dashboard: you describe groups, datasets, and widgets in the Project Editor. Recommended for anything beyond a quick look. |

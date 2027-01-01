@@ -94,7 +94,7 @@ Widgets.Pane {
           }
 
           Label {
-            text: qsTr("Project Title:")
+            text: qsTr("Project Title")
             Layout.alignment: Qt.AlignVCenter
           }
 
@@ -135,13 +135,17 @@ Widgets.Pane {
             Popup {
               id: settingsPopup
 
+              transformOrigin: Popup.Top
+              enter: Widgets.PopupEnter {}
+              exit: Widgets.PopupExit {}
+
               margins: 8
               padding: 12
               y: settingsButton.height + 4
               closePolicy: Popup.CloseOnEscape | Popup.CloseOnPressOutsideParent
 
               background: Rectangle {
-                radius: 4
+                radius: 8
                 opacity: 0.95
                 color: Cpp_ThemeManager.colors["window"]
                 border.color: Cpp_ThemeManager.colors["groupbox_border"]
@@ -153,7 +157,7 @@ Widgets.Pane {
                 columnSpacing: 12
 
                 Label {
-                  text: qsTr("Time Range:")
+                  text: qsTr("Time Range")
                   Layout.alignment: Qt.AlignVCenter
                 }
 
@@ -201,7 +205,7 @@ Widgets.Pane {
                 }
 
                 Label {
-                  text: qsTr("Point Count:")
+                  text: qsTr("Point Count")
                   Layout.alignment: Qt.AlignVCenter
                 }
 
@@ -220,11 +224,11 @@ Widgets.Pane {
 
                 Label {
                   Layout.alignment: Qt.AlignVCenter
-                  text: qsTr("Change-Driven Transforms:")
+                  text: qsTr("Change-Driven Transforms")
                 }
 
                 Widgets.Toggle {
-                  Layout.leftMargin: -9
+                  Layout.leftMargin: -19
                   Layout.alignment: Qt.AlignVCenter | Qt.AlignLeft
                   checked: Cpp_JSON_ProjectModel.changeDrivenTransforms
 
@@ -238,14 +242,14 @@ Widgets.Pane {
                 }
 
                 Label {
+                  text: qsTr("Fast Lua Execution")
                   Layout.alignment: Qt.AlignVCenter
-                  text: qsTr("Fast Lua Execution:")
                 }
 
                 Widgets.Toggle {
                   id: fastLuaSwitch
 
-                  Layout.leftMargin: -9
+                  Layout.leftMargin: -19
                   checked: Cpp_JSON_ProjectModel.luaFastMode
                   Layout.alignment: Qt.AlignVCenter | Qt.AlignLeft
 
@@ -269,11 +273,11 @@ Widgets.Pane {
                 Label {
                   visible: Cpp_CommercialBuild
                   Layout.alignment: Qt.AlignVCenter
-                  text: qsTr("Joystick Control on Connect:")
+                  text: qsTr("Joystick Control on Connect")
                 }
 
                 Widgets.Toggle {
-                  Layout.leftMargin: -9
+                  Layout.leftMargin: -19
                   visible: Cpp_CommercialBuild
                   objectName: "project.joystickControlOnConnect"
                   Layout.alignment: Qt.AlignVCenter | Qt.AlignLeft
@@ -295,11 +299,11 @@ Widgets.Pane {
                 Label {
                   visible: Cpp_CommercialBuild
                   Layout.alignment: Qt.AlignVCenter
-                  text: qsTr("Compact Session Storage:")
+                  text: qsTr("Compact Session Storage")
                 }
 
                 Widgets.Toggle {
-                  Layout.leftMargin: -9
+                  Layout.leftMargin: -19
                   visible: Cpp_CommercialBuild
                   Layout.alignment: Qt.AlignVCenter | Qt.AlignLeft
                   checked: Cpp_JSON_ProjectModel.sessionFoldRepeats
@@ -316,11 +320,11 @@ Widgets.Pane {
                 Label {
                   visible: Cpp_CommercialBuild
                   Layout.alignment: Qt.AlignVCenter
-                  text: qsTr("32-Bit Session Samples:")
+                  text: qsTr("32-Bit Session Samples")
                 }
 
                 Widgets.Toggle {
-                  Layout.leftMargin: -9
+                  Layout.leftMargin: -19
                   visible: Cpp_CommercialBuild
                   Layout.alignment: Qt.AlignVCenter | Qt.AlignLeft
                   checked: Cpp_JSON_ProjectModel.sessionFloat32Samples
@@ -338,7 +342,7 @@ Widgets.Pane {
                 // Aural alerts (spec 0087): the ISA-18.1 sequence override and the channel map
                 //
                 Label {
-                  text: qsTr("Alarm Sequence:")
+                  text: qsTr("Alarm Sequence")
                   Layout.alignment: Qt.AlignVCenter
                 }
 
@@ -368,13 +372,13 @@ Widgets.Pane {
                 }
 
                 Label {
-                  text: qsTr("Channel Sounds:")
+                  text: qsTr("Channel Sounds")
                   Layout.alignment: Qt.AlignVCenter
                 }
 
                 Widgets.IconButton {
                   iconSize: 16
-                  text: qsTr("Edit...")
+                  text: qsTr("Edit…")
                   Layout.alignment: Qt.AlignLeft
                   icon.source: "qrc:/icons/buttons/utilities.svg"
                   onClicked: Cpp_JSON_ProjectEditor.openChannelSoundsEditorForProject()

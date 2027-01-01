@@ -31,6 +31,9 @@ Window {
   //
   property int titlebarHeight: 0
   property int frameTopInset: 0
+  property bool captionOverlay: false
+  property bool closeOnEscape: true
+  property Item defaultButton: null
   property bool staysOnTop: false
   property bool fixedSize: true
   property bool nativeWindow: true
@@ -38,6 +41,15 @@ Window {
   property alias dialogContent: contentArea.contentItem
   property color titleColor: Cpp_ThemeManager.colors["text"]
   property color backgroundColor: Cpp_ThemeManager.colors["window"]
+
+  //
+  // Tone for an edge-to-edge sidebar: the panel colour where the theme sets it apart from the
+  // window, else a wash of the text colour, so the sidebar reads as its own surface on every theme
+  //
+  readonly property color sidebarPanel: Cpp_ThemeManager.colors["groupbox_background"]
+  readonly property color sidebarColor:
+    Math.abs(sidebarPanel.hslLightness - backgroundColor.hslLightness) >= 0.03
+    ? sidebarPanel : Qt.tint(backgroundColor, Qt.alpha(Cpp_ThemeManager.colors["text"], 0.06))
 
   //
   // Bare content size (derived dialogs alias their own layout)
@@ -188,8 +200,15 @@ Window {
   // Close shortcut
   //
   Shortcut {
-    onActivated: root.close()
+    onActivated: root.dismiss()
     sequences: [StandardKey.Close]
+  }
+
+  //
+  // What the close shortcut and Escape run; a dialog that must cancel work first overrides it
+  //
+  function dismiss() {
+    root.close()
   }
 
   //
@@ -220,6 +239,21 @@ Window {
     id: contentArea
 
     padding: 0
+    focus: true
+    Keys.onEscapePressed: (event) => {
+      event.accepted = root.closeOnEscape
+      if (root.closeOnEscape)
+        root.dismiss()
+    }
+    Keys.onEnterPressed: (event) => contentArea.activateDefault(event)
+    Keys.onReturnPressed: (event) => contentArea.activateDefault(event)
+
+    function activateDefault(event) {
+      const button = root.defaultButton
+      event.accepted = button !== null && button.enabled && button.visible
+      if (event.accepted)
+        button.clicked()
+    }
     anchors.fill: parent
     anchors.margins: root.contentPadding
     anchors.topMargin: (root.contentPadding / 2) + root.titlebarHeight

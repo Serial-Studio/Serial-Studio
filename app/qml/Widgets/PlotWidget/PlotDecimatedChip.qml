@@ -57,7 +57,7 @@ Rectangle {
     id: _hover
   }
 
-  ToolTip.delay: 300
+  ToolTip.delay: 700
   ToolTip.visible: _hover.hovered
   ToolTip.text: qsTr("History limit reached: zooming shows min/max per cell, not every sample")
 }

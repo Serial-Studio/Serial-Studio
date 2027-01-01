@@ -75,7 +75,7 @@ Widgets.SmartDialog {
   dialogContent: ColumnLayout {
     id: layout
 
-    spacing: 8
+    spacing: 12
 
     //
     // Busy indicator while fetching manifest
@@ -112,7 +112,7 @@ Widgets.SmartDialog {
 
       readonly property color accent: Cpp_ThemeManager.colors["alarm_warning"]
 
-      radius: 2
+      radius: 8
       border.width: 1
       Layout.fillWidth: true
       implicitHeight: noticeLabel.implicitHeight + 12
@@ -137,7 +137,7 @@ Widgets.SmartDialog {
     // Main content area: sidebar + page content
     //
     RowLayout {
-      spacing: 8
+      spacing: 12
       Layout.fillWidth: true
       Layout.fillHeight: true
       visible: !root.fetchingData
@@ -146,7 +146,7 @@ Widgets.SmartDialog {
       // Left sidebar
       //
       ColumnLayout {
-        spacing: 4
+        spacing: 8
         Layout.fillHeight: true
         Layout.minimumWidth: 220
         Layout.maximumWidth: 220
@@ -157,8 +157,9 @@ Widgets.SmartDialog {
         ComboBox {
           id: versionBox
 
+          objectName: "helpCenter.version"
+
           Layout.fillWidth: true
-          Layout.bottomMargin: 2
           model: Cpp_HelpCenter.versions
           font: Cpp_Misc_CommonFonts.uiFont
           displayText: Cpp_HelpCenter.versionLabel
@@ -185,6 +186,8 @@ Widgets.SmartDialog {
         Widgets.SearchField {
           id: searchField
 
+          objectName: "helpCenter.search"
+
           Layout.fillWidth: true
           placeholderText: qsTr("Search…")
           onTextChanged: Cpp_HelpCenter.searchFilter = text
@@ -194,7 +197,7 @@ Widgets.SmartDialog {
         // Page list with section headers
         //
         Rectangle {
-          radius: 2
+          radius: 8
           border.width: 1
           Layout.fillWidth: true
           Layout.fillHeight: true
@@ -204,8 +207,10 @@ Widgets.SmartDialog {
           ListView {
             id: sidebarList
 
+            objectName: "helpCenter.pages"
+
             clip: true
-            anchors.margins: 4
+            anchors.margins: 5
             anchors.fill: parent
             model: Cpp_HelpCenter.pages
             currentIndex: Cpp_HelpCenter.currentIndex
@@ -233,16 +238,15 @@ Widgets.SmartDialog {
             }
 
             delegate: Rectangle {
-              radius: 2
+              radius: 5
               width: sidebarList.width
               height: pageLabel.implicitHeight + 8
               color: {
+                const ink = Cpp_ThemeManager.colors["text"]
                 if (index === Cpp_HelpCenter.currentIndex)
-                  return Cpp_ThemeManager.colors["highlight"]
+                  return Qt.rgba(ink.r, ink.g, ink.b, 0.14)
 
-                return pageMouse.containsMouse
-                         ? Cpp_ThemeManager.colors["base"]
-                         : "transparent"
+                return pageMouse.containsMouse ? Qt.rgba(ink.r, ink.g, ink.b, 0.06) : "transparent"
               }
 
               Label {
@@ -257,9 +261,7 @@ Widgets.SmartDialog {
                 LayoutMirroring.enabled: false
                 horizontalAlignment: Cpp_Misc_Translator.rtl ? Text.AlignRight : Text.AlignLeft
                 font: Cpp_Misc_CommonFonts.uiFont
-                color: index === Cpp_HelpCenter.currentIndex
-                         ? Cpp_ThemeManager.colors["highlighted_text"]
-                         : Cpp_ThemeManager.colors["text"]
+                color: Cpp_ThemeManager.colors["text"]
               }
 
               MouseArea {
@@ -283,7 +285,7 @@ Widgets.SmartDialog {
         Layout.fillHeight: true
 
         Rectangle {
-          radius: 2
+          radius: 8
           border.width: 1
           anchors.fill: parent
           color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -318,7 +320,7 @@ Widgets.SmartDialog {
         Loader {
           id: contentLoader
 
-          anchors.margins: 2
+          anchors.margins: 5
           anchors.fill: parent
           enabled: Cpp_HelpCenter.pageContent !== ""
           opacity: Cpp_HelpCenter.pageContent !== "" ? 1 : 0
@@ -361,7 +363,7 @@ Widgets.SmartDialog {
           id: copyToast
 
           opacity: 0
-          radius: 4
+          radius: 5
           anchors.bottom: parent.bottom
           anchors.horizontalCenter: parent.horizontalCenter
           anchors.bottomMargin: 24
@@ -403,12 +405,14 @@ Widgets.SmartDialog {
     // Bottom row: View on GitHub + count + close
     //
     RowLayout {
-      spacing: 4
-      Layout.topMargin: 4
+      spacing: 8
+      Layout.topMargin: 8
       Layout.fillWidth: true
       visible: !root.fetchingData
 
       Widgets.IconButton {
+        objectName: "helpCenter.viewOnline"
+
         horizontalPadding: 8
         text: qsTr("View Online")
         Layout.alignment: Qt.AlignVCenter
@@ -431,6 +435,8 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
+        objectName: "helpCenter.close"
+
         text: qsTr("Close")
         horizontalPadding: 8
         onClicked: root.close()

@@ -40,6 +40,20 @@ ColumnLayout {
   property bool searchable: false
   property bool headerVisible: true
   property bool spacerVisible: true
+  property bool flat: false
+  readonly property color separatorColor: flat ? Cpp_ThemeManager.colors["groupbox_border"]
+                                               : Cpp_ThemeManager.colors["table_separator"]
+  readonly property Gradient headerGradient: Gradient {
+    GradientStop {
+      position: 0
+      color: Cpp_ThemeManager.colors["table_bg_header_top"]
+    }
+
+    GradientStop {
+      position: 1
+      color: Cpp_ThemeManager.colors["table_bg_header_bottom"]
+    }
+  }
   property Component footerItem: null
   property alias searchQuery: filterProxy.query
 
@@ -146,7 +160,7 @@ ColumnLayout {
       Rectangle {
         implicitWidth: 1
         Layout.fillHeight: true
-        color: Cpp_ThemeManager.colors["table_separator"]
+        color: root.separatorColor
       }
 
       Item {
@@ -167,7 +181,7 @@ ColumnLayout {
       Rectangle {
         width: 1
         Layout.fillHeight: true
-        color: Cpp_ThemeManager.colors["table_separator"]
+        color: root.separatorColor
       }
 
       Item {
@@ -222,7 +236,7 @@ ColumnLayout {
         id: background
 
         anchors.fill: parent
-        color: Cpp_ThemeManager.colors["table_cell_bg"]
+        color: root.flat ? "transparent" : Cpp_ThemeManager.colors["table_cell_bg"]
 
         Rectangle {
           anchors {
@@ -231,7 +245,8 @@ ColumnLayout {
             bottom: parent.bottom
           }
           height: 1
-          color: Cpp_ThemeManager.colors["table_separator"]
+          color: root.separatorColor
+          visible: !root.flat || item.row < view.rows - 1
         }
       }
 
@@ -255,19 +270,11 @@ ColumnLayout {
           visible: model.widgetType === ProjectEditor.SectionHeader
 
           sourceComponent: Rectangle {
+            color: root.flat ? Qt.alpha(Cpp_ThemeManager.colors["text"], 0.06) : "transparent"
+            topLeftRadius: root.flat && item.row === 0 ? 7 : 0
+            topRightRadius: root.flat && item.row === 0 ? 7 : 0
             implicitHeight: root.rowHeight
-
-            gradient: Gradient {
-              GradientStop {
-                position: 0
-                color: Cpp_ThemeManager.colors["table_bg_header_top"]
-              }
-
-              GradientStop {
-                position: 1
-                color: Cpp_ThemeManager.colors["table_bg_header_bottom"]
-              }
-            }
+            gradient: root.flat ? null : root.headerGradient
 
             Rectangle {
               height: 1
@@ -276,6 +283,7 @@ ColumnLayout {
                 right: parent.right
                 bottom: parent.bottom
               }
+              visible: !root.flat
               color: Cpp_ThemeManager.colors["table_border_header"]
             }
 
@@ -302,7 +310,8 @@ ColumnLayout {
                 Layout.alignment: Qt.AlignVCenter
                 font: Cpp_Misc_CommonFonts.boldUiFont
                 Layout.fillWidth: true
-                color: Cpp_ThemeManager.colors["table_fg_header"]
+                color: root.flat ? Cpp_ThemeManager.colors["text"]
+                                 : Cpp_ThemeManager.colors["table_fg_header"]
                 horizontalAlignment: Label.AlignLeft
               }
 
@@ -327,21 +336,12 @@ ColumnLayout {
 
           Rectangle {
             anchors.fill: parent
-            gradient: Gradient {
-              GradientStop {
-                position: 0
-                color: Cpp_ThemeManager.colors["table_bg_header_top"]
-              }
-
-              GradientStop {
-                position: 1
-                color: Cpp_ThemeManager.colors["table_bg_header_bottom"]
-              }
-            }
+            color: "transparent"
+            gradient: root.flat ? null : root.headerGradient
 
             Rectangle {
               implicitHeight: 1
-              color: Cpp_ThemeManager.colors["table_separator"]
+              color: root.separatorColor
 
               anchors {
                 left: parent.left
@@ -379,7 +379,7 @@ ColumnLayout {
           visible: model.parameterIcon !== undefined &&
                    model.widgetType !== ProjectEditor.SectionHeader &&
                    !item.isNav
-          color: Cpp_ThemeManager.colors["table_separator"]
+          color: root.separatorColor
         } Item {
           implicitWidth: 6
           visible: model.parameterIcon !== undefined &&
@@ -441,7 +441,7 @@ ColumnLayout {
         Rectangle {
           width: 1
           Layout.fillHeight: true
-          color: Cpp_ThemeManager.colors["table_separator"]
+          color: root.separatorColor
           visible: model.widgetType !== ProjectEditor.SectionHeader && !item.isNav
         } Item {
           width: 6
@@ -566,6 +566,7 @@ ColumnLayout {
               Layout.alignment: Qt.AlignVCenter
               icon.color: Cpp_ThemeManager.colors["table_text"]
               icon.source: Cpp_Misc_IconRegistry.icon("editor", "open", 16)
+              ToolTip.text: qsTr("Choose an icon")
 
               background: Item {}
             }
@@ -629,7 +630,7 @@ ColumnLayout {
               border.width: 1
               visible: !colorPickerRow.isAutomatic
               Layout.alignment: Qt.AlignVCenter
-              border.color: Cpp_ThemeManager.colors["table_separator"]
+              border.color: root.separatorColor
               color: colorPickerRow.isAutomatic ? "transparent"
                                                 : colorPickerLoader.editableValue
             }
@@ -668,6 +669,7 @@ ColumnLayout {
               Layout.maximumWidth: 32
               Layout.alignment: Qt.AlignVCenter
               icon.source: "qrc:/icons/buttons/color.svg"
+              ToolTip.text: qsTr("Choose a color")
               icon.color: Cpp_ThemeManager.colors["table_text"]
 
               background: Item {}
@@ -682,6 +684,7 @@ ColumnLayout {
               Layout.maximumWidth: 32
               Layout.alignment: Qt.AlignVCenter
               onClicked: colorPickerRow.commit("")
+              ToolTip.text: qsTr("Use the automatic color")
               icon.source: "qrc:/icons/buttons/close.svg"
               icon.color: Cpp_ThemeManager.colors["table_text"]
 

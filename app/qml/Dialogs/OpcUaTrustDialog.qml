@@ -38,7 +38,7 @@ Widgets.SmartDialog {
   property string reason: ""
   property var certificate: ({})
 
-  preferredWidth: layout.implicitWidth
+  preferredWidth: 580
   preferredHeight: layout.implicitHeight
   title: qsTr("Untrusted OPC UA Server")
 
@@ -62,139 +62,156 @@ Widgets.SmartDialog {
     return new Date(value).toLocaleString(Qt.locale(), Locale.ShortFormat)
   }
 
-  dialogContent: ColumnLayout {
-    id: layout
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: layout.implicitHeight
 
-    spacing: 4
+    ColumnLayout {
+      id: layout
 
-    Label {
-      Layout.fillWidth: true
-      wrapMode: Text.WordWrap
-      Layout.minimumWidth: 420
-      color: Cpp_ThemeManager.colors["error"]
-      font: Cpp_Misc_CommonFonts.customUiFont(0.9, true)
-      text: root.reason
-    }
+      spacing: 12
+      anchors.fill: parent
 
-    Label {
-      opacity: 0.7
-      Layout.fillWidth: true
-      wrapMode: Text.WordWrap
-      color: Cpp_ThemeManager.colors["text"]
-      font: Cpp_Misc_CommonFonts.customUiFont(0.9)
-      text: qsTr("Check the fingerprint against the one the server operator gave you before accepting. Accepting records the decision for this installation; it does not reconnect, so press Connect again afterwards.")
-    }
-
-    Item {
-      implicitHeight: 8
-    }
-
-    GroupBox {
-      Layout.fillWidth: true
-
-      background: Rectangle {
-        radius: 2
-        border.width: 1
-        border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-      }
-
-      GridLayout {
-        columns: 2
-        rowSpacing: 4
-        columnSpacing: 8
-        anchors.fill: parent
-
-        Label {
-          text: qsTr("Subject:")
-          color: Cpp_ThemeManager.colors["text"]
-        } Label {
-          Layout.fillWidth: true
-          wrapMode: Text.WordWrap
-          text: root.certificate.subject || "n/a"
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.monoFont
-        }
-
-        Label {
-          text: qsTr("Issuer:")
-          color: Cpp_ThemeManager.colors["text"]
-        } Label {
-          Layout.fillWidth: true
-          wrapMode: Text.WordWrap
-          text: root.certificate.issuer || "n/a"
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.monoFont
-        }
-
-        Label {
-          text: qsTr("Application URI:")
-          color: Cpp_ThemeManager.colors["text"]
-        } Label {
-          Layout.fillWidth: true
-          wrapMode: Text.WordWrap
-          text: root.certificate.applicationUri || "n/a"
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.monoFont
-        }
-
-        Label {
-          text: qsTr("Fingerprint:")
-          color: Cpp_ThemeManager.colors["text"]
-        } Label {
-          Layout.fillWidth: true
-          wrapMode: Text.WrapAnywhere
-          text: root.certificate.fingerprint || "n/a"
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.monoFont
-        }
-
-        Label {
-          text: qsTr("Valid From:")
-          color: Cpp_ThemeManager.colors["text"]
-        } Label {
-          Layout.fillWidth: true
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.monoFont
-          text: root.formatDate(root.certificate.notBefore)
-        }
-
-        Label {
-          text: qsTr("Valid Until:")
-          color: Cpp_ThemeManager.colors["text"]
-        } Label {
-          Layout.fillWidth: true
-          font: Cpp_Misc_CommonFonts.monoFont
-          text: root.formatDate(root.certificate.notAfter)
-          color: root.certificate.expired === true
-                 ? Cpp_ThemeManager.colors["error"]
-                 : Cpp_ThemeManager.colors["text"]
-        }
-      }
-    }
-
-    Item {
-      implicitHeight: 8
-    }
-
-    RowLayout {
-      spacing: 8
-      Layout.alignment: Qt.AlignRight
-
-      Item {
+      //
+      // Why the certificate was refused, and what accepting does
+      //
+      RowLayout {
+        spacing: 12
         Layout.fillWidth: true
+
+        Widgets.StatusMark {
+          size: 32
+          kind: "warn"
+          Layout.alignment: Qt.AlignTop
+        }
+
+        ColumnLayout {
+          spacing: 4
+          Layout.fillWidth: true
+
+          Label {
+            text: root.reason
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+            color: Cpp_ThemeManager.colors["error"]
+            font: Cpp_Misc_CommonFonts.customUiFont(1, true)
+          }
+
+          Label {
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+            text: qsTr("Check the fingerprint against the one the server operator gave you before accepting. Accepting records the decision for this installation; it does not reconnect, so press Connect again afterwards.")
+          }
+        }
       }
 
-      Widgets.PushButton {
-        text: qsTr("Reject")
-        onClicked: root.close()
+      //
+      // The certificate the server presented
+      //
+      GroupBox {
+        Layout.fillWidth: true
+
+        GridLayout {
+          columns: 2
+          rowSpacing: 4
+          columnSpacing: 12
+          anchors.fill: parent
+
+          Label {
+            text: qsTr("Subject")
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+          } Label {
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+            text: root.certificate.subject || "n/a"
+            color: Cpp_ThemeManager.colors["text"]
+            font: Cpp_Misc_CommonFonts.monoFont
+          }
+
+          Label {
+            text: qsTr("Issuer")
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+          } Label {
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+            text: root.certificate.issuer || "n/a"
+            color: Cpp_ThemeManager.colors["text"]
+            font: Cpp_Misc_CommonFonts.monoFont
+          }
+
+          Label {
+            text: qsTr("Application URI")
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+          } Label {
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+            text: root.certificate.applicationUri || "n/a"
+            color: Cpp_ThemeManager.colors["text"]
+            font: Cpp_Misc_CommonFonts.monoFont
+          }
+
+          Label {
+            text: qsTr("Fingerprint")
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+          } Label {
+            Layout.fillWidth: true
+            wrapMode: Text.WrapAnywhere
+            text: root.certificate.fingerprint || "n/a"
+            color: Cpp_ThemeManager.colors["text"]
+            font: Cpp_Misc_CommonFonts.monoFont
+          }
+
+          Label {
+            text: qsTr("Valid From")
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+          } Label {
+            Layout.fillWidth: true
+            color: Cpp_ThemeManager.colors["text"]
+            font: Cpp_Misc_CommonFonts.monoFont
+            text: root.formatDate(root.certificate.notBefore)
+          }
+
+          Label {
+            text: qsTr("Valid Until")
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+          } Label {
+            Layout.fillWidth: true
+            font: Cpp_Misc_CommonFonts.monoFont
+            text: root.formatDate(root.certificate.notAfter)
+            color: root.certificate.expired === true
+                   ? Cpp_ThemeManager.colors["error"]
+                   : Cpp_ThemeManager.colors["text"]
+          }
+        }
       }
 
-      Widgets.PushButton {
-        text: qsTr("Trust This Server")
-        onClicked: {
-          Cpp_IO_OpcUa.trustServerCertificate(root.certificate.fingerprint || "")
-          root.close()
+      RowLayout {
+        spacing: 8
+        Layout.topMargin: 8
+        Layout.fillWidth: true
+
+        Item {
+          Layout.fillWidth: true
+        }
+
+        Widgets.PushButton {
+          objectName: "opcUaTrustDialog.reject"
+
+          text: qsTr("Reject")
+          onClicked: root.close()
+          icon.source: "qrc:/icons/buttons/close.svg"
+        }
+
+        Widgets.PushButton {
+          objectName: "opcUaTrustDialog.trust"
+
+          text: qsTr("Trust This Server")
+          icon.source: "qrc:/icons/buttons/apply.svg"
+          onClicked: {
+            Cpp_IO_OpcUa.trustServerCertificate(root.certificate.fingerprint || "")
+            root.close()
+          }
         }
       }
     }

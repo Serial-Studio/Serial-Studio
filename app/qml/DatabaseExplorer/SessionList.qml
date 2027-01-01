@@ -46,6 +46,15 @@ Widgets.Pane {
     return qsTr("%1 GB").arg((value / (1024 * 1024 * 1024)).toFixed(2))
   }
 
+  readonly property real totalBytes: {
+    let total = 0
+    const sessions = Cpp_Sessions_Manager.sessionList
+    for (let i = 0; i < sessions.length; ++i)
+      total += sessions[i].size_bytes || 0
+
+    return total
+  }
+
   readonly property var filteredSessions: {
     const q = searchText.toLowerCase().trim()
     if (!q)
@@ -90,7 +99,7 @@ Widgets.Pane {
 
       Widgets.SearchField {
         implicitHeight: 32
-        placeholderText: qsTr("Search")
+        placeholderText: qsTr("Search…")
         color: Cpp_ThemeManager.colors["base"]
         onTextChanged: root.searchText = text
 
@@ -105,25 +114,16 @@ Widgets.Pane {
     }
 
     //
-    // Table header
-    //
-    Widgets.ProjectTableHeader {
-      Layout.fillWidth: true
-      columns: [
-        { title: qsTr("Date"),     width: 160 },
-        { title: qsTr("Size"),     width: 80  },
-        { title: qsTr("Tags"),     width: -1  }
-      ]
-    }
-
-    //
-    // Session list
+    // Session list: one two-line row per session, newest first
     //
     ListView {
       id: sessionListView
 
       clip: true
-      spacing: 0
+      spacing: 2
+      Layout.topMargin: 6
+      Layout.leftMargin: 6
+      Layout.rightMargin: 6
       Layout.fillWidth: true
       Layout.fillHeight: true
       model: root.filteredSessions
@@ -133,77 +133,69 @@ Widgets.Pane {
         policy: ScrollBar.AsNeeded
       }
 
-      delegate: Widgets.ProjectTableRow {
+      delegate: Rectangle {
         id: sessionRow
 
+        required property var modelData
+        readonly property string tags: modelData.tag_labels || ""
         readonly property bool isCurrent:
           modelData.session_id === Cpp_Sessions_Manager.selectedSessionId
 
-        color: isCurrent
-               ? Cpp_ThemeManager.colors["highlight"]
-               : Cpp_ThemeManager.colors["table_cell_bg"]
+        radius: 6
+        implicitHeight: 46
+        width: ListView.view.width
+        color: isCurrent ? Qt.alpha(Cpp_ThemeManager.colors["text"], 0.12)
+                         : _rowArea.containsMouse ? Qt.alpha(Cpp_ThemeManager.colors["text"], 0.06)
+                                                  : "transparent"
 
         MouseArea {
+          id: _rowArea
+
+          hoverEnabled: true
           anchors.fill: parent
           cursorShape: Qt.PointingHandCursor
           onClicked: {
             sessionListView.forceActiveFocus()
-            Cpp_Sessions_Manager.selectedSessionId = modelData.session_id
+            Cpp_Sessions_Manager.selectedSessionId = sessionRow.modelData.session_id
           }
         }
 
-        RowLayout {
-          spacing: 0
-          anchors.fill: parent
-
-          Label {
-            Layout.preferredWidth: 160
-            Layout.alignment: Qt.AlignVCenter
-            leftPadding: 8
-            elide: Text.ElideRight
-            text: modelData.started_at || ""
-            font: Cpp_Misc_CommonFonts.monoFont
-            color: sessionRow.isCurrent
-                   ? Cpp_ThemeManager.colors["highlighted_text"]
-                   : sessionRow.textColor
-          }
-
-          Rectangle {
-            implicitWidth: 1
-            Layout.fillHeight: true
-            color: sessionRow.separatorColor
-          }
-
-          Label {
-            Layout.preferredWidth: 80
-            Layout.alignment: Qt.AlignVCenter
-            leftPadding: 8
-            text: root.formatSize(modelData.size_bytes)
-            font: Cpp_Misc_CommonFonts.monoFont
-            color: sessionRow.isCurrent
-                   ? Cpp_ThemeManager.colors["highlighted_text"]
-                   : sessionRow.textColor
-          }
-
-          Rectangle {
-            implicitWidth: 1
-            Layout.fillHeight: true
-            color: sessionRow.separatorColor
+        ColumnLayout {
+          spacing: 2
+          anchors {
+            leftMargin: 10
+            rightMargin: 10
+            left: parent.left
+            right: parent.right
+            verticalCenter: parent.verticalCenter
           }
 
           Label {
             Layout.fillWidth: true
-            Layout.alignment: Qt.AlignVCenter
-            leftPadding: 8
-            opacity: 0.7
             elide: Text.ElideRight
-            text: (modelData.tag_labels && modelData.tag_labels.length > 0)
-                  ? modelData.tag_labels
-                  : "--.--"
-            font: Cpp_Misc_CommonFonts.uiFont
-            color: sessionRow.isCurrent
-                   ? Cpp_ThemeManager.colors["highlighted_text"]
-                   : sessionRow.textColor
+            font: Cpp_Misc_CommonFonts.boldUiFont
+            color: Cpp_ThemeManager.colors["text"]
+            text: sessionRow.modelData.started_at || ""
+          }
+
+          RowLayout {
+            spacing: 8
+            Layout.fillWidth: true
+
+            Label {
+              color: Cpp_ThemeManager.colors["placeholder_text"]
+              text: root.formatSize(sessionRow.modelData.size_bytes)
+              font: Cpp_Misc_CommonFonts.customUiFont(0.9, false)
+            }
+
+            Label {
+              Layout.fillWidth: true
+              text: sessionRow.tags
+              elide: Text.ElideRight
+              horizontalAlignment: Text.AlignRight
+              color: Cpp_ThemeManager.colors["placeholder_text"]
+              font: Cpp_Misc_CommonFonts.customUiFont(0.9, false)
+            }
           }
         }
       }
@@ -218,6 +210,21 @@ Widgets.Pane {
               ? qsTr("No sessions found.")
               : qsTr("No session file open.")
       }
+    }
+
+    //
+    // Footer: how much the open file holds
+    //
+    Label {
+      Layout.margins: 8
+      Layout.leftMargin: 16
+      Layout.fillWidth: true
+      elide: Text.ElideRight
+      visible: Cpp_Sessions_Manager.sessionList.length > 0
+      color: Cpp_ThemeManager.colors["placeholder_text"]
+      font: Cpp_Misc_CommonFonts.customUiFont(0.9, false)
+      text: qsTr("%1 sessions  \u00b7  %2").arg(Cpp_Sessions_Manager.sessionList.length)
+                                           .arg(root.formatSize(root.totalBytes))
     }
   }
 }

@@ -15,7 +15,7 @@ function parse(frame) {
 ```
 
 Most projects never need this page. If you use **Quick Plot (Auto-Detected Format)** in the
-**Device Setup** panel, you don't write a parser at all: a built-in line tokenizer splits on
+**Setup** panel, you don't write a parser at all: a built-in line tokenizer splits on
 commas, spaces or tabs. See [Operation Modes](Operation-Modes.md).
 
 A chunk is the bytes one read from the device returns, and it can hold half a frame or many. A
@@ -53,7 +53,7 @@ flowchart LR
 |---|---|
 | `[FrameReader] Frame queue full -- frame dropped (total N)` in the log | A downstream stage is too slow. `N` is the running count of dropped frames. Run About > Benchmark to see which stage is slowest ([Benchmark](Benchmark.md)). Heavy string work or large loops in a parser or transform (a small per-dataset script, see [Dataset Value Transforms](Dataset-Transforms.md)) are the usual cause. |
 | Several frames share one timestamp in a plot, CSV or the Historian | They arrived in one chunk, so they share its arrival time. Order is kept; the spacing between them is not measured. Only drivers that know their cadence, such as Audio, space frames. See [Timestamp ownership](#timestamp-ownership). |
-| Parser appears to skip frames | Under **Operation Mode** in **Device Setup**, **Console Only (No Parsing)** skips the parser by design. Choose **Parse via Project File** or **Quick Plot (Auto-Detected Format)**, then check the delimiters in the Project Editor. In multi-source projects each source has its own parser engine; an error in one source does not affect the others. |
+| Parser appears to skip frames | Under **Operation Mode** in **Setup**, **Console Only (No Parsing)** skips the parser by design. Choose **Parse via Project File** or **Quick Plot (Auto-Detected Format)**, then check the delimiters in the Project Editor. In multi-source projects each source has its own parser engine; an error in one source does not affect the others. |
 | Transform changes don't take effect | Transforms recompile when the project is applied to the pipeline: on project load, after a project edit, and when the Lua mode or the transform library changes. If a change still has no effect, reload the project. |
 | High CPU but the dashboard is smooth | The bottleneck is upstream of the dashboard. Run About > Benchmark to find the slow stage. The UI refresh rate cap does not reduce parser load. |
 
@@ -160,7 +160,7 @@ has moved since the last flush, whichever comes first:
   copy.
 - The asynchronous sinks share one detached, trimmed copy of the same block, made once per flush
   and only when at least one sink is active:
-  - CSV export (free; **CSV Spreadsheet** under **Data Export** in **Device Setup**; unavailable in **Console Only (No Parsing)** mode).
+  - CSV export (free; **CSV Spreadsheet** under **Data Export** in **Setup**; unavailable in **Console Only (No Parsing)** mode).
   - MDF4 export (Pro; **MDF4 Recording** under **Data Export**).
   - The Historian (Pro; **Historian Database** under **Data Export**).
   - The MQTT publisher (Pro; **Enable Publishing** in the Project Editor's **MQTT Publisher** node,

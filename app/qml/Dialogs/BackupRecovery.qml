@@ -28,10 +28,12 @@ import "../Widgets" as Widgets
 Widgets.SmartDialog {
   id: root
 
+  defaultButton: _defaultButton
+
   objectName: "backupRecovery"
 
+  preferredWidth: 540
   title: qsTr("Recover Backup")
-  preferredWidth: layout.implicitWidth
   preferredHeight: layout.implicitHeight
 
   property int selectedIndex: -1
@@ -194,149 +196,174 @@ Widgets.SmartDialog {
       root.close()
   }
 
-  dialogContent: ColumnLayout {
-    id: layout
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: layout.implicitHeight
 
-    spacing: 10
+    ColumnLayout {
+      id: layout
 
-    //
-    // Instruction line: sentence case, no trailing heading
-    //
-    Label {
-      Layout.fillWidth: true
-      Layout.maximumWidth: 520
-      wrapMode: Text.WordWrap
-      font: Cpp_Misc_CommonFonts.uiFont
-      color: Cpp_ThemeManager.colors["text"]
-      text: qsTr("Pick a backup to restore. The current project is saved automatically first, so the restore is reversible.")
-    }
+      spacing: 12
+      anchors.fill: parent
 
-    //
-    // Snapshot list with two columns: time + label
-    //
-    Rectangle {
-      Layout.fillWidth: true
-      Layout.minimumWidth: 520
-      Layout.preferredHeight: 280
-      radius: 6
-      border.width: 1
-      color: Cpp_ThemeManager.colors["groupbox_background"]
-      border.color: Cpp_ThemeManager.colors["groupbox_border"]
+      //
+      // Instruction line: sentence case, no trailing heading
+      //
+      Label {
+        Layout.fillWidth: true
+        wrapMode: Text.WordWrap
+        color: Cpp_ThemeManager.colors["text"]
+        text: qsTr("Pick a backup to restore. The current project is saved automatically first, so the restore is reversible.")
+      }
 
-      ListView {
-        id: backupList
+      //
+      // Snapshot list with two columns: time + label
+      //
+      Rectangle {
+        radius: 8
+        border.width: 1
+        Layout.fillWidth: true
+        Layout.preferredHeight: 280
+        color: Cpp_ThemeManager.colors["groupbox_background"]
+        border.color: Cpp_ThemeManager.colors["groupbox_border"]
 
-        anchors.fill: parent
-        anchors.margins: 1
-        clip: true
-        boundsBehavior: Flickable.StopAtBounds
-        ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
+        ListView {
+          id: backupList
 
-        Keys.onEnterPressed: root.restoreSelected()
-        Keys.onReturnPressed: root.restoreSelected()
+          objectName: "backupRecovery.list"
 
-        delegate: Rectangle {
-          id: row
+          clip: true
+          spacing: 2
+          anchors.margins: 5
+          anchors.fill: parent
+          boundsBehavior: Flickable.StopAtBounds
+          ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
 
-          required property int index
-          required property var modelData
+          Keys.onEnterPressed: root.restoreSelected()
+          Keys.onReturnPressed: root.restoreSelected()
 
-          readonly property bool selected: root.selectedIndex === index
-          readonly property color rowText: selected
-                                           ? Cpp_ThemeManager.colors["highlighted_text"]
-                                           : Cpp_ThemeManager.colors["text"]
+          delegate: Rectangle {
+            id: row
 
-          width: backupList.width
-          height: 32
-          color: selected ? Cpp_ThemeManager.colors["highlight"] : "transparent"
+            required property int index
+            required property var modelData
 
-          MouseArea {
-            anchors.fill: parent
-            onClicked: { root.selectedIndex = row.index; backupList.forceActiveFocus() }
-            onDoubleClicked: { root.selectedIndex = row.index; root.restoreSelected() }
-          }
+            readonly property bool selected: root.selectedIndex === index
+            readonly property color rowText: selected
+                                             ? Cpp_ThemeManager.colors["highlighted_text"]
+                                             : Cpp_ThemeManager.colors["text"]
 
-          RowLayout {
-            spacing: 16
-            anchors.fill: parent
-            anchors.leftMargin: 12
-            anchors.rightMargin: 12
+            radius: 5
+            height: 30
+            width: backupList.width
+            color: selected ? Cpp_ThemeManager.colors["highlight"] : "transparent"
 
-            Label {
-              color: row.rowText
-              elide: Text.ElideRight
-              Layout.preferredWidth: 180
-              font: Cpp_Misc_CommonFonts.uiFont
-              text: root.humanTimestamp(row.modelData.timestamp)
+            MouseArea {
+              anchors.fill: parent
+              onClicked: { root.selectedIndex = row.index; backupList.forceActiveFocus() }
+              onDoubleClicked: { root.selectedIndex = row.index; root.restoreSelected() }
             }
 
-            Label {
-              color: row.rowText
-              Layout.fillWidth: true
-              elide: Text.ElideRight
-              font: Cpp_Misc_CommonFonts.uiFont
-              text: root.humanLabel(row.modelData.label)
+            RowLayout {
+              spacing: 16
+              anchors.fill: parent
+              anchors.leftMargin: 8
+              anchors.rightMargin: 8
+
+              Label {
+                color: row.rowText
+                elide: Text.ElideRight
+                Layout.preferredWidth: 180
+                text: root.humanTimestamp(row.modelData.timestamp)
+              }
+
+              Label {
+                color: row.rowText
+                Layout.fillWidth: true
+                elide: Text.ElideRight
+                text: root.humanLabel(row.modelData.label)
+              }
             }
           }
         }
-      }
-    }
 
-    //
-    // Empty-state message
-    //
-    Label {
-      Layout.fillWidth: true
-      visible: backupList.count === 0
-      wrapMode: Text.WordWrap
-      font: Cpp_Misc_CommonFonts.uiFont
-      color: Cpp_ThemeManager.colors["text"]
-      text: qsTr("No backups for this project yet. Edit or save the project to start the rolling backup.")
-    }
-
-    //
-    // Preview: one prose line. Reserved height keeps the dialog from jumping
-    // around when the selection changes.
-    //
-    Label {
-      Layout.fillWidth: true
-      Layout.maximumWidth: 520
-      Layout.minimumHeight: implicitHeight
-      visible: root.selectedIndex >= 0
-      wrapMode: Text.WordWrap
-      font: Cpp_Misc_CommonFonts.uiFont
-      color: Cpp_ThemeManager.colors["text"]
-      text: root.previewText()
-    }
-
-    //
-    // Buttons in Apple HIG order: secondary utility on the left, Cancel,
-    // then primary (default) action at far right.
-    //
-    RowLayout {
-      spacing: 8
-      Layout.topMargin: 4
-      Layout.fillWidth: true
-
-      Widgets.IconButton {
-        text: qsTr("Open Folder")
-        icon.source: "qrc:/icons/buttons/open.svg"
-        onClicked: Cpp_Misc_Utilities.revealFile(Cpp_Misc_BackupManager.backupDirectory())
+        //
+        // Empty-state message
+        //
+        Label {
+          anchors.margins: 24
+          anchors.fill: parent
+          wrapMode: Text.WordWrap
+          visible: backupList.count === 0
+          verticalAlignment: Text.AlignVCenter
+          horizontalAlignment: Text.AlignHCenter
+          color: Cpp_ThemeManager.colors["placeholder_text"]
+          text: qsTr("No backups for this project yet. Edit or save the project to start the rolling backup.")
+        }
       }
 
-      Item { Layout.fillWidth: true }
+      //
+      // Preview: one prose line. Two lines are reserved so the dialog does not jump when the
+      // selection changes.
+      //
+      Label {
+        id: preview
 
-      Widgets.IconButton {
-        text: qsTr("Cancel")
-        icon.source: "qrc:/icons/buttons/close.svg"
-        onClicked: root.close()
+        Layout.fillWidth: true
+        wrapMode: Text.WordWrap
+        text: root.previewText()
+        visible: root.selectedIndex >= 0
+        verticalAlignment: Text.AlignTop
+        color: Cpp_ThemeManager.colors["placeholder_text"]
+        Layout.minimumHeight: Math.max(implicitHeight, 2 * previewMetrics.lineSpacing)
+
+        FontMetrics {
+          id: previewMetrics
+
+          font: preview.font
+        }
       }
 
-      Widgets.IconButton {
-        text: qsTr("Restore")
-        enabled: root.selectedIndex >= 0
-        icon.source: "qrc:/icons/buttons/apply.svg"
-        onClicked: root.restoreSelected()
+      //
+      // Buttons in Apple HIG order: secondary utility on the left, Cancel,
+      // then primary (default) action at far right.
+      //
+      RowLayout {
+        spacing: 8
+        Layout.topMargin: 8
+        Layout.fillWidth: true
+
+        Widgets.IconButton {
+          objectName: "backupRecovery.openFolder"
+
+          text: qsTr("Open Folder")
+          icon.source: "qrc:/icons/buttons/open.svg"
+          onClicked: Cpp_Misc_Utilities.revealFile(Cpp_Misc_BackupManager.backupDirectory())
+        }
+
+        Item {
+          Layout.fillWidth: true
+        }
+
+        Widgets.IconButton {
+          objectName: "backupRecovery.cancel"
+
+          text: qsTr("Cancel")
+          onClicked: root.close()
+          icon.source: "qrc:/icons/buttons/close.svg"
+        }
+
+        Widgets.IconButton {
+          id: _defaultButton
+
+          objectName: "backupRecovery.restore"
+
+          highlighted: true
+          text: qsTr("Restore")
+          enabled: root.selectedIndex >= 0
+          onClicked: root.restoreSelected()
+          icon.source: "qrc:/icons/buttons/apply.svg"
+        }
       }
     }
   }

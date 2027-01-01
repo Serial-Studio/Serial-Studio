@@ -26,7 +26,7 @@ import QtQuick.Controls
 Rectangle {
   id: root
 
-  radius: 2
+  radius: 5
   border.width: 1
   implicitHeight: textField.implicitHeight + 8
   color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -70,8 +70,8 @@ Rectangle {
       anchors.verticalCenter: parent.verticalCenter
       anchors.left: root.rtl ? parent.left : undefined
       anchors.right: root.rtl ? undefined : parent.right
-      anchors.leftMargin: root.rtl ? 4 : 0
-      anchors.rightMargin: root.rtl ? 0 : 4
+      anchors.leftMargin: 0
+      anchors.rightMargin: 0
       icon.source: textField.text.length > 0
                      ? "qrc:/icons/buttons/close.svg"
                      : "qrc:/icons/buttons/search.svg"

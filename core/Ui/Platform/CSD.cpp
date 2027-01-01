@@ -148,6 +148,7 @@ static void showNativeSystemMenu(QWindow* window)
 Titlebar::Titlebar(QQuickItem* parent)
   : QQuickPaintedItem(parent)
   , m_title()
+  , m_overlay(false)
   , m_dragging(false)
   , m_windowActive(true)
   , m_nativeMaxHovered(false)
@@ -183,29 +184,8 @@ void Titlebar::paint(QPainter* painter)
 
   painter->setRenderHint(QPainter::SmoothPixmapTransform);
 
-  QRectF rect = boundingRect();
-  painter->fillRect(rect, m_backgroundColor);
-
-  if (!m_icon.isNull()) {
-    const qreal y = (height() - CSD::IconSize) * 0.5;
-    painter->drawPixmap(QPointF(CSD::IconMargin, y), m_icon);
-  }
-
-  if (m_windowActive)
-    painter->setPen(foregroundColor());
-  else
-    painter->setPen(foregroundColor().darker(130));
-
-#if defined(Q_OS_WIN)
-  rect.setX(contentLeft());
-  painter->setFont(m_commonFonts->uiFont());
-  if (m_leadingInset <= 0)
-    painter->drawText(rect, Qt::AlignVCenter | Qt::AlignLeft, title());
-#else
-  painter->setFont(m_commonFonts->boldUiFont());
-  if (m_leadingInset <= 0)
-    painter->drawText(rect, Qt::AlignCenter, title());
-#endif
+  if (!m_overlay)
+    paintCaption(painter);
 
   auto& registry = Core::services().iconRegistry;
 
@@ -278,6 +258,59 @@ QRectF Titlebar::maximizeButtonRect() const
 qreal Titlebar::leadingInset() const
 {
   return m_leadingInset;
+}
+
+/**
+ * @brief Paints the opaque strip, the app icon and the title; skipped on an overlay caption, where
+ *        the window's own content shows through and only the buttons are drawn.
+ */
+void Titlebar::paintCaption(QPainter* painter)
+{
+  SS_ASSERT(painter != nullptr, return);
+
+  QRectF rect = boundingRect();
+  painter->fillRect(rect, m_backgroundColor);
+
+  if (!m_icon.isNull()) {
+    const qreal y = (height() - CSD::IconSize) * 0.5;
+    painter->drawPixmap(QPointF(CSD::IconMargin, y), m_icon);
+  }
+
+  if (m_windowActive)
+    painter->setPen(foregroundColor());
+  else
+    painter->setPen(foregroundColor().darker(130));
+
+#if defined(Q_OS_WIN)
+  rect.setX(contentLeft());
+  painter->setFont(m_commonFonts->uiFont());
+  if (m_leadingInset <= 0)
+    painter->drawText(rect, Qt::AlignVCenter | Qt::AlignLeft, title());
+#else
+  painter->setFont(m_commonFonts->boldUiFont());
+  if (m_leadingInset <= 0)
+    painter->drawText(rect, Qt::AlignCenter, title());
+#endif
+}
+
+/**
+ * @brief Returns true when the caption is drawn over the window content.
+ */
+bool Titlebar::overlay() const
+{
+  return m_overlay;
+}
+
+/**
+ * @brief Switches the caption between the opaque strip and the buttons-only overlay.
+ */
+void Titlebar::setOverlay(bool overlay)
+{
+  if (m_overlay == overlay)
+    return;
+
+  m_overlay = overlay;
+  update();
 }
 
 /**
@@ -788,6 +821,7 @@ void Titlebar::hoverLeaveEvent(QHoverEvent* event)
  */
 Window::Window(QWindow* window, const QString& color, QObject* parent)
   : QObject(parent)
+  , m_overlay(window && window->property("captionOverlay").toBool())
   , m_resizing(false)
   , m_border(nullptr)
   , m_color(color)
@@ -896,6 +930,15 @@ int Window::titleBarHeight() const
 }
 
 /**
+ * @brief Returns true when the window asked (QML `captionOverlay`) for its content to run under the
+ *        caption, as a macOS full-size content view does.
+ */
+bool Window::captionOverlay() const
+{
+  return m_overlay;
+}
+
+/**
  * @brief Returns the title bar item (null until setupTitleBar() ran).
  */
 Titlebar* Window::titleBar() const
@@ -974,6 +1017,7 @@ void Window::setupTitleBar()
 
   m_titleBar = new Titlebar(quickWindow->contentItem());
   m_titleBar->setZ(999999);
+  m_titleBar->setOverlay(m_overlay);
 
   connect(m_titleBar, &Titlebar::closeClicked, this, [this]() {
     if (m_window)
@@ -1136,7 +1180,7 @@ void Window::updateContentContainerGeometry()
   if (!m_contentContainer || !m_window)
     return;
 
-  const int tbHeight = titleBarHeight();
+  const int tbHeight = m_overlay ? 0 : titleBarHeight();
   const qreal w      = m_window->width();
   const qreal h      = m_window->height() - tbHeight;
 
@@ -1180,8 +1224,8 @@ QSize Window::preferredSize() const
 void Window::updateTheme()
 {
   if (m_titleBar) {
-    const QString color =
-      m_color.isEmpty() ? m_theme->getColor(QStringLiteral("toolbar_top")).name() : m_color;
+    const QString key   = m_overlay ? QStringLiteral("window") : QStringLiteral("toolbar_top");
+    const QString color = m_color.isEmpty() ? m_theme->getColor(key).name() : m_color;
     m_titleBar->setBackgroundColor(QColor(color));
   }
 

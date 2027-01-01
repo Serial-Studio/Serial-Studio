@@ -25,7 +25,7 @@
 #include <QtTranslation>
 
 // clang-format off
-[[maybe_unused]] static constexpr std::array<const char*, 390> kCommandStrings = {{
+[[maybe_unused]] static constexpr std::array<const char*, 391> kCommandStrings = {{
   QT_TRANSLATE_NOOP("Commands", "3D Plot"),
   QT_TRANSLATE_NOOP("Commands", "AI Assistant"),
   QT_TRANSLATE_NOOP("Commands", "AI Wiki & Chat"),
@@ -136,7 +136,7 @@
   QT_TRANSLATE_NOOP("Commands", "Build an operator app for the current project"),
   QT_TRANSLATE_NOOP("Commands", "Button"),
   QT_TRANSLATE_NOOP("Commands", "CAN Bus"),
-  QT_TRANSLATE_NOOP("Commands", "CSV File"),
+  QT_TRANSLATE_NOOP("Commands", "CSV Spreadsheet"),
   QT_TRANSLATE_NOOP("Commands", "Canvas"),
   QT_TRANSLATE_NOOP("Commands", "Canvas Widget"),
   QT_TRANSLATE_NOOP("Commands", "Chat with an AI to build and edit your project"),
@@ -171,9 +171,9 @@
   QT_TRANSLATE_NOOP("Commands", "Connection Diagnostics"),
   QT_TRANSLATE_NOOP("Commands", "Console"),
   QT_TRANSLATE_NOOP("Commands", "Console Echo"),
+  QT_TRANSLATE_NOOP("Commands", "Console Log"),
   QT_TRANSLATE_NOOP("Commands", "Console Only Mode"),
   QT_TRANSLATE_NOOP("Commands", "Console Timestamps"),
-  QT_TRANSLATE_NOOP("Commands", "Console Transcript"),
   QT_TRANSLATE_NOOP("Commands", "Copy"),
   QT_TRANSLATE_NOOP("Commands", "Create a new JSON project"),
   QT_TRANSLATE_NOOP("Commands", "Customize Workspaces"),
@@ -237,6 +237,7 @@
   QT_TRANSLATE_NOOP("Commands", "Hide"),
   QT_TRANSLATE_NOOP("Commands", "Hide this item from the dashboard and frame building"),
   QT_TRANSLATE_NOOP("Commands", "Historian"),
+  QT_TRANSLATE_NOOP("Commands", "Historian Database"),
   QT_TRANSLATE_NOOP("Commands", "IEC 60870-5-104"),
   QT_TRANSLATE_NOOP("Commands", "Image"),
   QT_TRANSLATE_NOOP("Commands", "Image View"),
@@ -253,7 +254,7 @@
   QT_TRANSLATE_NOOP("Commands", "License Management"),
   QT_TRANSLATE_NOOP("Commands", "Lock"),
   QT_TRANSLATE_NOOP("Commands", "Lock Project Editor"),
-  QT_TRANSLATE_NOOP("Commands", "MDF4 File"),
+  QT_TRANSLATE_NOOP("Commands", "MDF4 Recording"),
   QT_TRANSLATE_NOOP("Commands", "MQTT Publisher"),
   QT_TRANSLATE_NOOP("Commands", "Macros"),
   QT_TRANSLATE_NOOP("Commands", "Make every hidden group visible again"),

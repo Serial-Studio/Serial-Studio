@@ -46,9 +46,9 @@ Item {
     // Gateway address
     //
     Label {
+      text: qsTr("Gateway")
       enabled: app.ioEnabled
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Gateway") + ":"
     } Widgets.LineField {
       objectName: "setup.eip.host"
 
@@ -73,8 +73,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("CIP Path")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("CIP Path") + ":"
     } Widgets.LineField {
       objectName: "setup.eip.cipPath"
 
@@ -99,8 +99,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("Controller")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Controller") + ":"
     } Widgets.Combo {
       objectName: "setup.eip.plcTypeIndex"
 
@@ -119,7 +119,7 @@ Item {
     // Poll interval
     //
     Label {
-      text: qsTr("Poll Interval (ms)") + ":"
+      text: qsTr("Poll Interval (ms)")
     } Widgets.LineField {
       objectName: "setup.eip.pollInterval"
 

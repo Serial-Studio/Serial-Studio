@@ -31,7 +31,7 @@ Widgets.SmartDialog {
 
   objectName: "extensionManager"
 
-  title: qsTr("Extension Manager")
+  title: qsTr("Extensions")
 
   //
   // Direct CSD size hints (bypasses Page implicit-size propagation)
@@ -60,7 +60,7 @@ Widgets.SmartDialog {
   dialogContent: ColumnLayout {
     id: layout
 
-    spacing: 8
+    spacing: 12
     anchors.centerIn: parent
 
     //
@@ -76,14 +76,20 @@ Widgets.SmartDialog {
       Widgets.SearchField {
         id: searchField
 
+        objectName: "extensionManager.search"
+
         Layout.fillWidth: true
         placeholderText: qsTr("Search extensions…")
+        Layout.preferredHeight: typeFilter.implicitHeight
         onTextChanged: Cpp_ExtensionManager.setSearchFilter(text)
       }
 
       Widgets.Combo {
         id: typeFilter
 
+        objectName: "extensionManager.typeFilter"
+
+        palette.base: Cpp_ThemeManager.colors["groupbox_background"]
         implicitWidth: 160
         font: Cpp_Misc_CommonFonts.uiFont
         model: Cpp_ExtensionManager.extensionTypes()
@@ -115,9 +121,10 @@ Widgets.SmartDialog {
       }
 
       ToolButton {
+        objectName: "extensionManager.refresh"
+
         icon.width: 18
         icon.height: 18
-        background: Item {}
         text: qsTr("Refresh")
         icon.color: Cpp_ThemeManager.colors["text"]
         icon.source: "qrc:/icons/buttons/refresh.svg"
@@ -129,9 +136,10 @@ Widgets.SmartDialog {
       }
 
       ToolButton {
+        objectName: "extensionManager.repos"
+
         icon.width: 18
         icon.height: 18
-        background: Item {}
         text: qsTr("Repos")
         visible: Cpp_CommercialBuild
         icon.color: Cpp_ThemeManager.colors["text"]
@@ -148,7 +156,7 @@ Widgets.SmartDialog {
     // Toolbar (detail page / repos page)
     //
     Rectangle {
-      radius: 2
+      radius: 8
       border.width: 1
       Layout.fillWidth: true
       Layout.minimumWidth: 860
@@ -172,10 +180,11 @@ Widgets.SmartDialog {
         anchors.fill: parent
 
         ToolButton {
+          objectName: "extensionManager.back"
+
           icon.width: 18
           icon.height: 18
           text: qsTr("Back")
-          background: Item {}
           icon.color: Cpp_ThemeManager.colors["text"]
           icon.source: "qrc:/icons/buttons/backward.svg"
           onClicked: {
@@ -212,9 +221,10 @@ Widgets.SmartDialog {
         }
 
         ToolButton {
+          objectName: "extensionManager.install"
+
           icon.width: 18
           icon.height: 18
-          background: Item {}
           text: qsTr("Install")
           enabled: !Cpp_ExtensionManager.loading
                    && (Cpp_ExtensionManager.selectedExtension.platformAvailable !== false)
@@ -229,13 +239,19 @@ Widgets.SmartDialog {
         }
 
         ToolButton {
+          objectName: "extensionManager.uninstall"
+
           icon.width: 18
           icon.height: 18
-          background: Item {}
           text: qsTr("Uninstall")
           icon.color: Cpp_ThemeManager.colors["text"]
           icon.source: "qrc:/icons/buttons/close.svg"
-          onClicked: Cpp_ExtensionManager.uninstallExtension()
+          onClicked: {
+            if (Cpp_Misc_Utilities.confirmDestructive(qsTr("Uninstall this extension?"),
+                                                      qsTr("Its files are removed from this computer."),
+                                                      qsTr("Uninstall Extension")))
+              Cpp_ExtensionManager.uninstallExtension()
+          }
 
           visible: {
             if (!root.showDetail)
@@ -257,10 +273,11 @@ Widgets.SmartDialog {
         }
 
         ToolButton {
+          objectName: "extensionManager.run"
+
           icon.width: 18
           icon.height: 18
           text: qsTr("Run")
-          background: Item {}
           icon.color: Cpp_ThemeManager.colors["text"]
           icon.source: "qrc:/icons/buttons/media-play.svg"
           onClicked: Cpp_ExtensionManager.launchSelectedPlugin()
@@ -281,10 +298,11 @@ Widgets.SmartDialog {
         }
 
         ToolButton {
+          objectName: "extensionManager.stop"
+
           icon.width: 18
           icon.height: 18
           text: qsTr("Stop")
-          background: Item {}
           icon.color: Cpp_ThemeManager.colors["text"]
           icon.source: "qrc:/icons/buttons/media-stop.svg"
           onClicked: Cpp_ExtensionManager.stopSelectedPlugin()
@@ -313,9 +331,10 @@ Widgets.SmartDialog {
         }
 
         ToolButton {
+          objectName: "extensionManager.resetRepos"
+
           icon.width: 18
           icon.height: 18
-          background: Item {}
           visible: root.showRepos
           text: qsTr("Reset")
           icon.color: Cpp_ThemeManager.colors["text"]
@@ -478,8 +497,8 @@ Widgets.SmartDialog {
     // Bottom row: count + close
     //
     RowLayout {
-      spacing: 4
-      Layout.topMargin: 4
+      spacing: 8
+      Layout.topMargin: 8
       Layout.fillWidth: true
 
       Label {
@@ -493,6 +512,8 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
+        objectName: "extensionManager.close"
+
         text: qsTr("Close")
         horizontalPadding: 8
         onClicked: root.close()

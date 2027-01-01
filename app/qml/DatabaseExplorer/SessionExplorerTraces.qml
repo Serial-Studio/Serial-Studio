@@ -20,6 +20,8 @@ Item {
 
   property var model: null
   property int axisUniqueId: -1
+  property int captionHeight: 0
+  property color paneColor: Cpp_ThemeManager.colors["groupbox_background"]
   readonly property var datasets: model ? model.datasets : []
   readonly property int shownCount: datasets.filter(d => d.shown).length
 
@@ -63,26 +65,32 @@ Item {
     id: _rows
   }
 
+  //
+  // Edge-to-edge pane: runs under the window caption and down to the window border
+  //
+  Rectangle {
+    color: root.paneColor
+    y: -root.captionHeight
+    width: parent.width - 1
+    height: parent.height + root.captionHeight
+  }
+
+  Rectangle {
+    width: 1
+    y: -root.captionHeight
+    anchors.right: parent.right
+    height: parent.height + root.captionHeight
+    color: Cpp_ThemeManager.colors["groupbox_border"]
+  }
+
   ColumnLayout {
     spacing: 6
+    anchors.margins: 10
     anchors.fill: parent
 
-    Label {
-      Layout.fillWidth: true
-      wrapMode: Text.WordWrap
-      font: Cpp_Misc_CommonFonts.uiFont
-      color: Cpp_ThemeManager.colors["placeholder_text"]
-      text: qsTr("Check a dataset to draw it, up to 16 at once. Click a drawn dataset's "
-               + "name to put its scale on the value axis.")
-    }
-
-    Rectangle {
-      radius: 2
-      border.width: 1
+    Item {
       Layout.fillWidth: true
       Layout.fillHeight: true
-      color: Cpp_ThemeManager.colors["groupbox_background"]
-      border.color: Cpp_ThemeManager.colors["groupbox_border"]
 
       ListView {
         id: _list
@@ -90,7 +98,6 @@ Item {
         clip: true
         spacing: 0
         model: _rows
-        anchors.margins: 8
         anchors.fill: parent
         section.property: "group"
         objectName: "sessionExplorer.datasets"
@@ -120,7 +127,7 @@ Item {
           required property string swatch
 
           spacing: 4
-          width: ListView.view.width
+          width: ListView.view.width - 14
 
           CheckBox {
             checked: _row.shown
@@ -174,7 +181,11 @@ Item {
       elide: Text.ElideRight
       font: Cpp_Misc_CommonFonts.uiFont
       color: Cpp_ThemeManager.colors["placeholder_text"]
-      text: qsTr("%1 of %2 shown").arg(root.shownCount).arg(root.datasets.length)
+      text: {
+        const shown = qsTr("%1 of %2 shown").arg(root.shownCount).arg(root.datasets.length)
+        const started = root.model ? root.model.startedAt : ""
+        return started.length > 0 ? qsTr("%1  \u00b7  started %2").arg(shown).arg(started) : shown
+      }
     }
   }
 }

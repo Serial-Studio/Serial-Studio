@@ -32,7 +32,7 @@ Widgets.SmartDialog {
 
   objectName: "examplesBrowser"
 
-  title: qsTr("Examples Browser")
+  title: qsTr("Examples")
 
   //
   // Direct CSD size hints (bypasses Page implicit-size propagation)
@@ -77,7 +77,7 @@ Widgets.SmartDialog {
   dialogContent: ColumnLayout {
     id: layout
 
-    spacing: 8
+    spacing: 12
     anchors.centerIn: parent
 
     //
@@ -85,6 +85,8 @@ Widgets.SmartDialog {
     //
     Widgets.SearchField {
       id: searchField
+
+      objectName: "examplesBrowser.search"
 
       Layout.fillWidth: true
       Layout.minimumWidth: 860
@@ -98,7 +100,7 @@ Widgets.SmartDialog {
     // Flat toolbar (detail page only)
     //
     Rectangle {
-      radius: 2
+      radius: 8
       border.width: 1
       Layout.fillWidth: true
       Layout.minimumWidth: 860
@@ -116,10 +118,11 @@ Widgets.SmartDialog {
         anchors.fill: parent
 
         ToolButton {
+          objectName: "examplesBrowser.back"
+
           icon.width: 18
           icon.height: 18
           text: qsTr("Back")
-          background: Item {}
           onClicked: Cpp_Examples.selectedIndex = -1
           icon.color: Cpp_ThemeManager.colors["text"]
           icon.source: "qrc:/icons/buttons/backward.svg"
@@ -168,9 +171,10 @@ Widgets.SmartDialog {
         }
 
         ToolButton {
+          objectName: "examplesBrowser.download"
+
           icon.width: 18
           icon.height: 18
-          background: Item {}
           text: qsTr("Download && Open")
           enabled: !Cpp_Examples.loading
           onClicked: Cpp_Examples.downloadExample()
@@ -183,9 +187,10 @@ Widgets.SmartDialog {
         }
 
         ToolButton {
+          objectName: "examplesBrowser.viewOnGitHub"
+
           icon.width: 18
           icon.height: 18
-          background: Item {}
           text: qsTr("View on GitHub")
           icon.color: Cpp_ThemeManager.colors["text"]
           icon.source: "qrc:/icons/buttons/website.svg"
@@ -270,7 +275,7 @@ Widgets.SmartDialog {
         }
 
         Rectangle {
-          radius: 2
+          radius: 8
           border.width: 1
           anchors.fill: parent
           color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -298,12 +303,12 @@ Widgets.SmartDialog {
               height: 186
               radius: 6
               color: cardMouse.containsMouse
-                     ? Cpp_ThemeManager.colors["highlight"]
+                     ? Cpp_ThemeManager.colors["alternate_base"]
                      : Cpp_ThemeManager.colors["base"]
               border.width: 1
               border.color: cardMouse.containsMouse
-                            ? Cpp_ThemeManager.colors["accent"]
-                            : Cpp_ThemeManager.colors["mid"]
+                            ? Cpp_ThemeManager.colors["placeholder_text"]
+                            : Cpp_ThemeManager.colors["groupbox_border"]
 
               Behavior on color {
                 ColorAnimation { duration: 150 }
@@ -467,9 +472,7 @@ Widgets.SmartDialog {
                   LayoutMirroring.enabled: false
                   horizontalAlignment: Cpp_Misc_Translator.rtl ? Text.AlignRight : Text.AlignLeft
                   font: Cpp_Misc_CommonFonts.boldUiFont
-                  color: cardMouse.containsMouse
-                         ? Cpp_ThemeManager.colors["highlighted_text"]
-                         : Cpp_ThemeManager.colors["text"]
+                  color: Cpp_ThemeManager.colors["text"]
                 }
 
                 //
@@ -530,7 +533,7 @@ Widgets.SmartDialog {
         }
 
         RowLayout {
-          spacing: 8
+          spacing: 12
           anchors.fill: parent
 
           //
@@ -541,7 +544,7 @@ Widgets.SmartDialog {
             Layout.fillHeight: true
 
             Rectangle {
-              radius: 2
+              radius: 8
               border.width: 1
               anchors.fill: parent
               color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -551,7 +554,7 @@ Widgets.SmartDialog {
             Loader {
               id: readmeLoader
 
-              anchors.margins: 2
+              anchors.margins: 5
               anchors.fill: parent
 
               Component.onCompleted: {
@@ -566,7 +569,7 @@ Widgets.SmartDialog {
                       "markdown": Qt.binding(function() { return Cpp_Examples.selectedReadme }),
                       "placeholderText": Qt.binding(function() {
                         return Cpp_Examples.loading
-                               ? qsTr("Loading...")
+                               ? qsTr("Loading…")
                                : qsTr("No README available.")
                       })
                     })
@@ -590,7 +593,7 @@ Widgets.SmartDialog {
               id: exCopyToast
 
               opacity: 0
-              radius: 4
+              radius: 5
               anchors.bottom: parent.bottom
               anchors.horizontalCenter: parent.horizontalCenter
               anchors.bottomMargin: 24
@@ -631,7 +634,7 @@ Widgets.SmartDialog {
           // Sidebar
           //
           ColumnLayout {
-            spacing: 8
+            spacing: 12
             Layout.fillHeight: true
             Layout.minimumWidth: 280
             Layout.maximumWidth: 280
@@ -647,7 +650,7 @@ Widgets.SmartDialog {
               Layout.maximumHeight: Layout.minimumHeight
 
               Rectangle {
-                radius: 2
+                radius: 8
                 border.width: 1
                 anchors.fill: parent
                 color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -685,7 +688,7 @@ Widgets.SmartDialog {
               Layout.fillHeight: true
 
               Rectangle {
-                radius: 2
+                radius: 8
                 border.width: 1
                 anchors.fill: parent
                 color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -694,12 +697,8 @@ Widgets.SmartDialog {
 
               ColumnLayout {
                 spacing: 4
-                anchors.margins: 8
+                anchors.margins: 12
                 anchors.fill: parent
-
-                Item {
-                  implicitHeight: 2
-                }
 
                 Label {
                   text: qsTr("Details")
@@ -754,7 +753,7 @@ Widgets.SmartDialog {
                   Layout.fillWidth: true
 
                   Label {
-                    text: qsTr("Category:")
+                    text: qsTr("Category")
                     font: Cpp_Misc_CommonFonts.boldUiFont
                     color: Cpp_ThemeManager.colors["text"]
                   }
@@ -767,7 +766,7 @@ Widgets.SmartDialog {
                   }
 
                   Label {
-                    text: qsTr("Difficulty:")
+                    text: qsTr("Difficulty")
                     font: Cpp_Misc_CommonFonts.boldUiFont
                     color: Cpp_ThemeManager.colors["text"]
                   }
@@ -785,7 +784,7 @@ Widgets.SmartDialog {
                   }
 
                   Label {
-                    text: qsTr("Project:")
+                    text: qsTr("Project")
                     font: Cpp_Misc_CommonFonts.boldUiFont
                     color: Cpp_ThemeManager.colors["text"]
                     visible: Cpp_Examples.selectedExample.hasProjectFile || false
@@ -847,8 +846,8 @@ Widgets.SmartDialog {
     // Bottom row: count + close
     //
     RowLayout {
-      spacing: 4
-      Layout.topMargin: 4
+      spacing: 8
+      Layout.topMargin: 8
       Layout.fillWidth: true
 
       Label {
@@ -862,6 +861,8 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
+        objectName: "examplesBrowser.close"
+
         text: qsTr("Close")
         horizontalPadding: 8
         onClicked: root.close()

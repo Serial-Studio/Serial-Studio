@@ -473,7 +473,10 @@ Item {
         width: root.showMenuButton ? implicitWidth : 0
         Layout.alignment: Qt.AlignVCenter
         onClicked: root.menuClicked()
+        Controls.ToolTip.delay: 700
+        Controls.ToolTip.visible: hovered
         icon.source: "qrc:/icons/buttons/menu.svg"
+        Controls.ToolTip.text: qsTr("Window menu")
 
         anchors {
           left: parent.left
@@ -524,8 +527,11 @@ Item {
           visible: root.windowControlsVisible && root.showMinimize
           Layout.alignment: Qt.AlignVCenter
           onClicked: root.minimizeClicked()
+          Controls.ToolTip.delay: 700
+          Controls.ToolTip.visible: hovered
           icon.width: root.captionHeight / 2
           icon.height: root.captionHeight / 2
+          Controls.ToolTip.text: qsTr("Minimize")
           icon.source: Cpp_Misc_IconRegistry.icon("window", "minimize", 32)
 
           MouseArea {
@@ -575,10 +581,13 @@ Item {
           background: Item {}
           icon.color: _title.color
           onClicked: root.closeClicked()
+          Controls.ToolTip.delay: 700
           Layout.alignment: Qt.AlignVCenter
+          Controls.ToolTip.visible: hovered
           icon.width: root.captionHeight / 2
           visible: root.windowControlsVisible
           icon.height: root.captionHeight / 2
+          Controls.ToolTip.text: qsTr("Close")
           icon.source: Cpp_Misc_IconRegistry.icon("window", "close", 32)
 
           MouseArea {

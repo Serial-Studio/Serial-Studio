@@ -14,6 +14,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls
+import "../Widgets" as Widgets
 
 ColumnLayout {
   id: root
@@ -65,7 +66,7 @@ ColumnLayout {
     property string label: ""
     property string valueText: ""
 
-    radius: 2
+    radius: 5
     border.width: 1
     implicitHeight: 38
     implicitWidth: root.tileWidth
@@ -76,13 +77,15 @@ ColumnLayout {
     Rectangle {
       id: track
 
-      x: 1
-      y: 1
-      width: 6
-      height: parent.height - 2
+      x: 5
+      y: 5
+      width: 4
+      radius: 2
+      height: parent.height - 10
       color: Cpp_ThemeManager.colors["groupbox_border"]
 
       Rectangle {
+        radius: 2
         width: parent.width
         anchors.bottom: parent.bottom
         color: Cpp_ThemeManager.colors["highlight"]
@@ -296,7 +299,7 @@ ColumnLayout {
                    + "control bound here works with this joystick on this computer.")
     }
 
-    Button {
+    Widgets.PushButton {
       ToolTip.delay: 700
       ToolTip.visible: hovered
       text: qsTr("Test Rumble")

@@ -75,7 +75,8 @@ static void setupQtApplicationMetadata()
 }
 
 /**
- * @brief Applies the window icon (non-macOS) and Fusion style to the running QApplication.
+ * @brief Applies the window icon (non-macOS), the Fusion widget style and the app's own Qt Quick
+ *        Controls style; controls that style does not draw fall back to Fusion.
  */
 static void configureApplicationStyle(QApplication& app)
 {
@@ -86,7 +87,8 @@ static void configureApplicationStyle(QApplication& app)
 #endif
 
   app.setStyle(QStyleFactory::create("Fusion"));
-  QQuickStyle::setStyle("Fusion");
+  QQuickStyle::setStyle(QStringLiteral("SerialStudioStyle"));
+  QQuickStyle::setFallbackStyle(QStringLiteral("Fusion"));
 }
 
 /**

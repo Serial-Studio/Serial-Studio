@@ -56,7 +56,7 @@ Rectangle {
     source: Cpp_Misc_IconRegistry.icon("editor", block.filter ? "filter" : "transform", 16)
   }
 
-  ToolTip.delay: 400
+  ToolTip.delay: 700
   ToolTip.visible: block.showTooltip
   ToolTip.text: block.filter ? qsTr("Open the filter of this dataset.")
                              : qsTr("Open the transform code editor for this dataset.")

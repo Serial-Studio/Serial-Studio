@@ -47,8 +47,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("USB Device")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("USB Device") + ":"
     } Widgets.Combo {
       id: deviceCombo
 
@@ -79,7 +79,7 @@ Item {
     //
     Label {
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Transfer Mode") + ":"
+      text: qsTr("Transfer Mode")
       enabled: deviceCombo.currentIndex > 0 && app.ioEnabled
     } Widgets.Combo {
       id: modeCombo
@@ -127,8 +127,8 @@ Item {
     // IN endpoint (populated at device selection; locked while connected)
     //
     Label {
+      text: qsTr("IN Endpoint")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("IN Endpoint") + ":"
       visible: deviceCombo.currentIndex > 0
       enabled: app.ioEnabled && !Cpp_IO_Manager.isConnected
     } Widgets.Combo {
@@ -166,7 +166,7 @@ Item {
     //
     Label {
       opacity: enabled ? 1 : 0.5
-      text: qsTr("OUT Endpoint") + ":"
+      text: qsTr("OUT Endpoint")
       visible: deviceCombo.currentIndex > 0
       enabled: app.ioEnabled && !Cpp_IO_Manager.isConnected
     } Widgets.Combo {
@@ -204,7 +204,7 @@ Item {
     //
     Label {
       opacity: enabled ? 1 : 0.5
-      text: qsTr("Max Packet Size") + ":"
+      text: qsTr("Max Packet Size")
       enabled: app.ioEnabled && !Cpp_IO_Manager.isConnected
       visible: Cpp_IO_USB.isoModeEnabled && deviceCombo.currentIndex > 0
     } Widgets.SpinBox {

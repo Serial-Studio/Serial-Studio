@@ -90,6 +90,8 @@ Widgets.Pane {
 
       clip: true
       focus: true
+      topMargin: 4
+      bottomMargin: 4
       reuseItems: true
       interactive: true
       Layout.fillWidth: true
@@ -547,8 +549,11 @@ Widgets.Pane {
         id: item
 
         implicitWidth: treeView.width
-        implicitHeight: depth === 0 ? 30 : 18
+        Accessible.selected: selected
+        Accessible.role: Accessible.TreeItem
+        implicitHeight: depth === 0 ? 30 : 24
         TableView.onReused: syncExpandedState()
+        Accessible.name: model.treeViewText || ""
         Component.onCompleted: syncExpandedState()
         onModelExpandedChanged: syncExpandedState()
 
@@ -562,7 +567,7 @@ Widgets.Pane {
         required property bool hasChildren
         required property TreeView treeView
 
-        readonly property real padding: 4
+        readonly property real padding: 10
         readonly property real indentation: 16
 
         readonly property int itemKind: model.treeItemKind === undefined
@@ -586,11 +591,9 @@ Widgets.Pane {
                                               ? ""
                                               : Cpp_JSON_ProjectEditor.groupWidgetRole(itemId)
 
-        readonly property color badgeColor: (selected || current)
-            ? Cpp_ThemeManager.colors["highlighted_text"]
-            : (Cpp_JSON_ProjectModel.sourceCount > 1
-               ? SerialStudioHelpers.getDeviceColor(model.treeViewSourceId + 1)
-               : Cpp_ThemeManager.colors["text"])
+        readonly property color badgeColor: Cpp_JSON_ProjectModel.sourceCount > 1
+            ? SerialStudioHelpers.getDeviceColor(model.treeViewSourceId + 1)
+            : Cpp_ThemeManager.colors["text"]
 
         //
         // Restore expanded state from C++ model
@@ -650,8 +653,18 @@ Widgets.Pane {
         Rectangle {
           id: background
 
+          color: "transparent"
           anchors.fill: parent
-          color: (selected || current) ? Cpp_ThemeManager.colors["highlight"] : "transparent"
+
+          Rectangle {
+            radius: 5
+            anchors.fill: parent
+            anchors.leftMargin: 4
+            anchors.rightMargin: 4
+            border.width: current && !selected && treeView.activeFocus ? 1 : 0
+            border.color: Qt.alpha(Cpp_ThemeManager.colors["text"], 0.35)
+            color: selected ? Qt.alpha(Cpp_ThemeManager.colors["text"], 0.12) : "transparent"
+          }
 
           MouseArea {
             anchors.fill: parent
@@ -747,8 +760,7 @@ Widgets.Pane {
             rotation: expanded ? 0 : 270
             Layout.alignment: Qt.AlignVCenter
             source: Cpp_Misc_IconRegistry.icon("editor", "indicator", 16)
-            color: (selected || current) ? Cpp_ThemeManager.colors["highlighted_text"]
-                                         : Cpp_ThemeManager.colors["text"]
+            color: Cpp_ThemeManager.colors["text"]
 
             MouseArea {
               anchors.fill: parent
@@ -800,9 +812,7 @@ Widgets.Pane {
                                                          : Text.AlignLeft
             font: depth === 0 ? Cpp_Misc_CommonFonts.boldUiFont :
                                 Cpp_Misc_CommonFonts.uiFont
-            color: (selected || current)
-                   ? Cpp_ThemeManager.colors["highlighted_text"]
-                   : (label.stale ? "#B8860B" : Cpp_ThemeManager.colors["text"])
+            color: label.stale ? "#B8860B" : Cpp_ThemeManager.colors["text"]
           }
 
           Label {

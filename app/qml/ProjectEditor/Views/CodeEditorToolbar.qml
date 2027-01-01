@@ -41,7 +41,8 @@ Rectangle {
   Layout.fillWidth: true
   Layout.maximumHeight: Layout.minimumHeight
   color: Cpp_ThemeManager.colors["groupbox_background"]
-  Layout.minimumHeight: editorToolbar.implicitHeight + 12
+  Layout.topMargin: -1
+  Layout.minimumHeight: 48
 
   RowLayout {
     id: editorToolbar
@@ -55,100 +56,92 @@ Rectangle {
       verticalCenter: parent.verticalCenter
     }
 
-    Widgets.ToolbarButton {
-      iconSize: 24
+    EditorButton {
+      flat: true
       text: qsTr("Reset")
-      toolbarButton: false
       ToolTip.text: root.resetTooltip
-      Layout.alignment: Qt.AlignVCenter
       onClicked: root.codeEditor.reload()
-      icon.source: Cpp_Misc_IconRegistry.icon("code", "reload", 24)
+      iconName: "reload"
+      iconCategory: "code"
     }
 
-    Widgets.ToolbarButton {
-      iconSize: 24
+    EditorButton {
+      flat: true
       text: qsTr("Open")
-      toolbarButton: false
       ToolTip.text: root.importTooltip
-      Layout.alignment: Qt.AlignVCenter
       onClicked: root.codeEditor.importFile()
-      icon.source: Cpp_Misc_IconRegistry.icon("code", "open", 24)
+      iconName: "open"
+      iconCategory: "code"
     }
 
-    Widgets.ToolbarButton {
-      iconSize: 24
+    EditorButton {
+      flat: true
       text: qsTr("Undo")
-      toolbarButton: false
       onClicked: root.codeEditor.undo()
-      Layout.alignment: Qt.AlignVCenter
+      iconName: "undo"
+      iconCategory: "code"
       enabled: root.codeEditor.undoAvailable
       ToolTip.text: qsTr("Undo the last code edit")
-      icon.source: Cpp_Misc_IconRegistry.icon("code", "undo", 24)
     }
 
-    Widgets.ToolbarButton {
-      iconSize: 24
+    EditorButton {
+      flat: true
       text: qsTr("Redo")
-      toolbarButton: false
       onClicked: root.codeEditor.redo()
-      Layout.alignment: Qt.AlignVCenter
+      iconName: "redo"
+      iconCategory: "code"
       enabled: root.codeEditor.redoAvailable
       ToolTip.text: qsTr("Redo the previously undone edit")
-      icon.source: Cpp_Misc_IconRegistry.icon("code", "redo", 24)
     }
 
     Rectangle {
       implicitWidth: 1
       Layout.fillHeight: true
-      Layout.maximumHeight: 48
+      Layout.maximumHeight: 16
       Layout.alignment: Qt.AlignVCenter
       color: Cpp_ThemeManager.colors["groupbox_border"]
     }
 
-    Widgets.ToolbarButton {
-      iconSize: 24
+    EditorButton {
+      flat: true
       text: qsTr("Cut")
-      toolbarButton: false
       onClicked: root.codeEditor.cut()
-      Layout.alignment: Qt.AlignVCenter
+      iconName: "cut"
+      iconCategory: "code"
       ToolTip.text: qsTr("Cut selected code to clipboard")
-      icon.source: Cpp_Misc_IconRegistry.icon("code", "cut", 24)
     }
 
-    Widgets.ToolbarButton {
-      iconSize: 24
+    EditorButton {
+      flat: true
       text: qsTr("Copy")
-      toolbarButton: false
       onClicked: root.codeEditor.copy()
-      Layout.alignment: Qt.AlignVCenter
+      iconName: "copy"
+      iconCategory: "code"
       ToolTip.text: qsTr("Copy selected code to clipboard")
-      icon.source: Cpp_Misc_IconRegistry.icon("code", "copy", 24)
     }
 
-    Widgets.ToolbarButton {
-      iconSize: 24
+    EditorButton {
+      flat: true
       text: qsTr("Paste")
-      toolbarButton: false
       onClicked: root.codeEditor.paste()
-      Layout.alignment: Qt.AlignVCenter
+      iconName: "paste"
+      iconCategory: "code"
       ToolTip.text: qsTr("Paste code from clipboard")
-      icon.source: Cpp_Misc_IconRegistry.icon("code", "paste", 24)
     }
 
     Rectangle {
       implicitWidth: 1
       Layout.fillHeight: true
-      Layout.maximumHeight: 48
+      Layout.maximumHeight: 16
       Layout.alignment: Qt.AlignVCenter
       color: Cpp_ThemeManager.colors["groupbox_border"]
     }
 
-    Widgets.ToolbarButton {
-      iconSize: 24
+    EditorButton {
+      flat: true
+      iconName: "help"
       text: qsTr("Help")
-      toolbarButton: false
-      Layout.alignment: Qt.AlignVCenter
-      icon.source: Cpp_Misc_IconRegistry.icon("code", "help", 24)
+      iconCategory: "code"
       onClicked: app.showHelpCenter(root.helpPage)
       ToolTip.text: root.helpTooltip
     }
@@ -157,14 +150,13 @@ Rectangle {
       Layout.fillWidth: true
     }
 
-    Widgets.ToolbarButton {
-      iconSize: 24
-      toolbarButton: false
+    EditorButton {
+      flat: true
       text: qsTr("Validate")
-      Layout.alignment: Qt.AlignVCenter
       ToolTip.text: root.validateTooltip
       onClicked: root.codeEditor.evaluate()
-      icon.source: Cpp_Misc_IconRegistry.icon("code", "test", 24)
+      iconName: "test"
+      iconCategory: "code"
     }
   }
 }

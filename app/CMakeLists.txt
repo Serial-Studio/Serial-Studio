@@ -402,7 +402,11 @@ set(QML_SOURCES
   qml/ProjectEditor/Views/ProjectScriptsView.qml
   qml/ProjectEditor/Views/EntryListView.qml
   qml/ProjectEditor/Views/TableDelegate.qml
+  qml/ProjectEditor/Views/EditorButton.qml
+  qml/ProjectEditor/Views/EditorFormPage.qml
   qml/ProjectEditor/Views/EditorSearchBand.qml
+  qml/ProjectEditor/Views/EditorToolStrip.qml
+  qml/ProjectEditor/Views/EditorSectionLabel.qml
   qml/ProjectEditor/Views/FolderView.qml
   qml/ProjectEditor/Views/WorkspaceFolderView.qml
   qml/ProjectEditor/Views/GroupsView.qml
@@ -495,17 +499,23 @@ set(QML_SOURCES
   qml/Widgets/PlotWidget/PlotDecimatedChip.qml
   qml/Widgets/PlotWidget/PlotLaneLabels.qml
   qml/Widgets/PlotWidget/PlotTriggerLine.qml
+  qml/Widgets/ActionGroup.qml
+  qml/Widgets/ActionRow.qml
+  qml/Widgets/OptionTile.qml
   qml/Widgets/PopupEnter.qml
   qml/Widgets/PopupExit.qml
   qml/Widgets/ProjectTableHeader.qml
   qml/Widgets/ProjectTableRow.qml
+  qml/Widgets/PrimaryButton.qml
   qml/Widgets/ProNotice.qml
   qml/Widgets/PushButton.qml
   qml/Widgets/Radio.qml
   qml/Widgets/SearchField.qml
+  qml/Widgets/SecondaryButton.qml
   qml/Widgets/SegmentedControl.qml
   qml/Widgets/SmartWindow.qml
   qml/Widgets/SmartDialog.qml
+  qml/Widgets/StatusMark.qml
   qml/Widgets/SpinBox.qml
   qml/Widgets/SubMenuCombo.qml
   qml/Widgets/TaskbarButton.qml
@@ -563,6 +573,7 @@ if(BUILD_COMMERCIAL)
   set(QML_SOURCES
     ${QML_SOURCES}
     qml/Dialogs/LicenseManagement.qml
+    qml/Dialogs/LicensePanel.qml
     qml/Dialogs/OfflineActivation.qml
     qml/Dialogs/Joysticks.qml
     qml/Dialogs/JoystickDeviceView.qml
@@ -821,7 +832,8 @@ endif()
 # Exactly one art tree is compiled (spec 0116): the private licensed checkout when there is one,
 # the free tree otherwise. A sibling Icons folder is picked up for local work, and
 # SS_REQUIRE_ICON_ART stops a release from silently shipping the free tree. The Basic icon theme,
-# drawn for this project, is compiled into every build.
+# drawn for this project, is compiled into every build. STYLE_RCC is the Qt Quick Controls style
+# (qml/Style), served as the SerialStudioStyle module from the engine's default qrc import path.
 #
 if(NOT SS_ICON_ART_DIR AND EXISTS "${PROJECT_ROOT_DIR}/../Icons/art.qrc")
   get_filename_component(SS_ICON_ART_DIR "${PROJECT_ROOT_DIR}/../Icons" ABSOLUTE)
@@ -843,6 +855,7 @@ endif()
 qt_add_resources(RES_RCC ${CMAKE_CURRENT_SOURCE_DIR}/rcc/rcc.qrc)
 qt_add_resources(ART_RCC "${SS_ART_QRC}")
 qt_add_resources(BASIC_RCC ${CMAKE_CURRENT_SOURCE_DIR}/rcc/basic.qrc)
+qt_add_resources(STYLE_RCC ${CMAKE_CURRENT_SOURCE_DIR}/qml/Style/style.qrc)
 qt_add_resources(QTR_RCC ${CMAKE_CURRENT_SOURCE_DIR}/translations/translations.qrc)
 
 #---------------------------------------------------------------------------------------------------
@@ -951,6 +964,7 @@ qt_add_executable(
   ${RES_RCC}
   ${ART_RCC}
   ${BASIC_RCC}
+  ${STYLE_RCC}
   ${SRC_RCC}
   ${QTR_RCC}
   ${QT_RCC_TRANSLATIONS}
@@ -1280,7 +1294,7 @@ if(SS_UNITY_BUILD)
     target_compile_options(${PROJECT_EXECUTABLE} PRIVATE /bigobj)
   endif()
 
-  set_source_files_properties(${RES_RCC} ${ART_RCC} ${BASIC_RCC} ${SRC_RCC} ${QTR_RCC}
+  set_source_files_properties(${RES_RCC} ${ART_RCC} ${BASIC_RCC} ${STYLE_RCC} ${SRC_RCC} ${QTR_RCC}
     PROPERTIES SKIP_UNITY_BUILD_INCLUSION ON
   )
 

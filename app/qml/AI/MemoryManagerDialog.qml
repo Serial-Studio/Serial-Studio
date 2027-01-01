@@ -60,12 +60,11 @@ Widgets.SmartDialog {
       spacing: 8
       Layout.fillWidth: true
 
-      ComboBox {
+      Widgets.Combo {
         id: categoryBox
 
         Layout.preferredWidth: 130
         model: [qsTr("user"), qsTr("feedback"), qsTr("project"), qsTr("reference")]
-        onActivated: Cpp_UI_Alarms.playEvent("toggle")
       }
 
       Widgets.LineField {
@@ -144,12 +143,17 @@ Widgets.SmartDialog {
             ToolButton {
               icon.width: 14
               icon.height: 14
-              ToolTip.delay: 400
+              ToolTip.delay: 700
               ToolTip.visible: hovered
               ToolTip.text: qsTr("Forget this fact")
               icon.color: Cpp_ThemeManager.colors["alarm"]
               icon.source: "qrc:/icons/buttons/trash.svg"
-              onClicked: Cpp_AI_Assistant.deleteMemory(factDelegate.modelData.id)
+              onClicked: {
+                if (Cpp_Misc_Utilities.confirmDestructive(qsTr("Forget this fact?"),
+                                                          qsTr("The assistant no longer remembers it."),
+                                                          qsTr("Forget Fact")))
+                  Cpp_AI_Assistant.deleteMemory(factDelegate.modelData.id)
+              }
             }
           }
         }

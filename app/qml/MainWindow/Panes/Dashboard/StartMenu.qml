@@ -828,6 +828,13 @@ Popup {
       text: root.wsContextId >= 1000 ? qsTr("Delete")
                                       : qsTr("Hide")
       onTriggered: {
+        if (root.wsContextId >= 1000
+            && !Cpp_Misc_Utilities.confirmDestructive(
+              qsTr("Delete \"%1\"?").arg(root.wsContextName),
+              qsTr("The workspace and its widget layout are removed from the project."),
+              qsTr("Delete Workspace")))
+          return
+
         taskBar.deleteWorkspace(root.wsContextId)
         if (_groups.popup)
           _groups.popup.close()

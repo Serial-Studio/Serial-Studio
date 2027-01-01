@@ -51,49 +51,30 @@ Widgets.Pane {
       //
       // Action header: endpoint status + session counters
       //
-      Rectangle {
-        id: header
-
-        z: 2
-        Layout.fillWidth: true
-        height: headerLayout.implicitHeight + 12
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-
-        RowLayout {
-          id: headerLayout
-
-          spacing: 4
-          anchors {
-            margins: 8
-            left: parent.left
-            right: parent.right
-            verticalCenter: parent.verticalCenter
-          }
-
+      // Sink editor: write state and counters, then the form
+      //
+      EditorFormPage {
+        formModel: Cpp_JSON_ProjectEditor.influxSinkModel
+        banner: [
           Widgets.LedIndicator {
-            diameter: 14
-            Layout.leftMargin: 4
-            Layout.rightMargin: 4
+            diameter: 12
+            Layout.leftMargin: 3
             on: Cpp_InfluxDB_Export.isOpen
             Layout.alignment: Qt.AlignVCenter
             offColor: Cpp_ThemeManager.colors["alarm"]
             onColor: Cpp_ThemeManager.colors["alarm_ok"]
-          }
-
+          },
           Label {
+            Layout.fillWidth: true
+            elide: Label.ElideRight
             Layout.alignment: Qt.AlignVCenter
-            color: Cpp_ThemeManager.colors["text"]
+            color: Cpp_ThemeManager.colors["placeholder_text"]
             text: Cpp_InfluxDB_Export.isOpen
                   ? qsTr("Writing to InfluxDB")
                   : (Cpp_InfluxDB_Export.lastError.length > 0
                      ? Cpp_InfluxDB_Export.lastError
                      : qsTr("Not writing"))
-          }
-
-          Item {
-            Layout.fillWidth: true
-          }
-
+          },
           Label {
             Layout.alignment: Qt.AlignVCenter
             color: Cpp_ThemeManager.colors["placeholder_text"]
@@ -102,45 +83,7 @@ Widgets.Pane {
                   .arg(Cpp_InfluxDB_Export.pointsDropped)
                   .arg(Cpp_InfluxDB_Export.httpErrors)
           }
-        }
-
-        Rectangle {
-          height: 1
-          anchors.left: parent.left
-          anchors.right: parent.right
-          anchors.bottom: parent.bottom
-          color: Cpp_ThemeManager.colors["groupbox_border"]
-        }
-      }
-
-      //
-      // Sink settings form
-      //
-      ScrollView {
-        id: view
-
-        contentWidth: width
-        Layout.fillWidth: true
-        Layout.fillHeight: true
-        contentHeight: delegate.implicitHeight
-        ScrollBar.vertical.policy: delegate.implicitHeight > view.height
-                                   ? ScrollBar.AlwaysOn
-                                   : ScrollBar.AsNeeded
-
-        TableDelegate {
-          id: delegate
-
-          searchable: true
-          width: parent.width
-          headerVisible: false
-          parameterWidth: Math.min(delegate.width * 0.3, 256)
-
-          Binding {
-            target: delegate
-            property: "modelPointer"
-            value: Cpp_JSON_ProjectEditor.influxSinkModel
-          }
-        }
+        ]
       }
     }
   }

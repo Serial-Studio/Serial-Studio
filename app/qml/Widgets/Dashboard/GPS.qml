@@ -128,7 +128,7 @@ Item {
         }
       }
       glyph: "commands/poliline"
-      ToolTip.text: qsTr("Plot Trajectory")
+      ToolTip.text: qsTr("Plot trajectory")
     }
 
     DashboardToolButton {
@@ -144,7 +144,7 @@ Item {
         }
       }
       glyph: "commands/weather"
-      ToolTip.text: qsTr("Show Weather")
+      ToolTip.text: qsTr("Show weather")
     }
 
     DashboardToolButton {
@@ -160,7 +160,7 @@ Item {
         }
       }
       glyph: "commands/nasa"
-      ToolTip.text: qsTr("NASA Weather Overlay")
+      ToolTip.text: qsTr("NASA weather overlay")
     }
 
     Rectangle {
@@ -180,7 +180,7 @@ Item {
         }
       }
       glyph: "commands/crosshair"
-      ToolTip.text: qsTr("Auto Center")
+      ToolTip.text: qsTr("Auto center")
     }
 
     DashboardToolButton {
@@ -189,7 +189,7 @@ Item {
           root.model.zoomLevel = root.model.zoomLevel + 1
       }
       glyph: "commands/zoom-in"
-      ToolTip.text: qsTr("Zoom In")
+      ToolTip.text: qsTr("Zoom in")
     }
 
     DashboardToolButton {
@@ -198,7 +198,7 @@ Item {
           root.model.zoomLevel = root.model.zoomLevel - 1
       }
       glyph: "commands/zoom-out"
-      ToolTip.text: qsTr("Zoom Out")
+      ToolTip.text: qsTr("Zoom out")
     }
 
     Item {

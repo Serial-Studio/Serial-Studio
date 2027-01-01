@@ -2,7 +2,7 @@
 
 An Arduino running `Serial.println("1,2,3")` at 115200 baud is the shortest path: select **UART/COM**, pick the port, set **Baud Rate** to 115200 and click **Connect** in the toolbar. The console then shows the raw text, and [Getting Started](Getting-Started.md#your-first-connection-quick-plot-mode) turns it into plots. Quick Plot mode needs no project: it expects comma-separated values ending in a newline, which is what `Serial.println("1,2,3")` sends.
 
-The **Setup Panel** is the **Device Setup** panel on the right edge of the window, where you pick a driver and set its connection fields. Project-level settings, such as the MQTT Publisher, live in the Project Editor.
+The **Setup** panel is on the right edge of the window. It is where you pick a driver and set its connection fields. Project-level settings, such as the MQTT Publisher, live in the Project Editor.
 
 UART, Network and Bluetooth LE are free; the rest need Pro. OPC UA, EtherNet/IP, S7 and IEC 104 have their own pages: [OPC UA](Drivers-OPC-UA.md), [EtherNet/IP](Drivers-EtherNet-IP.md), [S7](Drivers-S7.md), [IEC 104](Drivers-IEC-104.md). For protocol selection, see [Communication Protocols](Communication-Protocols.md); for the driver model, see [Devices](Devices.md).
 

@@ -11,7 +11,7 @@ OPC UA is a Pro feature. The official build runs Pro features with a license or 
 The `OPC UA PLC Simulator` is a Python 3 server that models a bottling line. Its script, `opcua_plc_simulator.py`, lives in the Serial Studio GitHub repository under `examples/OPC UA PLC Simulator/`. Download that folder, or clone the repository. The **Examples** toolbar button fetches example projects, not this script.
 
 1. Install the server library and start the simulator: `pip install asyncua`, then `python "examples/OPC UA PLC Simulator/opcua_plc_simulator.py"`.
-2. In the **Device Setup** panel, set the **Connection** selector to **OPC UA**. Keep the endpoint `opc.tcp://127.0.0.1:4840` and press **Discover**.
+2. In the **Setup** panel, set the **Connection** selector to **OPC UA**. Keep the endpoint `opc.tcp://127.0.0.1:4840` and press **Discover**.
 3. Press **Browse Tags...**. In the dialog that opens, tick the `Plant` folder and press **OK**. Back in the panel, press **Generate Project**.
 4. Press **Connect** in the toolbar. The generated dashboard has one group per folder the ticked tags live in. `FaultySensor` is a tag the simulator makes fail on purpose: it holds its last good value while the simulator reports the fault.
 
@@ -46,7 +46,7 @@ Secure policies need a one-time certificate trust step: see [Secure connections]
 
 ## Setup panel settings
 
-The OPC UA driver (Serial Studio Pro) is configured in the **Device Setup** panel: set the **Connection** selector to **OPC UA**. One source is one session with one server; the session subscribes to every selected tag.
+The OPC UA driver (Serial Studio Pro) is configured in the **Setup** panel: set the **Connection** selector to **OPC UA**. One source is one session with one server; the session subscribes to every selected tag.
 
 | Setting | Default | What it does |
 |---------|---------|--------------|
@@ -161,7 +161,7 @@ The decision is stored per installation, keyed by fingerprint. A server that is 
 
 ### Letting the server trust you
 
-A secure channel is mutual. On the first secure connection Serial Studio generates its own client certificate and keeps it, so a server operator has to trust this installation once rather than on every launch. With a Policy other than `None`, an **Identity** row appears in the OPC UA section of the Device Setup panel:
+A secure channel is mutual. On the first secure connection Serial Studio generates its own client certificate and keeps it, so a server operator has to trust this installation once rather than on every launch. With a Policy other than `None`, an **Identity** row appears in the OPC UA section of the Setup panel:
 
 - **Export…** is enabled once the first secure connection has generated the certificate. It writes the certificate where the server expects trusted clients (`pki/trusted/certs` on many servers). The private key is never exported.
 - **Replace** generates a new certificate and key. Every server that trusted the old one has to trust the new one, so use it only when the key may have been exposed.

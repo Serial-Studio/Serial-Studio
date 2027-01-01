@@ -36,9 +36,9 @@ Widgets.SmartDialog {
   // Window setup: resizable, always on top (it accompanies the project editor)
   //
   fixedSize: false
-  preferredWidth: 700
-  preferredHeight: 600
   title: qsTr("Test Frame Parser")
+  preferredWidth: Math.max(700, layout.implicitWidth)
+  preferredHeight: Math.max(600, layout.implicitHeight)
 
   //
   // Public interface: works with every frame parser language (JS, Lua, Native)
@@ -83,7 +83,7 @@ Widgets.SmartDialog {
   // Uppercase section label, shared by every section (same idiom as the trigger dialog)
   //
   component SectionLabel: Label {
-    font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
+    font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
     color: Cpp_ThemeManager.colors["pane_section_label"]
     Component.onCompleted: font.capitalization = Font.AllUppercase
   }
@@ -183,6 +183,8 @@ Widgets.SmartDialog {
   }
 
   dialogContent: ColumnLayout {
+    id: layout
+
     spacing: 4
 
     //
@@ -195,16 +197,9 @@ Widgets.SmartDialog {
     GroupBox {
       Layout.fillWidth: true
 
-      background: Rectangle {
-        radius: 2
-        border.width: 1
-        border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-      }
-
       GridLayout {
         columns: 4
-        rowSpacing: 4
+        rowSpacing: 8
         columnSpacing: 8
         anchors.fill: parent
 
@@ -217,6 +212,8 @@ Widgets.SmartDialog {
         }
 
         Widgets.Combo {
+          objectName: "frameParserTest.detection"
+
           Layout.row: 0
           Layout.column: 1
           Layout.fillWidth: true
@@ -240,6 +237,8 @@ Widgets.SmartDialog {
         }
 
         Widgets.Combo {
+          objectName: "frameParserTest.decoder"
+
           Layout.row: 0
           Layout.column: 3
           Layout.fillWidth: true
@@ -264,7 +263,9 @@ Widgets.SmartDialog {
           color: Cpp_ThemeManager.colors["text"]
         }
 
-        TextField {
+        Widgets.LineField {
+          objectName: "frameParserTest.frameStart"
+
           Layout.row: 1
           Layout.column: 1
           Layout.fillWidth: true
@@ -285,7 +286,9 @@ Widgets.SmartDialog {
           color: Cpp_ThemeManager.colors["text"]
         }
 
-        TextField {
+        Widgets.LineField {
+          objectName: "frameParserTest.frameEnd"
+
           Layout.row: 1
           Layout.column: 3
           text: tester.frameEnd
@@ -305,6 +308,8 @@ Widgets.SmartDialog {
         }
 
         Widgets.Combo {
+          objectName: "frameParserTest.checksum"
+
           Layout.row: 2
           Layout.column: 1
           Layout.fillWidth: true
@@ -320,6 +325,8 @@ Widgets.SmartDialog {
         }
 
         CheckBox {
+          objectName: "frameParserTest.hexDelimiters"
+
           Layout.row: 2
           Layout.column: 3
           Layout.leftMargin: -6
@@ -347,29 +354,24 @@ Widgets.SmartDialog {
     GroupBox {
       Layout.fillWidth: true
 
-      background: Rectangle {
-        radius: 2
-        border.width: 1
-        border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-      }
-
       ColumnLayout {
         spacing: 6
         anchors.fill: parent
 
         RowLayout {
-          spacing: 4
+          spacing: 8
           Layout.fillWidth: true
 
-          TextField {
+          Widgets.LineField {
             id: sampleInput
+
+            objectName: "frameParserTest.sample"
 
             Layout.fillWidth: true
             onAccepted: root.evaluate()
             font: Cpp_Misc_CommonFonts.monoFont
             placeholderText: hexToggle.checked ? qsTr("Enter hex bytes (e.g. 01 A2 FF)")
-                                               : qsTr("Enter raw stream bytes here...")
+                                               : qsTr("Enter raw stream bytes here…")
 
             onTextChanged: {
               if (hexToggle.checked) {
@@ -387,6 +389,8 @@ Widgets.SmartDialog {
 
           CheckBox {
             id: hexToggle
+
+            objectName: "frameParserTest.hex"
 
             text: qsTr("Hex")
             onToggled: Cpp_UI_Alarms.playEvent("toggle")
@@ -455,13 +459,6 @@ Widgets.SmartDialog {
       Layout.fillHeight: true
       Layout.minimumHeight: 180
 
-      background: Rectangle {
-        radius: 2
-        border.width: 1
-        border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-      }
-
       ColumnLayout {
         spacing: 6
         anchors.fill: parent
@@ -475,7 +472,7 @@ Widgets.SmartDialog {
           readonly property string message: root.previewError.length > 0 ? root.previewError
                                                                          : tester.paramError
 
-          radius: 2
+          radius: 5
           visible: message.length > 0
           Layout.fillWidth: true
           Layout.minimumHeight: visible ? errorLabel.implicitHeight + 12 : 0
@@ -504,6 +501,8 @@ Widgets.SmartDialog {
         //
         RowLayout {
           spacing: 8
+          Layout.leftMargin: 6
+          Layout.rightMargin: 6
           Layout.fillWidth: true
 
           Label {
@@ -571,8 +570,9 @@ Widgets.SmartDialog {
             required property var modelData
             required property int index
 
-            width: resultsTree.width
+            radius: 5
             height: 22
+            width: resultsTree.width
             color: index % 2 === 0 ? "transparent"
                                    : Cpp_ThemeManager.colors["alternate_base"]
 
@@ -580,6 +580,8 @@ Widgets.SmartDialog {
               spacing: 8
 
               anchors {
+                leftMargin: 6
+                rightMargin: 6
                 left: parent.left
                 right: parent.right
                 verticalCenter: parent.verticalCenter
@@ -638,10 +640,12 @@ Widgets.SmartDialog {
     //
     RowLayout {
       spacing: 8
-      Layout.topMargin: 6
+      Layout.topMargin: 16
       Layout.fillWidth: true
 
       Widgets.IconButton {
+        objectName: "frameParserTest.clear"
+
         text: qsTr("Clear")
         onClicked: root.clearResults()
         icon.source: "qrc:/icons/buttons/clear.svg"
@@ -653,13 +657,18 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
+        objectName: "frameParserTest.close"
+
         text: qsTr("Close")
         onClicked: root.close()
         icon.source: "qrc:/icons/buttons/close.svg"
       }
 
       Widgets.IconButton {
+        objectName: "frameParserTest.evaluate"
+
         rightPadding: 8
+        highlighted: true
         text: qsTr("Evaluate")
         onClicked: root.evaluate()
         icon.source: "qrc:/icons/buttons/media-play.svg"

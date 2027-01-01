@@ -23,7 +23,7 @@ import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls
 
-// Project table header: gradient row of bold labels driven by `columns`.
+// Project table header: flat row of bold labels driven by `columns`.
 Rectangle {
   id: header
 
@@ -34,10 +34,7 @@ Rectangle {
 
   implicitHeight: rowHeight
 
-  gradient: Gradient {
-    GradientStop { position: 0; color: Cpp_ThemeManager.colors["table_bg_header_top"] }
-    GradientStop { position: 1; color: Cpp_ThemeManager.colors["table_bg_header_bottom"] }
-  }
+  color: Cpp_ThemeManager.colors["groupbox_background"]
 
   //
   // 1-px bottom border separates the header from the first row
@@ -46,7 +43,7 @@ Rectangle {
     height: 1
     width: parent.width
     anchors.bottom: parent.bottom
-    color: Cpp_ThemeManager.colors["table_border_header"]
+    color: Cpp_ThemeManager.colors["groupbox_border"]
   }
 
   //
@@ -84,7 +81,7 @@ Rectangle {
             text: columnData ? (columnData.title || "") : ""
             elide: Text.ElideRight
             font: Cpp_Misc_CommonFonts.boldUiFont
-            color: Cpp_ThemeManager.colors["table_fg_header"]
+            color: Cpp_ThemeManager.colors["pane_section_label"]
           }
         }
 
@@ -92,7 +89,7 @@ Rectangle {
           id: separatorComponent
 
           Rectangle {
-            color: Cpp_ThemeManager.colors["table_separator"]
+            color: "transparent"
           }
         }
       }

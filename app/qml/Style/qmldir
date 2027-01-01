@@ -1,0 +1,24 @@
+# SPDX-FileCopyrightText: 2026 Alex Spataru
+# SPDX-License-Identifier: GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial
+
+module SerialStudioStyle
+Button 1.0 Button.qml
+ToolButton 1.0 ToolButton.qml
+TextField 1.0 TextField.qml
+CheckBox 1.0 CheckBox.qml
+RadioButton 1.0 RadioButton.qml
+Switch 1.0 Switch.qml
+ComboBox 1.0 ComboBox.qml
+TextArea 1.0 TextArea.qml
+SpinBox 1.0 SpinBox.qml
+Slider 1.0 Slider.qml
+GroupBox 1.0 GroupBox.qml
+Menu 1.0 Menu.qml
+MenuItem 1.0 MenuItem.qml
+MenuSeparator 1.0 MenuSeparator.qml
+ToolTip 1.0 ToolTip.qml
+ScrollBar 1.0 ScrollBar.qml
+ProgressBar 1.0 ProgressBar.qml
+ItemDelegate 1.0 ItemDelegate.qml
+TabBar 1.0 TabBar.qml
+TabButton 1.0 TabButton.qml

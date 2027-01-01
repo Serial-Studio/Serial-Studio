@@ -4,23 +4,23 @@
 
 Your board prints `23.5,60,1013` once per second. Quick Plot mode plots those three numbers the moment you connect. Console Only mode shows you the raw bytes instead, and Project File mode lets you design the dashboard yourself.
 
-Those are the three operation modes in Serial Studio. Set the mode with **Operation Mode** in the **Device Setup** panel on the right side of the main window. Every mode works with every driver. UART, Network and Bluetooth LE are free; any other bus needs Pro, in every mode. See [Devices](Devices.md) for the driver list and [Pro vs Free Features](Pro-vs-Free.md) for the rest.
+Those are the three operation modes in Serial Studio. Set the mode with **Operation Mode** in the **Setup** panel on the right side of the main window. Every mode works with every driver. UART, Network and Bluetooth LE are free; any other bus needs Pro, in every mode. See [Devices](Devices.md) for the driver list and [Pro vs Free Features](Pro-vs-Free.md) for the rest.
 
 If your board prints numbers, start with Quick Plot. All three modes are available in the free edition; individual features inside a project, such as multi-source, dataset transforms and Variables, need Pro.
 
 ## Console Only mode
 
-In Console Only mode, Serial Studio shows raw bytes in the terminal and builds no dashboard. Set **Operation Mode** to "Console Only (No Parsing)" in the **Device Setup** panel to use it.
+In Console Only mode, Serial Studio shows raw bytes in the terminal and builds no dashboard. Set **Operation Mode** to "Console Only (No Parsing)" in the **Setup** panel to use it.
 
 Bytes go straight from the device to the terminal. Nothing is split into frames, plotted, or exported to CSV, and no frame parser runs. The terminal shows the stream as ASCII or hex and you can save the transcript to a file. The input box still sends bytes back to the device.
 
-If the console shows `ÿÿ¿¿` instead of numbers, the baud rate is wrong. Change it in **Device Setup** and reconnect.
+If the console shows `ÿÿ¿¿` instead of numbers, the baud rate is wrong. Change it in **Setup** and reconnect.
 
 This is the mode for checking baud rate, wiring and framing before you build a project. It also shows you what a stream looks like when another mode parses it wrong, and it lets you talk to a device with a text protocol such as AT commands.
 
 ## Quick Plot mode
 
-Quick Plot is the Serial Studio mode that plots text lines with no project file and no script. To use it, set **Operation Mode** to "Quick Plot (Auto-Detected Format)" in the **Device Setup** panel, pick your port and baud rate, then connect.
+Quick Plot is the Serial Studio mode that plots text lines with no project file and no script. To use it, set **Operation Mode** to "Quick Plot (Auto-Detected Format)" in the **Setup** panel, pick your port and baud rate, then connect.
 
 ### Example input
 
@@ -41,7 +41,7 @@ void loop() {
 }
 ```
 
-It prints `23.5,60` once per second. In Quick Plot, set 9600 baud in **Device Setup** so it matches `Serial.begin(9600)`. Each line is one sample (a frame), and each number becomes one plot (a channel).
+It prints `23.5,60` once per second. In Quick Plot, set 9600 baud in **Setup** so it matches `Serial.begin(9600)`. Each line is one sample (a frame), and each number becomes one plot (a channel).
 
 To name the plots, print a header once in `setup()` with `Serial.println("Temperature,Humidity");`. The stream then looks like this, and the text line titles the channels:
 
@@ -96,7 +96,7 @@ Quick Plot has no manual format override (use Save as Project for anything the d
 
 ## Project File mode
 
-In Project File mode, a `.ssproj` file on the host defines the Serial Studio dashboard. Set **Operation Mode** to "Parse via Project File" in the **Device Setup** panel, then load an existing project or build one in the Project Editor (the **Project Editor** button in the toolbar).
+In Project File mode, a `.ssproj` file on the host defines the Serial Studio dashboard. Set **Operation Mode** to "Parse via Project File" in the **Setup** panel, then load an existing project or build one in the Project Editor (the **Project Editor** button in the toolbar).
 
 Say your device sends `23.5,60` followed by a newline. In the Project Editor:
 

@@ -31,6 +31,10 @@ import ".." as Widgets
 Popup {
   id: root
 
+  transformOrigin: Popup.Top
+  enter: Widgets.PopupEnter {}
+  exit: Widgets.PopupExit {}
+
   //
   // The PlotWidget the accepted marker is added to
   //
@@ -66,11 +70,11 @@ Popup {
     spacing: 6
 
     Label {
-      text: qsTr("Marker name:")
+      text: qsTr("Marker name")
       color: Cpp_ThemeManager.colors["widget_text"]
     }
 
-    TextField {
+    Widgets.LineField {
       id: _markerName
 
       Layout.preferredWidth: 140

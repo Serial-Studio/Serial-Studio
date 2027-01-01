@@ -121,7 +121,7 @@ RowLayout {
     Layout.alignment: Qt.AlignVCenter
     ToolTip.text: qsTr("Attach files (or drag files and folders into the chat)")
     ToolTip.visible: hovered
-    ToolTip.delay: 400
+    ToolTip.delay: 700
     opacity: 0.85
     icon.width: 16
     icon.height: 16
@@ -161,7 +161,7 @@ RowLayout {
                   ? qsTr("Stop generating")
                   : qsTr("Send message (Enter)")
     ToolTip.visible: hovered
-    ToolTip.delay: 400
+    ToolTip.delay: 700
 
     background: Rectangle {
       anchors.fill: parent

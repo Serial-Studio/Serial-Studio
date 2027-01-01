@@ -223,14 +223,14 @@ Item {
 
     DashboardToolButton {
       glyph: "commands/color"
-      ToolTip.text: qsTr("Show Colorbar")
+      ToolTip.text: qsTr("Show colorbar")
       checked: root.model && root.model.colorbarVisible
       onClicked: root.toggleSetting("colorbarVisible", "colorbarVisible")
     }
 
     DashboardToolButton {
       glyph: "commands/abscissa"
-      ToolTip.text: qsTr("Show Axes & Grid")
+      ToolTip.text: qsTr("Show axes & grid")
       checked: root.model && root.model.axisVisible
       onClicked: root.toggleSetting("axisVisible", "axisVisible")
     }
@@ -243,14 +243,14 @@ Item {
 
     DashboardToolButton {
       glyph: "commands/crosshair"
-      ToolTip.text: qsTr("Show Crosshair")
+      ToolTip.text: qsTr("Show crosshair")
       checked: root.model && root.model.cursorEnabled
       onClicked: root.toggleSetting("cursorEnabled", "cursorEnabled")
     }
 
     DashboardToolButton {
       glyph: "commands/labels"
-      ToolTip.text: qsTr("Show Frequency Markers")
+      ToolTip.text: qsTr("Show frequency markers")
       checked: root.model && root.model.markersVisible
       onClicked: root.toggleSetting("markersVisible", "showFrequencyMarkers")
     }
@@ -268,7 +268,7 @@ Item {
     DashboardToolButton {
       visible: Cpp_CommercialBuild
       glyph: "commands/audio-file"
-      ToolTip.text: qsTr("Record Audio")
+      ToolTip.text: qsTr("Record audio")
       checked: Cpp_CommercialBuild && root.model && root.model.audioRecordingEnabled
       onClicked: {
         if (root.model)
@@ -282,7 +282,7 @@ Item {
     DashboardToolButton {
       visible: Cpp_CommercialBuild
       glyph: "commands/sound-folder"
-      ToolTip.text: qsTr("Open Recordings Folder")
+      ToolTip.text: qsTr("Open recordings folder")
       onClicked: {
         if (root.model)
           Cpp_Misc_Utilities.revealFile(root.model.recordingsFolder())

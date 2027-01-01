@@ -95,6 +95,16 @@ Widgets.SmartDialog {
   }
 
   //
+  // Status mark beside the status line: warn on a failure or a silent link, ok while live
+  //
+  readonly property string statusKind: {
+    if (Cpp_API_Mirror.lastError.length > 0 || (Cpp_API_Mirror.attached && Cpp_API_Mirror.stale))
+      return "warn"
+
+    return Cpp_API_Mirror.attached && Cpp_API_Mirror.live ? "ok" : "off"
+  }
+
+  //
   // Splits a remembered "host:port" entry back into the fields, with its stored token
   //
   function applyEndpoint(text) {
@@ -117,193 +127,213 @@ Widgets.SmartDialog {
   //
   // Dialog contents
   //
-  dialogContent: ColumnLayout {
-    id: layout
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: layout.implicitHeight
 
-    spacing: 12
+    ColumnLayout {
+      id: layout
 
-    //
-    // What this dialog does, and what it does not
-    //
-    Label {
-      wrapMode: Text.WordWrap
-      Layout.fillWidth: true
-      Layout.maximumWidth: 440
-      font: Cpp_Misc_CommonFonts.uiFont
-      color: Cpp_ThemeManager.colors["text"]
-      text: qsTr("Watch another Serial Studio instance's dashboard over the network. The view is "
-               + "read-only: nothing you do here reaches the remote device.")
-    }
-
-    //
-    // Connection parameters
-    //
-    GridLayout {
-      columns: 2
-      rowSpacing: 6
-      columnSpacing: 8
-      Layout.fillWidth: true
-
-      Label {
-        text: qsTr("Recent") + ":"
-        visible: recentCombo.visible
-        color: Cpp_ThemeManager.colors["text"]
-      }
-
-      Widgets.Combo {
-        id: recentCombo
-
-        Layout.fillWidth: true
-        opacity: enabled ? 1 : 0.5
-        enabled: !Cpp_API_Mirror.attached
-        model: Cpp_API_Mirror.recentEndpoints
-        visible: Cpp_API_Mirror.recentEndpoints.length > 0
-
-        onCurrentIndexChanged: {
-          if (count <= 0)
-            return
-
-          root.applyEndpoint(String(currentText))
-        }
-      }
-
-      Label {
-        text: qsTr("Host") + ":"
-        color: Cpp_ThemeManager.colors["text"]
-      }
-
-      Widgets.LineField {
-        text: root.host
-        Layout.fillWidth: true
-        opacity: enabled ? 1 : 0.5
-        onTextEdited: root.host = text
-        enabled: !Cpp_API_Mirror.attached
-        placeholderText: qsTr("Host name or IP address")
-      }
-
-      Label {
-        text: qsTr("Port") + ":"
-        color: Cpp_ThemeManager.colors["text"]
-      }
-
-      Widgets.SpinBox {
-        from: 1
-        to: 65535
-        editable: true
-        value: root.port
-        Layout.fillWidth: true
-        opacity: enabled ? 1 : 0.5
-        enabled: !Cpp_API_Mirror.attached
-        onValueModified: root.port = value
-      }
-
-      Label {
-        text: qsTr("Token") + ":"
-        color: Cpp_ThemeManager.colors["text"]
-      }
-
-      Widgets.LineField {
-        text: root.token
-        Layout.fillWidth: true
-        opacity: enabled ? 1 : 0.5
-        onTextEdited: root.token = text
-        enabled: !Cpp_API_Mirror.attached
-        echoMode: TextInput.PasswordEchoOnEdit
-        placeholderText: qsTr("Required only for connections from another machine")
-      }
-    }
-
-    //
-    // Status and refusal reason
-    //
-    Rectangle {
-      radius: 2
-      border.width: 1
-      Layout.fillWidth: true
-      color: Cpp_ThemeManager.colors["groupbox_background"]
-      border.color: Cpp_ThemeManager.colors["groupbox_border"]
-      Layout.preferredHeight: statusLayout.implicitHeight + 16
-
-      ColumnLayout {
-        id: statusLayout
-
-        spacing: 4
-        anchors.margins: 8
-        anchors.fill: parent
-
-        Label {
-          wrapMode: Text.WordWrap
-          Layout.fillWidth: true
-          text: root.statusText
-          font: Cpp_Misc_CommonFonts.customUiFont(0.9)
-          color: Cpp_ThemeManager.colors["text"]
-        }
-
-        Label {
-          opacity: 0.8
-          wrapMode: Text.WordWrap
-          Layout.fillWidth: true
-          text: root.blockReason
-          visible: root.blockReason.length > 0
-          font: Cpp_Misc_CommonFonts.customUiFont(0.9)
-          color: Cpp_ThemeManager.colors["text"]
-        }
-      }
-    }
-
-    //
-    // The v1 trust model, stated where the credential is typed
-    //
-    Label {
-      opacity: 0.8
-      wrapMode: Text.WordWrap
-      Layout.fillWidth: true
-      Layout.maximumWidth: 440
-      font: Cpp_Misc_CommonFonts.customUiFont(0.85)
-      color: Cpp_ThemeManager.colors["text"]
-      text: qsTr("The link is not encrypted. The token authorizes the connection but does not "
-               + "protect what travels over it, so use this on a trusted network or through a "
-               + "tunnel.")
-    }
-
-    //
-    // Actions
-    //
-    RowLayout {
       spacing: 12
-      Layout.topMargin: 4
-      Layout.fillWidth: true
+      anchors.fill: parent
 
-      Item {
+      //
+      // What this dialog does, and what it does not
+      //
+      Label {
+        wrapMode: Text.WordWrap
         Layout.fillWidth: true
+        color: Cpp_ThemeManager.colors["text"]
+        text: qsTr("Watch another Serial Studio instance's dashboard over the network. The view is "
+                 + "read-only: nothing you do here reaches the remote device.")
       }
 
-      Widgets.IconButton {
-        text: qsTr("Close")
-        horizontalPadding: 8
-        onClicked: root.close()
-        font: Cpp_Misc_CommonFonts.uiFont
-        icon.source: "qrc:/icons/buttons/close.svg"
+      //
+      // Connection parameters
+      //
+      GroupBox {
+        Layout.fillWidth: true
+
+        GridLayout {
+          columns: 2
+          rowSpacing: 8
+          columnSpacing: 12
+          anchors.fill: parent
+
+          Label {
+            text: qsTr("Recent")
+            visible: recentCombo.visible
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+          }
+
+          Widgets.Combo {
+            id: recentCombo
+
+            objectName: "remoteAttach.recent"
+
+            Layout.fillWidth: true
+            opacity: enabled ? 1 : 0.5
+            enabled: !Cpp_API_Mirror.attached
+            model: Cpp_API_Mirror.recentEndpoints
+            visible: Cpp_API_Mirror.recentEndpoints.length > 0
+
+            onCurrentIndexChanged: {
+              if (count <= 0)
+                return
+
+              root.applyEndpoint(String(currentText))
+            }
+          }
+
+          Label {
+            text: qsTr("Host")
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+          }
+
+          Widgets.LineField {
+            objectName: "remoteAttach.host"
+
+            text: root.host
+            Layout.fillWidth: true
+            opacity: enabled ? 1 : 0.5
+            onTextEdited: root.host = text
+            enabled: !Cpp_API_Mirror.attached
+            placeholderText: qsTr("Host name or IP address")
+          }
+
+          Label {
+            text: qsTr("Port")
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+          }
+
+          Widgets.SpinBox {
+            objectName: "remoteAttach.port"
+
+            from: 1
+            to: 65535
+            editable: true
+            value: root.port
+            Layout.fillWidth: true
+            opacity: enabled ? 1 : 0.5
+            enabled: !Cpp_API_Mirror.attached
+            onValueModified: root.port = value
+            textFromValue: (value) => String(value)
+            valueFromText: (text) => {
+              const parsed = parseInt(text, 10)
+              return isNaN(parsed) ? value : parsed
+            }
+          }
+
+          Label {
+            text: qsTr("Token")
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+          }
+
+          Widgets.LineField {
+            objectName: "remoteAttach.token"
+
+            text: root.token
+            Layout.fillWidth: true
+            opacity: enabled ? 1 : 0.5
+            onTextEdited: root.token = text
+            enabled: !Cpp_API_Mirror.attached
+            echoMode: TextInput.PasswordEchoOnEdit
+            placeholderText: qsTr("Required only for connections from another machine")
+          }
+      }
       }
 
-      Widgets.IconButton {
-        horizontalPadding: 8
-        text: qsTr("Detach")
-        visible: Cpp_API_Mirror.attached
-        font: Cpp_Misc_CommonFonts.uiFont
-        onClicked: Cpp_API_Mirror.detach()
-        icon.source: "qrc:/icons/buttons/cancel.svg"
+      //
+      // Status and refusal reason
+      //
+      GroupBox {
+        Layout.fillWidth: true
+
+        RowLayout {
+          spacing: 10
+          anchors.fill: parent
+
+          Widgets.StatusMark {
+            size: 18
+            kind: root.statusKind
+            Layout.alignment: Qt.AlignTop
+          }
+
+          ColumnLayout {
+            spacing: 4
+            Layout.fillWidth: true
+
+            Label {
+              wrapMode: Text.WordWrap
+              Layout.fillWidth: true
+              text: root.statusText
+              color: Cpp_ThemeManager.colors["text"]
+            }
+
+            Label {
+              wrapMode: Text.WordWrap
+              Layout.fillWidth: true
+              text: root.blockReason
+              visible: root.blockReason.length > 0
+              font: Cpp_Misc_CommonFonts.customUiFont(0.9)
+              color: Cpp_ThemeManager.colors["placeholder_text"]
+            }
+          }
+        }
       }
 
-      Widgets.IconButton {
-        highlighted: true
-        horizontalPadding: 8
-        text: qsTr("Attach")
-        onClicked: root.attachNow()
-        font: Cpp_Misc_CommonFonts.uiFont
-        visible: !Cpp_API_Mirror.attached
-        icon.source: "qrc:/icons/buttons/apply.svg"
-        enabled: Cpp_API_Mirror.canAttach && root.host.length > 0
+      //
+      // The v1 trust model, stated where the credential is typed
+      //
+      Label {
+        wrapMode: Text.WordWrap
+        Layout.fillWidth: true
+        font: Cpp_Misc_CommonFonts.customUiFont(0.9)
+        color: Cpp_ThemeManager.colors["placeholder_text"]
+        text: qsTr("The link is not encrypted. The token authorizes the connection but does not "
+                 + "protect what travels over it, so use this on a trusted network or through a "
+                 + "tunnel.")
+      }
+
+      //
+      // Actions
+      //
+      RowLayout {
+        spacing: 8
+        Layout.topMargin: 8
+        Layout.fillWidth: true
+
+        Item {
+          Layout.fillWidth: true
+        }
+
+        Widgets.IconButton {
+          objectName: "remoteAttach.close"
+
+          text: qsTr("Close")
+          onClicked: root.close()
+          icon.source: "qrc:/icons/buttons/close.svg"
+        }
+
+        Widgets.IconButton {
+          objectName: "remoteAttach.detach"
+
+          text: qsTr("Detach")
+          visible: Cpp_API_Mirror.attached
+          onClicked: Cpp_API_Mirror.detach()
+          icon.source: "qrc:/icons/buttons/cancel.svg"
+        }
+
+        Widgets.IconButton {
+          objectName: "remoteAttach.attach"
+
+          highlighted: true
+          text: qsTr("Attach")
+          onClicked: root.attachNow()
+          visible: !Cpp_API_Mirror.attached
+          icon.source: "qrc:/icons/buttons/apply.svg"
+          enabled: Cpp_API_Mirror.canAttach && root.host.length > 0
+        }
       }
     }
   }

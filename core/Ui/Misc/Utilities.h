@@ -68,6 +68,9 @@ public:
 
   [[nodiscard]] static QIcon coloredSvgIcon(const QString& svgPath, const QColor& color);
   [[nodiscard]] Q_INVOKABLE static QString hdpiImagePath(const QString& path);
+  [[nodiscard]] Q_INVOKABLE static bool confirmDestructive(const QString& headline,
+                                                           const QString& detail,
+                                                           const QString& windowTitle);
 
   // clang-format off
   static int showMessageBox(const QString& text,

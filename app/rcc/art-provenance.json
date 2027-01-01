@@ -2890,6 +2890,16 @@
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
+  "iconpacks/basic/commands/32/notifications.png": {
+   "sha256": "5016b55116883c59b4ab9440098ac1af59c273673492055041487c327dcf7124",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/commands/32/notifications@2x.png": {
+   "sha256": "831be5818edcf3b786a85fc867b7cadabf686b504172f67d1df7be267dfdb810",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
   "iconpacks/basic/commands/32/open-project.png": {
    "sha256": "48c18c3a179fa7e4e66f007133a7ada2c0035d1fbeafb4e8244d14999543eadd",
    "source": "drawn",
@@ -2917,6 +2927,16 @@
   },
   "iconpacks/basic/commands/32/pictures-folder@2x.png": {
    "sha256": "34300a034d7a97b6e5008549594133108ece30437bbf337c28a6e9adc5e5f25f",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/commands/32/plotting.png": {
+   "sha256": "434470d35cb35b0eb6a1b83b5327eef3f86b44d0f6a7280565c00391640ef75f",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/commands/32/plotting@2x.png": {
+   "sha256": "40ad3366a0671bde457aaa0e31c58175f7cb049b5580347b6107290c63060653",
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
@@ -3027,6 +3047,26 @@
   },
   "iconpacks/basic/commands/32/sound-unmute@2x.png": {
    "sha256": "a095169ae33fee4bb9ebd52b4eb1458da58130cece0fc7959c88c8f134fd30b9",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/commands/32/startup.png": {
+   "sha256": "cc78b9a3bbbdb685eba9a6441e681e799bb90bb8e95bcb50500880959637bd01",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/commands/32/startup@2x.png": {
+   "sha256": "0bb573bd423d24f2e9bd69801bb49394512e36163d116d7d146fd35a3f1882d1",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/commands/32/taskbar.png": {
+   "sha256": "54a818330d40b151c006f6ecb6e06e680532583f73872ce5564b2182208ca184",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/commands/32/taskbar@2x.png": {
+   "sha256": "bff846f40c8db414dac14feb299b18f7005350c7e0ba4daa84c480906a82ffc2",
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
@@ -8640,6 +8680,11 @@
    "source": "tabler",
    "license": "MIT"
   },
+  "iconpacks/fine-line/commands/48/notifications.svg": {
+   "sha256": "4fbe42288f65debad7f9ba8858fe1ad695b41734e1a50c9902079b671df02139",
+   "source": "tabler",
+   "license": "MIT"
+  },
   "iconpacks/fine-line/commands/48/open-project.svg": {
    "sha256": "8d818d2c6fbfe42c23024031daf4eb23be9a8d8ac313ec467d5d9f5a3cf6006d",
    "source": "tabler",
@@ -8667,6 +8712,11 @@
   },
   "iconpacks/fine-line/commands/48/pictures-folder.svg": {
    "sha256": "cf844dd23151c97c065ace5d56467c6fad8c9e4e8ca3c4bb377b0fb395fac33f",
+   "source": "tabler",
+   "license": "MIT"
+  },
+  "iconpacks/fine-line/commands/48/plotting.svg": {
+   "sha256": "84976e102527141000cf559036d18d683f6de9a2a2b98e3d41d6cde0896fe193",
    "source": "tabler",
    "license": "MIT"
   },
@@ -8735,8 +8785,18 @@
    "source": "tabler",
    "license": "MIT"
   },
+  "iconpacks/fine-line/commands/48/startup.svg": {
+   "sha256": "ba2cacf9fb1c916469669c8cdaa917e0fdb2f57a9bcea625e410d08f70b9cf1d",
+   "source": "tabler",
+   "license": "MIT"
+  },
   "iconpacks/fine-line/commands/48/sweep.svg": {
    "sha256": "faef985063dbc84cc86b16d42de851b351a567365e2a15d1af9c8d400704899c",
+   "source": "tabler",
+   "license": "MIT"
+  },
+  "iconpacks/fine-line/commands/48/taskbar.svg": {
+   "sha256": "3043f175782956f72f956edab36d9df5644fb4ad8b8750df5de9bf5194fad34f",
    "source": "tabler",
    "license": "MIT"
   },
@@ -10611,9 +10671,11 @@
   "iconpacks/basic/commands/32/menu-bar",
   "iconpacks/basic/commands/32/mf4",
   "iconpacks/basic/commands/32/mf4-log",
+  "iconpacks/basic/commands/32/notifications",
   "iconpacks/basic/commands/32/open-project",
   "iconpacks/basic/commands/32/pause",
   "iconpacks/basic/commands/32/pictures-folder",
+  "iconpacks/basic/commands/32/plotting",
   "iconpacks/basic/commands/32/project-setup",
   "iconpacks/basic/commands/32/quit",
   "iconpacks/basic/commands/32/remote-attach",
@@ -10625,6 +10687,8 @@
   "iconpacks/basic/commands/32/sound-folder",
   "iconpacks/basic/commands/32/sound-mute",
   "iconpacks/basic/commands/32/sound-unmute",
+  "iconpacks/basic/commands/32/startup",
+  "iconpacks/basic/commands/32/taskbar",
   "iconpacks/basic/commands/32/tools",
   "iconpacks/basic/commands/32/window-close",
   "iconpacks/basic/commands/32/window-minimize",

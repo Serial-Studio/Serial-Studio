@@ -731,7 +731,10 @@ Item {
 
         TrayButton {
           iconSize: 12
+          ToolTip.delay: 700
           mirrorIconInRtl: true
+          ToolTip.visible: hovered
+          ToolTip.text: qsTr("Scroll left")
           visible: buttonsContainer.showNavButtons
           icon.source: "qrc:/icons/buttons/backward.svg"
           onClicked: {
@@ -814,7 +817,10 @@ Item {
 
         TrayButton {
           iconSize: 12
+          ToolTip.delay: 700
           mirrorIconInRtl: true
+          ToolTip.visible: hovered
+          ToolTip.text: qsTr("Scroll right")
           visible: buttonsContainer.showNavButtons
           icon.source: "qrc:/icons/buttons/forward.svg"
           onClicked: {
@@ -924,7 +930,10 @@ Item {
     TrayButton {
       id: _layoutButton
 
+      ToolTip.delay: 700
+      ToolTip.visible: hovered
       enabled: !Cpp_UI_Dashboard.frozen
+      ToolTip.text: qsTr("Arrange windows")
       icon.source: "qrc:/icons/buttons/auto-layout.svg"
       highlighted: taskBar.windowManager.autoLayoutEnabled
       visible: !(app.runtimeMode && Cpp_UI_Dashboard.frozen)
@@ -995,7 +1004,10 @@ Item {
     // Edit workspace button (only for user workspaces)
     //
     TrayButton {
+      ToolTip.delay: 700
+      ToolTip.visible: hovered
       visible: !app.runtimeMode
+      ToolTip.text: qsTr("Edit this workspace")
       enabled: taskBar && taskBar.activeGroupId >= 1000
       icon.source: "qrc:/icons/buttons/workspace-settings.svg"
       onClicked: {
@@ -1068,7 +1080,7 @@ Item {
                 Layout.fillWidth: true
 
                 Label {
-                  text: qsTr("Status:")
+                  text: qsTr("Status")
                   font: Cpp_Misc_CommonFonts.uiFont
                   color: Cpp_ThemeManager.colors["start_menu_text"]
                 }
@@ -1084,7 +1096,7 @@ Item {
                 }
 
                 Label {
-                  text: qsTr("Broker:")
+                  text: qsTr("Broker")
                   font: Cpp_Misc_CommonFonts.uiFont
                   color: Cpp_ThemeManager.colors["start_menu_text"]
                 }
@@ -1097,7 +1109,7 @@ Item {
                 }
 
                 Label {
-                  text: qsTr("Mode:")
+                  text: qsTr("Mode")
                   font: Cpp_Misc_CommonFonts.uiFont
                   color: Cpp_ThemeManager.colors["start_menu_text"]
                 }
@@ -1110,7 +1122,7 @@ Item {
                 }
 
                 Label {
-                  text: qsTr("Messages sent:")
+                  text: qsTr("Messages sent")
                   font: Cpp_Misc_CommonFonts.uiFont
                   color: Cpp_ThemeManager.colors["start_menu_text"]
                 }

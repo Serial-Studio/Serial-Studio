@@ -54,7 +54,7 @@ Item {
       Layout.fillHeight: true
 
       Rectangle {
-        radius: 2
+        radius: 8
         border.width: 1
         anchors.fill: parent
         color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -64,7 +64,7 @@ Item {
       Loader {
         id: readmeLoader
 
-        anchors.margins: 2
+        anchors.margins: 5
         anchors.fill: parent
 
         Component.onCompleted: {
@@ -105,7 +105,7 @@ Item {
         Layout.maximumHeight: detailsCol.implicitHeight + 24
 
         Rectangle {
-          radius: 2
+          radius: 8
           border.width: 1
           anchors.fill: parent
           color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -143,7 +143,7 @@ Item {
             Layout.fillWidth: true
 
             Label {
-              text: qsTr("Type:")
+              text: qsTr("Type")
               font: Cpp_Misc_CommonFonts.boldUiFont
               color: Cpp_ThemeManager.colors["text"]
             }
@@ -156,7 +156,7 @@ Item {
             }
 
             Label {
-              text: qsTr("Author:")
+              text: qsTr("Author")
               font: Cpp_Misc_CommonFonts.boldUiFont
               color: Cpp_ThemeManager.colors["text"]
             }
@@ -168,7 +168,7 @@ Item {
             }
 
             Label {
-              text: qsTr("Version:")
+              text: qsTr("Version")
               font: Cpp_Misc_CommonFonts.boldUiFont
               color: Cpp_ThemeManager.colors["text"]
             }
@@ -180,7 +180,7 @@ Item {
             }
 
             Label {
-              text: qsTr("License:")
+              text: qsTr("License")
               font: Cpp_Misc_CommonFonts.boldUiFont
               color: Cpp_ThemeManager.colors["text"]
             }
@@ -207,7 +207,7 @@ Item {
         visible: (Cpp_ExtensionManager.selectedExtension.screenshot || "") !== ""
 
         Rectangle {
-          radius: 2
+          radius: 8
           border.width: 1
           anchors.fill: parent
           color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -219,7 +219,7 @@ Item {
 
           mipmap: true
           smooth: true
-          anchors.margins: 1
+          anchors.margins: 5
           asynchronous: true
           anchors.fill: parent
           visible: status === Image.Ready
@@ -267,7 +267,7 @@ Item {
         opacity: (Cpp_ExtensionManager.selectedExtension.type || "") === "plugin" ? 1 : 0
 
         Rectangle {
-          radius: 2
+          radius: 8
           border.width: 1
           anchors.fill: parent
           color: Cpp_ThemeManager.colors["console_base"]
@@ -336,7 +336,7 @@ Item {
                  && (Cpp_ExtensionManager.selectedExtension.type || "") !== "plugin"
 
         Rectangle {
-          radius: 2
+          radius: 8
           border.width: 1
           anchors.fill: parent
           color: Cpp_ThemeManager.colors["groupbox_background"]

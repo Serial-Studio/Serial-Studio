@@ -231,7 +231,7 @@ void DataModel::OutputCodeEditor::formatSelection()
 void DataModel::OutputCodeEditor::importFile()
 {
   auto* dialog = new QFileDialog(
-    nullptr, tr("Select Javascript file to import"), QDir::homePath(), QStringLiteral("*.js"));
+    nullptr, tr("Select JavaScript file to import"), QDir::homePath(), QStringLiteral("*.js"));
   dialog->setFileMode(QFileDialog::ExistingFile);
   dialog->setAttribute(Qt::WA_DeleteOnClose);
 

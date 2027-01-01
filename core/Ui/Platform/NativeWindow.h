@@ -43,12 +43,16 @@ class NativeWindow : public QObject {
              READ menuBarVisible
              WRITE setMenuBarVisible
              NOTIFY menuBarVisibleChanged)
+  Q_PROPERTY(bool overlayScrollBars
+             READ overlayScrollBars
+             NOTIFY overlayScrollBarsChanged)
   // clang-format on
 
 signals:
   void quitRequested();
   void csdEnabledChanged();
   void menuBarVisibleChanged();
+  void overlayScrollBarsChanged();
   void decorationChanged(QObject* window);
 
 public:
@@ -63,6 +67,7 @@ public:
   [[nodiscard]] bool csdAvailable() const;
   [[nodiscard]] bool csdEnabled() const;
   [[nodiscard]] bool menuBarVisible() const;
+  [[nodiscard]] bool overlayScrollBars() const;
 
 public slots:
   void removeWindow(QObject* window);

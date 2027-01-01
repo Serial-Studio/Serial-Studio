@@ -37,9 +37,9 @@ Widgets.SmartDialog {
   title: qsTr("Accelerometer Configuration")
 
   //
-  // Direct CSD size hints (bypasses Page implicit-size propagation)
+  // Fixed width; the height follows the layout
   //
-  preferredWidth: layout.implicitWidth
+  preferredWidth: 340
   preferredHeight: layout.implicitHeight
 
   //
@@ -94,147 +94,113 @@ Widgets.SmartDialog {
   //
   // Dialog controls
   //
-  dialogContent: ColumnLayout {
-    id: layout
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: layout.implicitHeight
 
-    spacing: 4
+    ColumnLayout {
+      id: layout
 
-    //
-    // Help text
-    //
-    Label {
-      opacity: 0.7
-      Layout.fillWidth: true
-      wrapMode: Text.WordWrap
-      Layout.minimumWidth: 300
-      color: Cpp_ThemeManager.colors["text"]
-      font: Cpp_Misc_CommonFonts.customUiFont(0.9)
-      text: qsTr("Configure the accelerometer display range and input units.")
-    }
+      spacing: 12
+      anchors.fill: parent
 
-    //
-    // Spacer
-    //
-    Item {
-      implicitHeight: 4
-    }
-
-    //
-    // Display range configuration
-    //
-    Label {
-      text: qsTr("Display Range")
-      font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-      color: Cpp_ThemeManager.colors["pane_section_label"]
-      Component.onCompleted: font.capitalization = Font.AllUppercase
-    } GroupBox {
-      Layout.fillWidth: true
-
-      background: Rectangle {
-        radius: 2
-        border.width: 1
-        border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        color: Cpp_ThemeManager.colors["groupbox_background"]
+      //
+      // Help text
+      //
+      Label {
+        Layout.fillWidth: true
+        wrapMode: Text.WordWrap
+        color: Cpp_ThemeManager.colors["placeholder_text"]
+        text: qsTr("Configure the accelerometer display range and input units.")
       }
 
-      GridLayout {
-        columns: 2
-        rowSpacing: 4
-        columnSpacing: 8
-        anchors.fill: parent
+      //
+      // Display range configuration
+      //
+      GroupBox {
+        Layout.fillWidth: true
+        title: qsTr("Display Range")
 
-        Label {
-          text: qsTr("Max G:")
-          color: Cpp_ThemeManager.colors["text"]
-        }
+        GridLayout {
+          columns: 2
+          rowSpacing: 8
+          columnSpacing: 12
+          anchors.fill: parent
 
-        Widgets.LineField {
-          id: maxGField
-
-          selectByMouse: true
-          Layout.fillWidth: true
-          Layout.minimumWidth: 140
-          validator: DoubleValidator {
-            bottom: 0.5
+          Label {
+            text: qsTr("Max G")
+            color: Cpp_ThemeManager.colors["text"]
           }
-          font: Cpp_Misc_CommonFonts.monoFont
-          placeholderText: qsTr("Enter max G value")
-          onTextChanged: {
-            if (activeFocus && acceptableInput)
-              Qt.callLater(root.applyMaxG)
+
+          Widgets.LineField {
+            id: maxGField
+
+            objectName: "accelerometerConfigDialog.maxG"
+
+            selectByMouse: true
+            Layout.fillWidth: true
+            validator: DoubleValidator {
+              bottom: 0.5
+            }
+            font: Cpp_Misc_CommonFonts.monoFont
+            placeholderText: qsTr("Enter max G value")
+            onTextChanged: {
+              if (activeFocus && acceptableInput)
+                Qt.callLater(root.applyMaxG)
+            }
           }
         }
       }
-    }
 
-    //
-    // Spacer
-    //
-    Item {
-      implicitHeight: 4
-    }
+      //
+      // Input Configuration
+      //
+      GroupBox {
+        Layout.fillWidth: true
+        title: qsTr("Input Configuration")
 
-    //
-    // Input Configuration
-    //
-    Label {
-      text: qsTr("Input Configuration")
-      font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-      color: Cpp_ThemeManager.colors["pane_section_label"]
-      Component.onCompleted: font.capitalization = Font.AllUppercase
-    } GroupBox {
-      Layout.fillWidth: true
+        RowLayout {
+          spacing: 8
+          anchors.fill: parent
 
-      background: Rectangle {
-        radius: 2
-        border.width: 1
-        border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        color: Cpp_ThemeManager.colors["groupbox_background"]
+          Label {
+            Layout.fillWidth: true
+            text: qsTr("Input already in G")
+            color: Cpp_ThemeManager.colors["text"]
+          }
+
+          Widgets.Toggle {
+            id: inputInGSwitch
+
+            objectName: "accelerometerConfigDialog.inputInG"
+
+            onToggled: {
+              if (root.accelModel)
+                root.accelModel.inputInG = checked
+            }
+          }
+        }
       }
 
+      //
+      // Dialog buttons
+      //
       RowLayout {
         spacing: 8
-        anchors.fill: parent
-
-        Label {
-          Layout.fillWidth: true
-          text: qsTr("Input already in G")
-          color: Cpp_ThemeManager.colors["text"]
-        }
-
-        Widgets.Toggle {
-          id: inputInGSwitch
-
-          onToggled: {
-            if (root.accelModel)
-              root.accelModel.inputInG = checked
-          }
-        }
-      }
-    }
-
-    //
-    // Spacer
-    //
-    Item {
-      implicitHeight: 8
-    }
-
-    //
-    // Dialog buttons
-    //
-    RowLayout {
-      spacing: 8
-      Layout.alignment: Qt.AlignRight
-
-      Item {
+        Layout.topMargin: 8
         Layout.fillWidth: true
-      }
 
-      Widgets.IconButton {
-        text: qsTr("Close")
-        onClicked: root.close()
-        icon.source: "qrc:/icons/buttons/close.svg"
+        Item {
+          Layout.fillWidth: true
+        }
+
+        Widgets.IconButton {
+          objectName: "accelerometerConfigDialog.close"
+
+          text: qsTr("Close")
+          onClicked: root.close()
+          icon.source: "qrc:/icons/buttons/close.svg"
+        }
       }
     }
   }

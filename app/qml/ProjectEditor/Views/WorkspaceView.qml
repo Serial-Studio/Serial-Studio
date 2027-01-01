@@ -96,7 +96,8 @@ Widgets.Pane {
 
         z: 2
         Layout.fillWidth: true
-        height: toolbarLayout.implicitHeight + 12
+        height: 48
+        Layout.topMargin: -1
         color: Cpp_ThemeManager.colors["groupbox_background"]
 
         Rectangle {
@@ -119,48 +120,40 @@ Widgets.Pane {
             verticalCenter: parent.verticalCenter
           }
 
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Add Widget")
-            Layout.alignment: Qt.AlignVCenter
+          EditorButton {
+            flat: true
+            text: qsTr("Add Widget…")
             ToolTip.text: qsTr("Add widget to workspace")
             enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
             onClicked: addWidgetDialog.open(root.workspaceId)
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "add-dataset", 24)
+            iconName: "add-dataset"
           }
 
           Item { Layout.fillWidth: true }
 
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
+          EditorButton {
+            flat: true
             text: qsTr("Move Up")
-            Layout.alignment: Qt.AlignVCenter
             ToolTip.text: qsTr("Move workspace up")
             enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
                      && root.workspaceId >= 5000
             onClicked: Cpp_JSON_ProjectEditor.moveWorkspace(root.workspaceId, -1)
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "move-up", 24)
+            iconName: "move-up"
           }
 
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
+          EditorButton {
+            flat: true
             text: qsTr("Move Down")
-            Layout.alignment: Qt.AlignVCenter
             ToolTip.text: qsTr("Move workspace down")
             enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
                      && root.workspaceId >= 5000
             onClicked: Cpp_JSON_ProjectEditor.moveWorkspace(root.workspaceId, 1)
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "move-down", 24)
+            iconName: "move-down"
           }
 
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: qsTr("Change Icon")
-            Layout.alignment: Qt.AlignVCenter
+          EditorButton {
+            flat: true
+            text: qsTr("Change Icon…")
             ToolTip.text: qsTr("Change workspace icon")
             enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
             onClicked: {
@@ -173,26 +166,22 @@ Widgets.Pane {
                          : Cpp_Misc_IconRegistry.icon("widgets", "workspace", 24)
           }
 
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
+          EditorButton {
+            flat: true
             text: qsTr("Rename")
-            Layout.alignment: Qt.AlignVCenter
             ToolTip.text: qsTr("Rename workspace")
             enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
             onClicked: Cpp_JSON_ProjectModel.promptRenameWorkspace(root.workspaceId)
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "rename-table", 24)
+            iconName: "rename-table"
           }
 
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
+          EditorButton {
+            flat: true
             text: qsTr("Delete")
-            Layout.alignment: Qt.AlignVCenter
             ToolTip.text: qsTr("Delete workspace")
             enabled: Cpp_JSON_ProjectModel.customizeWorkspaces
             onClicked: Cpp_JSON_ProjectModel.confirmDeleteWorkspace(root.workspaceId)
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "delete-table", 24)
+            iconName: "delete-table"
           }
         }
       }
@@ -405,7 +394,7 @@ Widgets.Pane {
                 icon.height: 16
                 implicitWidth: 32
                 hoverEnabled: true
-                ToolTip.delay: 400
+                ToolTip.delay: 700
                 implicitHeight: 26
                 anchors.centerIn: parent
                 ToolTip.visible: hovered

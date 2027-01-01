@@ -111,79 +111,43 @@ Widgets.Pane {
       //
       // Secondary toolbar: Add Sub-folder, Add item, Rename, Delete
       //
-      Rectangle {
-        id: toolbar
-
-        z: 2
-        Layout.fillWidth: true
-        height: toolbarLayout.implicitHeight + 12
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-
-        Rectangle {
-          height: 1
-          width: parent.width
-          anchors.bottom: parent.bottom
-          color: Cpp_ThemeManager.colors["groupbox_border"]
+      EditorToolStrip {
+        EditorButton {
+          flat: true
+          enabled: root.editable
+          text: root.addFolderText
+          ToolTip.text: root.addFolderToolTip
+          onClicked: root.addFolderClicked()
+          iconName: "add-folder"
         }
 
-        RowLayout {
-          id: toolbarLayout
+        EditorButton {
+          flat: true
+          enabled: root.editable
+          text: root.addItemText
+          ToolTip.text: root.addItemToolTip
+          onClicked: root.addItemClicked()
+          iconName: root.addItemIcon
+        }
 
-          spacing: 4
-          anchors {
-            margins: 8
-            topMargin: 0
-            bottomMargin: 0
-            left: parent.left
-            right: parent.right
-            verticalCenter: parent.verticalCenter
-          }
+        Item { Layout.fillWidth: true }
 
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            enabled: root.editable
-            text: root.addFolderText
-            Layout.alignment: Qt.AlignVCenter
-            ToolTip.text: root.addFolderToolTip
-            onClicked: root.addFolderClicked()
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "add-folder", 24)
-          }
+        EditorButton {
+          flat: true
+          text: root.renameText
+          enabled: root.editable
+          onClicked: root.renameClicked()
+          iconName: "rename-table"
+          ToolTip.text: root.renameToolTip
+        }
 
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            enabled: root.editable
-            text: root.addItemText
-            Layout.alignment: Qt.AlignVCenter
-            ToolTip.text: root.addItemToolTip
-            onClicked: root.addItemClicked()
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", root.addItemIcon, 24)
-          }
-
-          Item { Layout.fillWidth: true }
-
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: root.renameText
-            enabled: root.editable
-            onClicked: root.renameClicked()
-            ToolTip.text: root.renameToolTip
-            Layout.alignment: Qt.AlignVCenter
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "rename-table", 24)
-          }
-
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
-            text: root.deleteText
-            enabled: root.editable
-            onClicked: root.deleteClicked()
-            ToolTip.text: root.deleteToolTip
-            Layout.alignment: Qt.AlignVCenter
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "delete-table", 24)
-          }
+        EditorButton {
+          flat: true
+          text: root.deleteText
+          enabled: root.editable
+          onClicked: root.deleteClicked()
+          iconName: "delete-table"
+          ToolTip.text: root.deleteToolTip
         }
       }
 

@@ -159,8 +159,7 @@ QString Console::commandPaletteTip()
 #endif
 
   const auto tip =
-    QObject::tr("Tip: pick a device in Device Setup, then press Connect. %1 opens commands.")
-      .arg(key);
+    QObject::tr("Tip: pick a device in Setup, then press Connect. %1 opens commands.").arg(key);
 
   return QStringLiteral("\n") + wrapWords(tip, kGuideColumns) + QStringLiteral("\n");
 }

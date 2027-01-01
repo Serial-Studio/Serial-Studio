@@ -64,7 +64,7 @@ Widgets.Pane {
       // Search band: above the secondary toolbar, aligned with the tree search
       //
       EditorSearchBand {
-        tableDelegate: delegate
+        tableDelegate: view.tableDelegate
       }
 
       //
@@ -118,270 +118,167 @@ Widgets.Pane {
       }
 
       //
-      // Dataset actions panel: a ribbon toolbar that collapses sections when the
-      // window is narrower than the full set of buttons would need.
+      // Dataset editor: the form, the dashboard widgets as tiles, then the behaviour editors
       //
-      Rectangle {
-        id: header
-
-        z: 2
-        Layout.fillWidth: true
-        Layout.preferredHeight: 80
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-
-        Widgets.RibbonToolbar {
-          anchors.fill: parent
-          anchors.leftMargin: 4
-          anchors.rightMargin: 4
-          secondaryToolbar: true
-          showScrollFades: false
-
-          //
-          // Visualisations: time/freq plots
-          //
-          Widgets.RibbonSection {
-            collapsible: true
-            collapsePriority: 30
-            collapsedText: qsTr("Plots")
-            collapsedIcon: Cpp_Misc_IconRegistry.icon("editor", "plot", 24)
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              text: qsTr("Plot")
-              toolbarButton: false
-              Layout.alignment: Qt.AlignVCenter
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "plot", 24)
-              ToolTip.text: qsTr("Show or hide a plot of this value over time.")
-              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetPlot
-              onClicked: root.toggleOption(SerialStudio.DatasetPlot)
-            }
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("FFT Plot")
-              Layout.alignment: Qt.AlignVCenter
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "fft", 24)
-              ToolTip.text: qsTr("Show or hide a plot of the signal's frequencies.")
-              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetFFT
-              onClicked: root.toggleOption(SerialStudio.DatasetFFT)
-            }
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("Waterfall")
-              Layout.alignment: Qt.AlignVCenter
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "waterfall", 24)
-              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetWaterfall
-              ToolTip.text: qsTr("Show or hide a scrolling picture of the frequencies over time. "
-                                 + "Uses the FFT settings.")
-              onClicked: root.toggleOption(SerialStudio.DatasetWaterfall)
-            }
-          }
-
-          //
-          // Instantaneous-value widgets. No right separator: the spacer below
-          // carries the boundary marker via its own showSeparator flag.
-          //
-          Widgets.RibbonSection {
-            collapsible: true
-            collapsePriority: 20
-            showSeparator: false
-            collapsedText: qsTr("Widgets")
-            collapsedIcon: Cpp_Misc_IconRegistry.icon("widgets", "gauge", 32)
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              text: qsTr("Bar")
-              toolbarButton: false
-              Layout.alignment: Qt.AlignVCenter
-              enabled: Cpp_JSON_ProjectEditor.currentDatasetIsEditable
-              ToolTip.text: qsTr("Show or hide a bar for this value.")
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "bar", 24)
-              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetBar
-              onClicked: root.toggleOption(SerialStudio.DatasetBar)
-            }
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              text: qsTr("Gauge")
-              toolbarButton: false
-              Layout.alignment: Qt.AlignVCenter
-              enabled: Cpp_JSON_ProjectEditor.currentDatasetIsEditable
-              icon.source: Cpp_Misc_IconRegistry.icon("widgets", "gauge", 24)
-              ToolTip.text: qsTr("Show or hide a round gauge for this value.")
-              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetGauge
-              onClicked: root.toggleOption(SerialStudio.DatasetGauge)
-            }
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("Compass")
-              Layout.alignment: Qt.AlignVCenter
-              enabled: Cpp_JSON_ProjectEditor.currentDatasetIsEditable
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "compass", 24)
-              ToolTip.text: qsTr("Show or hide a compass for a direction value.")
-              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetCompass
-              onClicked: root.toggleOption(SerialStudio.DatasetCompass)
-            }
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              text: qsTr("Meter")
-              toolbarButton: false
-              Layout.alignment: Qt.AlignVCenter
-              enabled: Cpp_JSON_ProjectEditor.currentDatasetIsEditable
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "meter", 24)
-              ToolTip.text: qsTr("Show or hide a half-circle meter for this value.")
-              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetMeter
-              onClicked: root.toggleOption(SerialStudio.DatasetMeter)
-            }
-          }
-
-          //
-          // Spacer
-          //
-          Widgets.RibbonSpacer {}
-
-          //
-          // Behaviour: alarm thresholds and value transforms
-          //
-          Widgets.RibbonSection {
-            collapsible: true
-            collapsePriority: 10
-            collapsedText: qsTr("Behavior")
-            collapsedIcon: Cpp_Misc_IconRegistry.icon("editor", "transform", 32)
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("Alarm Bands")
-              Layout.alignment: Qt.AlignVCenter
-              enabled: Cpp_JSON_ProjectEditor.alarmBandsApplicable
-              onClicked: Cpp_JSON_ProjectEditor.openAlarmBandsEditorForSelection()
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "alarm-bands", 24)
-              ToolTip.text: qsTr("Color ranges of the value, such as normal, warning and "
-                                 + "critical, and choose which ones raise alarms. Available for "
-                                 + "Bar, Gauge, Meter, LED, and Bar Panel datasets.")
-            }
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("Freq. Markers")
-              Layout.alignment: Qt.AlignVCenter
-              enabled: Cpp_JSON_ProjectEditor.frequencyMarkersApplicable
-              onClicked: Cpp_JSON_ProjectEditor.openFrequencyMarkersEditorForSelection()
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "frequency-markers", 24)
-              ToolTip.text: qsTr("Mark named frequencies or ranges on the FFT plot and waterfall, "
-                                 + "with optional warning and alarm levels.")
-            }
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("Labels")
-              objectName: "datasetView.labels"
-              Layout.alignment: Qt.AlignVCenter
-              onClicked: Cpp_JSON_ProjectEditor.openValueLabelsEditorForSelection()
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "dataset-values", 24)
-              ToolTip.text: qsTr("Show words instead of numbers, such as Running for 1. Plots and "
-                                 + "alarms keep the number.")
-            }
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("Transform")
-              Layout.alignment: Qt.AlignVCenter
-              onClicked: Cpp_JSON_ProjectEditor.openTransformEditor()
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "transform", 24)
-              ToolTip.text: qsTr("Calibrate, filter, or convert the value with a short formula or "
-                                 + "script.")
-            }
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("Filter")
-              enabled: Cpp_CommercialBuild
-              objectName: "datasetView.filter"
-              Layout.alignment: Qt.AlignVCenter
-              onClicked: Cpp_JSON_ProjectEditor.openFilterEditorForSelection()
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "filter", 24)
-              ToolTip.text: qsTr("Smooth the value or remove noise with a built-in filter, such "
-                                 + "as a low-pass, a median or a Kalman filter. Runs after the "
-                                 + "transform.")
-            }
-          }
-
-          //
-          // Lifecycle: always visible so the user can always duplicate / delete.
-          //
-          Widgets.RibbonSection {
-            showSeparator: false
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              toolbarButton: false
-              text: qsTr("Duplicate")
-              Layout.alignment: Qt.AlignVCenter
-              enabled: Cpp_JSON_ProjectEditor.currentDatasetIsEditable
-              onClicked: Cpp_JSON_ProjectModel.duplicateCurrentDataset()
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "duplicate", 24)
-              ToolTip.text: qsTr("Make a copy of this dataset with the same settings.")
-            }
-
-            Widgets.ToolbarButton {
-              iconSize: 24
-              text: qsTr("Delete")
-              toolbarButton: false
-              Layout.alignment: Qt.AlignVCenter
-              ToolTip.text: qsTr("Remove this dataset from the group.")
-              onClicked: Cpp_JSON_ProjectModel.deleteCurrentDataset()
-              enabled: Cpp_JSON_ProjectEditor.currentDatasetIsEditable
-              icon.source: Cpp_Misc_IconRegistry.icon("editor", "delete", 24)
-            }
-          }
-        }
-
-        //
-        // Bottom border
-        //
-        Rectangle {
-          height: 1
-          anchors.left: parent.left
-          anchors.right: parent.right
-          anchors.bottom: parent.bottom
-          color: Cpp_ThemeManager.colors["groupbox_border"]
-        }
-      }
-
-      //
-      // Dataset model editor
-      //
-      ScrollView {
+      EditorFormPage {
         id: view
 
-        contentWidth: width
-        Layout.fillWidth: true
-        Layout.fillHeight: true
-        contentHeight: delegate.implicitHeight
-        ScrollBar.vertical.policy: delegate.implicitHeight > view.height ? ScrollBar.AlwaysOn : ScrollBar.AsNeeded
+        formModel: Cpp_JSON_ProjectEditor.datasetModel
+        parameterFraction: 0.5
+        parameterMaximum: 420
+        actions: [
+          EditorButton {
+            iconName: "duplicate"
+            text: qsTr("Duplicate")
+            objectName: "datasetView.duplicate"
+            enabled: Cpp_JSON_ProjectEditor.currentDatasetIsEditable
+            onClicked: Cpp_JSON_ProjectModel.duplicateCurrentDataset()
+            ToolTip.text: qsTr("Make a copy of this dataset with the same settings.")
+          },
+          EditorButton {
+            iconName: "delete"
+            danger: true
+            text: qsTr("Delete")
+            objectName: "datasetView.delete"
+            ToolTip.text: qsTr("Remove this dataset from the group.")
+            onClicked: Cpp_JSON_ProjectModel.deleteCurrentDataset()
+            enabled: Cpp_JSON_ProjectEditor.currentDatasetIsEditable
+          }
+        ]
+        leading: [
+          EditorSectionLabel {
+            text: qsTr("Show on the Dashboard As")
+          },
+          GridLayout {
+            rowSpacing: 8
+            columnSpacing: 8
+            Layout.fillWidth: true
+            columns: Math.max(2, Math.min(4, Math.floor(view.width / 170)))
 
-        TableDelegate {
-          id: delegate
+            Widgets.OptionTile {
+              text: qsTr("Plot")
+              objectName: "datasetView.plot"
+              ToolTip.text: qsTr("Show or hide a plot of this value over time.")
+              onClicked: root.toggleOption(SerialStudio.DatasetPlot)
+              icon.source: Cpp_Misc_IconRegistry.icon("editor", "plot", 24)
+              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetPlot
+            }
 
-          searchable: true
-          width: parent.width
-          headerVisible: false
+            Widgets.OptionTile {
+              text: qsTr("FFT Plot")
+              objectName: "datasetView.fft"
+              ToolTip.text: qsTr("Show or hide a plot of the signal's frequencies.")
+              onClicked: root.toggleOption(SerialStudio.DatasetFFT)
+              icon.source: Cpp_Misc_IconRegistry.icon("editor", "fft", 24)
+              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetFFT
+            }
 
-          Binding {
-            target: delegate
-            property: "modelPointer"
-            value: Cpp_JSON_ProjectEditor.datasetModel
+            Widgets.OptionTile {
+              text: qsTr("Waterfall")
+              objectName: "datasetView.waterfall"
+              ToolTip.text: qsTr("Show or hide a scrolling picture of the frequencies over time. Uses the FFT settings.")
+              onClicked: root.toggleOption(SerialStudio.DatasetWaterfall)
+              icon.source: Cpp_Misc_IconRegistry.icon("editor", "waterfall", 24)
+              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetWaterfall
+            }
+
+            Widgets.OptionTile {
+              text: qsTr("Bar")
+              objectName: "datasetView.bar"
+              ToolTip.text: qsTr("Show or hide a bar for this value.")
+              onClicked: root.toggleOption(SerialStudio.DatasetBar)
+              enabled: Cpp_JSON_ProjectEditor.currentDatasetIsEditable
+              icon.source: Cpp_Misc_IconRegistry.icon("editor", "bar", 24)
+              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetBar
+            }
+
+            Widgets.OptionTile {
+              text: qsTr("Gauge")
+              objectName: "datasetView.gauge"
+              ToolTip.text: qsTr("Show or hide a round gauge for this value.")
+              onClicked: root.toggleOption(SerialStudio.DatasetGauge)
+              enabled: Cpp_JSON_ProjectEditor.currentDatasetIsEditable
+              icon.source: Cpp_Misc_IconRegistry.icon("widgets", "gauge", 24)
+              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetGauge
+            }
+
+            Widgets.OptionTile {
+              text: qsTr("Compass")
+              objectName: "datasetView.compass"
+              ToolTip.text: qsTr("Show or hide a compass for a direction value.")
+              onClicked: root.toggleOption(SerialStudio.DatasetCompass)
+              enabled: Cpp_JSON_ProjectEditor.currentDatasetIsEditable
+              icon.source: Cpp_Misc_IconRegistry.icon("editor", "compass", 24)
+              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetCompass
+            }
+
+            Widgets.OptionTile {
+              text: qsTr("Meter")
+              objectName: "datasetView.meter"
+              ToolTip.text: qsTr("Show or hide a half-circle meter for this value.")
+              onClicked: root.toggleOption(SerialStudio.DatasetMeter)
+              enabled: Cpp_JSON_ProjectEditor.currentDatasetIsEditable
+              icon.source: Cpp_Misc_IconRegistry.icon("editor", "meter", 24)
+              checked: Cpp_JSON_ProjectEditor.datasetOptions & SerialStudio.DatasetMeter
+            }
+          }
+        ]
+
+        //
+        // Behaviour: alarm thresholds, labels and value transforms
+        //
+        EditorSectionLabel {
+          text: qsTr("Behavior")
+        }
+
+        Widgets.ActionGroup {
+          Widgets.ActionRow {
+            nativeIconColors: true
+            text: qsTr("Alarm Bands")
+            objectName: "datasetView.alarmBands"
+            onClicked: Cpp_JSON_ProjectEditor.openAlarmBandsEditorForSelection()
+            enabled: Cpp_JSON_ProjectEditor.alarmBandsApplicable
+            icon.source: Cpp_Misc_IconRegistry.icon("editor", "alarm-bands", 24)
+            detail: qsTr("Color ranges of the value, such as normal, warning and critical, and choose which ones raise alarms. Available for Bar, Gauge, Meter, LED, and Bar Panel datasets.")
+          }
+
+          Widgets.ActionRow {
+            nativeIconColors: true
+            text: qsTr("Frequency Markers")
+            objectName: "datasetView.frequencyMarkers"
+            onClicked: Cpp_JSON_ProjectEditor.openFrequencyMarkersEditorForSelection()
+            enabled: Cpp_JSON_ProjectEditor.frequencyMarkersApplicable
+            icon.source: Cpp_Misc_IconRegistry.icon("editor", "frequency-markers", 24)
+            detail: qsTr("Mark named frequencies or ranges on the FFT plot and waterfall, with optional warning and alarm levels.")
+          }
+
+          Widgets.ActionRow {
+            text: qsTr("Labels")
+            nativeIconColors: true
+            objectName: "datasetView.labels"
+            onClicked: Cpp_JSON_ProjectEditor.openValueLabelsEditorForSelection()
+            icon.source: Cpp_Misc_IconRegistry.icon("editor", "dataset-values", 24)
+            detail: qsTr("Show words instead of numbers, such as Running for 1. Plots and alarms keep the number.")
+          }
+
+          Widgets.ActionRow {
+            nativeIconColors: true
+            text: qsTr("Transform")
+            objectName: "datasetView.transform"
+            onClicked: Cpp_JSON_ProjectEditor.openTransformEditor()
+            icon.source: Cpp_Misc_IconRegistry.icon("editor", "transform", 24)
+            detail: qsTr("Calibrate, filter, or convert the value with a short formula or script.")
+          }
+
+          Widgets.ActionRow {
+            text: qsTr("Filter")
+            nativeIconColors: true
+            objectName: "datasetView.filter"
+            onClicked: Cpp_JSON_ProjectEditor.openFilterEditorForSelection()
+            last: true
+            enabled: Cpp_CommercialBuild
+            icon.source: Cpp_Misc_IconRegistry.icon("editor", "filter", 24)
+            detail: qsTr("Smooth the value or remove noise with a built-in filter, such as a low-pass, a median or a Kalman filter. Runs after the transform.")
           }
         }
       }

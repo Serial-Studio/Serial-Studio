@@ -10,7 +10,7 @@ function parse(frame)
 end
 ```
 
-To run it, set **Operation Mode** to "Parse via Project File" in the **Device Setup** panel and click the **Project Editor** button in the toolbar. Select your source, open its **Frame Parser** tab, set **Platform** to Lua and paste the function. The code is saved with the project as you type; **Validate** checks that it compiles. Then set each dataset's **Frame Index** to 1, 2 and 3. Quick Plot mode needs none of this (see [Operation Modes](Operation-Modes.md)).
+To run it, set **Operation Mode** to "Parse via Project File" in the **Setup** panel and click the **Project Editor** button in the toolbar. Select your source, open its **Frame Parser** tab, set **Platform** to Lua and paste the function. The code is saved with the project as you type; **Validate** checks that it compiles. Then set each dataset's **Frame Index** to 1, 2 and 3. Quick Plot mode needs none of this (see [Operation Modes](Operation-Modes.md)).
 
 ## Overview
 

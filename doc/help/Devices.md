@@ -2,9 +2,9 @@
 
 ## Choosing a connection (drivers)
 
-A driver is the piece that talks to the hardware and hands raw bytes to the rest of Serial Studio. You pick one in the **Connection** dropdown of the **Device Setup** panel (called the Setup panel in the sections below).
+A driver is the piece that talks to the hardware and hands raw bytes to the rest of Serial Studio. You pick one in the **Connection** dropdown of the **Setup** panel (called the Setup panel in the sections below).
 
-Say a board runs `Serial.begin(9600)` and prints `Serial.println(String(temp) + "," + String(hum));` once a second. In **Device Setup**, set **Operation Mode** to "Quick Plot (Auto-Detected Format)", choose **UART/COM** in **Connection**, pick the port, set the baud rate to 9600 and click **Connect**. Each comma-separated value becomes a plot. [Operation Modes](Operation-Modes.md) covers the other modes and the frame delimiters that decide where one frame ends.
+Say a board runs `Serial.begin(9600)` and prints `Serial.println(String(temp) + "," + String(hum));` once a second. In **Setup**, set **Operation Mode** to "Quick Plot (Auto-Detected Format)", choose **UART/COM** in **Connection**, pick the port, set the baud rate to 9600 and click **Connect**. Each comma-separated value becomes a plot. [Operation Modes](Operation-Modes.md) covers the other modes and the frame delimiters that decide where one frame ends.
 
 There are fourteen driver types: three free (UART, Network, Bluetooth LE) and eleven that need a Pro license. A GPL build lists only the three free ones. The official binary lists all fourteen, but a Pro driver connects only with a Pro license or the 14-day trial (see [Pro vs Free Features](Pro-vs-Free.md)).
 

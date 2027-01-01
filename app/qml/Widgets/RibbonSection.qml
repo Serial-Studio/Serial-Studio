@@ -208,6 +208,10 @@ RowLayout {
   Popup {
     id: sectionPopup
 
+    transformOrigin: Popup.Top
+    enter: PopupEnter {}
+    exit: PopupExit {}
+
     padding: 8
     modal: false
     y: root.height

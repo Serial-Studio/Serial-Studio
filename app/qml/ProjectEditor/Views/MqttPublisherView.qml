@@ -36,19 +36,17 @@ Widgets.Pane {
   actionComponent: EditorNavActions {}
 
   //
-  // Toolbar button that is live only with publishing and TLS on; tlsTip is the working tooltip
+  // Row that is live only with publishing and TLS on; tlsTip is the working tooltip
   //
-  component TlsButton: Widgets.ToolbarButton {
+  component TlsRow: Widgets.ActionRow {
     property string tlsTip
 
-    iconSize: 24
-    toolbarButton: false
-    Layout.alignment: Qt.AlignVCenter
+    nativeIconColors: true
     enabled: Cpp_MQTT_Publisher.enabled && Cpp_MQTT_Publisher.sslEnabled
     icon.source: Cpp_Misc_IconRegistry.icon("editor", "load-ca-certs", 24)
-    ToolTip.text: !Cpp_MQTT_Publisher.enabled
-                  ? qsTr("Enable publishing first")
-                  : (Cpp_MQTT_Publisher.sslEnabled ? tlsTip : qsTr("Enable SSL/TLS first"))
+    detail: !Cpp_MQTT_Publisher.enabled
+            ? qsTr("Enable publishing first")
+            : (Cpp_MQTT_Publisher.sslEnabled ? tlsTip : qsTr("Enable SSL/TLS first"))
   }
 
   Widgets.ThemedPage {
@@ -68,152 +66,84 @@ Widgets.Pane {
       // Search band: above the secondary toolbar, aligned with the tree search
       //
       EditorSearchBand {
-        tableDelegate: delegate
+        tableDelegate: view.tableDelegate
       }
 
       //
       // Action header: connection status + test/connect/CA-cert buttons
       //
-      Rectangle {
-        id: header
+      // Publisher editor: connection state, the form, then the TLS files
+      //
+      EditorFormPage {
+        id: view
 
-        z: 2
-        Layout.fillWidth: true
-        height: headerLayout.implicitHeight + 12
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-
-        RowLayout {
-          id: headerLayout
-
-          spacing: 4
-          anchors {
-            margins: 8
-            left: parent.left
-            right: parent.right
-            verticalCenter: parent.verticalCenter
-          }
-
-          //
-          // Status indicator (LED with bloom glow, matches LED Panel widget)
-          //
-          Widgets.LedIndicator {
-            diameter: 14
-            Layout.leftMargin: 4
-            Layout.rightMargin: 4
-            Layout.alignment: Qt.AlignVCenter
-            on: Cpp_MQTT_Publisher.isConnected
-            onColor: Cpp_ThemeManager.colors["alarm_ok"]
-            offColor: Cpp_ThemeManager.colors["alarm"]
-          }
-
-          Label {
-            Layout.alignment: Qt.AlignVCenter
-            color: Cpp_ThemeManager.colors["text"]
-            text: Cpp_MQTT_Publisher.isConnected
-                  ? qsTr("Connected to broker")
-                  : qsTr("Not connected")
-          }
-
-          Item {
-            Layout.fillWidth: true
-          }
-
-          //
-          // Test connection (probes broker, shows messagebox with result)
-          //
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
+        formModel: Cpp_JSON_ProjectEditor.mqttPublisherModel
+        actions: [
+          EditorButton {
+            iconName: "test-connection"
             text: qsTr("Test Connection")
             enabled: Cpp_MQTT_Publisher.enabled
-            Layout.alignment: Qt.AlignVCenter
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "test-connection", 24)
+            objectName: "mqttPublisherView.test"
+            onClicked: Cpp_MQTT_Publisher.testConnection()
             ToolTip.text: Cpp_MQTT_Publisher.enabled
                           ? qsTr("Probe the broker with the current settings")
                           : qsTr("Enable publishing first")
-            onClicked: Cpp_MQTT_Publisher.testConnection()
-          }
-
-          //
-          // Edit script (only visible when mode == ScriptDriven == 1)
-          //
-          Widgets.ToolbarButton {
-            iconSize: 24
-            toolbarButton: false
+          },
+          EditorButton {
+            iconName: "edit-code"
             text: qsTr("Edit Script")
-            Layout.alignment: Qt.AlignVCenter
-            visible: Cpp_MQTT_Publisher.mode === 1
             enabled: Cpp_MQTT_Publisher.enabled
-            icon.source: Cpp_Misc_IconRegistry.icon("editor", "edit-code", 24)
+            visible: Cpp_MQTT_Publisher.mode === 1
+            objectName: "mqttPublisherView.editScript"
+            onClicked: Cpp_JSON_ProjectEditor.openMqttScriptEditor()
             ToolTip.text: Cpp_MQTT_Publisher.enabled
                           ? qsTr("Edit the publisher script (Lua or JavaScript)")
                           : qsTr("Enable publishing first")
-            onClicked: Cpp_JSON_ProjectEditor.openMqttScriptEditor()
           }
+        ]
+        banner: [
+          Widgets.LedIndicator {
+            diameter: 12
+            Layout.leftMargin: 3
+            on: Cpp_MQTT_Publisher.isConnected
+            Layout.alignment: Qt.AlignVCenter
+            offColor: Cpp_ThemeManager.colors["alarm"]
+            onColor: Cpp_ThemeManager.colors["alarm_ok"]
+          },
+          Label {
+            Layout.fillWidth: true
+            Layout.alignment: Qt.AlignVCenter
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+            text: Cpp_MQTT_Publisher.isConnected ? qsTr("Connected to broker")
+                                                 : qsTr("Not connected")
+          }
+        ]
 
-          //
-          // Load CA certificates from a folder (TLS only)
-          //
-          TlsButton {
-            text: qsTr("Load CA Certs")
+        EditorSectionLabel {
+          text: qsTr("TLS Files")
+        }
+
+        Widgets.ActionGroup {
+          TlsRow {
+            text: qsTr("Load CA Certs…")
+            objectName: "mqttPublisherView.caCerts"
             tlsTip: qsTr("Add PEM certificates from a folder")
             onClicked: Cpp_MQTT_Publisher.addCaCertificates()
           }
 
-          //
-          // Pick the mutual-TLS client certificate (TLS only)
-          //
-          TlsButton {
+          TlsRow {
             text: qsTr("Client Certificate")
-            tlsTip: qsTr("Select the PEM client certificate for mutual TLS")
+            objectName: "mqttPublisherView.clientCertificate"
             onClicked: Cpp_MQTT_Publisher.selectClientCertificate()
+            tlsTip: qsTr("Select the PEM client certificate for mutual TLS")
           }
 
-          //
-          // Pick the mutual-TLS private key (TLS only)
-          //
-          TlsButton {
+          TlsRow {
+            last: true
             text: qsTr("Private Key")
-            tlsTip: qsTr("Select the PEM private key for mutual TLS")
+            objectName: "mqttPublisherView.privateKey"
             onClicked: Cpp_MQTT_Publisher.selectPrivateKey()
-          }
-        }
-
-        Rectangle {
-          height: 1
-          anchors.left: parent.left
-          anchors.right: parent.right
-          anchors.bottom: parent.bottom
-          color: Cpp_ThemeManager.colors["groupbox_border"]
-        }
-      }
-
-      //
-      // Publisher settings form
-      //
-      ScrollView {
-        id: view
-
-        contentWidth: width
-        Layout.fillWidth: true
-        Layout.fillHeight: true
-        contentHeight: delegate.implicitHeight
-        ScrollBar.vertical.policy: delegate.implicitHeight > view.height
-                                   ? ScrollBar.AlwaysOn
-                                   : ScrollBar.AsNeeded
-
-        TableDelegate {
-          id: delegate
-
-          searchable: true
-          width: parent.width
-          headerVisible: false
-          parameterWidth: Math.min(delegate.width * 0.3, 256)
-
-          Binding {
-            target: delegate
-            property: "modelPointer"
-            value: Cpp_JSON_ProjectEditor.mqttPublisherModel
+            tlsTip: qsTr("Select the PEM private key for mutual TLS")
           }
         }
       }

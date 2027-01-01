@@ -78,7 +78,7 @@ Temperature,Pressure,Humidity
 ### Step 2: configure Serial Studio
 
 1. Open Serial Studio.
-2. In the Device Setup panel on the right edge of the window (drag its left edge to resize it), set **Operation Mode** to **Quick Plot (Auto-Detected Format)**.
+2. In the Setup panel on the right edge of the window (drag its left edge to resize it), set **Operation Mode** to **Quick Plot (Auto-Detected Format)**.
 3. Set **Connection** to **UART**.
 4. Plug the board in first; the port list fills in. The field is labelled **COM Port** on Windows and **Serial Port** elsewhere. Examples: `COM3`, `/dev/ttyUSB0`, `/dev/cu.usbmodem*`. For an empty list, see [Serial port not showing up](#serial-port-not-showing-up-in-the-dropdown).
 5. Set **Baud Rate** to `115200`, the value in the sketch.
@@ -103,7 +103,7 @@ Console empty? To check whether the board is sending anything, use [Console Only
 
 - Click a widget's button in the taskbar at the bottom of the dashboard to bring it to the front (see [Toolbar & Button Reference](Toolbar-Reference.md#dashboard-taskbar)).
 - Hover over plots to inspect values. With sine waves it's obvious when the plot is working, and a flat line means the board stopped talking.
-- To record the session, enable **CSV Spreadsheet** under **Data Export** in the Device Setup panel. You can replay it later with **Open CSV** in the toolbar.
+- To record the session, enable **CSV Spreadsheet** under **Data Export** in the Setup panel. You can replay it later with **Open CSV** in the toolbar.
 
 ### Step 5: keep it as a project
 
@@ -115,7 +115,7 @@ Quick Plot accepts a bare `\r`, but the saved project doesn't. It splits frames 
 
 For Project File mode, set **Operation Mode** to **Parse via Project File** (or click **Project Editor**). Use it when Quick Plot's automatic channels aren't enough and you want custom labels, units, widgets, or a binary frame. Everything is defined in a `.ssproj` project file, which you build in the [Project Editor](Project-Editor.md): the device, its frame delimiters and decoder, the frame parser, and the datasets, groups, and widgets.
 
-The [Project File tutorial](Project-File-Tutorial.md) builds a complete project from a sample sketch, step by step, and ends with the exact dashboard you should see. To start, click **Project Editor** in the toolbar (while disconnected, this switches Serial Studio to Project File mode). Build the project, pick the device's connection in the Device Setup panel, and click **Connect**. If frame, decoder, frame parser, or dataset is a new term, the [Glossary](Glossary.md) defines it.
+The [Project File tutorial](Project-File-Tutorial.md) builds a complete project from a sample sketch, step by step, and ends with the exact dashboard you should see. To start, click **Project Editor** in the toolbar (while disconnected, this switches Serial Studio to Project File mode). Build the project, pick the device's connection in the Setup panel, and click **Connect**. If frame, decoder, frame parser, or dataset is a new term, the [Glossary](Glossary.md) defines it.
 
 ## Let the device declare its dashboard (Arduino library)
 
@@ -149,7 +149,7 @@ Console Only is a diagnostic mode. Serial Studio doesn't try to parse anything, 
 
 ### Connect in Console Only mode
 
-1. In the Device Setup panel, set **Operation Mode** to **Console Only (No Parsing)**.
+1. In the Setup panel, set **Operation Mode** to **Console Only (No Parsing)**.
 2. Pick the **Connection** and configure it (port, baud rate, IP address).
 3. Click **Connect**.
 4. Raw bytes appear in the terminal. Toggle between Text and Hex display from the console toolbar.
@@ -171,7 +171,7 @@ Every button is mapped in the [Toolbar & Button Reference](Toolbar-Reference.md)
 
 ### Toolbar (top of the window)
 
-The toolbar holds the **Project Editor**, **Open Project**, and **Open CSV** buttons, **Open MDF4** (Pro), **Preferences**, **Examples**, **Help Center**, and the **Connect / Disconnect** button on the right. It has no driver buttons. You pick the driver with the **Connection** selector in the Device Setup panel. When data isn't reaching the dashboard, the [Problem Center](Problem-Center.md) lists what is stopping it.
+The toolbar holds the **Project Editor**, **Open Project**, and **Open CSV** buttons, **Open MDF4** (Pro), **Preferences**, **Examples**, **Help Center**, and the **Connect / Disconnect** button on the right. It has no driver buttons. You pick the driver with the **Connection** selector in the Setup panel. When data isn't reaching the dashboard, the [Problem Center](Problem-Center.md) lists what is stopping it.
 
 **Examples** downloads example projects from GitHub on first open, so it needs an internet connection.
 
@@ -183,9 +183,9 @@ Before you connect, the console shows the edition details and a one-line hint on
 
 Once Serial Studio parses at least one valid frame, the view switches from the Console to the Dashboard. The Dashboard shows real-time widgets (plots, gauges, maps, grids), arranged according to your configuration. All of them are listed in the [Widget Reference](Widget-Reference.md).
 
-### Device Setup panel (right side, collapsible)
+### Setup panel (right side, collapsible)
 
-You configure the connection in the Device Setup panel:
+You configure the connection in the Setup panel:
 
 - **Operation Mode.** **Console Only (No Parsing)**, **Quick Plot (Auto-Detected Format)**, or **Parse via Project File**, each with a tooltip describing what it expects.
 - **Data Export.** The **CSV Spreadsheet**, **Historian Database** (Pro), and **MDF4 Recording** (Pro) switches, plus the console log.

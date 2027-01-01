@@ -35,7 +35,7 @@ void loop() {
 
 1. Upload the sketch.
 2. Open Serial Studio.
-3. In the **Device Setup** panel (right side of the main window), set **Connection** to **UART/COM**, pick the serial port, and set the baud rate to 9600. It must match the number in `Serial.begin`. An ESP32 sketch usually says `Serial.begin(115200)`; type whatever number your own sketch uses.
+3. In the **Setup** panel (right side of the main window), set **Connection** to **UART/COM**, pick the serial port, and set the baud rate to 9600. It must match the number in `Serial.begin`. An ESP32 sketch usually says `Serial.begin(115200)`; type whatever number your own sketch uses.
 4. Set **Operation Mode** to **Quick Plot (Auto-Detected Format)**.
 5. Click **Connect**.
 
@@ -166,7 +166,7 @@ For macOS and Windows, see [Getting Started](Getting-Started.md).
 ### How do I connect to a serial port?
 
 1. Plug in your device.
-2. In the Device Setup panel, set **Connection** to **UART/COM**.
+2. In the Setup panel, set **Connection** to **UART/COM**.
 3. Pick your serial port from the dropdown.
 4. Set the baud rate (9600 and 115200 are common).
 5. Click **Connect**.
@@ -196,7 +196,7 @@ To set this up, open the Project Editor and add sources under the "Sources" sect
 
 Pro only (MQTT is locked in the GPL build and in the official binary without a license or trial). You need a broker (Mosquitto, HiveMQ, AWS IoT) that your devices publish to.
 
-1. In the Device Setup panel, set **Connection** to **MQTT Subscriber**.
+1. In the Setup panel, set **Connection** to **MQTT Subscriber**.
 2. Enter the broker **Hostname** and **Port** (for example `broker.hivemq.com` and `1883`).
 3. Enter the **Topic Filter** to subscribe to (for example `sensors/temperature`).
 4. Click **Connect**.
@@ -251,7 +251,7 @@ Serial Studio builds a dashboard from the channels in the file and shows playbac
 
 Pro only.
 
-1. In the Device Setup panel, turn on **MDF4 Recording** under Data Export.
+1. In the Setup panel, turn on **MDF4 Recording** under Data Export.
 2. Connect and receive data from any source.
 
 Serial Studio writes the received data to a timestamped MDF4 file. See [MDF4](MDF4.md) for details.
@@ -279,7 +279,7 @@ while True:
 
 ### What data format should my device send?
 
-Serial Studio works in three modes, chosen with **Operation Mode** in the Device Setup panel. A frame is one line of data from your device.
+Serial Studio works in three modes, chosen with **Operation Mode** in the Setup panel. A frame is one line of data from your device.
 
 **1. Console Only (No Parsing).**
 
@@ -343,7 +343,7 @@ See [Operation Modes](Operation-Modes.md) and [Project Editor](Project-Editor.md
 
 ### How do I export data to CSV?
 
-1. In the Device Setup panel, turn on **CSV Spreadsheet** under Data Export.
+1. In the Setup panel, turn on **CSV Spreadsheet** under Data Export.
 2. Serial Studio saves all received data to a timestamped CSV file.
 3. Turn the switch off to stop logging.
 
@@ -419,7 +419,7 @@ See [Dataset Value Transforms](Dataset-Transforms.md) for the full guide.
 
 **Baud rate.** This is the most common cause: a clean sensor at the wrong rate prints noise. Make sure Serial Studio's baud rate matches the device (9600 or 115200 are common).
 
-**Data bits, parity, stop bits.** Default: 8N1 (8 data bits, no parity, 1 stop bit). Change **Data Bits**, **Parity** and **Stop Bits** in the UART section of the **Device Setup** panel; see [UART](Drivers-UART.md).
+**Data bits, parity, stop bits.** Default: 8N1 (8 data bits, no parity, 1 stop bit). Change **Data Bits**, **Parity** and **Stop Bits** in the UART section of the **Setup** panel; see [UART](Drivers-UART.md).
 
 **Frame delimiters.** A frame is one line of data, and Serial Studio ends it at a newline (`\n`) by default. In Quick Plot mode, end lines with `\n` or `\r`; there's no setting to change. In Parse via Project File mode, set the source's **Frame Detection Method** and delimiters in the Project Editor.
 

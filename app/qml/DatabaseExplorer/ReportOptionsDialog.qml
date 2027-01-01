@@ -20,6 +20,8 @@ import "../Widgets" as Widgets
 Widgets.SmartDialog {
   id: root
 
+  defaultButton: _defaultButton
+
   objectName: "reportOptionsDialog"
 
   //
@@ -743,7 +745,7 @@ Widgets.SmartDialog {
               visible: _datasetModel.count === 0
                        || (root.datasetSearch.length > 0 && _datasetModel.visibleRowCount === 0)
               text: _datasetModel.count === 0
-                    ? qsTr("Loading datasets...")
+                    ? qsTr("Loading datasets…")
                     : qsTr("No datasets match your search.")
             }
           }
@@ -756,6 +758,7 @@ Widgets.SmartDialog {
     //
     RowLayout {
       spacing: 8
+      Layout.topMargin: 8
       Layout.fillWidth: true
 
       Label {
@@ -772,14 +775,14 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
-        iconSize: 16
         text: qsTr("Cancel")
         onClicked: root.close()
         icon.source: "qrc:/icons/buttons/close.svg"
       }
 
       Widgets.IconButton {
-        iconSize: 16
+        id: _defaultButton
+
         highlighted: true
         text: Cpp_HasWebEngine ? qsTr("Export PDF") : qsTr("Export HTML")
         icon.source: Cpp_HasWebEngine ? "qrc:/icons/buttons/pdf.svg"

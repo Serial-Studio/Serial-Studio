@@ -36,12 +36,12 @@ With a board:
 
 1. Flash `tutorial.ino`.
 2. In Serial Studio, choose **Parse via Project File** under **Operation Mode** and open `tutorial.ssproj`.
-3. In **Device Setup**, pick the board's port and 115200 baud, then press **Connect**.
+3. In **Setup**, pick the board's port and 115200 baud, then press **Connect**.
 
 Without a board:
 
 1. Open `tutorial.ssproj` as above.
-2. In **Device Setup**, set **Connection** to **Network**, choose **UDP**, and set the local port to 9000.
+2. In **Setup**, set **Connection** to **Network**, choose **UDP**, and set the local port to 9000.
 3. Press **Connect**, then run `python3 tutorial_sim.py`.
 
 Either way you get the same dashboard: the Environment data grid with a temperature gauge and a humidity bar, a plot for every value, and the accelerometer widget for the Motion group.

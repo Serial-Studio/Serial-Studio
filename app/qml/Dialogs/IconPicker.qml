@@ -28,6 +28,8 @@ import "../Widgets" as Widgets
 Widgets.SmartDialog {
   id: root
 
+  defaultButton: _defaultButton
+
   objectName: "iconPicker"
 
   //
@@ -43,108 +45,116 @@ Widgets.SmartDialog {
   title: qsTr("Select Icon")
 
   //
-  // Direct CSD size hints (bypasses Page implicit-size propagation)
+  // Fixed width; the height follows the layout
   //
-  preferredWidth: layout.implicitWidth
+  preferredWidth: 480
   preferredHeight: layout.implicitHeight
 
   //
   // Window controls
   //
-  dialogContent: ColumnLayout {
-    id: layout
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: layout.implicitHeight
 
-    spacing: 4
+    ColumnLayout {
+      id: layout
 
-    Rectangle {
-      radius: 2
-      border.width: 1
-      implicitWidth: 480
-      implicitHeight: 520
-      Layout.fillWidth: true
-      Layout.fillHeight: true
-      border.color: Cpp_ThemeManager.colors["groupbox_border"]
-      color: Cpp_ThemeManager.colors["groupbox_background"]
+      spacing: 12
+      anchors.fill: parent
 
-      GridView {
-        clip: true
-        cellWidth: 48
-        cellHeight: 48
-        anchors.margins: 4
-        anchors.fill: parent
-        ScrollBar.vertical: ScrollBar {}
-        model: Cpp_JSON_ProjectEditor.availableActionIcons
+      Rectangle {
+        radius: 8
+        border.width: 1
+        implicitHeight: 480
+        Layout.fillWidth: true
+        border.color: Cpp_ThemeManager.colors["groupbox_border"]
+        color: Cpp_ThemeManager.colors["groupbox_background"]
 
-        delegate: Item {
-          width: 48
-          height: 48
+        GridView {
+          objectName: "iconPicker.grid"
 
-          Rectangle {
-            width: 42
-            height: 42
-            anchors.centerIn: parent
-            color: root.selectedIcon === modelData ?
-                     Cpp_ThemeManager.colors["highlight"] : "transparent"
-          }
+          clip: true
+          cellWidth: 52
+          cellHeight: 52
+          anchors.margins: 6
+          anchors.fill: parent
+          ScrollBar.vertical: ScrollBar {}
+          model: Cpp_JSON_ProjectEditor.availableActionIcons
 
-          Image {
-            anchors.centerIn: parent
-            sourceSize: Qt.size(32, 32)
-            source: Cpp_Misc_IconEngine.resolveActionIconSource(modelData)
+          delegate: Item {
+            width: 52
+            height: 52
 
-            MouseArea {
-              anchors.fill: parent
-              onClicked: root.selectedIcon = modelData
-              onDoubleClicked: {
-                root.selectedIcon = modelData
-                root.iconSelected(root.selectedIcon)
-                root.close()
+            Rectangle {
+              radius: 5
+              width: 46
+              height: 46
+              anchors.centerIn: parent
+              color: root.selectedIcon === modelData ?
+                       Cpp_ThemeManager.colors["highlight"] : "transparent"
+            }
+
+            Image {
+              anchors.centerIn: parent
+              sourceSize: Qt.size(32, 32)
+              source: Cpp_Misc_IconEngine.resolveActionIconSource(modelData)
+
+              MouseArea {
+                anchors.fill: parent
+                onClicked: root.selectedIcon = modelData
+                onDoubleClicked: {
+                  root.selectedIcon = modelData
+                  root.iconSelected(root.selectedIcon)
+                  root.close()
+                }
               }
             }
           }
         }
       }
-    }
 
-    Item {
-      implicitHeight: 4
-    }
-
-    RowLayout {
-      spacing: 4
-      Layout.fillWidth: true
-
-      Widgets.IconButton {
-        iconSize: 14
-        horizontalPadding: 8
-        text: qsTr("Search Online…")
-        icon.source: "qrc:/icons/buttons/search.svg"
-        onClicked: {
-          onlineIconPicker.showNormal()
-          root.close()
-        }
-      }
-
-      Item {
+      RowLayout {
+        spacing: 8
+        Layout.topMargin: 8
         Layout.fillWidth: true
-      }
 
-      Widgets.IconButton {
-        text: qsTr("OK")
-        highlighted: true
-        horizontalPadding: 8
-        icon.source: "qrc:/icons/buttons/apply.svg"
-        onClicked: {
-          root.iconSelected(root.selectedIcon)
-          root.close()
+        Widgets.IconButton {
+          objectName: "iconPicker.searchOnline"
+
+          text: qsTr("Search Online…")
+          icon.source: "qrc:/icons/buttons/search.svg"
+          onClicked: {
+            onlineIconPicker.showNormal()
+            root.close()
+          }
         }
-      }
 
-      Widgets.IconButton {
-        horizontalPadding: 8
-        text: qsTr("Cancel")
-        icon.source: "qrc:/icons/buttons/close.svg"
-        onClicked: root.close()
+        Item {
+          Layout.fillWidth: true
+        }
+
+        Widgets.IconButton {
+          objectName: "iconPicker.cancel"
+
+          text: qsTr("Cancel")
+          onClicked: root.close()
+          icon.source: "qrc:/icons/buttons/close.svg"
+        }
+
+        Widgets.IconButton {
+          id: _defaultButton
+
+          objectName: "iconPicker.ok"
+
+          text: qsTr("OK")
+          highlighted: true
+          icon.source: "qrc:/icons/buttons/apply.svg"
+          onClicked: {
+            root.iconSelected(root.selectedIcon)
+            root.close()
+          }
+        }
       }
     }
   }

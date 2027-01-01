@@ -273,7 +273,7 @@ int Misc::Utilities::showMessageBox(const QString& text,
 
   // code-verify off
   if (bt & QMessageBox::Ok)
-    box.button(QMessageBox::Ok)->setText(tr("Ok"));
+    box.button(QMessageBox::Ok)->setText(tr("OK"));
   if (bt & QMessageBox::Save)
     box.button(QMessageBox::Save)->setText(tr("Save"));
   if (bt & QMessageBox::SaveAll)
@@ -321,6 +321,22 @@ int Misc::Utilities::showMessageBox(const QString& text,
     onOpen(&box);
 
   return box.exec();
+}
+
+/**
+ * @brief Asks before a destructive action from QML; Cancel is the default, so Return is safe.
+ */
+bool Misc::Utilities::confirmDestructive(const QString& headline,
+                                         const QString& detail,
+                                         const QString& windowTitle)
+{
+  const int choice = showMessageBox(headline,
+                                    detail,
+                                    QMessageBox::Warning,
+                                    windowTitle,
+                                    QMessageBox::Yes | QMessageBox::Cancel,
+                                    QMessageBox::Cancel);
+  return choice == QMessageBox::Yes;
 }
 
 /**

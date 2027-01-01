@@ -32,6 +32,8 @@ import "../../Widgets" as Widgets
 Widgets.SmartDialog {
   id: root
 
+  defaultButton: _defaultButton
+
   objectName: "channelSoundsEditor"
 
   fixedSize: false
@@ -208,7 +210,7 @@ Widgets.SmartDialog {
       }
 
       Rectangle {
-        radius: 2
+        radius: 8
         border.width: 1
         Layout.fillWidth: true
         Layout.fillHeight: true
@@ -367,7 +369,7 @@ Widgets.SmartDialog {
     //
     RowLayout {
       spacing: 8
-      Layout.topMargin: 4
+      Layout.topMargin: 8
       Layout.fillWidth: true
 
       Item {
@@ -375,7 +377,6 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
-        iconSize: 16
         ToolTip.delay: 700
         text: qsTr("Cancel")
         ToolTip.visible: hovered
@@ -386,7 +387,8 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
-        iconSize: 16
+        id: _defaultButton
+
         highlighted: true
         ToolTip.delay: 700
         text: qsTr("Apply")

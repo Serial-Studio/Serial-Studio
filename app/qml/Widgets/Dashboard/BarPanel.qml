@@ -204,7 +204,7 @@ Item {
 
                 enabled: hTitle.truncated
               }
-              ToolTip.delay: 600
+              ToolTip.delay: 700
               ToolTip.text: hTitle.text
               ToolTip.visible: hTitleHover.hovered && hTitle.truncated
             }
@@ -373,7 +373,7 @@ Item {
 
                 enabled: hValue.truncated
               }
-              ToolTip.delay: 600
+              ToolTip.delay: 700
               ToolTip.text: hValue.text
               ToolTip.visible: hValueHover.hovered && hValue.truncated
             }
@@ -471,7 +471,7 @@ Item {
 
                 enabled: vValue.truncated
               }
-              ToolTip.delay: 600
+              ToolTip.delay: 700
               ToolTip.text: vValue.text
               ToolTip.visible: vValueHover.hovered && vValue.truncated
             }
@@ -649,7 +649,7 @@ Item {
 
                 enabled: vTitle.truncated
               }
-              ToolTip.delay: 600
+              ToolTip.delay: 700
               ToolTip.text: vTitle.text
               ToolTip.visible: vTitleHover.hovered && vTitle.truncated
             }

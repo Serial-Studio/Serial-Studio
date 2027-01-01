@@ -39,7 +39,7 @@ FolderView {
   addItemText: qsTr("Add Variables Table")
   addFolderToolTip: qsTr("Add a sub-folder inside this folder")
   addItemToolTip: qsTr("Add a Variables table inside this folder")
-  emptyText: qsTr("This folder is empty. Use the toolbar to add a table or sub-folder.")
+  emptyText: qsTr("This folder is empty. Use the buttons above to add a table or sub-folder.")
 
   onRefreshRequested: {
     folderName = Cpp_JSON_ProjectModel.tableFolderTitle(folderId)

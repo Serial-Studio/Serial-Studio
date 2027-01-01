@@ -28,7 +28,7 @@ The frame index is the position of a value in the frame, counting from 1. The sk
 
 Check the raw frames first. If the console shows them, any later problem is parsing. If it shows nothing, the problem is the connection.
 
-If you have a board, flash `examples/Project Tutorial/tutorial.ino`. The sketch synthesizes the values, so you don't wire anything; the board only needs a USB cable. Then, in the **Device Setup** panel on the left of the main window:
+If you have a board, flash `examples/Project Tutorial/tutorial.ino`. The sketch synthesizes the values, so you don't wire anything; the board only needs a USB cable. Then, in the **Setup** panel on the left of the main window:
 
 1. Set **Operation Mode** to **Console Only (No Parsing)**.
 2. Set **Connection** to **UART**.
@@ -37,7 +37,7 @@ If you have a board, flash `examples/Project Tutorial/tutorial.ino`. The sketch 
 
 The console shows frames like the one above. If you see readable text with dollar signs, the hard part is done.
 
-No board? The Python simulator sends the same frames over UDP. In the **Device Setup** panel:
+No board? The Python simulator sends the same frames over UDP. In the **Setup** panel:
 
 1. Set **Operation Mode** to **Console Only (No Parsing)**.
 2. Set **Connection** to **Network** and **Socket Type** to **UDP**.
@@ -110,7 +110,7 @@ Set **Enable Plot Widget** to Yes for each. The Accelerometer widget reads its d
 
 1. Open the **Problem Center** from the **Tools** menu or the Project Editor toolbar ([Problem Center](Problem-Center.md)). A finished project shows no project findings. If you see **Frames deliver fewer values than the project expects**, a frame index in a dataset form is too high. **Group widget cannot use its datasets** means the Motion group is missing a tag (Step 6).
 2. Click **Save** and save the project as `tutorial.ssproj`.
-3. In the **Device Setup** panel, check that **Operation Mode** reads Project File, confirm the connection from Step 1 and click **Connect**. If you are using the simulator, start `tutorial_sim.py` again.
+3. In the **Setup** panel, check that **Operation Mode** reads Project File, confirm the connection from Step 1 and click **Connect**. If you are using the simulator, start `tutorial_sim.py` again.
 
 ## The result
 

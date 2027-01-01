@@ -31,6 +31,8 @@ import "../Widgets" as Widgets
 Widgets.SmartDialog {
   id: root
 
+  defaultButton: _defaultButton
+
   objectName: "workspaceDialog"
 
   //
@@ -55,7 +57,7 @@ Widgets.SmartDialog {
   //
   // Direct CSD size hints (bypasses Page implicit-size propagation)
   //
-  preferredWidth: layout.implicitWidth
+  preferredWidth: 480
   preferredHeight: layout.implicitHeight
 
   //
@@ -163,23 +165,25 @@ Widgets.SmartDialog {
   dialogContent: ColumnLayout {
     id: layout
 
-    spacing: 8
+    spacing: 12
 
     //
     // Workspace name
     //
     RowLayout {
-      spacing: 4
+      spacing: 8
       Layout.fillWidth: true
       Layout.minimumWidth: 480
 
       Label {
-        text: qsTr("Name:")
+        text: qsTr("Name")
         font: Cpp_Misc_CommonFonts.boldUiFont
       }
 
       Widgets.LineField {
         id: _nameField
+
+        objectName: "workspaceDialog.name"
 
         Layout.fillWidth: true
         font: Cpp_Misc_CommonFonts.uiFont
@@ -191,18 +195,20 @@ Widgets.SmartDialog {
     // Widget selection
     //
     ColumnLayout {
-      spacing: 4
+      spacing: 8
       Layout.fillWidth: true
       Layout.fillHeight: true
 
       Label {
-        opacity: 0.8
         font: Cpp_Misc_CommonFonts.boldUiFont
-        text: qsTr("Select widgets to include:")
+        text: qsTr("Select widgets to include")
+        color: Cpp_ThemeManager.colors["placeholder_text"]
       }
 
       Widgets.SearchField {
         id: _searchField
+
+        objectName: "workspaceDialog.filter"
 
         Layout.fillWidth: true
         text: root.widgetFilter
@@ -211,6 +217,7 @@ Widgets.SmartDialog {
       }
 
       Rectangle {
+        radius: 8
         border.width: 1
         Layout.fillWidth: true
         Layout.fillHeight: true
@@ -220,7 +227,7 @@ Widgets.SmartDialog {
 
         ScrollView {
           clip: true
-          anchors.margins: 4
+          anchors.margins: 8
           anchors.fill: parent
           ScrollBar.horizontal.policy: ScrollBar.AlwaysOff
 
@@ -264,7 +271,7 @@ Widgets.SmartDialog {
                 }
 
                 Item {
-                  implicitWidth: 2
+                  implicitWidth: 6
                 }
 
                 Image {
@@ -279,7 +286,7 @@ Widgets.SmartDialog {
                 }
 
                 Item {
-                  implicitWidth: 2
+                  implicitWidth: 6
                 }
 
                 Label {
@@ -307,7 +314,8 @@ Widgets.SmartDialog {
     // Buttons
     //
     RowLayout {
-      spacing: 4
+      spacing: 8
+      Layout.topMargin: 8
       Layout.fillWidth: true
 
       Item {
@@ -315,6 +323,8 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
+        objectName: "workspaceDialog.cancel"
+
         leftPadding: 8
         text: qsTr("Cancel")
         onClicked: root.close()
@@ -322,8 +332,13 @@ Widgets.SmartDialog {
       }
 
       Widgets.IconButton {
+        id: _defaultButton
+
+        objectName: "workspaceDialog.ok"
+
         leftPadding: 8
         text: qsTr("OK")
+        highlighted: true
         onClicked: root.apply()
         opacity: enabled ? 1 : 0.5
         enabled: _nameField.text.trim().length > 0

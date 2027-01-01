@@ -20,7 +20,7 @@ The local TCP server on port 7777 (default). External programs and plugins use i
 
 ## Baud rate
 
-The speed of a UART link, in bits per second. If the two ends don't use the same value, the Console shows garbage. You set it with **Baud Rate** in the Device Setup panel. See [Devices](Devices.md).
+The speed of a UART link, in bits per second. If the two ends don't use the same value, the Console shows garbage. You set it with **Baud Rate** in the Setup panel. See [Devices](Devices.md).
 
 ## Built-In parser (Native)
 
@@ -32,7 +32,7 @@ A dataset that takes its value from its [value transform](#value-transform) inst
 
 ## Connection
 
-The link type a device uses (UART, Network, Bluetooth LE, or a Pro connection such as Modbus or CAN Bus), picked with the **Connection** selector in the Device Setup panel. See [Devices](Devices.md).
+The link type a device uses (UART, Network, Bluetooth LE, or a Pro connection such as Modbus or CAN Bus), picked with the **Connection** selector in the Setup panel. See [Devices](Devices.md).
 
 ## Console
 
@@ -136,7 +136,7 @@ The zero-configuration mode that treats each line as a frame and each field of t
 
 ## Setup panel
 
-The collapsible panel titled **Device Setup**, where you choose the operation mode, configure the I/O interface, pick the device's Connection and settings, and enable export. See [Devices](Devices.md).
+The collapsible panel titled **Setup**, where you choose the operation mode, configure the I/O interface, pick the device's Connection and settings, and enable export. See [Devices](Devices.md).
 
 ## Value transform
 

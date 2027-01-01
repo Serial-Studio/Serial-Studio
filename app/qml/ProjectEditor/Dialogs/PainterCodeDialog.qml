@@ -20,6 +20,8 @@ import "../../Widgets" as Widgets
 Widgets.SmartDialog {
   id: root
 
+  closeOnEscape: false
+
   objectName: "painterCodeDialog"
 
   //
@@ -85,8 +87,8 @@ Widgets.SmartDialog {
 
         Widgets.ToolbarButton {
           iconSize: 16
-          text: qsTr("Import")
           toolbarButton: false
+          text: qsTr("Import…")
           horizontalLayout: true
           onClicked: editor.importFile()
           Layout.alignment: Qt.AlignVCenter
@@ -180,9 +182,10 @@ Widgets.SmartDialog {
 
       Item { Layout.fillWidth: true }
 
-      Widgets.PushButton {
+      Widgets.IconButton {
         text: qsTr("Close")
         onClicked: root.close()
+        icon.source: "qrc:/icons/buttons/close.svg"
       }
     }
   }

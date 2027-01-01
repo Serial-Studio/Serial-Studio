@@ -36,7 +36,7 @@ void loop() {
 
 Then, in Serial Studio:
 
-1. In the **Device Setup** panel, set **Operation Mode** to "Quick Plot (Auto-Detected Format)" (see [Operation Modes](Operation-Modes.md)) and the interface to **Bluetooth LE**. The **Device** dropdown appears once a scan finds a named peripheral; the circular-arrow icon beside it rescans.
+1. In the **Setup** panel, set **Operation Mode** to "Quick Plot (Auto-Detected Format)" (see [Operation Modes](Operation-Modes.md)) and the interface to **Bluetooth LE**. The **Device** dropdown appears once a scan finds a named peripheral; the circular-arrow icon beside it rescans.
 2. Pick `SensorNode` in **Device**, then click **Connect** in the main toolbar. Connect opens the link and starts service discovery, so the **Service** dropdown stays hidden until discovery finishes.
 3. Pick `FFE0` in **Service**. The **Characteristic** dropdown appears once the service lists characteristics.
 4. Pick `FFE1` in **Characteristic**, the one with the Notify property. No data arrives before this step, because Serial Studio enables notifications when you select the characteristic.
@@ -110,5 +110,5 @@ When the in-app AI assistant sends these commands, every one except the list and
 
 ## See also
 
-- [Protocol Setup Guides](Protocol-Setup-Guides.md): the Device Setup panel options for each protocol.
+- [Protocol Setup Guides](Protocol-Setup-Guides.md): the Setup panel options for each protocol.
 - [Troubleshooting](Troubleshooting.md): pairing, permission, and adapter-detection diagnostics.

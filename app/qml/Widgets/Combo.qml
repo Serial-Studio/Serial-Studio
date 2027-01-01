@@ -66,7 +66,7 @@ ComboBox {
     width: ListView.view ? ListView.view.width : control.width
     font: isCurrent ? Cpp_Misc_CommonFonts.boldUiFont : Cpp_Misc_CommonFonts.uiFont
 
-    ToolTip.delay: 400
+    ToolTip.delay: 700
     ToolTip.text: label
     ToolTip.visible: hovered
   }

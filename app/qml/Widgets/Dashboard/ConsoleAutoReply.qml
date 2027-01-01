@@ -430,7 +430,7 @@ Item {
       }
 
       Label {
-        text: qsTr("Quiet time:")
+        text: qsTr("Quiet time")
         font: Cpp_Misc_CommonFonts.uiFont
         Layout.alignment: Qt.AlignVCenter
       }

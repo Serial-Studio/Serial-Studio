@@ -30,124 +30,95 @@ Item {
 
   Layout.fillWidth: true
   Layout.fillHeight: true
-  implicitHeight: Cpp_CommercialBuild ? notificationsLayout.implicitHeight + 16 : 0
+  implicitHeight: Cpp_CommercialBuild ? notificationsLayout.implicitHeight : 0
 
-  Rectangle {
-    radius: 2
-    border.width: 1
-    anchors.fill: parent
-    visible: Cpp_CommercialBuild
-    color: Cpp_ThemeManager.colors["groupbox_background"]
-    border.color: Cpp_ThemeManager.colors["groupbox_border"]
-  }
-
-  GridLayout {
+  ColumnLayout {
     id: notificationsLayout
 
-    columns: 2
-    rowSpacing: 4
-    columnSpacing: 8
-    anchors.margins: 8
+    spacing: 12
     anchors.fill: parent
     visible: Cpp_CommercialBuild
 
-    Item {
-      implicitHeight: 2
-      Layout.columnSpan: 2
-    } Label {
-      Layout.columnSpan: 2
-      Layout.topMargin: 2
-      text: qsTr("Delivery")
-      font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
-      color: Cpp_ThemeManager.colors["pane_section_label"]
-      Component.onCompleted: font.capitalization = Font.AllUppercase
-    } Rectangle {
-      implicitHeight: 1
-      Layout.columnSpan: 2
+    GroupBox {
       Layout.fillWidth: true
-      color: Cpp_ThemeManager.colors["groupbox_border"]
-    } Item {
-      implicitHeight: 2
-      Layout.columnSpan: 2
-    }
+      title: qsTr("Delivery")
 
-    Label {
-      text: qsTr("System Notifications")
-      color: Cpp_ThemeManager.colors["text"]
-    } Widgets.Toggle {
-      objectName: "settings.notifications.systemNotificationsEnabled"
+      GridLayout {
+        columns: 2
+        rowSpacing: 8
+        columnSpacing: 12
+        anchors.fill: parent
 
-      Layout.rightMargin: -8
-      Layout.alignment: Qt.AlignRight
-      checked: Cpp_Notifications.systemNotificationsEnabled
-      palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-      onCheckedChanged: {
-        if (checked !== Cpp_Notifications.systemNotificationsEnabled)
-          Cpp_Notifications.systemNotificationsEnabled = checked
+        Label {
+          Layout.fillWidth: true
+          text: qsTr("System Notifications")
+          color: Cpp_ThemeManager.colors["text"]
+        } Widgets.Toggle {
+          objectName: "settings.notifications.systemNotificationsEnabled"
+
+          Layout.rightMargin: -8
+          Layout.alignment: Qt.AlignRight
+          checked: Cpp_Notifications.systemNotificationsEnabled
+          palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+          onCheckedChanged: {
+            if (checked !== Cpp_Notifications.systemNotificationsEnabled)
+              Cpp_Notifications.systemNotificationsEnabled = checked
+          }
+        }
+
+        Label {
+          Layout.columnSpan: 2
+          Layout.fillWidth: true
+          wrapMode: Text.WordWrap
+          color: Cpp_ThemeManager.colors["placeholder_text"]
+          font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
+          text: qsTr("Show Warning/Critical events as OS desktop notifications "
+                     + "when Serial Studio is not the foreground window.")
+        }
       }
     }
 
-    Label {
-      Layout.columnSpan: 2
+    GroupBox {
       Layout.fillWidth: true
-      Layout.topMargin: -2
-      opacity: 0.7
-      wrapMode: Text.WordWrap
-      color: Cpp_ThemeManager.colors["text"]
-      font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
-      text: qsTr("Show Warning/Critical events as OS desktop notifications "
-                 + "when Serial Studio is not the foreground window.")
-    }
+      title: qsTr("Application Logs")
 
-    Item {
-      implicitHeight: 2
-      Layout.columnSpan: 2
-    } Label {
-      Layout.columnSpan: 2
-      Layout.topMargin: 6
-      text: qsTr("Application Logs")
-      font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
-      color: Cpp_ThemeManager.colors["pane_section_label"]
-      Component.onCompleted: font.capitalization = Font.AllUppercase
-    } Rectangle {
-      implicitHeight: 1
-      Layout.columnSpan: 2
-      Layout.fillWidth: true
-      color: Cpp_ThemeManager.colors["groupbox_border"]
-    } Item {
-      implicitHeight: 2
-      Layout.columnSpan: 2
-    }
+      GridLayout {
+        columns: 2
+        rowSpacing: 8
+        columnSpacing: 12
+        anchors.fill: parent
 
-    Label {
-      text: qsTr("Route Warnings to Notifications")
-      color: Cpp_ThemeManager.colors["text"]
-    } Widgets.Toggle {
-      objectName: "settings.notifications.routeWarningsToNotifications"
+        Label {
+          Layout.fillWidth: true
+          text: qsTr("Route Warnings to Notifications")
+          color: Cpp_ThemeManager.colors["text"]
+        } Widgets.Toggle {
+          objectName: "settings.notifications.routeWarningsToNotifications"
 
-      Layout.rightMargin: -8
-      Layout.alignment: Qt.AlignRight
-      checked: Cpp_Notifications.routeWarningsToNotifications
-      palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-      onCheckedChanged: {
-        if (checked !== Cpp_Notifications.routeWarningsToNotifications)
-          Cpp_Notifications.routeWarningsToNotifications = checked
+          Layout.rightMargin: -8
+          Layout.alignment: Qt.AlignRight
+          checked: Cpp_Notifications.routeWarningsToNotifications
+          palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
+          onCheckedChanged: {
+            if (checked !== Cpp_Notifications.routeWarningsToNotifications)
+              Cpp_Notifications.routeWarningsToNotifications = checked
+          }
+        }
+
+        Label {
+          Layout.columnSpan: 2
+          Layout.fillWidth: true
+          wrapMode: Text.WordWrap
+          color: Cpp_ThemeManager.colors["placeholder_text"]
+          font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
+          text: qsTr("Off by default, because Serial Studio logs many minor warnings that would bury "
+                     + "real alarms. Critical messages are always sent to notifications.")
+        }
       }
     }
 
-    Label {
-      Layout.columnSpan: 2
-      Layout.fillWidth: true
-      Layout.topMargin: -2
-      opacity: 0.7
-      wrapMode: Text.WordWrap
-      color: Cpp_ThemeManager.colors["text"]
-      font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
-      text: qsTr("Off by default, because Serial Studio logs many minor warnings that would bury "
-                 + "real alarms. Critical messages are always sent to notifications.")
+    Item {
+      Layout.fillHeight: true
     }
-
-    Item { Layout.fillHeight: true }
-    Item { Layout.fillHeight: true }
   }
 }

@@ -140,7 +140,10 @@ protected:
   bool eventFilter(QObject* watched, QEvent* event) override;
 
 private:
+  void applyWidgetStyleSheet();
   void applyThemeSections(const QJsonObject& data);
+  [[nodiscard]] QString widgetStyleSheet() const;
+  [[nodiscard]] QString widgetStyleToken(const QString& name, const QString& op, int amount) const;
 
 private:
   int m_theme;

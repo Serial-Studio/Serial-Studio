@@ -20,7 +20,6 @@
  */
 
 import QtQuick
-import QtQuick.Layouts
 import QtQuick.Controls
 
 import SerialStudio
@@ -54,7 +53,7 @@ Widgets.Pane {
     EditorSearchBand {
       id: searchBand
 
-      tableDelegate: delegate
+      tableDelegate: view.tableDelegate
       anchors {
         top: parent.top
         left: parent.left
@@ -63,202 +62,42 @@ Widgets.Pane {
     }
 
     //
-    // Actions panel
+    // Action editor: headline with the action's own commands, then its form
     //
-    Rectangle {
-      id: header
+    EditorFormPage {
+      id: view
 
-      z: 2
-      anchors {
-        left: parent.left
-        right: parent.right
-        top: searchBand.bottom
-      }
-      height: layout.implicitHeight + 12
-      color: Cpp_ThemeManager.colors["groupbox_background"]
-
-      //
-      // Scrollable toolbar
-      //
-      Flickable {
-        id: flickable
-
-        clip: true
-        contentHeight: height
-        boundsBehavior: Flickable.StopAtBounds
-        contentWidth: layout.implicitWidth + 16
-        flickableDirection: Flickable.HorizontalFlick
-
-        anchors {
-          margins: 8
-          topMargin: 0
-          bottomMargin: 0
-          left: parent.left
-          right: parent.right
-          verticalCenter: parent.verticalCenter
-        }
-
-        height: layout.implicitHeight
-
-        ScrollBar.horizontal: ScrollBar {
-          height: 3
-          policy: flickable.contentWidth > flickable.width
-                  ? ScrollBar.AlwaysOn : ScrollBar.AlwaysOff
-        }
-
-        //
-        // Buttons
-        //
-        RowLayout {
-          id: layout
-
-          spacing: 4
-          anchors.verticalCenter: parent.verticalCenter
-          width: Math.max(implicitWidth, flickable.width)
-
-        //
-        // Change icon
-        //
-        Widgets.ToolbarButton {
-          iconSize: 24
+      anchors.fill: parent
+      anchors.topMargin: searchBand.height
+      formModel: Cpp_JSON_ProjectEditor.actionModel
+      actions: [
+        EditorButton {
+          text: qsTr("Change Icon…")
+          objectName: "actionView.changeIcon"
+          ToolTip.text: qsTr("Change the icon used for this action")
+          icon.source: Cpp_Misc_IconEngine.resolveActionIconSource(Cpp_JSON_ProjectEditor.actionIcon)
           onClicked: {
             actionIconPicker.selectedIcon = Cpp_Misc_IconEngine.isInlineSvg(
               Cpp_JSON_ProjectEditor.actionIcon) ? "" : Cpp_JSON_ProjectEditor.actionIcon
             actionIconPicker.showNormal()
           }
-          toolbarButton: false
-          text: qsTr("Change Icon")
-          Layout.alignment: Qt.AlignVCenter
-          ToolTip.text: qsTr("Change the icon used for this action")
-          icon.source: Cpp_Misc_IconEngine.resolveActionIconSource(Cpp_JSON_ProjectEditor.actionIcon)
-        }
-
-        //
-        // Spacer
-        //
-        Item {
-          Layout.fillWidth: true
-          Layout.minimumWidth: 16
-        }
-
-        //
-        // Duplicate action
-        //
-        Widgets.ToolbarButton {
-          iconSize: 24
-          toolbarButton: false
+        },
+        EditorButton {
+          iconName: "duplicate"
           text: qsTr("Duplicate")
-          Layout.alignment: Qt.AlignVCenter
+          objectName: "actionView.duplicate"
           onClicked: Cpp_JSON_ProjectModel.duplicateCurrentAction()
           ToolTip.text: qsTr("Duplicate this action with all its settings")
-          icon.source: Cpp_Misc_IconRegistry.icon("editor", "duplicate", 24)
-        }
-
-        //
-        // Delete action
-        //
-        Widgets.ToolbarButton {
-          iconSize: 24
-          toolbarButton: false
+        },
+        EditorButton {
+          iconName: "delete"
+          danger: true
           text: qsTr("Delete")
-          Layout.alignment: Qt.AlignVCenter
-          ToolTip.text: qsTr("Delete this action from the project")
+          objectName: "actionView.delete"
           onClicked: Cpp_JSON_ProjectModel.deleteCurrentAction()
-          icon.source: Cpp_Misc_IconRegistry.icon("editor", "delete", 24)
+          ToolTip.text: qsTr("Delete this action from the project")
         }
-      }
-      }
-
-      //
-      // Left fade indicator
-      //
-      Rectangle {
-        z: 10
-        width: 16
-        anchors.top: flickable.top
-        anchors.left: flickable.left
-        visible: flickable.contentX > 4
-        anchors.bottom: flickable.bottom
-
-        gradient: Gradient {
-          orientation: Gradient.Horizontal
-
-          GradientStop {
-            position: 0
-            color: Cpp_ThemeManager.colors["groupbox_background"]
-          }
-
-          GradientStop {
-            position: 1
-            color: "transparent"
-          }
-        }
-      }
-
-      //
-      // Right fade indicator
-      //
-      Rectangle {
-        z: 10
-        width: 16
-        anchors.top: flickable.top
-        anchors.right: flickable.right
-        anchors.bottom: flickable.bottom
-        visible: flickable.contentX + flickable.width < flickable.contentWidth - 4
-
-        gradient: Gradient {
-          orientation: Gradient.Horizontal
-
-          GradientStop {
-            position: 0
-            color: "transparent"
-          }
-
-          GradientStop {
-            position: 1
-            color: Cpp_ThemeManager.colors["groupbox_background"]
-          }
-        }
-      }
-
-      //
-      // Bottom border
-      //
-      Rectangle {
-        height: 1
-        anchors.left: parent.left
-        anchors.right: parent.right
-        anchors.bottom: parent.bottom
-        color: Cpp_ThemeManager.colors["groupbox_border"]
-      }
-    }
-
-    //
-    // Action model editor
-    //
-    ScrollView {
-      id: view
-
-      contentWidth: width
-      anchors.fill: parent
-      contentHeight: delegate.implicitHeight
-      anchors.topMargin: searchBand.height + header.height
-      ScrollBar.vertical.policy: delegate.implicitHeight > view.height ? ScrollBar.AlwaysOn : ScrollBar.AsNeeded
-
-      TableDelegate {
-        id: delegate
-
-        searchable: true
-        width: parent.width
-        headerVisible: false
-        parameterWidth: Math.min(delegate.width * 0.3, 256)
-
-        Binding {
-          target: delegate
-          property: "modelPointer"
-          value: Cpp_JSON_ProjectEditor.actionModel
-        }
-      }
+      ]
     }
   }
 }

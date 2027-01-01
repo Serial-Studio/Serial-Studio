@@ -17,6 +17,8 @@ import "../../Widgets" as Widgets
 Widgets.SmartDialog {
   id: root
 
+  closeOnEscape: false
+
   objectName: "painterTestDialog"
 
   //
@@ -183,7 +185,7 @@ Widgets.SmartDialog {
         Label {
           text: previewWidget.runtimeOk
                 ? qsTr("Runtime OK")
-                : (previewWidget.lastError || qsTr("Awaiting first frame..."))
+                : (previewWidget.lastError || qsTr("Awaiting first frame…"))
           color: previewWidget.runtimeOk
                  ? Cpp_ThemeManager.colors["text"]
                  : Cpp_ThemeManager.colors["error"]
@@ -205,7 +207,7 @@ Widgets.SmartDialog {
           color: Cpp_ThemeManager.colors["base"]
           border.color: Cpp_ThemeManager.colors["widget_border"]
           border.width: 1
-          radius: 2
+          radius: 5
           Layout.fillWidth: true
           Layout.preferredHeight: 140
 
@@ -237,18 +239,20 @@ Widgets.SmartDialog {
           spacing: 8
           Layout.fillWidth: true
 
-          Widgets.PushButton {
-            text: qsTr("Clear console")
+          Widgets.IconButton {
+            text: qsTr("Clear Console")
             onClicked: consoleModel.clear()
+            icon.source: "qrc:/icons/buttons/clear.svg"
           }
 
           Item {
             Layout.fillWidth: true
           }
 
-          Widgets.PushButton {
+          Widgets.IconButton {
             text: qsTr("Close")
             onClicked: root.close()
+            icon.source: "qrc:/icons/buttons/close.svg"
           }
         }
       }

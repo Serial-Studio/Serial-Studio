@@ -47,8 +47,8 @@ Item {
     //
     Label {
       enabled: app.ioEnabled
+      text: qsTr("HID Device")
       opacity: enabled ? 1 : 0.5
-      text: qsTr("HID Device") + ":"
     } Widgets.Combo {
       id: deviceCombo
 
@@ -79,7 +79,7 @@ Item {
     //
     Label {
       opacity: 0.5
-      text: qsTr("Usage Page") + ":"
+      text: qsTr("Usage Page")
       visible: Cpp_IO_Manager.isConnected
     } Widgets.LineField {
       objectName: "setup.hid.usagePage"
@@ -97,7 +97,7 @@ Item {
     //
     Label {
       opacity: 0.5
-      text: qsTr("Usage") + ":"
+      text: qsTr("Usage")
       visible: Cpp_IO_Manager.isConnected
     } Widgets.LineField {
       objectName: "setup.hid.usage"

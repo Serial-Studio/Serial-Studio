@@ -267,7 +267,7 @@ void DataModel::JsCodeEditor::importFile()
 {
   const auto filter = (m_language == 1) ? QStringLiteral("*.lua") : QStringLiteral("*.js");
   const auto title =
-    (m_language == 1) ? tr("Select Lua file to import") : tr("Select Javascript file to import");
+    (m_language == 1) ? tr("Select Lua file to import") : tr("Select JavaScript file to import");
   auto* dialog = new QFileDialog(qApp->activeWindow(), title, QDir::homePath(), filter);
   dialog->setFileMode(QFileDialog::ExistingFile);
   dialog->setAttribute(Qt::WA_DeleteOnClose);

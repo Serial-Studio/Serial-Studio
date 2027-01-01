@@ -29,17 +29,13 @@ import SerialStudio
 
 import "../../Widgets" as Widgets
 
-Window {
+Widgets.SmartDialog {
   id: root
+
+  fixedSize: false
 
   objectName: "constantsLibraryDialog"
 
-  Widgets.WindowMirror {}
-
-  //
-  // Custom properties
-  //
-  property int titlebarHeight: 0
   property string targetTable: ""
 
   width: 700
@@ -47,13 +43,6 @@ Window {
   minimumWidth: 600
   title: qsTr("Insert Constant")
   minimumHeight: 420 + titlebarHeight
-
-  Component.onCompleted: {
-    root.flags = Qt.Dialog |
-        Qt.CustomizeWindowHint |
-        Qt.WindowTitleHint |
-        Qt.WindowCloseButtonHint
-  }
 
   //
   // Open the window for a specific target table.
@@ -63,62 +52,6 @@ Window {
     show()
     raise()
     requestActivate()
-  }
-
-  //
-  // Native window integration (mirrors DBCPreviewDialog pattern)
-  //
-  onVisibleChanged: {
-    if (visible)
-      Cpp_NativeWindow.addWindow(root, Cpp_ThemeManager.colors["window"])
-    else
-      Cpp_NativeWindow.removeWindow(root)
-
-    root.titlebarHeight = Cpp_NativeWindow.titlebarHeight(root)
-  }
-
-  Connections {
-    target: Cpp_ThemeManager
-    function onThemeChanged() {
-      if (root.visible)
-        Cpp_NativeWindow.addWindow(root, Cpp_ThemeManager.colors["window"])
-    }
-  }
-
-  //
-  // Top titlebar band
-  //
-  Rectangle {
-    height: root.titlebarHeight
-    color: Cpp_ThemeManager.colors["window"]
-    anchors {
-      top: parent.top
-      left: parent.left
-      right: parent.right
-    }
-  }
-
-  Label {
-    text: root.title
-    visible: root.titlebarHeight > 0
-    color: Cpp_ThemeManager.colors["text"]
-    font: Cpp_Misc_CommonFonts.customUiFont(1.07, true)
-
-    anchors {
-      topMargin: 6
-      top: parent.top
-      horizontalCenter: parent.horizontalCenter
-    }
-  }
-
-  DragHandler {
-    target: null
-    onActiveChanged: if (active) root.startSystemMove()
-  }
-
-  Shortcut {
-    sequences: [StandardKey.Close]
-    onActivated: root.close()
   }
 
   //
@@ -178,201 +111,195 @@ Window {
   //
   // Content
   //
-  Widgets.ThemedPage {
-    anchors.fill: parent
-    anchors.topMargin: root.titlebarHeight
+  dialogContent: ColumnLayout {
+    id: column
+
+    spacing: 4
+
+    Label {
+      color: palette.text
+      Layout.fillWidth: true
+      text: qsTr("Physics Constants")
+      font: Cpp_Misc_CommonFonts.customUiFont(1.1, true)
+    }
+
+    Label {
+      opacity: 0.7
+      color: palette.text
+      Layout.fillWidth: true
+      wrapMode: Text.WordWrap
+      text: qsTr("SI-unit preset values. Click a row to insert it into %1.").arg(root.targetTable)
+    }
+
+    Item { implicitHeight: 4 }
+
+    Widgets.SearchField {
+      id: searchField
+
+      Layout.fillWidth: true
+      color: Cpp_ThemeManager.colors["base"]
+      placeholderText: qsTr("Search…")
+      onTextChanged: root.searchText = text
+    }
+
+    Rectangle {
+      Layout.fillWidth: true
+      Layout.fillHeight: true
+      color: "transparent"
+      border.width: 1
+      border.color: Cpp_ThemeManager.colors["groupbox_border"]
 
     ColumnLayout {
-      id: column
-
-      spacing: 4
-      anchors.margins: 16
+      spacing: 0
+      anchors.margins: 1
       anchors.fill: parent
 
-      Label {
-        color: palette.text
+      Widgets.ProjectTableHeader {
         Layout.fillWidth: true
-        text: qsTr("Physics Constants")
-        font: Cpp_Misc_CommonFonts.customUiFont(1.1, true)
+        columns: [
+          { title: qsTr("Symbol"),   width: 60  },
+          { title: qsTr("Name"),     width: -1  },
+          { title: qsTr("Value"),    width: 180 },
+          { title: qsTr("Category"), width: 140 }
+        ]
       }
+
+      ListView {
+        id: list
+
+        clip: true
+        spacing: 0
+        Layout.fillWidth: true
+        Layout.fillHeight: true
+        model: root.filteredConstants
+        boundsBehavior: Flickable.StopAtBounds
+
+        ScrollBar.vertical: ScrollBar {
+          policy: ScrollBar.AsNeeded
+        }
+
+        delegate: Widgets.ProjectTableRow {
+          id: constRow
+
+          MouseArea {
+            anchors.fill: parent
+            cursorShape: Qt.PointingHandCursor
+            onClicked: {
+              if (Cpp_CommercialBuild && !app.proVersion) {
+                Cpp_Licensing_TrialGate.requestProFeature("project.variables")
+                return
+              }
+
+              Cpp_JSON_ProjectModel.addRegister(
+                    root.targetTable,
+                    modelData.suggestedName,
+                    false,
+                    modelData.value
+                    )
+              root.close()
+            }
+          }
+
+          RowLayout {
+            spacing: 0
+            anchors.fill: parent
+
+            Label {
+              leftPadding: 8
+              color: palette.link
+              text: modelData.symbol
+              Layout.preferredWidth: 60
+              Layout.alignment: Qt.AlignVCenter
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+
+            Rectangle {
+              implicitWidth: 1
+              Layout.fillHeight: true
+              color: constRow.separatorColor
+            }
+
+            Label {
+              leftPadding: 8
+              text: modelData.name
+              Layout.fillWidth: true
+              elide: Text.ElideRight
+              color: constRow.textColor
+              Layout.alignment: Qt.AlignVCenter
+            }
+
+            Rectangle {
+              implicitWidth: 1
+              Layout.fillHeight: true
+              color: constRow.separatorColor
+            }
+
+            Label {
+              Layout.preferredWidth: 180
+              Layout.alignment: Qt.AlignVCenter
+              leftPadding: 8
+              color: constRow.textColor
+              font: Cpp_Misc_CommonFonts.monoFont
+              text: modelData.units.length > 0
+                    ? modelData.value + " " + modelData.units
+                    : String(modelData.value)
+              elide: Text.ElideRight
+            }
+
+            Rectangle {
+              implicitWidth: 1
+              Layout.fillHeight: true
+              color: constRow.separatorColor
+            }
+
+            Label {
+              opacity: 0.6
+              leftPadding: 8
+              elide: Text.ElideRight
+              text: modelData.category
+              color: constRow.textColor
+              Layout.preferredWidth: 140
+              Layout.alignment: Qt.AlignVCenter
+            }
+          }
+        }
+
+        Label {
+          opacity: 0.5
+          color: palette.text
+          anchors.centerIn: parent
+          visible: list.count === 0
+          text: qsTr("No constants match.")
+          horizontalAlignment: Text.AlignHCenter
+        }
+      }
+    }
+    }
+
+    Item { implicitHeight: 4 }
+
+    //
+    // Footer: count + Close button
+    //
+    RowLayout {
+      spacing: 8
+      Layout.topMargin: 8
+      Layout.fillWidth: true
 
       Label {
         opacity: 0.7
         color: palette.text
         Layout.fillWidth: true
-        wrapMode: Text.WordWrap
-        text: qsTr("SI-unit preset values. Click a row to insert it into %1.").arg(root.targetTable)
+        text: root.constants.length === root.filteredConstants.length
+              ? qsTr("%1 constants").arg(root.constants.length)
+              : qsTr("%1 of %2 constants").arg(root.filteredConstants.length).arg(root.constants.length)
       }
 
-      Item { implicitHeight: 4 }
-
-      Widgets.SearchField {
-        id: searchField
-
-        Layout.fillWidth: true
-        color: Cpp_ThemeManager.colors["base"]
-        placeholderText: qsTr("Search…")
-        onTextChanged: root.searchText = text
-      }
-
-      Rectangle {
-        Layout.fillWidth: true
-        Layout.fillHeight: true
-        color: "transparent"
-        border.width: 1
-        border.color: Cpp_ThemeManager.colors["groupbox_border"]
-
-      ColumnLayout {
-        spacing: 0
-        anchors.margins: 1
-        anchors.fill: parent
-
-        Widgets.ProjectTableHeader {
-          Layout.fillWidth: true
-          columns: [
-            { title: qsTr("Symbol"),   width: 60  },
-            { title: qsTr("Name"),     width: -1  },
-            { title: qsTr("Value"),    width: 180 },
-            { title: qsTr("Category"), width: 140 }
-          ]
-        }
-
-        ListView {
-          id: list
-
-          clip: true
-          spacing: 0
-          Layout.fillWidth: true
-          Layout.fillHeight: true
-          model: root.filteredConstants
-          boundsBehavior: Flickable.StopAtBounds
-
-          ScrollBar.vertical: ScrollBar {
-            policy: ScrollBar.AsNeeded
-          }
-
-          delegate: Widgets.ProjectTableRow {
-            id: constRow
-
-            MouseArea {
-              anchors.fill: parent
-              cursorShape: Qt.PointingHandCursor
-              onClicked: {
-                if (Cpp_CommercialBuild && !app.proVersion) {
-                  Cpp_Licensing_TrialGate.requestProFeature("project.variables")
-                  return
-                }
-
-                Cpp_JSON_ProjectModel.addRegister(
-                      root.targetTable,
-                      modelData.suggestedName,
-                      false,
-                      modelData.value
-                      )
-                root.close()
-              }
-            }
-
-            RowLayout {
-              spacing: 0
-              anchors.fill: parent
-
-              Label {
-                leftPadding: 8
-                color: palette.link
-                text: modelData.symbol
-                Layout.preferredWidth: 60
-                Layout.alignment: Qt.AlignVCenter
-                font: Cpp_Misc_CommonFonts.boldUiFont
-              }
-
-              Rectangle {
-                implicitWidth: 1
-                Layout.fillHeight: true
-                color: constRow.separatorColor
-              }
-
-              Label {
-                leftPadding: 8
-                text: modelData.name
-                Layout.fillWidth: true
-                elide: Text.ElideRight
-                color: constRow.textColor
-                Layout.alignment: Qt.AlignVCenter
-              }
-
-              Rectangle {
-                implicitWidth: 1
-                Layout.fillHeight: true
-                color: constRow.separatorColor
-              }
-
-              Label {
-                Layout.preferredWidth: 180
-                Layout.alignment: Qt.AlignVCenter
-                leftPadding: 8
-                color: constRow.textColor
-                font: Cpp_Misc_CommonFonts.monoFont
-                text: modelData.units.length > 0
-                      ? modelData.value + " " + modelData.units
-                      : String(modelData.value)
-                elide: Text.ElideRight
-              }
-
-              Rectangle {
-                implicitWidth: 1
-                Layout.fillHeight: true
-                color: constRow.separatorColor
-              }
-
-              Label {
-                opacity: 0.6
-                leftPadding: 8
-                elide: Text.ElideRight
-                text: modelData.category
-                color: constRow.textColor
-                Layout.preferredWidth: 140
-                Layout.alignment: Qt.AlignVCenter
-              }
-            }
-          }
-
-          Label {
-            opacity: 0.5
-            color: palette.text
-            anchors.centerIn: parent
-            visible: list.count === 0
-            text: qsTr("No constants match.")
-            horizontalAlignment: Text.AlignHCenter
-          }
-        }
-      }
-      }
-
-      Item { implicitHeight: 4 }
-
-      //
-      // Footer: count + Close button
-      //
-      RowLayout {
-        spacing: 8
-        Layout.fillWidth: true
-
-        Label {
-          opacity: 0.7
-          color: palette.text
-          Layout.fillWidth: true
-          text: root.constants.length === root.filteredConstants.length
-                ? qsTr("%1 constants").arg(root.constants.length)
-                : qsTr("%1 of %2 constants").arg(root.filteredConstants.length).arg(root.constants.length)
-        }
-
-        Widgets.IconButton {
-          text: qsTr("Close")
-          horizontalPadding: 8
-          icon.source: "qrc:/icons/buttons/close.svg"
-          onClicked: root.close()
-        }
+      Widgets.IconButton {
+        text: qsTr("Close")
+        horizontalPadding: 8
+        icon.source: "qrc:/icons/buttons/close.svg"
+        onClicked: root.close()
       }
     }
   }

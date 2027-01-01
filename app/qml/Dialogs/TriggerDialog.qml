@@ -52,9 +52,9 @@ Widgets.SmartDialog {
   title: qsTr("Trigger Settings")
 
   //
-  // Direct CSD size hints (bypasses Page implicit-size propagation)
+  // Fixed width; the height follows the layout
   //
-  preferredWidth: layout.implicitWidth
+  preferredWidth: 320
   preferredHeight: layout.implicitHeight
 
   //
@@ -95,7 +95,6 @@ Widgets.SmartDialog {
   // Shared metrics so every row lines up like a front panel
   //
   readonly property int labelColumn: 64
-  readonly property int controlColumn: 184
 
   //
   // Reflect external trigger-level changes (e.g. dragging the level line on the
@@ -114,332 +113,294 @@ Widgets.SmartDialog {
   //
   // Dialog controls
   //
-  dialogContent: ColumnLayout {
-    id: layout
+  dialogContent: Item {
+    implicitWidth: root.preferredWidth
+    implicitHeight: layout.implicitHeight
 
-    spacing: 4
-    enabled: root.model !== null
+    ColumnLayout {
+      id: layout
 
-    //
-    // Mode section
-    //
-    Label {
-      text: qsTr("Mode")
-      font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-      color: Cpp_ThemeManager.colors["pane_section_label"]
-      Component.onCompleted: font.capitalization = Font.AllUppercase
-    }
+      spacing: 12
+      anchors.fill: parent
+      enabled: root.model !== null
 
-    GroupBox {
-      Layout.fillWidth: true
-
-      background: Rectangle {
-        radius: 2
-        border.width: 1
-        border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-      }
-
-      ColumnLayout {
-        spacing: 6
-        anchors.fill: parent
+      //
+      // Mode section
+      //
+      GroupBox {
+        title: qsTr("Mode")
+        Layout.fillWidth: true
 
         ColumnLayout {
-          spacing: 2
-          Layout.fillWidth: true
+          spacing: 6
+          anchors.fill: parent
 
-          Repeater {
-            model: [qsTr("Auto"), qsTr("Normal"), qsTr("Single")]
+          ColumnLayout {
+            spacing: 2
+            Layout.fillWidth: true
 
-            delegate: Widgets.Radio {
-              required property int index
-              required property string modelData
+            Repeater {
+              model: [qsTr("Auto"), qsTr("Normal"), qsTr("Single")]
 
-              text: modelData
-              checked: root.model && root.model.sweepMode === root.modeValues[index]
+              delegate: Widgets.Radio {
+                required property int index
+                required property string modelData
+
+                objectName: "triggerDialog.mode" + index
+
+                text: modelData
+                checked: root.model && root.model.sweepMode === root.modeValues[index]
+                onClicked: {
+                  if (root.model)
+                    root.model.sweepMode = root.modeValues[index]
+                }
+              }
+            }
+          }
+
+          Label {
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+            font: Cpp_Misc_CommonFonts.customUiFont(0.9, false)
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+            text: qsTr("Auto free-runs when nothing crosses the level.") + "\n"
+                  + qsTr("Normal waits for a crossing.") + "\n"
+                  + qsTr("Single captures one sweep, then stops.")
+          }
+        }
+      }
+
+      //
+      // Trigger section
+      //
+      GroupBox {
+        title: qsTr("Trigger")
+        Layout.fillWidth: true
+
+        GridLayout {
+          columns: 2
+          rowSpacing: 8
+          columnSpacing: 12
+          anchors.fill: parent
+
+          Label {
+            visible: root.isMultiPlot
+            text: qsTr("Source")
+            Layout.minimumWidth: root.labelColumn
+            color: Cpp_ThemeManager.colors["text"]
+          }
+
+          Widgets.Combo {
+            id: sourceBox
+
+            objectName: "triggerDialog.source"
+
+            visible: root.isMultiPlot
+            Layout.fillWidth: true
+            model: root.model ? root.model.labels : []
+            currentIndex: (root.isMultiPlot && root.model) ? root.model.triggerSource : 0
+            onActivated: {
+              if (root.model)
+                root.model.triggerSource = currentIndex
+            }
+          }
+
+          Label {
+            text: qsTr("Level")
+            Layout.minimumWidth: root.labelColumn
+            color: Cpp_ThemeManager.colors["text"]
+          }
+
+          Widgets.LineField {
+            id: levelField
+
+            objectName: "triggerDialog.level"
+
+            selectByMouse: true
+            Layout.fillWidth: true
+            validator: DoubleValidator {}
+            font: Cpp_Misc_CommonFonts.monoFont
+            placeholderText: qsTr("Value to cross")
+            onTextChanged: {
+              if (activeFocus && acceptableInput && root.model)
+                Qt.callLater(function() {
+                  const level = root.parseDecimal(levelField.text)
+                  if (root.model && !isNaN(level))
+                    root.model.triggerLevel = level
+                })
+            }
+          }
+
+          Label {
+            text: qsTr("Slope")
+            Layout.minimumWidth: root.labelColumn
+            color: Cpp_ThemeManager.colors["text"]
+          }
+
+          RowLayout {
+            spacing: 6
+            Layout.fillWidth: true
+
+            Widgets.PushButton {
+              objectName: "triggerDialog.rising"
+
+              checkable: true
+              autoExclusive: true
+              text: qsTr("Rising")
+              Layout.fillWidth: true
+              icon.color: Cpp_ThemeManager.colors["text"]
+              icon.source: "qrc:/icons/buttons/rising-edge.svg"
+              ToolTip.text: qsTr("Trigger on an upward crossing")
+              checked: root.model && root.model.triggerEdge === SerialStudio.TriggerRising
               onClicked: {
                 if (root.model)
-                  root.model.sweepMode = root.modeValues[index]
+                  root.model.triggerEdge = SerialStudio.TriggerRising
+              }
+            }
+
+            Widgets.PushButton {
+              objectName: "triggerDialog.falling"
+
+              checkable: true
+              autoExclusive: true
+              text: qsTr("Falling")
+              Layout.fillWidth: true
+              icon.color: Cpp_ThemeManager.colors["text"]
+              icon.source: "qrc:/icons/buttons/falling-edge.svg"
+              ToolTip.text: qsTr("Trigger on a downward crossing")
+              checked: root.model && root.model.triggerEdge === SerialStudio.TriggerFalling
+              onClicked: {
+                if (root.model)
+                  root.model.triggerEdge = SerialStudio.TriggerFalling
               }
             }
           }
         }
-
-        Label {
-          opacity: 0.6
-          Layout.fillWidth: true
-          wrapMode: Text.WordWrap
-          Layout.preferredWidth: root.labelColumn + root.controlColumn
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.customUiFont(0.8)
-          text: qsTr("Auto free-runs when nothing crosses the level.") + "\n"
-                + qsTr("Normal waits for a crossing.") + "\n"
-                + qsTr("Single captures one sweep, then stops.")
-        }
-      }
-    }
-
-    Item {
-      implicitHeight: 4
-    }
-
-    //
-    // Trigger section
-    //
-    Label {
-      text: qsTr("Trigger")
-      font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-      color: Cpp_ThemeManager.colors["pane_section_label"]
-      Component.onCompleted: font.capitalization = Font.AllUppercase
-    }
-
-    GroupBox {
-      Layout.fillWidth: true
-
-      background: Rectangle {
-        radius: 2
-        border.width: 1
-        border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        color: Cpp_ThemeManager.colors["groupbox_background"]
       }
 
-      GridLayout {
-        columns: 2
-        rowSpacing: 6
-        columnSpacing: 10
-        anchors.fill: parent
-
-        Label {
-          visible: root.isMultiPlot
-          text: qsTr("Source:")
-          Layout.minimumWidth: root.labelColumn
-          color: Cpp_ThemeManager.colors["text"]
-        }
-
-        ComboBox {
-          id: sourceBox
-
-          visible: root.isMultiPlot
-          Layout.fillWidth: true
-          Layout.minimumWidth: root.controlColumn
-          model: root.model ? root.model.labels : []
-          currentIndex: (root.isMultiPlot && root.model) ? root.model.triggerSource : 0
-          onActivated: {
-            Cpp_UI_Alarms.playEvent("toggle")
-            if (root.model)
-              root.model.triggerSource = currentIndex
-          }
-        }
-
-        Label {
-          text: qsTr("Level:")
-          Layout.minimumWidth: root.labelColumn
-          color: Cpp_ThemeManager.colors["text"]
-        }
-
-        Widgets.LineField {
-          id: levelField
-
-          selectByMouse: true
-          Layout.fillWidth: true
-          Layout.minimumWidth: root.controlColumn
-          validator: DoubleValidator {}
-          font: Cpp_Misc_CommonFonts.monoFont
-          placeholderText: qsTr("Value to cross")
-          onTextChanged: {
-            if (activeFocus && acceptableInput && root.model)
-              Qt.callLater(function() {
-                const level = root.parseDecimal(levelField.text)
-                if (root.model && !isNaN(level))
-                  root.model.triggerLevel = level
-              })
-          }
-        }
-
-        Label {
-          text: qsTr("Slope:")
-          Layout.minimumWidth: root.labelColumn
-          color: Cpp_ThemeManager.colors["text"]
-        }
-
-        RowLayout {
-          spacing: -1
-          Layout.fillWidth: true
-          Layout.minimumWidth: root.controlColumn
-
-          Widgets.PushButton {
-            checkable: true
-            autoExclusive: true
-            text: qsTr("Rising")
-            Layout.fillWidth: true
-            icon.color: Cpp_ThemeManager.colors["text"]
-            icon.source: "qrc:/icons/buttons/rising-edge.svg"
-            ToolTip.text: qsTr("Trigger on an upward crossing")
-            checked: root.model && root.model.triggerEdge === SerialStudio.TriggerRising
-            onClicked: {
-              if (root.model)
-                root.model.triggerEdge = SerialStudio.TriggerRising
-            }
-          }
-
-          Widgets.PushButton {
-            checkable: true
-            autoExclusive: true
-            text: qsTr("Falling")
-            Layout.fillWidth: true
-            icon.color: Cpp_ThemeManager.colors["text"]
-            icon.source: "qrc:/icons/buttons/falling-edge.svg"
-            ToolTip.text: qsTr("Trigger on a downward crossing")
-            checked: root.model && root.model.triggerEdge === SerialStudio.TriggerFalling
-            onClicked: {
-              if (root.model)
-                root.model.triggerEdge = SerialStudio.TriggerFalling
-            }
-          }
-        }
-      }
-    }
-
-    Item {
-      implicitHeight: 4
-    }
-
-    //
-    // Timing section
-    //
-    Label {
-      text: qsTr("Timing")
-      font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-      color: Cpp_ThemeManager.colors["pane_section_label"]
-      Component.onCompleted: font.capitalization = Font.AllUppercase
-    }
-
-    GroupBox {
-      Layout.fillWidth: true
-
-      background: Rectangle {
-        radius: 2
-        border.width: 1
-        border.color: Cpp_ThemeManager.colors["groupbox_border"]
-        color: Cpp_ThemeManager.colors["groupbox_background"]
-      }
-
-      ColumnLayout {
-        spacing: 6
-        anchors.fill: parent
-
-        GridLayout {
-          columns: 3
-          rowSpacing: 6
-          columnSpacing: 10
-          Layout.fillWidth: true
-
-          Label {
-            text: qsTr("Timebase:")
-            Layout.minimumWidth: root.labelColumn
-            color: Cpp_ThemeManager.colors["text"]
-          }
-
-          Widgets.LineField {
-            id: timebaseField
-
-            selectByMouse: true
-            Layout.fillWidth: true
-            Layout.minimumWidth: root.controlColumn - 28
-            validator: DoubleValidator { bottom: 0 }
-            font: Cpp_Misc_CommonFonts.monoFont
-            placeholderText: qsTr("Match time range")
-            onTextChanged: {
-              if (activeFocus && root.model)
-                Qt.callLater(function() {
-                  const timebase = timebaseField.text.length > 0
-                                   ? root.parseDecimal(timebaseField.text)
-                                   : 0
-                  if (root.model && !isNaN(timebase))
-                    root.model.sweepTimebase = timebase
-                })
-            }
-          }
-
-          Label {
-            text: qsTr("ms")
-            opacity: 0.6
-            color: Cpp_ThemeManager.colors["text"]
-          }
-
-          Label {
-            text: qsTr("Holdoff:")
-            Layout.minimumWidth: root.labelColumn
-            color: Cpp_ThemeManager.colors["text"]
-          }
-
-          Widgets.LineField {
-            id: holdoffField
-
-            selectByMouse: true
-            Layout.fillWidth: true
-            Layout.minimumWidth: root.controlColumn - 28
-            validator: DoubleValidator { bottom: 0 }
-            font: Cpp_Misc_CommonFonts.monoFont
-            placeholderText: qsTr("0")
-            onTextChanged: {
-              if (activeFocus && acceptableInput && root.model)
-                Qt.callLater(function() {
-                  const holdoff = root.parseDecimal(holdoffField.text)
-                  if (root.model && !isNaN(holdoff))
-                    root.model.holdoff = holdoff
-                })
-            }
-          }
-
-          Label {
-            text: qsTr("ms")
-            opacity: 0.6
-            color: Cpp_ThemeManager.colors["text"]
-          }
-        }
-
-        Label {
-          opacity: 0.6
-          Layout.fillWidth: true
-          wrapMode: Text.WordWrap
-          Layout.preferredWidth: root.labelColumn + root.controlColumn
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.customUiFont(0.8)
-          text: qsTr("Leave Timebase empty to use the plot's time range, or lower it to zoom in "
-                     + "on a fast signal. Holdoff waits a moment after each trigger before "
-                     + "another one can fire.")
-        }
-      }
-    }
-
-    Item {
-      implicitHeight: 8
-    }
-
-    RowLayout {
-      spacing: 8
-      Layout.fillWidth: true
-
-      Widgets.IconButton {
-        text: qsTr("Capture Next")
-        icon.source: "qrc:/icons/buttons/refresh.svg"
-        ToolTip.text: qsTr("Arm for one more single-shot capture")
-        visible: root.model && root.model.sweepMode === SerialStudio.SweepSingle
-        onClicked: {
-          if (root.model)
-            root.model.armSweep()
-        }
-      }
-
-      Item {
+      //
+      // Timing section
+      //
+      GroupBox {
+        title: qsTr("Timing")
         Layout.fillWidth: true
+
+        ColumnLayout {
+          spacing: 6
+          anchors.fill: parent
+
+          GridLayout {
+            columns: 3
+            rowSpacing: 8
+            columnSpacing: 12
+            Layout.fillWidth: true
+
+            Label {
+              text: qsTr("Timebase")
+              Layout.minimumWidth: root.labelColumn
+              color: Cpp_ThemeManager.colors["text"]
+            }
+
+            Widgets.LineField {
+              id: timebaseField
+
+              objectName: "triggerDialog.timebase"
+
+              selectByMouse: true
+              Layout.fillWidth: true
+              validator: DoubleValidator { bottom: 0 }
+              font: Cpp_Misc_CommonFonts.monoFont
+              placeholderText: qsTr("Match time range")
+              onTextChanged: {
+                if (activeFocus && root.model)
+                  Qt.callLater(function() {
+                    const timebase = timebaseField.text.length > 0
+                                     ? root.parseDecimal(timebaseField.text)
+                                     : 0
+                    if (root.model && !isNaN(timebase))
+                      root.model.sweepTimebase = timebase
+                  })
+              }
+            }
+
+            Label {
+              text: qsTr("ms")
+              color: Cpp_ThemeManager.colors["placeholder_text"]
+            }
+
+            Label {
+              text: qsTr("Holdoff")
+              Layout.minimumWidth: root.labelColumn
+              color: Cpp_ThemeManager.colors["text"]
+            }
+
+            Widgets.LineField {
+              id: holdoffField
+
+              objectName: "triggerDialog.holdoff"
+
+              selectByMouse: true
+              Layout.fillWidth: true
+              validator: DoubleValidator { bottom: 0 }
+              font: Cpp_Misc_CommonFonts.monoFont
+              placeholderText: qsTr("0")
+              onTextChanged: {
+                if (activeFocus && acceptableInput && root.model)
+                  Qt.callLater(function() {
+                    const holdoff = root.parseDecimal(holdoffField.text)
+                    if (root.model && !isNaN(holdoff))
+                      root.model.holdoff = holdoff
+                  })
+              }
+            }
+
+            Label {
+              text: qsTr("ms")
+              color: Cpp_ThemeManager.colors["placeholder_text"]
+            }
+          }
+
+          Label {
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+            font: Cpp_Misc_CommonFonts.customUiFont(0.9, false)
+            color: Cpp_ThemeManager.colors["placeholder_text"]
+            text: qsTr("Leave Timebase empty to use the plot's time range, or lower it to zoom in "
+                       + "on a fast signal. Holdoff waits a moment after each trigger before "
+                       + "another one can fire.")
+          }
+        }
       }
 
-      Widgets.IconButton {
-        text: qsTr("Close")
-        onClicked: root.close()
-        icon.source: "qrc:/icons/buttons/close.svg"
+      RowLayout {
+        spacing: 8
+        Layout.topMargin: 8
+        Layout.fillWidth: true
+
+        Widgets.IconButton {
+          objectName: "triggerDialog.captureNext"
+
+          text: qsTr("Capture Next")
+          icon.source: "qrc:/icons/buttons/refresh.svg"
+          ToolTip.text: qsTr("Arm for one more single-shot capture")
+          visible: root.model && root.model.sweepMode === SerialStudio.SweepSingle
+          onClicked: {
+            if (root.model)
+              root.model.armSweep()
+          }
+        }
+
+        Item {
+          Layout.fillWidth: true
+        }
+
+        Widgets.IconButton {
+          objectName: "triggerDialog.close"
+
+          text: qsTr("Close")
+          onClicked: root.close()
+          icon.source: "qrc:/icons/buttons/close.svg"
+        }
       }
     }
   }

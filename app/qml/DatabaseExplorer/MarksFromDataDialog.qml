@@ -16,6 +16,8 @@ import "../Widgets" as Widgets
 Widgets.SmartDialog {
   id: root
 
+  defaultButton: _defaultButton
+
   objectName: "marksFromDataDialog"
 
   title: qsTr("Marks from Data")
@@ -105,7 +107,7 @@ Widgets.SmartDialog {
   }
 
   component Card: Rectangle {
-    radius: 2
+    radius: 8
     border.width: 1
     Layout.fillWidth: true
     color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -231,7 +233,7 @@ Widgets.SmartDialog {
     //
     RowLayout {
       spacing: 8
-      Layout.topMargin: 4
+      Layout.topMargin: 8
       Layout.fillWidth: true
 
       BusyIndicator {
@@ -245,17 +247,19 @@ Widgets.SmartDialog {
         Layout.fillWidth: true
       }
 
-      Widgets.PushButton {
+      Widgets.IconButton {
         text: qsTr("Close")
-        Layout.minimumWidth: 96
+        icon.source: "qrc:/icons/buttons/close.svg"
         onClicked: root.close()
         objectName: "marksFromData.close"
       }
 
-      Widgets.PushButton {
+      Widgets.IconButton {
+        id: _defaultButton
+
         highlighted: true
         text: qsTr("Add Marks")
-        Layout.minimumWidth: 96
+        icon.source: "qrc:/icons/buttons/apply.svg"
         onClicked: root.generate()
         objectName: "marksFromData.add"
         enabled: root.datasets.length > 0 && !root.waiting

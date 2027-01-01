@@ -10,7 +10,7 @@ If your sketch prints two comma-separated values per line, it works as is. You d
 Serial.println(String(t) + "," + String(h));
 ```
 
-1. Open Serial Studio. In the Device Setup panel on the right edge of the window, set **Connection** to **UART/COM**, then pick the port and the baud rate from your sketch's `Serial.begin()`.
+1. Open Serial Studio. In the Setup panel on the right edge of the window, set **Connection** to **UART/COM**, then pick the port and the baud rate from your sketch's `Serial.begin()`.
 2. Set **Operation Mode** to **Quick Plot (Auto-Detected Format)**.
 3. Click **Connect** in the toolbar.
 

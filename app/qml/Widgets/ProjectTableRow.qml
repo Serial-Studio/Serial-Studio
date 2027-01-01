@@ -23,7 +23,7 @@ import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls
 
-// Project table row: themed cell background plus a 1-px bottom border.
+// Project table row: flat, with a hover wash and a 1-px bottom border.
 Rectangle {
   id: row
 
@@ -31,8 +31,8 @@ Rectangle {
   // Theme passthroughs that save callers the long `Cpp_ThemeManager.colors[...]`
   // lookups when wiring the cells.
   //
-  readonly property color separatorColor: Cpp_ThemeManager.colors["table_separator"]
-  readonly property color textColor: Cpp_ThemeManager.colors["table_text"]
+  readonly property color separatorColor: Cpp_ThemeManager.colors["groupbox_border"]
+  readonly property color textColor: Cpp_ThemeManager.colors["text"]
   readonly property color highlightColor: Cpp_ThemeManager.colors["highlight"]
   readonly property color headerTopColor: Cpp_ThemeManager.colors["table_bg_header_top"]
   readonly property color headerBottomColor: Cpp_ThemeManager.colors["table_bg_header_bottom"]
@@ -46,7 +46,11 @@ Rectangle {
   //
   width: ListView.view ? ListView.view.width : 0
   implicitHeight: rowHeight
-  color: Cpp_ThemeManager.colors["table_cell_bg"]
+  color: _hover.hovered ? Qt.alpha(Cpp_ThemeManager.colors["text"], 0.06) : "transparent"
+
+  HoverHandler {
+    id: _hover
+  }
 
   //
   // 1-px bottom border separating this row from the next.

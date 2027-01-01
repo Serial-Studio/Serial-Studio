@@ -608,7 +608,7 @@ Item {
         Rectangle {
           border.width: 1
           Layout.fillWidth: true
-          ToolTip.delay: 500
+          ToolTip.delay: 700
           ToolTip.visible: peakResetArea.containsMouse
           ToolTip.text: qsTr("Double-click to reset")
           implicitHeight: maxGColumn.implicitHeight + 10

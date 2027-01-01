@@ -110,7 +110,7 @@
     },
     {
       "id": "export.csv",
-      "title": "CSV File",
+      "title": "CSV Spreadsheet",
       "icon": "commands/csv-log",
       "kind": "toggle",
       "contexts": [
@@ -120,7 +120,7 @@
     },
     {
       "id": "export.mdf4",
-      "title": "MDF4 File",
+      "title": "MDF4 Recording",
       "icon": "commands/mf4-log",
       "kind": "toggle",
       "contexts": [
@@ -130,7 +130,7 @@
     },
     {
       "id": "export.console",
-      "title": "Console Transcript",
+      "title": "Console Log",
       "icon": "commands/console-log",
       "kind": "toggle",
       "contexts": [
@@ -140,7 +140,7 @@
     },
     {
       "id": "export.database",
-      "title": "Historian",
+      "title": "Historian Database",
       "icon": "commands/database-export",
       "kind": "toggle",
       "contexts": [

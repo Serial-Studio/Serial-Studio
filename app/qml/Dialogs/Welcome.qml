@@ -67,6 +67,7 @@ Widgets.SmartDialog {
   contentPadding: 0
   title: Cpp_AppName
   preferredWidth: 780
+  captionOverlay: true
   preferredHeight: 452
   titleColor: "transparent"
   onViewChanged: _fade.restart()
@@ -471,7 +472,7 @@ Widgets.SmartDialog {
             Label {
               x: 10
               y: 8
-              text: qsTr("Motor Speed (rpm)")
+              text: qsTr("Motor Speed (RPM)")
               color: root.colors["placeholder_text"]
               font: Cpp_Misc_CommonFonts.customUiFont(0.82, false)
             }
@@ -623,7 +624,7 @@ Widgets.SmartDialog {
             Layout.fillWidth: true
 
             Readout {
-              unit: qsTr("rpm")
+              unit: qsTr("RPM")
               tint: _hero.trace
               label: qsTr("Speed")
               value: _hero.live ? Math.round(_hero.measured(_hero.sampled) * 3000) : "----"
@@ -839,7 +840,6 @@ Widgets.SmartDialog {
 
           objectName: "welcome.dontRemind"
 
-          leftPadding: -6
           Layout.bottomMargin: 6
           text: qsTr("Skip this window at startup")
           visible: root.view === "trial" && root.days > 1

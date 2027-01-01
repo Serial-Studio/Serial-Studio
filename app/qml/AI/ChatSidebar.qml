@@ -54,7 +54,7 @@ Rectangle {
         display: AbstractButton.IconOnly
         Layout.preferredWidth: 26
         Layout.preferredHeight: 26
-        ToolTip.delay: 400
+        ToolTip.delay: 700
         ToolTip.visible: hovered
         ToolTip.text: qsTr("New chat")
         icon.width: 14
@@ -146,7 +146,7 @@ Rectangle {
           id: ctxMenu
 
           MenuItem {
-            text: qsTr("Rename...")
+            text: qsTr("Rename…")
             onTriggered: {
               root.renameId  = del.modelData.id
               renameField.text = del.modelData.title || ""
@@ -157,7 +157,7 @@ Rectangle {
           }
 
           MenuItem {
-            text: qsTr("Continue in new chat")
+            text: qsTr("Continue in New Chat")
             height: visible ? implicitHeight : 0
             visible: (del.modelData.count || 0) > 0
             onTriggered: Cpp_AI_Assistant.newChatFromHandoff(del.modelData.id)
@@ -165,7 +165,12 @@ Rectangle {
 
           MenuItem {
             text: qsTr("Delete")
-            onTriggered: Cpp_AI_Assistant.deleteChat(del.modelData.id)
+            onTriggered: {
+              if (Cpp_Misc_Utilities.confirmDestructive(qsTr("Delete this chat?"),
+                                                        qsTr("The conversation is removed for good."),
+                                                        qsTr("Delete Chat")))
+                Cpp_AI_Assistant.deleteChat(del.modelData.id)
+            }
           }
         }
       }
@@ -177,6 +182,10 @@ Rectangle {
   //
   Popup {
     id: renamePopup
+
+    transformOrigin: Popup.Top
+    enter: Widgets.PopupEnter {}
+    exit: Widgets.PopupExit {}
 
     width: 280
     modal: true
@@ -208,7 +217,7 @@ Rectangle {
         color: Cpp_ThemeManager.colors["text"]
       }
 
-      TextField {
+      Widgets.LineField {
         id: renameField
 
         Layout.fillWidth: true

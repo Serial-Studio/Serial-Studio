@@ -137,7 +137,7 @@ Item {
 
       Label {
         visible: root.modbus
-        text: qsTr("Response timeout:")
+        text: qsTr("Response timeout")
         font: Cpp_Misc_CommonFonts.uiFont
         Layout.alignment: Qt.AlignVCenter
       }
@@ -157,7 +157,7 @@ Item {
 
       Label {
         visible: !root.modbus
-        text: qsTr("Quiet time:")
+        text: qsTr("Quiet time")
         font: Cpp_Misc_CommonFonts.uiFont
         Layout.alignment: Qt.AlignVCenter
       }
@@ -558,7 +558,7 @@ Item {
               onPositionChanged: (mouse) => _timeline.hoverRow = _timeline.rowAt(mouse.x, mouse.y)
               onWheel: (wheel) => root.zoom(wheel.angleDelta.y > 0 ? 0.5 : 2)
 
-              ToolTip.delay: 200
+              ToolTip.delay: 700
               ToolTip.visible: _timeline.hoverRow >= 0
               ToolTip.text: {
                 if (_timeline.hoverRow < 0)

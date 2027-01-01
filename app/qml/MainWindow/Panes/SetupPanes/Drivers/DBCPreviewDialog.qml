@@ -45,71 +45,118 @@ DriverTagPickerDialog {
     }
   }
 
-  Shortcut {
-    sequences: [StandardKey.Close]
-    onActivated: {
-      Cpp_JSON_DBCImporter.cancelImport()
-      root.close()
-    }
+  function dismiss() {
+    Cpp_JSON_DBCImporter.cancelImport()
+    root.close()
   }
 
-  Widgets.ThemedPage {
-    anchors.fill: parent
-    anchors.topMargin: root.titlebarHeight
+  dialogContent: ColumnLayout {
+    id: column
 
-    ColumnLayout {
-      id: column
+    spacing: 4
 
-      spacing: 4
-      anchors.margins: 16
-      anchors.fill: parent
+    Label {
+      color: palette.text
+      Layout.fillWidth: true
+      font: Cpp_Misc_CommonFonts.customUiFont(1.1, true)
+      text: qsTr("DBC File: %1").arg(Cpp_JSON_DBCImporter.dbcFileName)
+    }
 
-      Label {
-        color: palette.text
-        Layout.fillWidth: true
-        font: Cpp_Misc_CommonFonts.customUiFont(1.1, true)
-        text: qsTr("DBC File: %1").arg(Cpp_JSON_DBCImporter.dbcFileName)
+    Label {
+      opacity: 0.7
+      color: palette.text
+      Layout.fillWidth: true
+      wrapMode: Text.WordWrap
+      text: qsTr("Review the CAN messages and signals to import into a new Serial Studio project.")
+    }
+
+    Item {
+      implicitHeight: 4
+    }
+
+    Label {
+      text: qsTr("Messages")
+      font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
+      color: Cpp_ThemeManager.colors["pane_section_label"]
+      Component.onCompleted: font.capitalization = Font.AllUppercase
+    }
+
+    GroupBox {
+      Layout.fillWidth: true
+      Layout.fillHeight: true
+
+      background: Rectangle {
+        radius: 8
+        border.width: 1
+        border.color: Cpp_ThemeManager.colors["groupbox_border"]
+        color: Cpp_ThemeManager.colors["groupbox_background"]
       }
 
-      Label {
-        opacity: 0.7
-        color: palette.text
-        Layout.fillWidth: true
-        wrapMode: Text.WordWrap
-        text: qsTr("Review the CAN messages and signals to import into a new Serial Studio project.")
-      }
+      ColumnLayout {
+        spacing: 0
+        anchors.margins: -7
+        anchors.fill: parent
 
-      Item {
-        implicitHeight: 4
-      }
+        Rectangle {
+          height: 32
+          Layout.fillWidth: true
+          color: palette.alternateBase
 
-      Label {
-        text: qsTr("Messages")
-        font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
-        color: Cpp_ThemeManager.colors["pane_section_label"]
-        Component.onCompleted: font.capitalization = Font.AllUppercase
-      }
+          RowLayout {
+            spacing: 8
+            anchors.fill: parent
+            anchors.leftMargin: 8
+            anchors.rightMargin: 8
 
-      GroupBox {
-        Layout.fillWidth: true
-        Layout.fillHeight: true
+            Label {
+              text: qsTr("#")
+              color: palette.text
+              Layout.preferredWidth: 40
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
 
-        background: Rectangle {
-          radius: 2
-          border.width: 1
-          border.color: Cpp_ThemeManager.colors["groupbox_border"]
-          color: Cpp_ThemeManager.colors["groupbox_background"]
+            Label {
+              color: palette.text
+              Layout.fillWidth: true
+              Layout.minimumWidth: 150
+              text: qsTr("Message Name")
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+
+            Label {
+              color: palette.text
+              text: qsTr("CAN ID")
+              Layout.preferredWidth: 80
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+
+            Label {
+              color: palette.text
+              text: qsTr("Signals")
+              Layout.preferredWidth: 60
+              font: Cpp_Misc_CommonFonts.boldUiFont
+            }
+          }
         }
 
-        ColumnLayout {
-          spacing: 0
-          anchors.margins: -7
-          anchors.fill: parent
+        Rectangle {
+          height: 1
+          color: palette.mid
+          Layout.fillWidth: true
+        }
 
-          Rectangle {
-            height: 32
-            Layout.fillWidth: true
-            color: palette.alternateBase
+        ListView {
+          id: _messagesTable
+
+          clip: true
+          Layout.fillWidth: true
+          Layout.fillHeight: true
+          model: Cpp_JSON_DBCImporter.messageCount
+
+          delegate: Rectangle {
+            height: 36
+            width: ListView.view.width
+            color: index % 2 === 0 ? "transparent" : palette.alternateBase
 
             RowLayout {
               spacing: 8
@@ -118,174 +165,118 @@ DriverTagPickerDialog {
               anchors.rightMargin: 8
 
               Label {
-                text: qsTr("#")
                 color: palette.text
                 Layout.preferredWidth: 40
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                text: (index + 1).toString()
+                font: Cpp_Misc_CommonFonts.monoFont
               }
 
               Label {
                 color: palette.text
                 Layout.fillWidth: true
+                elide: Text.ElideRight
                 Layout.minimumWidth: 150
-                text: qsTr("Message Name")
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                text: {
+                  const info = Cpp_JSON_DBCImporter.messageInfo(index)
+                  const match = info.match(/:\s*([^@]+)\s*@/)
+                  return match ? match[1].trim() : ""
+                }
               }
 
               Label {
                 color: palette.text
-                text: qsTr("CAN ID")
                 Layout.preferredWidth: 80
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                font: Cpp_Misc_CommonFonts.monoFont
+                text: {
+                  const info = Cpp_JSON_DBCImporter.messageInfo(index)
+                  const match = info.match(/@\s*(0x[0-9A-F]+)/)
+                  return match ? match[1] : ""
+                }
               }
 
               Label {
                 color: palette.text
-                text: qsTr("Signals")
                 Layout.preferredWidth: 60
-                font: Cpp_Misc_CommonFonts.boldUiFont
+                font: Cpp_Misc_CommonFonts.monoFont
+                text: {
+                  const info = Cpp_JSON_DBCImporter.messageInfo(index)
+                  const match = info.match(/\((\d+)\s+signals?\)/)
+                  return match ? match[1] : ""
+                }
               }
             }
           }
 
-          Rectangle {
-            height: 1
-            color: palette.mid
-            Layout.fillWidth: true
-          }
-
-          ListView {
-            id: _messagesTable
-
-            clip: true
-            Layout.fillWidth: true
-            Layout.fillHeight: true
-            model: Cpp_JSON_DBCImporter.messageCount
-
-            delegate: Rectangle {
-              height: 36
-              width: ListView.view.width
-              color: index % 2 === 0 ? "transparent" : palette.alternateBase
-
-              RowLayout {
-                spacing: 8
-                anchors.fill: parent
-                anchors.leftMargin: 8
-                anchors.rightMargin: 8
-
-                Label {
-                  color: palette.text
-                  Layout.preferredWidth: 40
-                  text: (index + 1).toString()
-                  font: Cpp_Misc_CommonFonts.monoFont
-                }
-
-                Label {
-                  color: palette.text
-                  Layout.fillWidth: true
-                  elide: Text.ElideRight
-                  Layout.minimumWidth: 150
-                  text: {
-                    const info = Cpp_JSON_DBCImporter.messageInfo(index)
-                    const match = info.match(/:\s*([^@]+)\s*@/)
-                    return match ? match[1].trim() : ""
-                  }
-                }
-
-                Label {
-                  color: palette.text
-                  Layout.preferredWidth: 80
-                  font: Cpp_Misc_CommonFonts.monoFont
-                  text: {
-                    const info = Cpp_JSON_DBCImporter.messageInfo(index)
-                    const match = info.match(/@\s*(0x[0-9A-F]+)/)
-                    return match ? match[1] : ""
-                  }
-                }
-
-                Label {
-                  color: palette.text
-                  Layout.preferredWidth: 60
-                  font: Cpp_Misc_CommonFonts.monoFont
-                  text: {
-                    const info = Cpp_JSON_DBCImporter.messageInfo(index)
-                    const match = info.match(/\((\d+)\s+signals?\)/)
-                    return match ? match[1] : ""
-                  }
-                }
-              }
-            }
-
-            Label {
-              opacity: 0.5
-              color: palette.text
-              anchors.centerIn: parent
-              visible: _messagesTable.count === 0
-              horizontalAlignment: Text.AlignHCenter
-              text: qsTr("No messages found in DBC file.")
-            }
+          Label {
+            opacity: 0.5
+            color: palette.text
+            anchors.centerIn: parent
+            visible: _messagesTable.count === 0
+            horizontalAlignment: Text.AlignHCenter
+            text: qsTr("No messages found in DBC file.")
           }
         }
       }
+    }
 
-      Item {
-        implicitHeight: 4
-      }
+    Item {
+      implicitHeight: 4
+    }
 
-      RowLayout {
-        spacing: 8
+    RowLayout {
+      spacing: 8
+      Layout.topMargin: 8
+      Layout.fillWidth: true
+
+      Label {
+        opacity: 0.7
+        color: palette.text
         Layout.fillWidth: true
+        text: qsTr("Total: %1 messages, %2 signals")
+          .arg(Cpp_JSON_DBCImporter.messageCount)
+          .arg(Cpp_JSON_DBCImporter.signalCount)
+      }
 
-        Label {
-          opacity: 0.7
-          color: palette.text
-          Layout.fillWidth: true
-          text: qsTr("Total: %1 messages, %2 signals")
-            .arg(Cpp_JSON_DBCImporter.messageCount)
-            .arg(Cpp_JSON_DBCImporter.signalCount)
+      Widgets.IconButton {
+        objectName: "setup.canbus.preview.cancel"
+
+        horizontalPadding: 8
+        text: qsTr("Cancel")
+        icon.source: "qrc:/icons/buttons/close.svg"
+        onClicked: {
+          Cpp_JSON_DBCImporter.cancelImport()
+          root.close()
         }
+      }
 
-        Widgets.IconButton {
-          objectName: "setup.canbus.preview.cancel"
+      Widgets.IconButton {
+        objectName: "setup.canbus.preview.add"
 
-          horizontalPadding: 8
-          text: qsTr("Cancel")
-          icon.source: "qrc:/icons/buttons/close.svg"
-          onClicked: {
-            Cpp_JSON_DBCImporter.cancelImport()
-            root.close()
-          }
+        horizontalPadding: 8
+        text: qsTr("Add to Project")
+        icon.source: "qrc:/icons/buttons/plus.svg"
+        enabled: Cpp_JSON_DBCImporter.messageCount > 0 && Cpp_JSON_ProjectModel.groupCount > 0
+        ToolTip.visible: hovered
+        ToolTip.delay: 700
+        ToolTip.text: qsTr("Add the generated source, groups, tables and workspaces to the "
+                           + "project that is open, instead of creating a new file")
+        onClicked: {
+          Cpp_JSON_DBCImporter.confirmMerge()
+          root.close()
         }
+      }
 
-        Widgets.IconButton {
-          objectName: "setup.canbus.preview.add"
+      Widgets.IconButton {
+        objectName: "setup.canbus.preview.create"
 
-          horizontalPadding: 8
-          text: qsTr("Add to Project")
-          icon.source: "qrc:/icons/buttons/plus.svg"
-          enabled: Cpp_JSON_DBCImporter.messageCount > 0 && Cpp_JSON_ProjectModel.groupCount > 0
-          ToolTip.visible: hovered
-          ToolTip.delay: 700
-          ToolTip.text: qsTr("Add the generated source, groups, tables and workspaces to the "
-                             + "project that is open, instead of creating a new file")
-          onClicked: {
-            Cpp_JSON_DBCImporter.confirmMerge()
-            root.close()
-          }
-        }
-
-        Widgets.IconButton {
-          objectName: "setup.canbus.preview.create"
-
-          highlighted: true
-          horizontalPadding: 8
-          text: qsTr("Create Project")
-          icon.source: "qrc:/icons/buttons/apply.svg"
-          enabled: Cpp_JSON_DBCImporter.messageCount > 0
-          onClicked: {
-            Cpp_JSON_DBCImporter.confirmImport()
-            root.close()
-          }
+        highlighted: true
+        horizontalPadding: 8
+        text: qsTr("Create Project")
+        icon.source: "qrc:/icons/buttons/apply.svg"
+        enabled: Cpp_JSON_DBCImporter.messageCount > 0
+        onClicked: {
+          Cpp_JSON_DBCImporter.confirmImport()
+          root.close()
         }
       }
     }

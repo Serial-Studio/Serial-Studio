@@ -61,7 +61,7 @@ ToolButton {
   checked: root.sidebarVisible
   Layout.preferredWidth: 26
   Layout.preferredHeight: 26
-  ToolTip.delay: 400
+  ToolTip.delay: 700
   ToolTip.visible: hovered
   ToolTip.text: qsTr("Toggle chat list")
   icon.width: 14
@@ -94,7 +94,7 @@ Widgets.Combo {
   id: providerCombo
 
   flat: true
-  ToolTip.delay: 400
+  ToolTip.delay: 700
   ToolTip.visible: hovered
   Layout.preferredHeight: 26
   ToolTip.text: qsTr("Provider")
@@ -127,7 +127,7 @@ Widgets.Combo {
   flat: true
   valueRole: "id"
   textRole: "name"
-  ToolTip.delay: 400
+  ToolTip.delay: 700
   ToolTip.visible: hovered
   Layout.preferredHeight: 26
   ToolTip.text: qsTr("Model selection")
@@ -174,7 +174,7 @@ ToolButton {
   display: AbstractButton.IconOnly
   Layout.preferredWidth: 26
   Layout.preferredHeight: 26
-  ToolTip.delay: 400
+  ToolTip.delay: 700
   ToolTip.visible: hovered
   ToolTip.text: qsTr("Settings")
   icon.width: 14
@@ -188,10 +188,10 @@ ToolButton {
 
     MenuItem {
       checkable: true
-      text: qsTr("Auto-approve edits")
+      text: qsTr("Auto-Approve Edits")
       checked: Cpp_AI_Assistant.autoApproveEdits
       onToggled: Cpp_AI_Assistant.autoApproveEdits = checked
-      ToolTip.delay: 400
+      ToolTip.delay: 700
       ToolTip.visible: hovered
       ToolTip.text: qsTr("Reversible project edits run without asking. A backup copy goes to your "
                          + "backups folder, and the project file on disk changes only when you "
@@ -202,7 +202,7 @@ ToolButton {
       id: deviceControlItem
 
       checkable: true
-      text: qsTr("Allow device control")
+      text: qsTr("Allow Device Control")
       checked: Cpp_AI_Assistant.allowDeviceControl
       onToggled: Cpp_AI_Assistant.allowDeviceControl = checked
 
@@ -220,7 +220,7 @@ ToolButton {
       id: probeToggleItem
 
       checkable: true
-      text: qsTr("Context health check")
+      text: qsTr("Context Health Check")
       checked: Cpp_AI_Assistant.contextProbeEnabled
       onToggled: Cpp_AI_Assistant.contextProbeEnabled = checked
 
@@ -236,7 +236,7 @@ ToolButton {
       id: memoryToggleItem
 
       checkable: true
-      text: qsTr("Assistant memory")
+      text: qsTr("Assistant Memory")
       checked: Cpp_AI_Assistant.memoryEnabled
       onToggled: Cpp_AI_Assistant.memoryEnabled = checked
 
@@ -252,7 +252,7 @@ ToolButton {
       id: handoffToggleItem
 
       checkable: true
-      text: qsTr("Carry context into new chats")
+      text: qsTr("Carry Context Into New Chats")
       checked: Cpp_AI_Assistant.handoffSeedingEnabled
       onToggled: Cpp_AI_Assistant.handoffSeedingEnabled = checked
 
@@ -268,7 +268,7 @@ ToolButton {
       id: routingToggleItem
 
       checkable: true
-      text: qsTr("Preload skills automatically")
+      text: qsTr("Preload Skills Automatically")
       checked: Cpp_AI_Assistant.skillRoutingEnabled
       onToggled: Cpp_AI_Assistant.skillRoutingEnabled = checked
 
@@ -284,7 +284,7 @@ ToolButton {
       id: verifyToggleItem
 
       checkable: true
-      text: qsTr("Verify edits automatically")
+      text: qsTr("Verify Edits Automatically")
       checked: Cpp_AI_Assistant.autoVerifyEnabled
       onToggled: Cpp_AI_Assistant.autoVerifyEnabled = checked
 
@@ -299,12 +299,12 @@ ToolButton {
     MenuSeparator {}
 
     MenuItem {
-      text: qsTr("Manage memory…")
+      text: qsTr("Manage Memory…")
       onTriggered: root.memoryManagerRequested()
     }
 
     MenuItem {
-      text: qsTr("Manage API keys…")
+      text: qsTr("Manage API Keys…")
       onTriggered: Cpp_AI_Assistant.openKeyManager()
     }
   }

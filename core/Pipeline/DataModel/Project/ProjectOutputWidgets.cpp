@@ -236,10 +236,11 @@ void DataModel::ProjectOutputWidgets::deleteCurrentOutputWidget()
     const auto ret = Core::Prompt::showMessageBox(
       ProjectModel::tr("Do you want to delete output widget \"%1\"?")
         .arg(m_model.m_selectedOutputWidget.title),
-      ProjectModel::tr("This action cannot be undone. Do you wish to proceed?"),
-      Core::Prompt::Question,
+      ProjectModel::tr("It is removed from the project. You can undo this afterwards."),
+      Core::Prompt::Warning,
       APP_NAME,
-      Core::Prompt::Yes | Core::Prompt::No);
+      Core::Prompt::Yes | Core::Prompt::Cancel,
+      Core::Prompt::Cancel);
 
     if (ret != Core::Prompt::Yes)
       return;

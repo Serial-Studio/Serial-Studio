@@ -38,7 +38,7 @@ FolderView {
   addFolderText: qsTr("Add Sub-folder")
   addItemToolTip: qsTr("Add a group inside this folder")
   addFolderToolTip: qsTr("Add a sub-folder inside this folder")
-  emptyText: qsTr("This folder is empty. Use the toolbar to add a group or sub-folder.")
+  emptyText: qsTr("This folder is empty. Use the buttons above to add a group or sub-folder.")
 
   onRefreshRequested: {
     folderName = Cpp_JSON_ProjectModel.groupFolderTitle(folderId)

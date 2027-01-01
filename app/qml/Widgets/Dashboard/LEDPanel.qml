@@ -198,7 +198,7 @@ Item {
 
                 enabled: ledTitle.truncated
               }
-              ToolTip.delay: 600
+              ToolTip.delay: 700
               ToolTip.text: ledTitle.text
               ToolTip.visible: ledTitleHover.hovered && ledTitle.truncated
             }
@@ -228,7 +228,7 @@ Item {
 
                 enabled: ledStatus.truncated
               }
-              ToolTip.delay: 600
+              ToolTip.delay: 700
               ToolTip.text: ledStatus.text
               ToolTip.visible: ledStatusHover.hovered && ledStatus.truncated
             }
