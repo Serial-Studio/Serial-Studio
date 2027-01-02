@@ -2161,7 +2161,8 @@ def test_build_commit_reaches_about_dialog():
     about = _read("app/qml/Dialogs/About.qml")
     assert "Cpp_AppCommit" in about
     assert 'qsTr("local build")' in about
-    assert 'qsTr("Version %1 (%2)")' in about
+    assert 'qsTr("Version %1").arg(Cpp_AppVersion)' in about
+    assert 'text: _copied.running ? qsTr("Copied") : root.buildTag' in about
 
 
 def test_ci_configures_pass_the_build_commit():
